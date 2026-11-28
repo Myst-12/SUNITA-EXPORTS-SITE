@@ -49,3 +49,12 @@ export function specialistForProduct(product) {
   if (cat && !pages.some((x) => x.href === cat.href)) pages.push(cat);
   return pages;
 }
+
+// A product whose name is the head term of its own exporter page (cumin seeds → /cumin-seeds-exporter-in-india/).
+// Its product page then targets grades and specifications instead, so the two pages don't compete for one search.
+const normName = (t) => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+export function headTermPage(product) {
+  const n = normName(product.shortName);
+  const p = SPECIALIST_PAGES.find((s) => { const t = normName(s.metaTitle); return t.startsWith(`${n} exporter`) || t.startsWith(`${n} supplier`); });
+  return p ? { href: specialistHref(p.slug), label: p.crumb } : null;
+}

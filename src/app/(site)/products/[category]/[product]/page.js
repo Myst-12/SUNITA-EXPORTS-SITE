@@ -2,7 +2,7 @@ import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
-import { specialistForProduct, labelInSentence } from '@/data/specialist';
+import { specialistForProduct, labelInSentence, headTermPage } from '@/data/specialist';
 import { faqSchema } from '@/lib/schemas';
 import FactoryProof from '@/components/FactoryProof';
 import { unitForProduct } from '@/data/infrastructure';
@@ -40,17 +40,24 @@ export async function generateStaticParams() {
   return getAllProducts().map((p) => ({ category: p.category, product: p.slug }));
 }
 
+const clipText = (t, n) => (t.length <= n ? t : t.slice(0, n - 1).replace(/\s\S*$/, '') + '…');
+
 export async function generateMetadata({ params }) {
   const { category, product: slug } = await params;
   const product = getProductBySlug(category, slug);
   if (!product) return { title: 'Product not found' };
   const url = productUrl(product);
+  const head = headTermPage(product);
+  const title = head ? `${product.name}: Export Grades & Specifications` : product.metaTitle;
+  const description = head
+    ? clipText(`${product.shortName} export grades, specifications, packing and container loads, shipped from Mumbai. ${product.description} Samples and spec sheet on request.`, 158)
+    : product.metaDescription;
   return {
-    title: seoTitle(product.metaTitle),
-    description: product.metaDescription,
+    title: seoTitle(title),
+    description,
     keywords: [`${product.shortName} exporter in India`, `${product.shortName} supplier in India`, `${product.shortName} manufacturer in India`, `${product.shortName} exporters`, `${product.shortName} wholesale price`, `bulk ${product.shortName}`, `${product.shortName} specification`],
     alternates: enAlternates(url),
-    openGraph: { type: 'website', title: product.metaTitle, description: product.metaDescription, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
+    openGraph: { type: 'website', title, description, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
   };
 }
 
@@ -177,7 +184,7 @@ export default async function ProductDetailPage({ params }) {
 
             <div className={styles.info}>
               <Link href={`/products/${cat.slug}/`} className="chip">{cat.name}{product.subcategoryName && cat.subcategories.length > 1 && !cat.flat ? ` · ${product.subcategoryName}` : ''}</Link>
-              <h1 className={styles.title}>{product.name}<span className={styles.titleSub}>{isBulk ? 'Exporter, supplier & manufacturer in India' : 'Supplier & exporter in India'}</span></h1>
+              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Exporter, supplier & manufacturer in India' : 'Supplier & exporter in India'}</span></h1>
               {product.latin && <p className={styles.botanical}>{product.latin}</p>}
               <p className={styles.desc}>{product.description}</p>
 
