@@ -5,6 +5,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 export const metadata = {
   title: 'Bulk Indian Spices for Food Manufacturers',
   description: `Bulk Indian spices, dehydrated onion and garlic, seeds and pulses to your specification for food manufacturers and spice processors. Exporting since ${COMPANY.foundingYear}.`,
+  keywords: ['bulk spices for food manufacturers', 'Indian spices ingredient supplier', 'steam sterilised spices manufacturers', 'spice supplier India bulk', 'Indian ingredients exporter'],
   alternates: { canonical: '/for-food-manufacturers/' },
 };
 

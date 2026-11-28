@@ -11,6 +11,7 @@ import { articleSchema } from '@/lib/schemas';
 import { CONTACT, whatsappLink } from '@/config/site';
 import styles from './post.module.css';
 import { seoTitle } from '@/lib/seoTitle';
+import { specialistForProduct, labelInSentence } from '@/data/specialist';
 
 export const dynamicParams = false;
 
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(post.title),
     description: post.excerpt,
+    keywords: [...(post.tags || []), post.title.split(':')[0]],
     alternates: { canonical: `/blog/${post.slug}/` },
     openGraph: { type: 'article', title: post.title, description: post.excerpt, images: [{ url: post.image }], publishedTime: post.date },
   };
@@ -36,9 +38,13 @@ export default async function BlogPostPage({ params }) {
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) notFound();
-  const more = blogPosts.filter((p) => p.slug !== post.slug);
+  // Guides that share a tag first, newest first, then the newest of the rest: six in all.
+  const others = [...blogPosts].filter((p) => p.slug !== post.slug).sort((a, b) => (a.date < b.date ? 1 : -1));
+  const shares = (p) => p.tags?.some((t) => post.tags?.includes(t));
+  const more = [...others.filter(shares), ...others.filter((p) => !shares(p))].slice(0, 6);
   const all = getAllProducts();
   const products = (BLOG_PRODUCTS[post.slug] || []).map((s) => all.find((p) => p.slug === s)).filter(Boolean);
+  const supplier = products[0] ? specialistForProduct(products[0]) : [];
 
   return (
     <>
@@ -58,7 +64,7 @@ export default async function BlogPostPage({ params }) {
           <aside className={styles.cta}>
             <div>
               <strong>Planning your next shipment from India?</strong>
-              <p>Send your product list — we reply with FOB / CIF prices within 24 hours.</p>
+              <p>Send your product list — we reply with FOB / CIF prices within 24 hours.{supplier.length > 0 && <> See our {supplier.map((sp, i) => <span key={sp.href}>{i > 0 && ' and '}<Link href={sp.href}>{labelInSentence(sp.label)}</Link></span>)} page{supplier.length > 1 ? 's' : ''}.</>}</p>
             </div>
             <div className="btn-row">
               <Link href="/contact/" className="btn btn-primary">Get a quote <Icon name="arrow-right" /></Link>

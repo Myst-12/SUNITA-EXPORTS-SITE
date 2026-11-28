@@ -2,6 +2,7 @@ import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
+import { specialistForProduct, labelInSentence } from '@/data/specialist';
 import ProductCard from '@/components/ProductCard';
 import ProductGallery from '@/components/ProductGallery';
 import NameCard from '@/components/NameCard';
@@ -45,6 +46,7 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(product.metaTitle),
     description: product.metaDescription,
+    keywords: [`${product.shortName} exporter in India`, `${product.shortName} supplier in India`, `${product.shortName} exporters`, `${product.shortName} wholesale price`, `bulk ${product.shortName}`, `${product.shortName} specification`],
     alternates: enAlternates(url),
     openGraph: { title: product.metaTitle, description: product.metaDescription, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
   };
@@ -97,6 +99,7 @@ export default async function ProductDetailPage({ params }) {
 
   const n = product.shortName;
   const related = getRelatedProducts(product.relatedProducts);
+  const exporterPages = specialistForProduct(product);
   const faqs = buildFaqs(product);
   const specs = Object.entries(product.specifications);
   const rows = detailRows(product);
@@ -162,7 +165,7 @@ export default async function ProductDetailPage({ params }) {
           <Breadcrumb inline items={[{ label: 'Products', href: '/products/' }, { label: cat.name, href: `/products/${cat.slug}/` }, { label: n, href: productUrl(product) }]} />
           <div className={styles.topGrid}>
             {product.image ? (
-              <ProductGallery images={product.gallery} alt={`${product.name}${product.forms[0] ? ` — ${product.forms[0].toLowerCase()}` : ''}, exported from India`} />
+              <ProductGallery images={product.gallery} alt={`${product.name}${product.forms[0] ? ` — ${product.forms[0].toLowerCase()}` : ''}, exporter in India`} />
             ) : (
               <div className={styles.nameCard}>
                 <NameCard name={product.name} botanical={product.latin} label={product.subcategoryName || cat.name} toneKey={product.slug} />
@@ -235,7 +238,7 @@ export default async function ProductDetailPage({ params }) {
 
             {content && (
               <div className={`${styles.block} ${x.anchor}`} id="overview">
-                <h2 className={styles.blockTitle}>{n} from India</h2>
+                <h2 className={styles.blockTitle}>{n} exporter in India</h2>
                 <div className={x.overview}>{content.overview.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>
               </div>
             )}
@@ -435,7 +438,7 @@ export default async function ProductDetailPage({ params }) {
         <div className={`container ${x.markets}`}>
           <div>
             <h2 className={styles.blockTitle}>Exporting {n.toLowerCase()} to 40+ countries</h2>
-            <p className={x.marketText}>We ship from {CONTACT.port.split(' (')[0]}, Mumbai with the export documents each market asks for: phytosanitary and origin certificates, lab reports and importer paperwork. Some of our regular markets:</p>
+            <p className={x.marketText}>We ship from {CONTACT.port.split(' (')[0]}, Mumbai with the export documents each market asks for: phytosanitary and origin certificates, lab reports and importer paperwork.{exporterPages.length > 0 && <> More on our {exporterPages.map((sp, i) => <span key={sp.href}>{i > 0 && ' and '}<Link href={sp.href}>{labelInSentence(sp.label)}</Link></span>)} page{exporterPages.length > 1 ? 's' : ''}.</>} Some of our regular markets:</p>
           </div>
           <ul className={x.flags} role="list">
             {exportDestinations.map((c) => (

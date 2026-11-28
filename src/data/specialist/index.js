@@ -1,0 +1,51 @@
+// The "exporter in India" pages: one root-level page per buyer search. Each page has its own folder in
+// src/app/(site)/<slug>/ that renders <SpecialistLanding slug=… />; the words live in the files below.
+import { SPICE_PAGES } from './spices.js';
+import { RICE_PAGES } from './rice.js';
+import { CATEGORY_PAGES } from './categories.js';
+
+export const SPECIALIST_PAGES = [...SPICE_PAGES, ...RICE_PAGES, ...CATEGORY_PAGES];
+
+const bySlug = Object.fromEntries(SPECIALIST_PAGES.map((p) => [p.slug, p]));
+export const getSpecialist = (slug) => bySlug[slug];
+export const specialistHref = (slug) => `/${slug}/`;
+
+// A page label mid-sentence: lower-case the first letter, but keep proper names ("Indian…", "Sona Masoori…", "1121…").
+export const labelInSentence = (s) => (/^(Indian|Sona|\d)/.test(s) ? s : s[0].toLowerCase() + s.slice(1));
+
+// Pages built elsewhere that play the same role for a category (FMCG has its own grocery page).
+const EXTRA_CATEGORY_PAGES = { 'foodstuff-fmcg': { href: '/indian-grocery-exporter/', label: 'Indian grocery exporter' } };
+
+// Category → its main "exporter in India" page.
+export function specialistForCategory(category) {
+  const p = SPECIALIST_PAGES.find((s) => s.categoryPage && s.category === category);
+  if (p) return { href: specialistHref(p.slug), label: p.crumb };
+  return EXTRA_CATEGORY_PAGES[category] || null;
+}
+
+// Product → the single-spice or rice-variety page it belongs to (linked from the product page, above the category page).
+const OWN = {
+  'cumin-seeds-exporter-in-india': ['cumin-seeds', 'cumin-powder', 'shahi-jeera'],
+  'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric'],
+  'red-chilli-exporter-in-india': ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
+  'coriander-seeds-exporter-in-india': ['coriander-seeds', 'coriander-powder'],
+  'cardamom-exporter-in-india': ['green-cardamom', 'black-cardamom'],
+  'black-pepper-exporter-in-india': ['black-pepper', 'black-pepper-powder'],
+  'fennel-seeds-exporter-in-india': ['fennel-seeds', 'fennel-powder'],
+  'indian-masala-exporter': ['garam-masala', 'kitchen-king-masala', 'biryani-masala', 'chaat-masala', 'tea-masala', 'curry-powder', 'pav-bhaji-masala', 'chole-masala'],
+  '1121-basmati-rice-exporter': ['1121-basmati-rice'],
+  'basmati-rice-exporter-in-india': ['traditional-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'other-basmati-varieties', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'],
+  'parboiled-rice-exporter-in-india': ['parboiled-rice', 'golden-sella-rice', 'cream-sella-rice', 'white-sella-rice'],
+  'sona-masoori-rice-exporter': ['sona-masuri-rice'],
+  'non-basmati-rice-exporter-in-india': ['ir64-rice', 'ir36-rice', 'swarna-rice', 'ponni-rice', 'hmt-rice', 'kolam-rice', 'pr11-rice', 'pr14-rice', 'parmal-rice', 'mtu-1010-rice', 'rnr-rice', 'bpt-rice', 'jeera-samba-rice', 'idli-rice', 'matta-rice', 'kalanamak-rice', 'broken-rice', '100-broken-rice'],
+};
+const productMap = {};
+for (const [page, slugs] of Object.entries(OWN)) for (const s of slugs) productMap[s] = page;
+export function specialistForProduct(product) {
+  const pages = [];
+  const own = productMap[product.slug];
+  if (own) pages.push({ href: specialistHref(own), label: bySlug[own].crumb });
+  const cat = specialistForCategory(product.category);
+  if (cat && !pages.some((x) => x.href === cat.href)) pages.push(cat);
+  return pages;
+}

@@ -1,6 +1,9 @@
 import { postsA } from './blog/posts-a';
 import { postsB } from './blog/posts-b';
 import { postsC } from './blog/posts-c';
+import { postsD } from './blog/posts-d';
+import { postsE } from './blog/posts-e';
+import { postsF } from './blog/posts-f';
 
 const basePosts = [
   {
@@ -103,4 +106,4 @@ const basePosts = [
   }
 ];
 
-export const blogPosts = [...basePosts, ...postsA, ...postsB, ...postsC];
+export const blogPosts = [...basePosts, ...postsA, ...postsB, ...postsC, ...postsD, ...postsE, ...postsF];

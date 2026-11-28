@@ -12,6 +12,8 @@ const COMPANY_LINKS = [
   { label: 'Export markets', href: '/exports/' },
   { label: 'Indian grocery exporter', href: '/indian-grocery-exporter/' },
   { label: 'Indian spices exporter', href: '/indian-spices-exporter/' },
+  { label: 'Indian rice exporter', href: '/indian-rice-exporter/' },
+  { label: 'Basmati rice exporter', href: '/basmati-rice-exporter-in-india/' },
   { label: 'Mixed container', href: '/mixed-container/' },
   { label: 'Private label', href: '/private-label/' },
   { label: 'For importers', href: '/for-importers/' },

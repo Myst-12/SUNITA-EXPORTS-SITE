@@ -2,6 +2,7 @@ import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress } 
 import { productCategories, getAllProducts, productUrl, specSheetUrl } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
+import { SPECIALIST_PAGES } from '@/data/specialist';
 import { TEXT } from '@/data/i18n';
 import { LANG_CODES } from '@/lib/i18n';
 
@@ -45,6 +46,9 @@ export function GET() {
       ]),
       '',
     ]),
+    '',
+    '## Exporter pages (one per product line)',
+    ...SPECIALIST_PAGES.map((p) => `- [${p.metaTitle}](${SITE_URL}/${p.slug}/): ${p.description}`),
     '',
     '## Services',
     `- [Mixed container consolidation](${SITE_URL}/mixed-container/)`,

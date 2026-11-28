@@ -10,6 +10,7 @@ export const metadata = {
   title: 'Indian Food Export Markets',
   description:
     'Indian spices, rice, pulses and FMCG shipped to 40+ countries, including the USA, UK, Canada, Australia, UAE, Saudi Arabia, Singapore and East Africa.',
+  keywords: ['Indian food exporter', 'Indian spices export markets', 'Indian grocery exporter countries', 'spices exporter to USA UK UAE'],
   alternates: enAlternates('/exports/'),
 };
 

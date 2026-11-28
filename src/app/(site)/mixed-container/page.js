@@ -13,6 +13,7 @@ export const metadata = {
   title: 'Mixed Container of Spices, Rice & FMCG',
   description:
     'Ship Indian spices, rice, pulses and FMCG together in one 20 ft or 40 ft container. We consolidate, prepare documents and ship FOB or CIF from Mumbai.',
+  keywords: ['mixed container exports India', 'mixed container exporter India', 'consolidated container India', 'mixed container spices rice FMCG', 'LCL and FCL Indian groceries'],
   alternates: { canonical: '/mixed-container/' },
 };
 

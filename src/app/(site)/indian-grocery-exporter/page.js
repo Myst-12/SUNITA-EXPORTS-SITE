@@ -5,6 +5,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 export const metadata = {
   title: 'Indian Grocery Exporter, Mumbai',
   description: `Indian grocery exporter since ${COMPANY.foundingYear}: rice, atta, dals, spices, snacks, sweets, tea and branded FMCG in mixed containers from Mumbai to 40+ countries.`,
+  keywords: ['Indian grocery exporter', 'Indian grocery exporters in India', 'Indian grocery supplier', 'Indian FMCG exporter', 'Indian grocery wholesale export', 'mixed container Indian groceries'],
   alternates: { canonical: '/indian-grocery-exporter/' },
 };
 

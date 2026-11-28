@@ -1,4 +1,5 @@
 import Link from '@/components/Link';
+import { specialistForCategory, labelInSentence } from '@/data/specialist';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { productCategories, getCategoryBySlug } from '@/data/products';
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(cat.metaTitle),
     description: cat.metaDescription,
+    keywords: [`${cat.name} list`, `${cat.name} varieties`, `${cat.name} specifications`, `${cat.name} supplier in India`, `bulk ${cat.name}`],
     alternates: { canonical: url },
     openGraph: { title: cat.metaTitle, description: cat.metaDescription, url, images: [{ url: cat.image }] },
   };
@@ -41,6 +43,7 @@ export default async function CategoryPage({ params }) {
   if (!cat || cat.service) notFound();
 
   const name = cat.name;
+  const specialist = specialistForCategory(cat.slug);
   const lower = name.toLowerCase();
   const grouped = !cat.flat && cat.subcategories.length > 1;
   const isFmcg = cat.slug === 'foodstuff-fmcg';
@@ -79,11 +82,14 @@ export default async function CategoryPage({ params }) {
           <Breadcrumb inline items={[{ label: 'Products', href: '/products/' }, { label: name, href: `/products/${cat.slug}/` }]} />
           <div className={styles.catHeroGrid}>
             <div>
-              <h1>{name} exporter{/^Indian\b/.test(name) ? '' : ' from India'}</h1>
+              <h1>{name}: full range and specifications</h1>
               <p className="lead">{cat.description}</p>
               <p className={styles.catCount}>{isFmcg
                 ? <>{cat.productCount} product categories{cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} listed from other ranges` : ''} · <Link href="/fmcg/catalogue/">{FMCG_TOTAL.toLocaleString('en-IN')} products to order online</Link></>
                 : `${cat.productCount} products${cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} also listed in other ranges` : ''} · specification sheet and quote on every product`}</p>
+              {specialist && (
+                <p className={styles.catCount}>Buying in bulk or under your own brand? See our <Link href={specialist.href}>{labelInSentence(specialist.label)} page</Link>: grades, packing, certificates and terms.</p>
+              )}
               {!isFmcg && (
                 <div className="chip-row mt-2" aria-label="Cultivation">
                   {['Conventional', 'IPM', 'Organic'].map((t) => <span key={t} className="chip chip-lime">{t}</span>)}
@@ -95,7 +101,7 @@ export default async function CategoryPage({ params }) {
               </div>
             </div>
             <div className={styles.catHeroImg}>
-              <Image src={cat.image} alt={`${name} from India`} fill priority sizes="(max-width: 900px) 100vw, 45vw" />
+              <Image src={cat.image} alt={`${name} exporter in India`} fill priority sizes="(max-width: 900px) 100vw, 45vw" />
             </div>
           </div>
         </div>
@@ -129,7 +135,7 @@ export default async function CategoryPage({ params }) {
       {categorySummaries[cat.slug] && (
         <section className="section-sm" aria-labelledby="cat-summary">
           <div className={`container ${styles.catFaq}`}>
-            <h2 id="cat-summary">{name} from India, in short</h2>
+            <h2 id="cat-summary">{name} in short</h2>
             <p className={styles.catSummary}>{categorySummaries[cat.slug].replace('{count}', cat.productCount)}</p>
           </div>
         </section>

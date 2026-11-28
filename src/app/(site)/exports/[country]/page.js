@@ -26,6 +26,7 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(c.seoTitle),
     description: c.seoDescription,
+    keywords: [`Indian spices exporter to ${c.name}`, `Indian grocery exporter to ${c.name}`, `Indian FMCG exporter ${c.name}`, `mixed container India to ${c.name}`, `Indian food supplier ${c.name}`],
     alternates: enAlternates(`/exports/${c.slug}/`),
   };
 }

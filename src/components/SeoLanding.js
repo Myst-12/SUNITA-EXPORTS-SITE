@@ -9,7 +9,7 @@ import { whatsappLink, flagCode } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 
 // Shared layout for the pages written around one buyer search ("Indian grocery exporter", …).
-export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle }) {
+export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle, children }) {
   const all = getAllProducts();
   const products = featured.map((slug) => all.find((p) => p.slug === slug)).filter(Boolean);
   const gulf = exportDestinations.filter((d) => d.region === 'Middle East');
@@ -32,6 +32,8 @@ export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, i
           ))}
         </div>
       </section>
+
+      {children}
 
       <section className={`section ${s.tintLime}`}>
         <div className="container">

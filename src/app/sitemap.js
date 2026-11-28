@@ -5,6 +5,7 @@ import { blogPosts } from '@/data/blog';
 import { exportDestinations } from '@/data/countries';
 import { SITE_URL } from '@/config/site';
 import { LANG_CODES, languagesFor } from '@/lib/i18n';
+import { SPECIALIST_PAGES } from '@/data/specialist';
 
 // lastmod is only given where we know when the page really changed (blog posts). A build date on every URL
 // teaches Google to ignore lastmod, so other pages leave it out.
@@ -25,7 +26,6 @@ export default function sitemap() {
     '/fmcg',
     '/fmcg/catalogue',
     '/indian-grocery-exporter',
-    '/indian-spices-exporter',
     '/mixed-container',
     '/private-label',
     '/for-importers',
@@ -38,6 +38,13 @@ export default function sitemap() {
     url: `${baseUrl}${route}/`,
     changeFrequency: 'monthly',
     priority: route === '' ? 1.0 : 0.8,
+  }));
+
+  // "Exporter in India" pages: one per buyer search, at the root.
+  const specialistRoutes = SPECIALIST_PAGES.map((p) => ({
+    url: `${baseUrl}/${p.slug}/`,
+    changeFrequency: 'monthly',
+    priority: 0.9,
   }));
 
   // Categories dynamic pages
@@ -69,7 +76,7 @@ export default function sitemap() {
     priority: 0.6,
   }));
 
-  const all = [...routes, ...categoryRoutes, ...productRoutes, ...countryRoutes, ...blogRoutes];
+  const all = [...routes, ...specialistRoutes, ...categoryRoutes, ...productRoutes, ...countryRoutes, ...blogRoutes];
 
   // Pages with translations carry the full hreflang set, and each translated page is listed too.
   const pathOf = (url) => url.slice(baseUrl.length);

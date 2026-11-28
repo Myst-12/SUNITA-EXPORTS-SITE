@@ -88,6 +88,8 @@ export default function Header({ categories = [], langPaths = {} }) {
                 {products.map((c) => (
                   <Link key={c.slug} href={c.href} className={styles.dropLink}>{c.name}</Link>
                 ))}
+                <Link href="/indian-spices-exporter/" className={styles.dropLink}>Indian spices exporter</Link>
+                <Link href="/indian-rice-exporter/" className={styles.dropLink}>Indian rice exporter</Link>
                 <Link href="/products/" className={`${styles.dropLink} ${styles.dropAll}`}>All products <Icon name="arrow-right" size={14} /></Link>
               </div>
             </div>
@@ -148,6 +150,8 @@ export default function Header({ categories = [], langPaths = {} }) {
               ))}
             </div>
           )}
+          <Link href="/indian-spices-exporter/" className={styles.drawerLink}>Spices Exporter</Link>
+          <Link href="/indian-rice-exporter/" className={styles.drawerLink}>Rice Exporter</Link>
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={styles.drawerLink}>{l.label}</Link>
           ))}

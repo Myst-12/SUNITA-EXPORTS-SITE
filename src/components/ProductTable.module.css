@@ -1,0 +1,19 @@
+.group { margin-top: clamp(22px, 3vw, 34px); }
+.groupTitle { font-size: 1.15rem; margin-bottom: 0.7rem; }
+
+/* The table scrolls sideways inside its own box on a phone, so the page itself never scrolls sideways. */
+.wrap { overflow-x: auto; border: 1px solid var(--green-100); border-radius: var(--radius); background: #fff; -webkit-overflow-scrolling: touch; }
+.wrap:focus-visible { outline: 2px solid var(--green-600); outline-offset: 2px; }
+
+.table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 0.9rem; line-height: 1.4; }
+.table th, .table td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--green-100); }
+.table thead th { position: sticky; top: 0; background: var(--bg-mist); color: var(--green-800); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: 0; }
+.table tbody th { font-weight: 600; color: var(--ink); min-width: 170px; }
+.table tbody th a { color: var(--green-800); text-decoration: underline; text-decoration-color: var(--green-200); text-underline-offset: 3px; }
+.table tbody th small { display: block; margin-top: 2px; font-weight: 500; font-size: 0.76rem; color: var(--muted); }
+.table td { color: var(--ink-2); }
+@media (hover: hover) and (pointer: fine) { .table tbody tr:hover { background: var(--green-50); } }
+
+.note { margin-top: 1.25rem; font-size: 0.95rem; color: var(--muted); }
+.note a { color: var(--green-800); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

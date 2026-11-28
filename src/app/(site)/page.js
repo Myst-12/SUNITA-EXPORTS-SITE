@@ -16,9 +16,10 @@ import styles from './home.module.css';
 import { enAlternates } from '@/lib/i18n';
 
 export const metadata = {
-  title: { absolute: 'Indian Grocery, Spices & FMCG Exporter | Sunita Agri Exports' },
+  title: { absolute: 'Indian Spices Exporter & Grocery Supplier | Sunita Agri Exports' },
   description:
-    'Indian spices, rice, pulses and FMCG groceries exported from Mumbai since 2010 to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.',
+    'Indian spices exporter since 2010: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.',
+  keywords: ['Indian spices exporter', 'Indian spice exporter', 'spices exporter in India', 'Indian grocery exporter', 'Indian FMCG exporter', 'mixed container exporter in India', 'private label spices', 'Star Export House Mumbai'],
   alternates: enAlternates('/'),
 };
 
@@ -59,12 +60,13 @@ export default function HomePage() {
           <ScrollReveal className={styles.catHead}>
             <h2 className={styles.title}>{cat.title}</h2>
             <p className={styles.text}>{cat.text(productCategories.length, getAllProducts().length)}</p>
+            <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>.</p>
             <Link href="/products/" className="link-arrow">{cat.link} <Icon name="arrow-right" /></Link>
           </ScrollReveal>
           {categories.map((c, i) => c.service ? (
             <ScrollReveal key={c.slug} className={styles.catWideWrap}>
               <Link href={c.href} className={styles.catWide}>
-                <span className={styles.catWideImg}><Image src={c.image} alt={`${c.name} exported from India`} fill sizes="(max-width: 860px) 100vw, 40vw" /></span>
+                <span className={styles.catWideImg}><Image src={c.image} alt={`${c.name} exporter in India`} fill sizes="(max-width: 860px) 100vw, 40vw" /></span>
                 <span className={styles.catWideBody}>
                   <span className={styles.catWideName}>{c.name}</span>
                   <span className={styles.catWideText}>Your brand on Indian spices, rice, flours and groceries — custom packs, labels and mixed containers, packed in Mumbai.</span>
@@ -76,7 +78,7 @@ export default function HomePage() {
             <ScrollReveal key={c.slug} delay={(i % 4) * 60}>
               <Link href={c.href} className={styles.cat}>
                 <span className={styles.catImg}>
-                  <Image src={c.image} alt={`${c.name} exported from India`} fill sizes="(max-width: 860px) 50vw, 25vw" />
+                  <Image src={c.image} alt={`${c.name} exporter in India`} fill sizes="(max-width: 860px) 50vw, 25vw" />
                 </span>
                 <span className={styles.catName}>{c.name}</span>
                 <span className={styles.catMeta}>{c.service ? 'Services' : `${c.productCount} products`}</span>

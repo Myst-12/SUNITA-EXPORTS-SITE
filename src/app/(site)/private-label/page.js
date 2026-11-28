@@ -13,6 +13,7 @@ export const metadata = {
   title: 'Private Label Spices & Food Packing',
   description:
     'Spices, masalas, rice and pulses packed in India under your brand: pouches from 50 g to 5 kg, jars, cartons and 25–50 kg bags with your artwork.',
+  keywords: ['private label spices India', 'private label food packing India', 'spices under your own brand', 'private label rice and pulses', 'contract packing spices India'],
   alternates: { canonical: '/private-label/' },
 };
 

@@ -14,6 +14,7 @@ export const metadata = {
   title: 'Indian FMCG & Grocery Exporter',
   description:
     'Indian FMCG and grocery export: snacks, biscuits, instant food, sweets, tea, pickles, ghee and personal care, shipped with spices and rice in mixed containers.',
+  keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
   alternates: { canonical: '/fmcg/' },
 };
 
