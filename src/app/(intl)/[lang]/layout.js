@@ -43,7 +43,7 @@ export default async function LangLayout({ children, params }) {
         <header className={s.header}>
           <div className={`container ${s.headerInner}`}>
             <Link href={`/${lang}/`} className={s.brand}>
-              <img src="/images/logo-mark-96.webp" alt="" width={40} height={40} />
+              <img src="/images/logo-mark-96.webp" alt="Sunita Agri Exports logo" width={40} height={40} />
               <span><b>{ui.company}</b><small>{ui.status}</small></span>
             </Link>
             <nav className={s.nav} aria-label={ui.nav[0][1]}>

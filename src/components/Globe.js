@@ -103,7 +103,7 @@ export default function Globe({ origin, destinations, fallback, label }) {
   return (
     <div ref={wrapRef} className={`${styles.globe} ${ready ? styles.ready : ''}`} role="img" aria-label={label}>
       {/* eslint-disable-next-line @next/next/no-img-element -- decorative fallback, sized by CSS */}
-      <img src={fallback} alt="" className={styles.fallback} loading="lazy" width="800" height="800" />
+      <img src={fallback} alt="World map of the countries Sunita Agri Exports ships to" className={styles.fallback} loading="lazy" width="800" height="800" />
       <canvas ref={canvasRef} className={styles.canvas} />
     </div>
   );

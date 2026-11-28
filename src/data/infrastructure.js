@@ -1,0 +1,46 @@
+// Our processing units and factory photographs: shown on /infrastructure/ and, as proof of processing, on the product
+// and "exporter in India" pages of the products each unit handles.
+// Factory photographs only, twelve so the grid fills evenly at four and at two across.
+export const GALLERY = [
+  { img: '/images/infrastructure/grinding-line.webp', alt: 'Grinding and sieving line' },
+  { img: '/images/infrastructure/grinding-hall.webp', alt: 'Cleaning and grinding machinery in the factory hall' },
+  { img: '/images/infrastructure/cleaning-plant.webp', alt: 'Cleaning plant with elevators and bins' },
+  { img: '/images/infrastructure/pulveriser-line.webp', alt: 'Pulveriser and blending line' },
+  { img: '/images/infrastructure/milling-floor.webp', alt: 'Milling floor with grinders and screw conveyors' },
+  { img: '/images/infrastructure/processing-line.webp', alt: 'Cleaning and grading line with storage bins' },
+  { img: '/images/infrastructure/colour-sorter.webp', alt: 'Optical colour sorter' },
+  { img: '/images/infrastructure/warehouse-hall.webp', alt: 'Covered storage hall with bagged produce' },
+  { img: '/images/infrastructure/sifter-line.webp', alt: 'Sifter, cyclone and pulveriser in the grinding plant' },
+  { img: '/images/infrastructure/bag-store.webp', alt: 'Palletised bags in the warehouse' },
+  { img: '/images/infrastructure/sack-store.webp', alt: 'Bagged goods stacked on pallets' },
+  { img: '/images/infrastructure/container-loading.webp', alt: 'Loading a container for export' },
+];
+
+// Photos for the short "processed at our unit" block: sorting, cleaning, grinding.
+export const PROOF_PHOTOS = ['/images/infrastructure/colour-sorter.webp', '/images/infrastructure/cleaning-plant.webp', '/images/infrastructure/grinding-line.webp']
+  .map((img) => GALLERY.find((g) => g.img === img));
+
+export const UNITS = {
+  unjha: {
+    place: 'Unjha, Gujarat',
+    title: 'Cleaned, sorted and packed at our Unjha factories',
+    text: (what) => `We run two factories at Unjha in north Gujarat, India’s largest seed-spice market. ${what} is bought in the Unjha market yard and processed in our own units within days of arrival: pre-cleaning and destoning, gravity separation, Sortex optical colour sorting, grinding where needed, and packing in bulk, retail or private-label formats.`,
+  },
+  guntur: {
+    place: 'Guntur, Andhra Pradesh',
+    title: 'Processed at our Guntur chilli unit',
+    text: (what) => `Our processing unit at Guntur in Andhra Pradesh sits in India’s largest chilli market. ${what} is bought there, cleaned, graded for colour and heat, ground where needed and packed in our own unit, so lots move from the market yard to the container quickly.`,
+  },
+  nizamabad: {
+    place: 'Nizamabad, Telangana',
+    title: 'Processed at our Nizamabad turmeric unit',
+    text: (what) => `Our processing unit at Nizamabad in Telangana is in one of India’s main turmeric belts. ${what} is cleaned, graded, ground where needed and packed in our own unit, with curcumin, lead and residues tested per lot.`,
+  },
+};
+
+const BY_UNIT = {
+  unjha: ['cumin-seeds', 'cumin-powder', 'shahi-jeera', 'fennel-seeds', 'fennel-powder', 'coriander-seeds', 'coriander-powder', 'fenugreek-seeds', 'fenugreek-powder', 'ajwain-seeds', 'ajwain-powder', 'mustard-seeds', 'mustard-powder', 'dill-seeds', 'celery-seeds', 'nigella-seeds', 'hulled-white-sesame', 'natural-white-sesame', 'black-sesame'],
+  guntur: ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
+  nizamabad: ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric'],
+};
+export const unitForProduct = (slug) => Object.keys(BY_UNIT).find((u) => BY_UNIT[u].includes(slug)) || null;

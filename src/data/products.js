@@ -47,8 +47,8 @@ function normalize(raw) {
     image: p.image || null,
     // Short enough that Google shows the whole title with the " | Sunita Agri Exports" suffix (about 60 characters).
     // "in India" is how buyers search ("cumin seeds exporter in India"); "supplier" is the second most searched word.
-    metaTitle: `${n} Exporter & Supplier in India`,
-    metaDescription: clip(`${n} exporter & supplier in India${latin ? ` (${latin})` : ''}. ${p.description} Samples, spec sheet, FOB/CIF Mumbai.`, 158),
+    metaTitle: p.type === 'fmcg' ? `${n} Supplier & Exporter in India` : `${n} Exporter, Supplier & Manufacturer in India`,
+    metaDescription: clip(`${n} exporter, supplier & manufacturer in India${latin ? ` (${latin})` : ''}. ${p.description} Samples, spec sheet, FOB/CIF Mumbai.`, 158),
   };
 }
 

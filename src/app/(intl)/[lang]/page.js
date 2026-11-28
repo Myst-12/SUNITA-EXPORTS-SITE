@@ -21,7 +21,7 @@ export default async function LangHome({ params }) {
   return (
     <>
       <section className={s.hero}>
-        <img className={s.heroImg} src="/images/hero/spices-wood.webp" alt="" fetchPriority="high" />
+        <img className={s.heroImg} src="/images/hero/spices-wood.webp" alt="Bowls of colourful Indian spices on a dark wooden table" fetchPriority="high" />
         <div className="container">
           <h1>{home.title}</h1>
           <p>{home.lead}</p>

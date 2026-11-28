@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
     description: cat.metaDescription,
     keywords: [`${cat.name} list`, `${cat.name} varieties`, `${cat.name} specifications`, `${cat.name} supplier in India`, `bulk ${cat.name}`],
     alternates: { canonical: url },
-    openGraph: { title: cat.metaTitle, description: cat.metaDescription, url, images: [{ url: cat.image }] },
+    openGraph: { type: 'website', title: cat.metaTitle, description: cat.metaDescription, url, images: [{ url: cat.image }] },
   };
 }
 

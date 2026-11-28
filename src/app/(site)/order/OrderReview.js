@@ -61,7 +61,7 @@ export default function OrderReview({ products, units, incoterms, containers, cu
           const p = bySlug[l.slug];
           return (
             <div key={l.slug} className={s.item}>
-              <div className={s.thumb}><Image src={p.image} alt="" fill sizes="64px" /></div>
+              <div className={s.thumb}><Image src={p.image} alt={p.name} fill sizes="64px" /></div>
               <div>
                 <div className={s.itemTop}>
                   <h3>{p.name}</h3>

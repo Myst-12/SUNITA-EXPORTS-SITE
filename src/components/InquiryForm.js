@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { useSearchParams } from 'next/navigation';
 import Icon from './Icon';
 import { track } from '@/lib/track';
 import { useBasket, clearBasket } from '@/lib/enquiryBasket';
@@ -27,10 +26,18 @@ const LINE = { product: '', qty: '' };
 const makeRef = () => `SX-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
 
 export default function InquiryForm({ product = '' }) {
-  const params = useSearchParams();
-  const [mode, setMode] = useState(params?.get('type') === 'sample' ? 'sample' : 'quote');
+  // The form is rendered on the server (so buyers and search engines see it at once); ?type= and ?product= from the
+  // link are read after it loads, instead of through useSearchParams, which would make it client-only.
+  const [mode, setMode] = useState('quote');
   const [data, setData] = useState(EMPTY);
-  const [lines, setLines] = useState([{ ...LINE, product: params?.get('product') || product }]);
+  const [lines, setLines] = useState([{ ...LINE, product }]);
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only values, read once after mount
+    if (p.get('type') === 'sample') setMode('sample');
+    const fromLink = p.get('product');
+    if (fromLink) setLines((ls) => (ls.length === 1 && !ls[0].qty ? [{ ...ls[0], product: fromLink }] : ls));
+  }, []);
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
   const [error, setError] = useState('');
   const [ref, setRef] = useState('');

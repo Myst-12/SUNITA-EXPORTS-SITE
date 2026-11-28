@@ -1,0 +1,7 @@
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 16px 18px; border-radius: var(--radius); background: var(--bg-mist); color: inherit; transition: transform 0.25s var(--ease), background 0.25s; }
+.card strong { font-size: 1.02rem; color: var(--ink); }
+.card span { font-size: 0.86rem; color: var(--muted); line-height: 1.4; }
+.card em { margin-top: auto; padding-top: 6px; font-style: normal; font-size: 0.84rem; font-weight: 600; color: var(--green-800); display: inline-flex; align-items: center; gap: 4px; }
+@media (hover: hover) and (pointer: fine) { .card:hover { transform: translateY(-2px); background: var(--green-50); } }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }

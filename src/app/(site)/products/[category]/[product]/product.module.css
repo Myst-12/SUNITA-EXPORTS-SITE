@@ -2,6 +2,7 @@
 .topGrid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4.5vw, 56px); align-items: start; }
 .info { display: flex; flex-direction: column; align-items: flex-start; }
 .title { font-size: clamp(1.8rem, 3.6vw, 2.75rem); margin: 0.75rem 0 0.35rem; }
+.titleSub { display: block; margin-top: 0.35rem; font-family: var(--font-body, inherit); font-size: clamp(0.95rem, 1.6vw, 1.1rem); font-weight: 600; letter-spacing: 0; color: var(--green-700, var(--muted)); }
 .kicker { font-size: 0.85rem; font-weight: 700; color: var(--green-700); margin-bottom: 0.9rem; }
 .desc { color: var(--ink-2); font-size: 1.02rem; max-width: 60ch; }
 .botanical { font-style: italic; color: var(--green-700); font-size: 1rem; margin: 0 0 0.8rem; }

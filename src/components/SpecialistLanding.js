@@ -3,6 +3,9 @@ import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
 import ProductCard from '@/components/ProductCard';
 import ProductTable from '@/components/ProductTable';
+import FactoryProof from '@/components/FactoryProof';
+import BuyerReviews from '@/components/BuyerReviews';
+import ReviewsSchema from '@/components/ReviewsSchema';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
 import { getAllProducts, getCategoryBySlug } from '@/data/products';
@@ -24,7 +27,7 @@ export function specialistMetadata(slug) {
   return {
     title: seoTitle(p.metaTitle),
     description: p.description,
-    keywords: p.keywords,
+    keywords: [...p.keywords, p.crumb.replace(/exporter$/i, 'manufacturer in India')],
     alternates: { canonical: url },
     openGraph: { title: p.metaTitle, description: p.description, url, images: [{ url: p.image }] },
   };
@@ -80,6 +83,8 @@ export default function SpecialistLanding({ slug }) {
         </div>
       </section>
 
+      {p.units && <FactoryProof units={p.units} what={p.quote} />}
+
       {p.table && <ProductTable id="specifications" {...p.table} />}
 
       <section className={`section ${s.tintLime}`} aria-labelledby="quality-title">
@@ -132,7 +137,7 @@ export default function SpecialistLanding({ slug }) {
             <div className={s.cards}>
               {guides.map((g) => (
                 <Link key={g.slug} href={`/blog/${g.slug}/`} className={s.imgCard}>
-                  <div className={s.cardImg}><Image src={g.image} alt="" fill sizes="(max-width: 700px) 100vw, 30vw" /></div>
+                  <div className={s.cardImg}><Image src={g.image} alt={g.title} fill sizes="(max-width: 700px) 100vw, 30vw" /></div>
                   <div className={s.cardBody}><h3>{g.title}</h3><p>{g.excerpt}</p></div>
                 </Link>
               ))}
@@ -163,6 +168,9 @@ export default function SpecialistLanding({ slug }) {
           </div>
         </div>
       </section>
+
+      <BuyerReviews />
+      <ReviewsSchema />
 
       <FaqSection faqs={p.faqs} eyebrow="Buyer FAQ" title={p.faqTitle || `${p.crumb}: questions buyers ask`} />
     </>

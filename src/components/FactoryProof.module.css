@@ -1,0 +1,8 @@
+.wrap { background: var(--bg-mist); }
+.grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(20px, 4vw, 48px); align-items: center; }
+.title { font-size: clamp(1.3rem, 2.6vw, 1.75rem); margin: 0.3rem 0 0.8rem; }
+.text { color: var(--ink-2); line-height: 1.65; margin-bottom: 0.9rem; }
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.photo { position: relative; aspect-ratio: 3 / 4; margin: 0; border-radius: var(--radius); overflow: hidden; }
+.photo img { object-fit: cover; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }

@@ -1,4 +1,3 @@
-import { Suspense } from 'react';
 import PageHero from '@/components/PageHero';
 import InquiryForm from '@/components/InquiryForm';
 import FaqSection from '@/components/FaqSection';
@@ -34,9 +33,7 @@ export default function ContactPage() {
       <section className={`section-sm ${styles.wrap}`}>
         <div className={`container ${styles.grid}`}>
           <div className={styles.formCard}>
-            <Suspense fallback={<p className="text-muted">Loading form…</p>}>
-              <InquiryForm />
-            </Suspense>
+            <InquiryForm />
           </div>
 
           <aside className={styles.side}>

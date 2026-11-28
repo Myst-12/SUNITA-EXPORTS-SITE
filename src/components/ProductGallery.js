@@ -37,7 +37,7 @@ export default function ProductGallery({ images = [], alt }) {
               className={`${styles.thumb} ${i === active ? styles.thumbActive : ''}`}
               onClick={() => setActive(i)}
             >
-              <Image src={src} alt="" fill sizes="96px" />
+              <Image src={src} alt={`${alt} — thumbnail ${i + 1}`} fill sizes="96px" />
             </button>
           ))}
         </div>

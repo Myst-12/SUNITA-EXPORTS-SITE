@@ -1,5 +1,5 @@
 import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress } from '@/config/site';
-import { productCategories, getAllProducts, productUrl, specSheetUrl } from '@/data/products';
+import { productCategories, getAllProducts } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
 import { SPECIALIST_PAGES } from '@/data/specialist';
@@ -8,7 +8,8 @@ import { LANG_CODES } from '@/lib/i18n';
 
 export const dynamic = 'force-static';
 
-// Plain-language summary for AI assistants and LLM crawlers (llmstxt.org convention).
+// Short plain-language index for AI assistants and LLM crawlers (llmstxt.org convention), kept under ~10 KB.
+// The full catalogue (every product and spec sheet, every guide) is /llms-full.txt.
 export function GET() {
   const lines = [
     `# ${COMPANY.legalName}`,
@@ -36,19 +37,9 @@ export function GET() {
     '',
     '## Product categories',
     'Every product page lists botanical name, forms, grades, packing, container load and documented specifications, with a PDF specification sheet and a quote link.',
+    ...productCategories.map((c) => `- [${c.name}](${SITE_URL}/products/${c.slug}/): ${c.description}`),
     '',
-    ...productCategories.flatMap((c) => [
-      `### [${c.name}](${SITE_URL}/products/${c.slug}/)`,
-      c.description,
-      ...(c.flat || c.subcategories.length < 2 ? [c.products] : c.subcategories.map((s) => s.products)).flatMap((list, i, arr) => [
-        ...(arr.length > 1 ? [`- ${c.subcategories[i].name}:`] : []),
-        ...list.map((p) => `${arr.length > 1 ? '  ' : ''}- [${p.name}](${SITE_URL}${productUrl(p)})${p.latin ? ` — ${p.latin}` : ''} · [spec sheet](${SITE_URL}${specSheetUrl(p)})`),
-      ]),
-      '',
-    ]),
-    '',
-    '## Exporter pages (one per product line)',
-    ...SPECIALIST_PAGES.map((p) => `- [${p.metaTitle}](${SITE_URL}/${p.slug}/): ${p.description}`),
+    `Full product list with specification sheets: ${SITE_URL}/llms-full.txt`,
     '',
     '## Services',
     `- [Mixed container consolidation](${SITE_URL}/mixed-container/)`,
@@ -63,7 +54,8 @@ export function GET() {
     ...LANG_CODES.map((l) => `- [${TEXT[l].ui.nav[0][1]} (${l})](${SITE_URL}/${l}/): ${Object.keys(TEXT[l].products).length} products${TEXT[l].markets ? `, ${Object.keys(TEXT[l].markets).length} market pages` : ''}`),
     '',
     '## Buyer guides',
-    ...[...blogPosts].sort((a, b) => (a.date < b.date ? 1 : -1)).map((b) => `- [${b.title}](${SITE_URL}/blog/${b.slug}/)`),
+    ...[...blogPosts].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 10).map((b) => `- [${b.title}](${SITE_URL}/blog/${b.slug}/)`),
+    `- All ${blogPosts.length} guides: ${SITE_URL}/blog/ (full list in ${SITE_URL}/llms-full.txt)`,
     '',
     '## Answers to common buyer questions',
     '- Can one supplier ship spices, rice, pulses and Indian groceries together? Yes — Sunita Agri Exports specialises in consolidating many products and categories into a single container.',

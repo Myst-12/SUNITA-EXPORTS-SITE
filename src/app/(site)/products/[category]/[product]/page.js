@@ -3,6 +3,9 @@ import { notFound } from 'next/navigation';
 import { getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
 import { specialistForProduct, labelInSentence } from '@/data/specialist';
+import { faqSchema } from '@/lib/schemas';
+import FactoryProof from '@/components/FactoryProof';
+import { unitForProduct } from '@/data/infrastructure';
 import ProductCard from '@/components/ProductCard';
 import ProductGallery from '@/components/ProductGallery';
 import NameCard from '@/components/NameCard';
@@ -10,7 +13,6 @@ import Icon from '@/components/Icon';
 import { SITE_URL, COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import { getLocalNames } from '@/data/catalog/localNames';
 import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor } from '@/lib/productDetails';
-import { Suspense } from 'react';
 import Image from 'next/image';
 import InquiryForm from '@/components/InquiryForm';
 import AddToEnquiry from '@/components/AddToEnquiry';
@@ -46,9 +48,9 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(product.metaTitle),
     description: product.metaDescription,
-    keywords: [`${product.shortName} exporter in India`, `${product.shortName} supplier in India`, `${product.shortName} exporters`, `${product.shortName} wholesale price`, `bulk ${product.shortName}`, `${product.shortName} specification`],
+    keywords: [`${product.shortName} exporter in India`, `${product.shortName} supplier in India`, `${product.shortName} manufacturer in India`, `${product.shortName} exporters`, `${product.shortName} wholesale price`, `bulk ${product.shortName}`, `${product.shortName} specification`],
     alternates: enAlternates(url),
-    openGraph: { title: product.metaTitle, description: product.metaDescription, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
+    openGraph: { type: 'website', title: product.metaTitle, description: product.metaDescription, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
   };
 }
 
@@ -158,6 +160,7 @@ export default async function ProductDetailPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
       {/* No FAQPage markup here: the questions repeat on every product, and Google shows FAQ results for very few sites. */}
 
       <section className={styles.top}>
@@ -174,7 +177,7 @@ export default async function ProductDetailPage({ params }) {
 
             <div className={styles.info}>
               <Link href={`/products/${cat.slug}/`} className="chip">{cat.name}{product.subcategoryName && cat.subcategories.length > 1 && !cat.flat ? ` · ${product.subcategoryName}` : ''}</Link>
-              <h1 className={styles.title}>{product.name}</h1>
+              <h1 className={styles.title}>{product.name}<span className={styles.titleSub}>{isBulk ? 'Exporter, supplier & manufacturer in India' : 'Supplier & exporter in India'}</span></h1>
               {product.latin && <p className={styles.botanical}>{product.latin}</p>}
               <p className={styles.desc}>{product.description}</p>
 
@@ -426,13 +429,15 @@ export default async function ProductDetailPage({ params }) {
           <div className="marquee-track">
             {[...certificates, ...certificates].map((c, i) => (
               <Link key={`${c.key}-${i}`} href="/certifications/" className={x.cert} aria-hidden={i >= certificates.length || undefined} tabIndex={i >= certificates.length ? -1 : undefined}>
-                <span className={x.certImg}><Image src={c.image} alt="" fill sizes="56px" /></span>
+                <span className={x.certImg}><Image src={c.image} alt={`${c.name} certificate`} fill sizes="56px" /></span>
                 <span><b>{c.short}</b><small>{c.what}</small></span>
               </Link>
             ))}
           </div>
         </div>
       </section>
+
+      {unitForProduct(product.slug) && <FactoryProof units={unitForProduct(product.slug)} what={n} />}
 
       <section className="section-sm">
         <div className={`container ${x.markets}`}>
@@ -462,9 +467,7 @@ export default async function ProductDetailPage({ params }) {
             </ul>
           </div>
           <div className={x.enqForm}>
-            <Suspense fallback={<p className="text-muted">Loading form…</p>}>
-              <InquiryForm product={product.name} />
-            </Suspense>
+            <InquiryForm product={product.name} />
           </div>
         </div>
       </section>

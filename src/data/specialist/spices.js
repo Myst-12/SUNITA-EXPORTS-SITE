@@ -9,10 +9,11 @@ const others = (slug) => SPICE_RELATED.filter((s) => s !== slug);
 export const SPICE_PAGES = [
   {
     slug: 'indian-spices-exporter',
+    units: ['unjha', 'guntur', 'nizamabad'],
     categoryPage: true,
     category: 'indian-spices',
     crumb: 'Indian spices exporter',
-    metaTitle: 'Spices Exporter & Supplier in India',
+    metaTitle: 'Spices Exporter, Supplier & Manufacturer in India',
     description: `Indian spices exporter since ${COMPANY.foundingYear}: cumin, turmeric, chilli, coriander, cardamom, pepper and masalas. Bulk or private label, steam-sterilised, FOB/CIF Mumbai.`,
     keywords: ['spices exporter in India', 'Indian spices exporter', 'spice supplier in India', 'Indian spice exporters', 'bulk spices supplier India', 'whole spices exporter in India', 'spice powder exporter in India', 'private label spices India'],
     eyebrow: 'Indian spice export · Mumbai',
@@ -81,9 +82,10 @@ export const SPICE_PAGES = [
 
   {
     slug: 'cumin-seeds-exporter-in-india',
+    units: 'unjha',
     category: 'indian-spices',
     crumb: 'Cumin seeds exporter',
-    metaTitle: 'Cumin Seeds Exporter & Supplier in India',
+    metaTitle: 'Cumin Seeds Exporter, Supplier & Manufacturer in India',
     description: 'Cumin seeds (jeera) exporter in India: Singapore 99%, Europe 99.5% and Sortex 99.9% grades from Unjha, plus cumin powder. Samples, steam sterilisation, FOB/CIF.',
     keywords: ['cumin seeds exporter in India', 'cumin seeds supplier in India', 'jeera exporter India', 'Indian cumin exporters', 'Unjha cumin supplier', 'cumin seeds 99.5 Europe grade', 'Sortex cumin seeds', 'cumin powder exporter India'],
     eyebrow: 'Cumin · jeera · Unjha',
@@ -140,9 +142,10 @@ export const SPICE_PAGES = [
 
   {
     slug: 'turmeric-exporter-in-india',
+    units: 'nizamabad',
     category: 'indian-spices',
     crumb: 'Turmeric exporter',
-    metaTitle: 'Turmeric Exporter in India: Powder & Fingers',
+    metaTitle: 'Turmeric Powder Exporter & Manufacturer in India',
     description: 'Turmeric exporter in India: fingers and powder from Erode, Sangli, Nizamabad and Rajapuri, tested for curcumin and lead. Bulk or private label, FOB/CIF Mumbai.',
     keywords: ['turmeric exporter in India', 'turmeric powder exporter in India', 'turmeric fingers supplier India', 'haldi exporter', 'Erode turmeric exporter', 'Nizamabad turmeric', 'high curcumin turmeric India', 'turmeric supplier in India'],
     eyebrow: 'Turmeric · haldi',
@@ -198,9 +201,10 @@ export const SPICE_PAGES = [
 
   {
     slug: 'red-chilli-exporter-in-india',
+    units: 'guntur',
     category: 'indian-spices',
     crumb: 'Red chilli exporter',
-    metaTitle: 'Red Chilli Exporter in India: Whole & Powder',
+    metaTitle: 'Red Chilli Exporter & Manufacturer in India',
     description: 'Red chilli exporter in India: Guntur S4/334, Teja, Byadgi and Kashmiri, whole, crushed and powder, graded by ASTA colour and SHU heat. FOB/CIF Mumbai.',
     keywords: ['red chilli exporter in India', 'dry red chilli supplier India', 'Guntur chilli exporter', 'Teja chilli exporter', 'Byadgi chilli supplier', 'red chilli powder exporter in India', 'Kashmiri chilli exporter', 'chilli flakes exporter India'],
     eyebrow: 'Dried chillies · Guntur · Byadgi',
@@ -252,9 +256,10 @@ export const SPICE_PAGES = [
 
   {
     slug: 'coriander-seeds-exporter-in-india',
+    units: 'unjha',
     category: 'indian-spices',
     crumb: 'Coriander seeds exporter',
-    metaTitle: 'Coriander Seeds Exporter & Supplier in India',
+    metaTitle: 'Coriander Seeds Exporter, Supplier & Manufacturer in India',
     description: 'Coriander seeds (dhania) exporter in India: Eagle, Scooter and Parrot grades, splits and powder from Rajasthan and Madhya Pradesh. Samples, FOB/CIF Mumbai.',
     keywords: ['coriander seeds exporter in India', 'coriander seeds supplier in India', 'dhania exporter India', 'Eagle coriander seeds', 'Scooter coriander', 'coriander powder exporter India', 'coriander splits supplier', 'Indian coriander exporters'],
     eyebrow: 'Coriander · dhania',
@@ -307,7 +312,7 @@ export const SPICE_PAGES = [
     slug: 'cardamom-exporter-in-india',
     category: 'indian-spices',
     crumb: 'Cardamom exporter',
-    metaTitle: 'Cardamom Exporter in India: Green & Black',
+    metaTitle: 'Cardamom Exporter & Supplier in India: Green & Black',
     description: 'Green cardamom exporter in India from Kerala, graded 6 mm to 8 mm+ bold, plus black cardamom from Sikkim. For the Gulf, Europe and Asia. FOB/CIF Mumbai.',
     keywords: ['cardamom exporter in India', 'green cardamom supplier India', 'elaichi exporter', 'Kerala cardamom exporter', 'cardamom 8mm bold', 'black cardamom exporter India', 'Indian cardamom exporters', 'cardamom supplier to Saudi Arabia'],
     eyebrow: 'Green cardamom · Kerala',
@@ -361,7 +366,7 @@ export const SPICE_PAGES = [
     slug: 'black-pepper-exporter-in-india',
     category: 'indian-spices',
     crumb: 'Black pepper exporter',
-    metaTitle: 'Black Pepper Exporter & Supplier in India',
+    metaTitle: 'Black Pepper Exporter, Supplier & Manufacturer in India',
     description: 'Black pepper exporter in India: Malabar garbled and ungarbled, TGEB/TGSEB bold and 500–570 g/l grades, plus pepper powder, from Kerala. FOB/CIF Mumbai.',
     keywords: ['black pepper exporter in India', 'black pepper supplier in India', 'Malabar pepper exporter', 'Tellicherry pepper TGSEB', 'black pepper 550 g/l', 'pepper powder exporter India', 'Kerala black pepper', 'Indian pepper exporters'],
     eyebrow: 'Black pepper · Malabar',
@@ -406,9 +411,10 @@ export const SPICE_PAGES = [
 
   {
     slug: 'fennel-seeds-exporter-in-india',
+    units: 'unjha',
     category: 'indian-spices',
     crumb: 'Fennel seeds exporter',
-    metaTitle: 'Fennel Seeds Exporter & Supplier in India',
+    metaTitle: 'Fennel Seeds Exporter, Supplier & Manufacturer in India',
     description: 'Fennel seeds (saunf) exporter in India from Unjha and Rajasthan: green Abu Road, Unjha regular and Sortex grades, plus fennel powder. Samples, FOB/CIF Mumbai.',
     keywords: ['fennel seeds exporter in India', 'fennel seeds supplier India', 'saunf exporter', 'Unjha fennel seeds', 'green fennel seeds', 'fennel powder exporter India', 'Indian fennel exporters', 'Lucknow fennel'],
     eyebrow: 'Fennel · saunf · Unjha',
@@ -454,7 +460,7 @@ export const SPICE_PAGES = [
     slug: 'indian-masala-exporter',
     category: 'indian-spices',
     crumb: 'Indian masala exporter',
-    metaTitle: 'Indian Masala Exporter: Garam Masala & Blends',
+    metaTitle: 'Indian Masala Manufacturer & Exporter: Garam Masala & Blends',
     description: 'Indian masala exporter: garam masala, curry powder, biryani, chaat, chole, pav bhaji and custom blends, in bulk or under your brand. Steam sterilised, FOB/CIF Mumbai.',
     keywords: ['Indian masala exporter', 'garam masala exporter India', 'curry powder exporter India', 'spice blends manufacturer exporter', 'private label masala India', 'biryani masala supplier', 'chaat masala exporter', 'masala supplier in India'],
     eyebrow: 'Masalas · spice blends',

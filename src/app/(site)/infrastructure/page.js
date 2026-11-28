@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Breadcrumb from '@/components/Breadcrumb';
 import { COMPANY } from '@/config/site';
+import { GALLERY } from '@/data/infrastructure';
 import x from './infrastructure.module.css';
 
 export const metadata = {
@@ -10,21 +11,6 @@ export const metadata = {
   alternates: { canonical: '/infrastructure/' },
 };
 
-// Factory photographs only, twelve so the grid fills evenly at four and at two across.
-const GALLERY = [
-  { img: '/images/infrastructure/grinding-line.webp', alt: 'Grinding and sieving line' },
-  { img: '/images/infrastructure/grinding-hall.webp', alt: 'Cleaning and grinding machinery in the factory hall' },
-  { img: '/images/infrastructure/cleaning-plant.webp', alt: 'Cleaning plant with elevators and bins' },
-  { img: '/images/infrastructure/pulveriser-line.webp', alt: 'Pulveriser and blending line' },
-  { img: '/images/infrastructure/milling-floor.webp', alt: 'Milling floor with grinders and screw conveyors' },
-  { img: '/images/infrastructure/processing-line.webp', alt: 'Cleaning and grading line with storage bins' },
-  { img: '/images/infrastructure/colour-sorter.webp', alt: 'Optical colour sorter' },
-  { img: '/images/infrastructure/warehouse-hall.webp', alt: 'Covered storage hall with bagged produce' },
-  { img: '/images/infrastructure/sifter-line.webp', alt: 'Sifter, cyclone and pulveriser in the grinding plant' },
-  { img: '/images/infrastructure/bag-store.webp', alt: 'Palletised bags in the warehouse' },
-  { img: '/images/infrastructure/sack-store.webp', alt: 'Bagged goods stacked on pallets' },
-  { img: '/images/infrastructure/container-loading.webp', alt: 'Loading a container for export' },
-];
 
 export default function InfrastructurePage() {
   return (

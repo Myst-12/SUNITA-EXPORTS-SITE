@@ -6,6 +6,8 @@ import Globe from '@/components/Globe';
 import SocialLinks from '@/components/SocialLinks';
 import ScrollStrip from '@/components/ScrollStrip';
 import BuyerReviews from '@/components/BuyerReviews';
+import TopCommodities from '@/components/TopCommodities';
+import ReviewsSchema from '@/components/ReviewsSchema';
 import { categories, productCategories, getAllProducts } from '@/data/products';
 import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
@@ -88,6 +90,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2a — Top export commodities: one click to each "exporter in India" page */}
+      <TopCommodities />
+
       {/* 3 — Directors' message: text left, portraits right */}
       <section className={`${styles.section} ${styles.directorsSection}`}>
         <div className={`container ${styles.directors}`}>
@@ -140,7 +145,7 @@ export default function HomePage() {
           {certificates.map((c) => (
             <li key={c.key}>
               <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={styles.certItem} aria-label={`${c.name} certificate (PDF)`}>
-                <span className={styles.certThumb}><Image src={c.image} alt="" fill sizes="96px" /></span>
+                <span className={styles.certThumb}><Image src={c.image} alt={`${c.name} certificate of Sunita Agri Exports`} fill sizes="96px" /></span>
                 <span className={styles.certName}>{c.short}</span>
               </a>
             </li>
@@ -195,6 +200,7 @@ export default function HomePage() {
 
       {/* Buyer reviews, once any are published in admin */}
       <BuyerReviews />
+      <ReviewsSchema />
 
       {/* 7 — Get a quote */}
       <section className={styles.quoteSection}>
