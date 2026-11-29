@@ -76,7 +76,7 @@ export function organizationSchema() {
     employee: DIRECTORS.map((d) => ({ '@type': 'Person', name: d.name, jobTitle: d.role })),
     knowsAbout: productCategories.map((c) => c.name),
     areaServed: exportDestinations.map((d) => ({ '@type': 'Place', name: d.name })),
-    hasCertification: certificates.map((c) => ({ '@type': 'Certification', name: c.name, description: c.what, issuedBy: { '@type': 'Organization', name: c.issuer } })),
+    hasCertification: certificates.map((c) => ({ '@type': 'Certification', name: c.name, description: c.what, issuedBy: { '@type': 'Organization', name: c.body || c.issuer }, ...(c.regNo ? { identifier: c.regNo } : {}) })),
   };
 }
 
