@@ -14,7 +14,16 @@ import { typicalSpecs } from './catalog/typicalSpecs.js';
 const catBySlug = Object.fromEntries(categoryList.map((c) => [c.slug, c]));
 const subName = (cat, sub) => catBySlug[cat]?.subcategories.find((s) => s.slug === sub)?.name || '';
 
-const clip = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s\S*$/, '') + '…');
+// Meta description built from whole sentences only (no "…" cut mid-phrase): head, then as many sentences of body
+// as fit, then tail, within n characters.
+export function fitDescription(head, body, tail, n = 158) {
+  let out = head;
+  for (const sentence of String(body || '').split(/(?<=[.!?])\s+/)) {
+    if (`${out} ${sentence} ${tail}`.length > n) break;
+    out = `${out} ${sentence}`;
+  }
+  return `${out} ${tail}`.length <= n ? `${out} ${tail}` : out;
+}
 
 export const shortName = (name) => name.split(' (')[0];
 export const productUrl = (p) => `/products/${p.category}/${p.slug}/`;
@@ -49,7 +58,7 @@ function normalize(raw) {
     // "in India" is how buyers search ("cumin seeds exporter in India"); "supplier" is the second most searched word.
     // Long names drop "Manufacturer" so the title still fits in Google's ~60 characters.
     metaTitle: p.type === 'fmcg' ? `${n} Supplier & Exporter in India` : `${n} Exporter, Supplier & Manufacturer in India`.length > 60 ? `${n} Exporter & Supplier in India` : `${n} Exporter, Supplier & Manufacturer in India`,
-    metaDescription: clip(`${n} exporter, supplier & manufacturer in India${latin ? ` (${latin})` : ''}. ${p.description} Samples, spec sheet, FOB/CIF Mumbai.`, 158),
+    metaDescription: fitDescription(`${n} exporter, supplier & manufacturer in India${latin ? ` (${latin})` : ''}.`, p.description, 'Samples, spec sheet, FOB/CIF Mumbai.'),
   };
 }
 

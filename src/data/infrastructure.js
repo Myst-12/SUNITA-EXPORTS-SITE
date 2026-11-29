@@ -20,21 +20,24 @@ export const GALLERY = [
 export const PROOF_PHOTOS = ['/images/infrastructure/colour-sorter.webp', '/images/infrastructure/cleaning-plant.webp', '/images/infrastructure/grinding-line.webp']
   .map((img) => GALLERY.find((g) => g.img === img));
 
+
+import { labelInSentence as inSentence } from '@/lib/sentenceCase';
+
 export const UNITS = {
   unjha: {
     place: 'Unjha, Gujarat',
     title: 'Cleaned, sorted and packed at our Unjha factories',
-    text: (what) => `We run two factories at Unjha in north Gujarat, India’s largest seed-spice market. ${what} is bought in the Unjha market yard and processed in our own units within days of arrival: pre-cleaning and destoning, gravity separation, Sortex optical colour sorting, grinding where needed, and packing in bulk, retail or private-label formats.`,
+    text: (what) => `We run two factories at Unjha in north Gujarat, India’s largest seed-spice market. We buy ${inSentence(what)} in the Unjha market yard and process every lot in our own units within days of arrival: pre-cleaning and destoning, gravity separation, Sortex optical colour sorting, grinding where needed, and packing in bulk, retail or private-label formats.`,
   },
   guntur: {
     place: 'Guntur, Andhra Pradesh',
     title: 'Processed at our Guntur chilli unit',
-    text: (what) => `Our processing unit at Guntur in Andhra Pradesh sits in India’s largest chilli market. ${what} is bought there, cleaned, graded for colour and heat, ground where needed and packed in our own unit, so lots move from the market yard to the container quickly.`,
+    text: (what) => `Our processing unit at Guntur in Andhra Pradesh sits in India’s largest chilli market. We buy ${inSentence(what)} there, then clean, grade for colour and heat, grind where needed and pack every lot in our own unit, so lots move from the market yard to the container quickly.`,
   },
   nizamabad: {
     place: 'Nizamabad, Telangana',
     title: 'Processed at our Nizamabad turmeric unit',
-    text: (what) => `Our processing unit at Nizamabad in Telangana is in one of India’s main turmeric belts. ${what} is cleaned, graded, ground where needed and packed in our own unit, with curcumin, lead and residues tested per lot.`,
+    text: (what) => `Our processing unit at Nizamabad in Telangana is in one of India’s main turmeric belts. Every lot of ${inSentence(what)} is cleaned, graded, ground where needed and packed in our own unit, with curcumin, lead and residues tested per lot.`,
   },
 };
 

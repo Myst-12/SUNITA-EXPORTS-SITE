@@ -12,7 +12,7 @@ import { getAllProducts, getCategoryBySlug } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { certificates } from '@/data/certificates';
 import { blogPosts } from '@/data/blog';
-import { getSpecialist, specialistHref } from '@/data/specialist';
+import { getSpecialist, specialistHref, labelInSentence } from '@/data/specialist';
 import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
 import s from '@/app/(site)/pages.module.css';
@@ -120,7 +120,7 @@ export default function SpecialistLanding({ slug }) {
           <div className="container">
             <div className="section-head">
               <div><span className="eyebrow">Specification sheet on each</span><h2>{p.featuredTitle || 'Products on this page'}</h2></div>
-              {cat && <Link href={`/products/${cat.slug}/`} className="link-arrow">All {cat.name.toLowerCase()} <Icon name="arrow-right" /></Link>}
+              {cat && <Link href={`/products/${cat.slug}/`} className="link-arrow">All {labelInSentence(cat.name)} <Icon name="arrow-right" /></Link>}
             </div>
             <div className="grid-4">{featured.map((q) => <ProductCard key={q.slug} product={q} />)}</div>
           </div>

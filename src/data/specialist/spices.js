@@ -34,6 +34,7 @@ export const SPICE_PAGES = [
       {
         title: 'How buying works: grades, packing, minimums and terms',
         paras: [
+          'Importers, wholesalers and food manufacturers who buy spices from India in bulk usually ask three things first: which grade, how it is packed and what the minimum is. Here is how wholesale spice orders work with us.',
           'Grades differ by spice and by market. Cumin is sold from 99% Singapore grade to 99.9% Sortex-cleaned; coriander by colour (Eagle, Scooter, Parrot); chilli by colour value (ASTA) and pungency (SHU); turmeric by curcumin; cardamom by pod size; black pepper by bulk density. Tell us how you use the spice and where it is going, and we suggest the grade and send a sample of it before you order.',
           'Bulk spices are packed in 25 kg or 50 kg PP or paper bags with food-grade liners. Retail packs run from 50 g to 5 kg in pouches, jars and cartons, with your artwork and your country’s labelling rules. The minimum is 1 MT per bulk spice, or one 20 ft mixed container for many products in smaller quantities.',
           'Quotes are in US dollars, FOB Nhava Sheva or CFR / CIF to your port, and reach you in writing within 24 hours of a complete enquiry. Typical lead time is 2 to 4 weeks from confirmation to sailing.',

@@ -1,6 +1,6 @@
 import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
-import { getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
+import { fitDescription, getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
 import { specialistForProduct, labelInSentence, headTermPage } from '@/data/specialist';
 import { faqSchema } from '@/lib/schemas';
@@ -40,8 +40,6 @@ export async function generateStaticParams() {
   return getAllProducts().map((p) => ({ category: p.category, product: p.slug }));
 }
 
-const clipText = (t, n) => (t.length <= n ? t : t.slice(0, n - 1).replace(/\s\S*$/, '') + '…');
-
 export async function generateMetadata({ params }) {
   const { category, product: slug } = await params;
   const product = getProductBySlug(category, slug);
@@ -50,7 +48,7 @@ export async function generateMetadata({ params }) {
   const head = headTermPage(product);
   const title = head ? `${product.name}: Export Grades & Specifications` : product.metaTitle;
   const description = head
-    ? clipText(`${product.shortName} export grades, specifications, packing and container loads, shipped from Mumbai. ${product.description} Samples and spec sheet on request.`, 158)
+    ? fitDescription(`${product.shortName} export grades, specifications, packing and container loads, shipped from Mumbai.`, product.description, 'Samples and spec sheet on request.')
     : product.metaDescription;
   return {
     title: seoTitle(title),
@@ -248,7 +246,7 @@ export default async function ProductDetailPage({ params }) {
 
             {content && (
               <div className={`${styles.block} ${x.anchor}`} id="overview">
-                <h2 className={styles.blockTitle}>{n} exporter in India</h2>
+                <h2 className={styles.blockTitle}>{headTermPage(product) ? `About our ${labelInSentence(n)}` : `${n} exporter in India`}</h2>
                 <div className={x.overview}>{content.overview.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>
               </div>
             )}
@@ -484,7 +482,7 @@ export default async function ProductDetailPage({ params }) {
           <div className="container">
             <div className="section-head">
               <h2>Related products</h2>
-              <Link href={`/products/${cat.slug}/`} className="link-arrow">All {cat.name.toLowerCase()} <Icon name="arrow-right" /></Link>
+              <Link href={`/products/${cat.slug}/`} className="link-arrow">All {labelInSentence(cat.name)} <Icon name="arrow-right" /></Link>
             </div>
             <div className="grid-4">
               {related.map((p) => <ProductCard key={p.slug} product={p} />)}

@@ -11,7 +11,7 @@ export const getSpecialist = (slug) => bySlug[slug];
 export const specialistHref = (slug) => `/${slug}/`;
 
 // A page label mid-sentence: lower-case the first letter, but keep proper names ("Indian…", "Sona Masoori…", "1121…").
-export const labelInSentence = (s) => (/^(Indian|Sona|\d)/.test(s) ? s : s[0].toLowerCase() + s.slice(1));
+export { labelInSentence } from '@/lib/sentenceCase';
 
 // Pages built elsewhere that play the same role for a category (FMCG has its own grocery page).
 const EXTRA_CATEGORY_PAGES = { 'foodstuff-fmcg': { href: '/indian-grocery-exporter/', label: 'Indian grocery exporter' } };
