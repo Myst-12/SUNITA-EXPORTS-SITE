@@ -6,7 +6,7 @@ export const certificates = [
   { key: 'kosher', short: 'Kosher', name: 'Kosher', what: 'Kosher compliance for rice, herbs and spices', issuer: 'SP Certification Ltd (UK)', valid: 'Recertification 16 Apr 2028' },
   { key: 'fssai', short: 'FSSAI', name: 'FSSAI Central Licence', what: 'Food Safety and Standards Authority of India', issuer: 'Licence no. 11524997000625', valid: 'Valid to 11 Nov 2027' },
   { key: 'apeda-rcmc', short: 'APEDA', name: 'APEDA Registration (RCMC)', what: 'Registered merchant exporter — rice, cereals, processed foods', issuer: 'APEDA, Govt. of India · Reg. no. 197351', valid: 'Valid to 16 Aug 2029' },
-  { key: 'spices-board', short: 'Spices Board', name: 'Spices Board Registration', what: 'Registered exporter of spices (CRES)', issuer: 'Spices Board, Govt. of India', valid: 'Valid to 23 Oct 2027' },
+  { key: 'spices-board', short: 'Spices Board', name: 'Spices Board Registration', what: 'Registered exporter of spices (CRES)', issuer: 'Spices Board, Govt. of India · Reg. no. CRES/SBCB/23540/2024-2025', valid: 'Valid to 23 Oct 2027' },
   { key: 'star-export-house', short: 'Star Export House', name: 'One Star Export House', what: 'Status holder under Foreign Trade Policy 2023', issuer: 'DGFT, Ministry of Commerce, Govt. of India', valid: 'Valid to 31 Mar 2028' },
   { key: 'iec', short: 'IEC', name: 'Importer-Exporter Code (IEC)', what: 'Registered importer-exporter', issuer: 'DGFT, Govt. of India', valid: 'Issued 10 Apr 2019' },
 ].map((c) => ({ ...c, image: `/images/certificates/${c.key}.webp`, pdf: `/certificates/sunita-agri-exports-${c.key}.pdf` }));
