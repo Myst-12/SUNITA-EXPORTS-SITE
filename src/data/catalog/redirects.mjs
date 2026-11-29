@@ -155,4 +155,7 @@ export const catalogueRedirects = [
   ['/products/herbs-botanicals/mahua-oil', '/products/herbs-botanicals/'],
   ['/products/foodstuff-fmcg/cooking-oils', '/products/foodstuff-fmcg/'],
   ['/blog/brc-fda-certified-spice-exporter-india', '/blog/'],
+  // Searched-for URLs that never existed: send them to the page that answers the search.
+  ['/turmeric-powder-exporter-in-india', '/turmeric-exporter-in-india/'],
+  ['/products/rice/basmati-rice', '/basmati-rice-exporter-in-india/'],
 ];

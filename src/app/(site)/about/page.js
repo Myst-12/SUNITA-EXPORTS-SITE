@@ -9,6 +9,7 @@ import { certificates } from '@/data/certificates';
 import { exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { getAllProducts } from '@/data/products';
+import { organizationSchema } from '@/lib/schemas';
 import s from '../pages.module.css';
 
 export const metadata = {
@@ -64,6 +65,7 @@ export default function AboutPage() {
   const total = getAllProducts().length;
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
       <PageHero
         crumbs={[{ label: 'About Us', href: '/about/' }]}
         eyebrow={`Since ${COMPANY.foundingYear} · Mumbai, India`}

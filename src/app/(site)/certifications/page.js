@@ -6,6 +6,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import { CERTIFICATIONS, CONTACT } from '@/config/site';
 import { certificates } from '@/data/certificates';
+import { organizationSchema } from '@/lib/schemas';
 import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
@@ -31,6 +32,7 @@ const FAQS = PAGE_FAQS['certifications'];
 export default function QualityPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
       <PageHero
         crumbs={[{ label: 'Quality & Certifications', href: '/certifications/' }]}
         eyebrow="Quality, compliance & logistics"

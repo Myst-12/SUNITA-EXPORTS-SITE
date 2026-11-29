@@ -32,7 +32,7 @@ export default function Footer({ categories = [] }) {
       <div className={`container ${styles.main}`}>
         <div className={styles.brandCol}>
           <HomeLink className={styles.brand}>
-            <img src="/images/logo-mark-96.webp" alt="Sunita Agri Exports logo" width={40} height={40} />
+            <img loading="lazy" decoding="async" src="/images/logo-mark-96.webp" alt="Sunita Agri Exports logo" width={40} height={40} />
             <span className={styles.brandText}>
               <span>{COMPANY.legalName}</span>
               <small>{COMPANY.status}</small>
@@ -79,7 +79,7 @@ export default function Footer({ categories = [] }) {
 
       <div className={`container ${styles.qrRow}`}>
         <div className={styles.qrCard}>
-          <img src="/images/contact-qr.png" alt="QR code: scan to save Sunita Agri Exports contact details" width={176} height={176} />
+          <img loading="lazy" decoding="async" src="/images/contact-qr.png" alt="QR code: scan to save Sunita Agri Exports contact details" width={176} height={176} />
         </div>
         <div className={styles.qrText}>
           <p className={styles.heading}>Save our contact</p>

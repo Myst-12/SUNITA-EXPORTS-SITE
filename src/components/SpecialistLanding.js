@@ -8,6 +8,7 @@ import BuyerReviews from '@/components/BuyerReviews';
 import ReviewsSchema from '@/components/ReviewsSchema';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
+import InquiryForm from '@/components/InquiryForm';
 import { getAllProducts, getCategoryBySlug } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { certificates } from '@/data/certificates';
@@ -29,7 +30,7 @@ export function specialistMetadata(slug) {
     description: p.description,
     keywords: [...p.keywords, p.crumb.replace(/exporter$/i, 'manufacturer in India')],
     alternates: { canonical: url },
-    openGraph: { title: p.metaTitle, description: p.description, url, images: [{ url: p.image }] },
+    openGraph: { type: 'website', title: p.metaTitle, description: p.description, url, images: [{ url: p.image }] },
   };
 }
 
@@ -165,6 +166,25 @@ export default function SpecialistLanding({ slug }) {
           <h2 className={x.smallHead}>Markets we ship to from Mumbai</h2>
           <div className="chip-row">
             {exportDestinations.map((d) => <Link key={d.slug} href={`/exports/${d.slug}/`} className="chip"><b style={{ fontSize: '0.7rem' }}>{flagCode(d.flag)}</b> {d.name}</Link>)}
+          </div>
+        </div>
+      </section>
+
+      <section className={`section-sm section-soft ${x.anchor}`} id="enquiry">
+        <div className={`container ${x.enquiry}`}>
+          <div>
+            <span className="eyebrow">Bulk & export enquiries</span>
+            <h2 className={x.enqTitle}>Get a quote for {labelInSentence(p.quote)}</h2>
+            <p className={x.enqText}>Share the grade, quantity, packing and destination. Our team replies within one business day with specifications and pricing.</p>
+            <ul className={x.enqPoints} role="list">
+              <li><Icon name="check" size={16} /> Conventional, IPM and organic</li>
+              <li><Icon name="check" size={16} /> Samples and lab reports on request</li>
+              <li><Icon name="check" size={16} /> Private label and custom packing</li>
+              <li><Icon name="check" size={16} /> Full containers or mixed loads</li>
+            </ul>
+          </div>
+          <div className={x.enqForm}>
+            <InquiryForm product={p.quote} />
           </div>
         </div>
       </section>

@@ -43,15 +43,22 @@ export function websiteSchema() {
     alternateName: COMPANY.legalName,
     url: `${SITE_URL}/`,
     inLanguage: 'en',
-    publisher: { '@type': 'Organization', name: COMPANY.name, url: SITE_URL },
+    publisher: { '@id': `${SITE_URL}/#organization` },
   };
 }
 
-export function organizationSchema() {
+/** Stable id: Product schema and other pages point at the Organization by this id instead of repeating it. */
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+
+/**
+ * The Organization. Default is the slim version sent on every page; `full: true` adds the long lists
+ * (directors, product areas, countries, certificates) and is used only on the home, About and Certifications pages.
+ */
+export function organizationSchema({ full = false } = {}) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE_URL}/#organization`,
+    '@id': ORGANIZATION_ID,
     name: COMPANY.name,
     legalName: COMPANY.legalName,
     alternateName: [SITE_COMPANY.name, SITE_COMPANY.shortName],
@@ -72,11 +79,13 @@ export function organizationSchema() {
       { '@type': 'PostalAddress', ...COMPANY.ukAddress },
     ],
     sameAs: COMPANY.sameAs,
+    ...(full ? {
     // Who runs it, what it knows and where it sells: the facts AI assistants use to describe a company.
     employee: DIRECTORS.map((d) => ({ '@type': 'Person', name: d.name, jobTitle: d.role })),
     knowsAbout: productCategories.map((c) => c.name),
     areaServed: exportDestinations.map((d) => ({ '@type': 'Place', name: d.name })),
     hasCertification: certificates.map((c) => ({ '@type': 'Certification', name: c.name, description: c.what, issuedBy: { '@type': 'Organization', name: c.body || c.issuer }, ...(c.regNo ? { identifier: c.regNo } : {}) })),
+    } : {}),
   };
 }
 

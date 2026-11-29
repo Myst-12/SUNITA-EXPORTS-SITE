@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { fitDescription, getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
 import { specialistForProduct, labelInSentence, headTermPage } from '@/data/specialist';
-import { faqSchema } from '@/lib/schemas';
+import { faqSchema, ORGANIZATION_ID } from '@/lib/schemas';
 import FactoryProof from '@/components/FactoryProof';
 import { unitForProduct } from '@/data/infrastructure';
 import ProductCard from '@/components/ProductCard';
@@ -151,8 +151,8 @@ export default async function ProductDetailPage({ params }) {
     url,
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
     category: `${cat.name}${product.subcategoryName ? ` > ${product.subcategoryName}` : ''}`,
-    brand: { '@type': 'Brand', name: COMPANY.name },
-    manufacturer: { '@type': 'Organization', name: COMPANY.legalName, url: SITE_URL },
+    brand: { '@id': ORGANIZATION_ID },
+    manufacturer: { '@id': ORGANIZATION_ID },
     countryOfOrigin: { '@type': 'Country', name: 'India' },
     additionalProperty: [
       product.botanicalName && { '@type': 'PropertyValue', name: 'Botanical name', value: product.botanicalName },
