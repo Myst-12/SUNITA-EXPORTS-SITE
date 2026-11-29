@@ -13,16 +13,24 @@ import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { certificates } from '@/data/certificates';
 import { whatsappLink } from '@/config/site';
-import { websiteSchema, localBusinessSchema } from '@/lib/schemas';
+import { websiteSchema, localBusinessSchema, organizationSchema } from '@/lib/schemas';
 import styles from './home.module.css';
 import { enAlternates } from '@/lib/i18n';
 
+// One title and description for the tab, the search result and the social cards, so they always agree.
+// (Next.js replaces, not merges, openGraph and twitter set here, so the image is repeated.)
+const HOME_TITLE = 'Indian Spices Exporter & Grocery Supplier | Sunita Agri Exports';
+const HOME_DESCRIPTION =
+  'Indian spices exporter since 2010: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.';
+const HOME_IMAGE = { url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Sunita Agri Exports — Premium Indian Spices & Agri Commodities' };
+
 export const metadata = {
-  title: { absolute: 'Indian Spices Exporter & Grocery Supplier | Sunita Agri Exports' },
-  description:
-    'Indian spices exporter since 2010: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.',
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   keywords: ['Indian spices exporter', 'Indian spice exporter', 'spices exporter in India', 'Indian grocery exporter', 'Indian FMCG exporter', 'mixed container exporter in India', 'private label spices', 'Star Export House Mumbai'],
   alternates: enAlternates('/'),
+  openGraph: { type: 'website', locale: 'en_US', url: '/', siteName: 'Sunita Agri Exports', title: HOME_TITLE, description: HOME_DESCRIPTION, images: [HOME_IMAGE] },
+  twitter: { card: 'summary_large_image', title: HOME_TITLE, description: HOME_DESCRIPTION, images: [HOME_IMAGE.url] },
 };
 
 const destinations = exportDestinations.map(({ slug, coords }) => ({ slug, coords }));
@@ -39,6 +47,7 @@ export default function HomePage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
       {/* 1 — Hero */}

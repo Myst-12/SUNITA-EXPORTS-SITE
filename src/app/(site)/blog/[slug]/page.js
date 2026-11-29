@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }) {
             <Breadcrumb inline items={[{ label: 'Blog', href: '/blog/' }, { label: post.title.split(':')[0], href: `/blog/${post.slug}/` }]} />
             <div className="chip-row">{post.tags?.map((t) => <span key={t} className="chip">{t}</span>)}</div>
             <h1 className={styles.title}>{post.title}</h1>
-            <p className={styles.meta}>{fmt(post.date)} · {post.readTime} read · {post.author}</p>
+            <p className={styles.meta}><time dateTime={post.date}>{fmt(post.date)}</time> · {post.readTime} read · {post.author}</p>
           </div>
         </header>
         <div className="container container-narrow">
