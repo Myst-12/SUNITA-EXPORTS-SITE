@@ -11,6 +11,11 @@ import { SPECIALIST_PAGES } from '@/data/specialist';
 // teaches Google to ignore lastmod, so other pages leave it out.
 export default function sitemap() {
   const baseUrl = SITE_URL;
+  // Product photos go into the sitemap so Google Images finds them (buyers search images of grades and packing).
+  const img = (list) => {
+    const urls = [...new Set(list.filter((u) => typeof u === 'string' && u))].map((u) => (u.startsWith('http') ? u : `${baseUrl}${u}`));
+    return urls.length ? { images: urls } : {};
+  };
 
   // Core pages
   const routes = [
@@ -45,6 +50,7 @@ export default function sitemap() {
     url: `${baseUrl}/${p.slug}/`,
     changeFrequency: 'monthly',
     priority: 0.9,
+    ...img([p.image]),
   }));
 
   // Categories dynamic pages
@@ -59,6 +65,7 @@ export default function sitemap() {
     url: `${baseUrl}${productUrl(prod)}`,
     changeFrequency: 'monthly',
     priority: 0.65,
+    ...img([prod.image, ...(prod.gallery || [])]),
   }));
 
   // Country destinations dynamic pages
@@ -74,6 +81,7 @@ export default function sitemap() {
     lastModified: post.updated || post.date,
     changeFrequency: 'monthly',
     priority: 0.6,
+    ...img([post.image]),
   }));
 
   const all = [...routes, ...specialistRoutes, ...categoryRoutes, ...productRoutes, ...countryRoutes, ...blogRoutes];
