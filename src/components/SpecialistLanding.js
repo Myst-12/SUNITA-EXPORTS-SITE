@@ -16,6 +16,7 @@ import { blogPosts } from '@/data/blog';
 import { getSpecialist, specialistHref, labelInSentence } from '@/data/specialist';
 import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
+import { landingProductSchema } from '@/lib/schemas';
 import s from '@/app/(site)/pages.module.css';
 import x from './SpecialistLanding.module.css';
 
@@ -34,6 +35,7 @@ export function specialistMetadata(slug) {
   };
 }
 
+const BROAD_HUBS = ['indian-spices-exporter', 'indian-rice-exporter', 'herbs-exporter-in-india'];
 const CERT_KEYS = ['spices-board', 'iso-22000', 'fssai', 'apeda-rcmc', 'kosher', 'star-export-house'];
 
 function Section({ sec }) {
@@ -61,8 +63,14 @@ export default function SpecialistLanding({ slug }) {
   const certs = CERT_KEYS.map((k) => certificates.find((c) => c.key === k)).filter(Boolean);
   const half = Math.ceil(p.sections.length / 2);
 
+  // The three broadest hubs (all spices, all rice, 200+ herbs) are not one product, so they get no Product markup.
+  const productSchema = BROAD_HUBS.includes(slug) ? null : landingProductSchema({
+    name: p.quote, description: p.description, image: p.image, path: href, category: cat?.name, facts: p.facts,
+  });
+
   return (
     <>
+      {productSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />}
       <PageHero crumbs={[{ label: p.crumb, href }]} eyebrow={p.eyebrow} title={p.h1} lead={p.lead} image={p.image} imageAlt={p.imageAlt}>
         <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(p.quote)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>
         <a href={whatsappLink(`Hello, I am interested in: ${p.quote}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg"><Icon name="whatsapp" /> WhatsApp</a>

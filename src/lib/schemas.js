@@ -122,6 +122,33 @@ export function localBusinessSchema() {
   };
 }
 
+// Facts on the exporter landing pages that describe the company's terms, not the product itself.
+const TERMS_LABELS = ['Minimum order', 'Price terms', 'Port', 'Quote', 'Exporting since', 'Lead time'];
+
+/**
+ * Product markup for an "exporter in India" landing page for one product (not for the category hubs).
+ * Uses only what the page data already states: no price (quotes are on request), so no Offer; no manufacturer claim.
+ * `facts` are the page's key-facts list; the company's own terms are left out of the product properties.
+ */
+export function landingProductSchema({ name, description, image, path, category, facts = [] }) {
+  const absolute = (u) => (u && u.startsWith('/') ? `${SITE_URL}${u}` : u);
+  const properties = facts
+    .filter((f) => f?.label && f?.value && !TERMS_LABELS.includes(f.label))
+    .map((f) => ({ '@type': 'PropertyValue', name: f.label, value: f.value }));
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name,
+    description,
+    ...(image ? { image: [absolute(image)] } : {}),
+    url: `${SITE_URL}${path}`,
+    ...(category ? { category } : {}),
+    brand: { '@id': ORGANIZATION_ID },
+    countryOfOrigin: { '@type': 'Country', name: 'India' },
+    ...(properties.length ? { additionalProperty: properties } : {}),
+  };
+}
+
 export function faqSchema(faqs) {
   return {
     '@context': 'https://schema.org',
