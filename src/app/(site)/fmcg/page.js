@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero';
 import FaqSection from '@/components/FaqSection';
 import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
+import EnquirySection from '@/components/EnquirySection';
 import { FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
 import { COMPANY, whatsappLink } from '@/config/site';
@@ -138,6 +139,8 @@ export default function FmcgPage() {
           </div>
         </div>
       </section>
+
+      <EnquirySection product="Indian FMCG mixed container" />
 
       <FaqSection faqs={FAQS} eyebrow="FMCG export FAQ" title="Importing Indian groceries" />
     </>

@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero';
 import FaqSection from '@/components/FaqSection';
 import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
+import EnquirySection from '@/components/EnquirySection';
 import { whatsappLink } from '@/config/site';
 import { getCategoryBySlug } from '@/data/products';
 import s from '../pages.module.css';
@@ -130,6 +131,8 @@ export default function PrivateLabelPage() {
           </div>
         </div>
       </section>
+
+      <EnquirySection product="Private label" />
 
       <FaqSection faqs={FAQS} eyebrow="Private label FAQ" title="Questions brand owners ask" />
     </>

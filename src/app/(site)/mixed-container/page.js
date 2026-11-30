@@ -5,6 +5,7 @@ import FaqSection from '@/components/FaqSection';
 import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import ContainerPlanner from '@/components/ContainerPlanner';
+import EnquirySection from '@/components/EnquirySection';
 import { COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
@@ -137,6 +138,8 @@ export default function MixedContainerPage() {
           </div>
         </div>
       </section>
+
+      <EnquirySection product="Mixed container" />
 
       <FaqSection faqs={FAQS} eyebrow="Mixed container FAQ" title="Consolidated shipping, explained" />
     </>

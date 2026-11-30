@@ -3,13 +3,14 @@ import PageHero from '@/components/PageHero';
 import ProductCard from '@/components/ProductCard';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
+import EnquirySection from '@/components/EnquirySection';
 import { getAllProducts } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { whatsappLink, flagCode } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 
 // Shared layout for the pages written around one buyer search ("Indian grocery exporter", …).
-export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle, children }) {
+export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle, enquiry = false, children }) {
   const all = getAllProducts();
   const products = featured.map((slug) => all.find((p) => p.slug === slug)).filter(Boolean);
   const gulf = exportDestinations.filter((d) => d.region === 'Middle East');
@@ -71,6 +72,8 @@ export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, i
           </div>
         </div>
       </section>
+
+      {enquiry && <EnquirySection product={quote} />}
 
       <FaqSection faqs={faqs} eyebrow="Buyer FAQ" title={faqTitle} />
     </>
