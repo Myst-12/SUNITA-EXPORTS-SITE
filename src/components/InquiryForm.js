@@ -10,7 +10,10 @@ import styles from './InquiryForm.module.css';
 const COUNTRIES = [
   'United States', 'Canada', 'United Kingdom', 'Australia', 'New Zealand', 'United Arab Emirates', 'Saudi Arabia',
   'Kuwait', 'Oman', 'Qatar', 'Bahrain', 'Singapore', 'Malaysia', 'Japan', 'Turkey', 'Uganda', 'Kenya', 'Tanzania',
-  'South Africa', 'Nigeria', 'Ghana', 'Mauritius', 'Germany', 'Netherlands', 'France', 'Italy', 'Spain', 'Egypt', 'Other',
+  'South Africa', 'Nigeria', 'Ghana', 'Mauritius', 'Germany', 'Netherlands', 'France', 'Italy', 'Spain', 'Egypt',
+  // Russia and South America (buyers there had to pick "Other").
+  'Russia', 'Brazil', 'Argentina', 'Chile', 'Colombia', 'Peru', 'Ecuador', 'Uruguay', 'Paraguay', 'Bolivia', 'Venezuela', 'Guyana', 'Suriname',
+  'Other',
 ];
 const BUYER_TYPES = ['Importer / Distributor', 'Supermarket / Retail chain', 'Wholesaler / Cash & carry', 'Food manufacturer', 'Restaurant / HoReCa', 'Trader / Agent', 'Other'];
 const PACKING = ['Bulk (25–50 kg)', 'Retail packs', 'Private label', 'Mixed container', 'Not sure yet'];
