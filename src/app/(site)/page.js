@@ -13,7 +13,7 @@ import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { certificates } from '@/data/certificates';
 import { whatsappLink } from '@/config/site';
-import { websiteSchema, localBusinessSchema, organizationSchema } from '@/lib/schemas';
+import { websiteSchema, localBusinessSchema } from '@/lib/schemas';
 import styles from './home.module.css';
 import { enAlternates } from '@/lib/i18n';
 
@@ -47,7 +47,6 @@ export default function HomePage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
       {/* 1 — Hero */}

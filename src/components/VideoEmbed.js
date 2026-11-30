@@ -7,8 +7,8 @@ const abs = (u) => (u && u.startsWith('/') ? `${SITE_URL}${u}` : u);
  * Not used on any page yet: add it where a real video exists and pass real values.
  *
  * Props
- *   name, description   what the video shows (required)
- *   poster              preview image path or URL (required)
+ *   title, description  what the video shows (required; `name` also works for the title)
+ *   thumbnailUrl        preview image path or URL (required; `poster` also works)
  *   uploadDate          ISO date the video was published, e.g. '2026-12-01' (required)
  *   duration            ISO 8601, e.g. 'PT1M30S' (optional)
  *   contentUrl          direct file, e.g. '/videos/sortex.mp4'  -> rendered with <video>
@@ -16,7 +16,9 @@ const abs = (u) => (u && u.startsWith('/') ? `${SITE_URL}${u}` : u);
  * One of contentUrl or embedUrl is required. If a required value is missing the component renders nothing,
  * so a half-filled video never ships invalid markup.
  */
-export default function VideoEmbed({ name, description, poster, uploadDate, duration, contentUrl, embedUrl }) {
+export default function VideoEmbed({ title, name: nameProp, description, thumbnailUrl, poster: posterProp, uploadDate, duration, contentUrl, embedUrl }) {
+  const name = title || nameProp;
+  const poster = thumbnailUrl || posterProp;
   if (!name || !description || !poster || !uploadDate || (!contentUrl && !embedUrl)) return null;
 
   const schema = {

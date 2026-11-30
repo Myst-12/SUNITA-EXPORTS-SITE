@@ -1,7 +1,8 @@
 import Image from 'next/image';
 import Breadcrumb from '@/components/Breadcrumb';
 import { COMPANY } from '@/config/site';
-import { GALLERY } from '@/data/infrastructure';
+import { GALLERY, VIDEO } from '@/data/infrastructure';
+import VideoEmbed from '@/components/VideoEmbed';
 import x from './infrastructure.module.css';
 
 export const metadata = {
@@ -44,6 +45,12 @@ export default function InfrastructurePage() {
           </div>
         </div>
       </section>
+
+      {VIDEO && (
+        <section className="section-sm">
+          <div className="container"><VideoEmbed {...VIDEO} /></div>
+        </section>
+      )}
 
       <section className="section-sm">
         <div className="container">
