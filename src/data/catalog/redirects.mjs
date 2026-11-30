@@ -158,4 +158,7 @@ export const catalogueRedirects = [
   // Searched-for URLs that never existed: send them to the page that answers the search.
   ['/turmeric-powder-exporter-in-india', '/turmeric-exporter-in-india/'],
   ['/products/rice/basmati-rice', '/basmati-rice-exporter-in-india/'],
+  ['/products/indian-spices/turmeric-finger', '/products/indian-spices/turmeric-fingers/'], // guessed singular; the live page is plural
+  ['/products/indian-spices/red-chilli-whole', '/red-chilli-exporter-in-india/'],
+  ['/mixed-container-exporter-india', '/mixed-container/'],
 ];

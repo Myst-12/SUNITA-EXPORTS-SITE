@@ -1,0 +1,9 @@
+.anchor { scroll-margin-top: calc(var(--header-h) + 64px); }
+.enquiry { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.enqTitle { margin: 6px 0 12px; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.enqText { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--ink-2); }
+.enqPoints { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 8px; font-weight: 600; color: var(--ink); }
+.enqPoints li { display: flex; align-items: center; gap: 8px; }
+.enqPoints svg { color: var(--green-700); }
+.enqForm { padding: clamp(18px, 3vw, 28px); border-radius: var(--radius-lg); background: #fff; border: 1px solid var(--line); }
+@media (max-width: 860px) { .enquiry { grid-template-columns: 1fr; } }

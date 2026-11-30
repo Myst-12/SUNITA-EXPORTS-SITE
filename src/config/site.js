@@ -133,12 +133,16 @@ export const SOCIAL = [
 // Google Business Profile (verified). Share link from the profile itself.
 export const GOOGLE_PROFILE = 'https://share.google/37cXHMPWdXzbOXzyL';
 
+// Wikidata entry for the company. Leave empty until the entry exists: an empty value is dropped from the schema.
+export const WIKIDATA_URL = '';
+
 export const LISTINGS = [
   GOOGLE_PROFILE,
   'https://www.indiamart.com/sunita-agri-exports-private-limited/',
   'https://www.justdial.com/jdmart/Mumbai/Sunita-Agri-Exports-Pvt-Ltd-Lalji-Pada-Police-Station/022PXX22-XX22-210517121019-L6V6_BZDET/catalogue',
   'https://www.gulfood.com/exhibitors/sunita-agri-exports-pvtltd',
-];
+  WIKIDATA_URL,
+].filter(Boolean);
 
 // "🇺🇸" -> "US" (emoji flags don't render on Windows, so we show codes instead).
 export const flagCode = (flag = '') =>
