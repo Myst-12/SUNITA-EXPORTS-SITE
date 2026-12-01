@@ -165,7 +165,7 @@ export const postsD = [
     readTime: '4 min',
     tags: ['Rice', 'Parboiled'],
     content: `
-      <p>The same paddy can become four very different rices depending on what happens before milling. The form you choose changes how the rice cooks, how many grains break, how long it keeps and who will buy it.</p>
+      <p>The same paddy can become four very different rices depending on what happens before milling. The form you choose changes how the rice cooks, how many grains break, how long it keeps and who will buy it. Looking to buy? See our <a href="/parboiled-rice-exporter-in-india/">parboiled and sella rice exporter page</a>.</p>
       <h2>Raw (white) rice</h2>
       <p>Paddy is dried and milled straight away. Raw rice has the most aroma and the softest texture, which is why raw basmati and raw Sona Masoori are favourites for home cooking.</p>
       <h2>Steam rice</h2>
