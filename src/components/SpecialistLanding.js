@@ -8,6 +8,7 @@ import BuyerReviews from '@/components/BuyerReviews';
 import ReviewsSchema from '@/components/ReviewsSchema';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
+import VideoEmbed from '@/components/VideoEmbed';
 import InquiryForm from '@/components/InquiryForm';
 import { getAllProducts, getCategoryBySlug } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
@@ -35,7 +36,7 @@ export function specialistMetadata(slug) {
   };
 }
 
-const BROAD_HUBS = ['indian-spices-exporter', 'indian-rice-exporter', 'herbs-exporter-in-india'];
+const BROAD_HUBS = ['indian-spices-exporter', 'indian-rice-exporter'];
 const CERT_KEYS = ['spices-board', 'iso-22000', 'fssai', 'apeda-rcmc', 'kosher', 'star-export-house'];
 
 function Section({ sec }) {
@@ -63,7 +64,7 @@ export default function SpecialistLanding({ slug }) {
   const certs = CERT_KEYS.map((k) => certificates.find((c) => c.key === k)).filter(Boolean);
   const half = Math.ceil(p.sections.length / 2);
 
-  // The three broadest hubs (all spices, all rice, 200+ herbs) are not one product, so they get no Product markup.
+  // The three broadest hubs (all spices, all rice) are not one product, so they get no Product markup.
   const productSchema = BROAD_HUBS.includes(slug) ? null : landingProductSchema({
     name: p.quote, description: p.description, image: p.image, path: href, category: cat?.name, facts: p.facts,
   });
@@ -177,6 +178,13 @@ export default function SpecialistLanding({ slug }) {
           </div>
         </div>
       </section>
+
+      {/* Optional: add a `video` object (title, description, thumbnailUrl, uploadDate, duration, contentUrl or embedUrl) to a page in src/data/specialist/ and it appears here with its VideoObject markup. */}
+      {p.video && (
+        <section className="section-sm">
+          <div className={`container ${x.prose}`}><VideoEmbed {...p.video} /></div>
+        </section>
+      )}
 
       <section className={`section-sm section-soft ${x.anchor}`} id="enquiry">
         <div className={`container ${x.enquiry}`}>

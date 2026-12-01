@@ -1,6 +1,10 @@
 // Our processing units and factory photographs: shown on /infrastructure/ and, as proof of processing, on the product
 // and "exporter in India" pages of the products each unit handles.
 // Factory photographs only, twelve so the grid fills evenly at four and at two across.
+// Optional factory video for /infrastructure/. Leave null until a real video exists; fill it in to show the video
+// and its VideoObject markup: { title, description, thumbnailUrl, uploadDate: '2026-12-01', duration: 'PT1M30S', contentUrl or embedUrl }.
+export const VIDEO = null;
+
 export const GALLERY = [
   { img: '/images/infrastructure/grinding-line.webp', alt: 'Grinding and sieving line' },
   { img: '/images/infrastructure/grinding-hall.webp', alt: 'Cleaning and grinding machinery in the factory hall' },
