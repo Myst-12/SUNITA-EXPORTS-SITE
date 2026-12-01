@@ -1,5 +1,6 @@
 import Link from '@/components/Link';
 import { TEXT } from '@/data/i18n';
+import { fitTitle } from '@/lib/seoTitle';
 import { exportDestinations } from '@/data/countries';
 import { langMarkets } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
@@ -7,8 +8,8 @@ import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
-  const { meta } = TEXT[lang].ui;
-  return { title: meta.exportsTitle, description: meta.exportsDesc, alternates: langAlternates(lang, '/exports/') };
+  const { meta, company } = TEXT[lang].ui;
+  return { title: fitTitle(meta.exportsTitle, company), description: meta.exportsDesc, alternates: langAlternates(lang, '/exports/') };
 }
 
 // Languages with their own market pages list those; the others point to the English market guides.

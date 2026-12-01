@@ -25,7 +25,7 @@ const ui = {
   sendList: 'Envoyer votre liste',
   exportsLead: 'Nous expédions vers plus de 40 pays. Chaque marché ci-dessous dispose d’un guide détaillé (en anglais) : ports, étiquetage et documents.',
   meta: {
-    homeTitle: 'Sunita Agri Exports | Exportateur d’épices et de riz basmati d’Inde',
+    homeTitle: 'Sunita Agri Exports | Exportateur d’épices et de basmati d’Inde',
     homeDesc: 'Exportateur indien d’épices, de riz basmati, de légumineuses et de produits alimentaires depuis Mumbai depuis 2010. Conteneurs complets ou mixtes, marque privée, devis FOB/CIF sous 24 h.',
     productsTitle: 'Produits : épices, riz basmati et légumineuses d’Inde',
     productsDesc: 'Cumin, curcuma, cardamome, poivre noir, riz basmati 1121, pois chiches et mélanges d’épices indiens, en vrac ou sous votre marque.',

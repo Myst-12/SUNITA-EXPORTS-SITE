@@ -2,3 +2,5 @@
 // when that would push a title past 60, the title is used on its own so the words that matter stay visible.
 const SUFFIX = ' | Sunita Agri Exports';
 export const seoTitle = (t) => (t.length + SUFFIX.length <= 60 ? t : { absolute: t });
+// The same rule for the translated pages, whose template suffix is " | <company name in that language>".
+export const fitTitle = (t, company) => (t.length + 3 + company.length <= 60 ? t : { absolute: t });
