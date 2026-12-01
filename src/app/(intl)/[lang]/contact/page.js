@@ -1,5 +1,6 @@
 import { Suspense } from 'react';
 import { TEXT } from '@/data/i18n';
+import { fitTitle } from '@/lib/seoTitle';
 import { langAlternates } from '@/lib/i18n';
 import { CONTACT, whatsappLink } from '@/config/site';
 import QuoteForm from './QuoteForm';
@@ -7,8 +8,8 @@ import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
-  const { meta } = TEXT[lang].ui;
-  return { title: meta.contactTitle, description: meta.contactDesc, alternates: langAlternates(lang, '/contact/') };
+  const { meta, company } = TEXT[lang].ui;
+  return { title: fitTitle(meta.contactTitle, company), description: meta.contactDesc, alternates: langAlternates(lang, '/contact/') };
 }
 
 export default async function LangContact({ params }) {

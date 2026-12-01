@@ -1,5 +1,6 @@
 import Link from '@/components/Link';
 import { TEXT } from '@/data/i18n';
+import { fitTitle } from '@/lib/seoTitle';
 import { langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import ProductCards from '../ProductCards';
@@ -7,8 +8,8 @@ import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
-  const { meta } = TEXT[lang].ui;
-  return { title: meta.productsTitle, description: meta.productsDesc, alternates: langAlternates(lang, '/products/') };
+  const { meta, company } = TEXT[lang].ui;
+  return { title: fitTitle(meta.productsTitle, company), description: meta.productsDesc, alternates: langAlternates(lang, '/products/') };
 }
 
 export default async function LangProducts({ params }) {

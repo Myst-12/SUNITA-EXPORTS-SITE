@@ -1,6 +1,7 @@
 import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { TEXT } from '@/data/i18n';
+import { fitTitle } from '@/lib/seoTitle';
 import { langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import { SITE_URL, whatsappLink } from '@/config/site';
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }) {
   if (!p) return {};
   const { ui } = TEXT[lang];
   return {
-    title: ui.meta.product(p.t.name),
+    title: fitTitle(ui.meta.product(p.t.name), ui.company),
     description: `${p.t.description.slice(0, 120)}${ui.meta.productDescEnd}`,
     alternates: langAlternates(lang, `/products/${p.category}/${p.slug}/`),
     openGraph: { type: 'website', title: `${p.t.name} | ${ui.company}`, images: p.image ? [p.image] : undefined },

@@ -25,7 +25,7 @@ const ui = {
   sendList: 'Enviar su lista',
   exportsLead: 'Enviamos a más de 40 países. Cada mercado de abajo tiene una guía detallada (en inglés): puertos, etiquetado y documentos.',
   meta: {
-    homeTitle: 'Sunita Agri Exports | Exportador de especias y arroz basmati de la India',
+    homeTitle: 'Sunita Agri Exports | Exportador de especias y basmati de India',
     homeDesc: 'Exportador indio de especias, arroz basmati, legumbres y alimentos desde Bombay desde 2010. Contenedores completos o mixtos, marca propia, cotización FOB/CIF en 24 horas.',
     productsTitle: 'Productos: especias, arroz basmati y legumbres de la India',
     productsDesc: 'Comino, cúrcuma, cardamomo, pimienta negra, arroz basmati 1121, garbanzos y mezclas de especias indias, a granel o con su marca.',

@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { productCategories, getCategoryBySlug } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
+import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
 import { FMCG_FAMILY_LINKS } from '@/data/fmcg/familyLinks';
 import { FMCG_TOTAL } from '@/lib/shop/fmcg';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -131,6 +132,8 @@ export default async function CategoryPage({ params }) {
           )}
         </div>
       </section>
+
+      {isFmcg && <FmcgFamilyLinks />}
 
       {categorySummaries[cat.slug] && (
         <section className="section-sm" aria-labelledby="cat-summary">

@@ -1,6 +1,7 @@
 import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { TEXT } from '@/data/i18n';
+import { fitTitle } from '@/lib/seoTitle';
 import { langMarkets, langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import ProductCards from '../../ProductCards';
@@ -19,7 +20,7 @@ const find = async (params) => {
 export async function generateMetadata({ params }) {
   const [lang, m] = await find(params);
   if (!m) return {};
-  return { title: m.t.title, description: m.t.lead, alternates: langAlternates(lang, `/exports/${m.slug}/`) };
+  return { title: fitTitle(m.t.title, TEXT[lang].ui.company), description: m.t.lead, alternates: langAlternates(lang, `/exports/${m.slug}/`) };
 }
 
 export default async function LangMarket({ params }) {
