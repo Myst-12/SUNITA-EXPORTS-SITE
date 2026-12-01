@@ -5,6 +5,7 @@ import FaqSection from '@/components/FaqSection';
 import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import ContainerPlanner from '@/components/ContainerPlanner';
+import ContainerLoadTable from '@/components/ContainerLoadTable';
 import EnquirySection from '@/components/EnquirySection';
 import { COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
@@ -87,6 +88,8 @@ export default function MixedContainerPage() {
           <ContainerPlanner />
         </div>
       </section>
+
+      <ContainerLoadTable />
 
       <section className="section section-dark">
         <div className="container">
