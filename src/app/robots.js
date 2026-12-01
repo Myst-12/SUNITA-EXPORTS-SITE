@@ -11,7 +11,8 @@ export default function robots() {
       ...NAMED_BOTS.map((userAgent) => ({ userAgent, allow: '/', disallow: PRIVATE })),
       { userAgent: '*', allow: '/', disallow: PRIVATE },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    // Google also reads an RSS feed listed as a sitemap, so the guides feed sits next to the XML sitemap.
+    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/feed.xml`],
     host: SITE_URL,
   };
 }
