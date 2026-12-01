@@ -4,13 +4,14 @@ import ProductCard from '@/components/ProductCard';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
 import EnquirySection from '@/components/EnquirySection';
-import { getAllProducts } from '@/data/products';
+import { getAllProducts, productUrl } from '@/data/products';
+import { speakableSchema, itemListSchema } from '@/lib/schemas';
 import { exportDestinations } from '@/data/countries';
 import { whatsappLink, flagCode } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 
 // Shared layout for the pages written around one buyer search ("Indian grocery exporter", …).
-export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle, enquiry = false, children }) {
+export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, imageAlt, quote, sections, range, rangeTitle, featured, faqs, faqTitle, enquiry = false, itemList = false, children }) {
   const all = getAllProducts();
   const products = featured.map((slug) => all.find((p) => p.slug === slug)).filter(Boolean);
   const gulf = exportDestinations.filter((d) => d.region === 'Middle East');
@@ -18,6 +19,8 @@ export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, i
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: href, name: title })) }} />
+      {itemList && products.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: rangeTitle, path: href, items: products.map((q) => ({ name: q.name, path: productUrl(q) })) })) }} />}
       <PageHero crumbs={[{ label: crumb, href }]} eyebrow={eyebrow} title={title} lead={lead} image={image} imageAlt={imageAlt}>
         <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(quote)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>
         <a href={whatsappLink(`Hello, I am interested in: ${quote}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg"><Icon name="whatsapp" /> WhatsApp</a>

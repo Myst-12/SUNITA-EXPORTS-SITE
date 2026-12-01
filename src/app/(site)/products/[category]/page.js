@@ -47,6 +47,8 @@ export default async function CategoryPage({ params }) {
   const specialist = specialistForCategory(cat.slug);
   const lower = name.toLowerCase();
   const grouped = !cat.flat && cat.subcategories.length > 1;
+  // Cards per group before the rest become text links: all of them, unless the category is long.
+  const perGroup = cat.products.length > 60 ? 2 : Infinity;
   const isFmcg = cat.slug === 'foodstuff-fmcg';
   const faqs = [
     {
@@ -121,8 +123,15 @@ export default async function CategoryPage({ params }) {
               <div key={s.slug} id={s.slug} className={styles.subSection}>
                 <h2 className={styles.subTitle}>{s.name}</h2>
                 <div className="grid-4">
-                  {s.products.map((p, i) => <ProductCard key={p.slug} product={p} priority={si === 0 && i < 4} {...listLink(p)} />)}
+                  {s.products.slice(0, perGroup).map((p, i) => <ProductCard key={p.slug} product={p} priority={si === 0 && i < 4} {...listLink(p)} />)}
                 </div>
+                {/* Long categories (herbs: 141 products) show the first cards of each group, then plain text links, so the
+                    page stays light. Every product is still a crawlable <a href>. */}
+                {s.products.length > perGroup && (
+                  <ul className="chip-row" role="list" style={{ marginTop: '1rem', padding: 0, listStyle: 'none' }}>
+                    {s.products.slice(perGroup).map((p) => <li key={p.slug}><Link href={`/products/${p.category}/${p.slug}/`} className="chip">{p.name}</Link></li>)}
+                  </ul>
+                )}
               </div>
             ))
           ) : (

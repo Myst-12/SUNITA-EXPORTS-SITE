@@ -54,7 +54,7 @@ export default function Page() {
       quote="Indian grocery mixed container"
       sections={SECTIONS} range={RANGE} rangeTitle="Everything for an Indian grocery aisle"
       featured={['1121-basmati-rice', 'chakki-atta', 'chana-dal', 'turmeric-powder', 'snacks-namkeen', 'biscuits-bakery', 'pickles-chutneys', 'tea-instant-beverages']}
-      faqs={FAQS} faqTitle="Importing Indian groceries" enquiry
+      faqs={FAQS} faqTitle="Importing Indian groceries" enquiry itemList
     />
   );
 }

@@ -10,14 +10,14 @@ import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
 import VideoEmbed from '@/components/VideoEmbed';
 import InquiryForm from '@/components/InquiryForm';
-import { getAllProducts, getCategoryBySlug } from '@/data/products';
+import { getAllProducts, getCategoryBySlug, productUrl } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { certificates } from '@/data/certificates';
 import { blogPosts } from '@/data/blog';
 import { getSpecialist, specialistHref, labelInSentence } from '@/data/specialist';
 import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
-import { landingProductSchema } from '@/lib/schemas';
+import { landingProductSchema, speakableSchema, itemListSchema } from '@/lib/schemas';
 import s from '@/app/(site)/pages.module.css';
 import x from './SpecialistLanding.module.css';
 
@@ -72,6 +72,8 @@ export default function SpecialistLanding({ slug }) {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: href, name: p.metaTitle || p.h1 })) }} />
+      {BROAD_HUBS.includes(slug) && featured.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: p.featuredTitle || p.h1, path: href, items: featured.map((q) => ({ name: q.name, path: productUrl(q) })) })) }} />}
       {productSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />}
       <PageHero crumbs={[{ label: p.crumb, href }]} eyebrow={p.eyebrow} title={p.h1} lead={p.lead} image={p.image} imageAlt={p.imageAlt}>
         <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(p.quote)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>

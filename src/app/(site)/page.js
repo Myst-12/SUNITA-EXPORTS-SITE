@@ -13,7 +13,7 @@ import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { certificates } from '@/data/certificates';
 import { whatsappLink } from '@/config/site';
-import { websiteSchema, localBusinessSchema } from '@/lib/schemas';
+import { websiteSchema, localBusinessSchema, speakableSchema } from '@/lib/schemas';
 import styles from './home.module.css';
 import { enAlternates } from '@/lib/i18n';
 
@@ -49,6 +49,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/', name: 'Sunita Agri Exports', selectors: ['h1'] })) }} />
       {/* 1 — Hero */}
       <section className={styles.hero}>
         <Image src={hero.image} alt={hero.imageAlt} fill priority fetchPriority="high" quality={90} sizes="100vw" className={styles.heroImg} />

@@ -52,7 +52,7 @@ export default function Page() {
       quote="Bulk ingredients to specification"
       sections={SECTIONS} range={RANGE} rangeTitle="What manufacturers buy from us"
       featured={['cumin-seeds', 'coriander-seeds', 'turmeric-powder', 'red-chilli-powder', 'dehydrated-onion-powder', 'dehydrated-garlic-granules', 'hulled-white-sesame', 'psyllium-husk']}
-      faqs={PAGE_FAQS['for-food-manufacturers']} faqTitle="Buying ingredients in bulk"
+      faqs={PAGE_FAQS['for-food-manufacturers']} faqTitle="Buying ingredients in bulk" enquiry
     />
   );
 }

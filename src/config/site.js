@@ -136,12 +136,23 @@ export const GOOGLE_PROFILE = 'https://share.google/37cXHMPWdXzbOXzyL';
 // Wikidata entry for the company. Leave empty until the entry exists: an empty value is dropped from the schema.
 export const WIKIDATA_URL = '';
 
+// Other profiles to add to "sameAs" once they exist. Paste the real profile URL; an empty value is dropped, so nothing
+// is published until you fill it in. Only add pages that are really the company's own profile.
+export const APEDA_URL = '';
+export const SPICES_BOARD_URL = '';
+export const ALIBABA_URL = '';
+export const GLOBALSOURCES_URL = '';
+
 export const LISTINGS = [
   GOOGLE_PROFILE,
   'https://www.indiamart.com/sunita-agri-exports-private-limited/',
   'https://www.justdial.com/jdmart/Mumbai/Sunita-Agri-Exports-Pvt-Ltd-Lalji-Pada-Police-Station/022PXX22-XX22-210517121019-L6V6_BZDET/catalogue',
   'https://www.gulfood.com/exhibitors/sunita-agri-exports-pvtltd',
   WIKIDATA_URL,
+  APEDA_URL,
+  SPICES_BOARD_URL,
+  ALIBABA_URL,
+  GLOBALSOURCES_URL,
 ].filter(Boolean);
 
 // "🇺🇸" -> "US" (emoji flags don't render on Windows, so we show codes instead).

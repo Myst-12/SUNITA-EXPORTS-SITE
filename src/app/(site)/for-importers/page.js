@@ -52,7 +52,7 @@ export default function Page() {
       quote="Indian food range for import"
       sections={SECTIONS} range={RANGE} rangeTitle="What importers buy from us"
       featured={['cumin-seeds', 'turmeric-powder', '1121-basmati-rice', 'split-toor-dal', 'kabuli-chickpeas', 'red-chilli-powder', 'green-cardamom', 'garam-masala']}
-      faqs={PAGE_FAQS['for-importers']} faqTitle="Buying as an importer"
+      faqs={PAGE_FAQS['for-importers']} faqTitle="Buying as an importer" enquiry
     />
   );
 }

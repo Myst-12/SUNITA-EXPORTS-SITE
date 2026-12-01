@@ -7,7 +7,7 @@ import { blogPosts } from '@/data/blog';
 import { BLOG_PRODUCTS } from '@/data/blogProducts';
 import { getAllProducts } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
-import { articleSchema } from '@/lib/schemas';
+import { articleSchema, speakableSchema } from '@/lib/schemas';
 import { CONTACT, whatsappLink } from '@/config/site';
 import styles from './post.module.css';
 import { seoTitle } from '@/lib/seoTitle';
@@ -49,6 +49,7 @@ export default async function BlogPostPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema({ ...post, publishedDate: post.date, url: `/blog/${post.slug}/` })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: `/blog/${post.slug}/`, name: post.title, selectors: ['h1', 'article h2 + p'] })) }} />
       <article>
         <header className={styles.head}>
           <div className="container container-narrow">
