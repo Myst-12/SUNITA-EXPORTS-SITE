@@ -1,4 +1,6 @@
 import SeoLanding from '@/components/SeoLanding';
+import ContainerPlanner from '@/components/ContainerPlanner';
+import ContainerLoadTable from '@/components/ContainerLoadTable';
 import { COMPANY } from '@/config/site';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
@@ -55,6 +57,19 @@ export default function Page() {
       sections={SECTIONS} range={RANGE} rangeTitle="Everything for an Indian grocery aisle"
       featured={['1121-basmati-rice', 'chakki-atta', 'chana-dal', 'turmeric-powder', 'snacks-namkeen', 'biscuits-bakery', 'pickles-chutneys', 'tea-instant-beverages']}
       faqs={FAQS} faqTitle="Importing Indian groceries" enquiry itemList
-    />
+    >
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <div>
+              <h2>Plan your grocery container</h2>
+              <p className="lead">Pick the products you need and see how much of a 20 ft or 40 ft container they fill, then send the list to us for a quote.</p>
+            </div>
+          </div>
+          <ContainerPlanner />
+        </div>
+      </section>
+      <ContainerLoadTable />
+    </SeoLanding>
   );
 }
