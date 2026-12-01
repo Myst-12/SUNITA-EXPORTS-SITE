@@ -39,6 +39,7 @@ export const RICE_PAGES = [
       },
       {
         title: 'Basmati and non-basmati, explained',
+        link: { href: '/parboiled-rice-exporter-in-india/', text: 'See our parboiled and sella rice range →' },
         list: [
           'Basmati: long, aromatic grains that grow longer when cooked. 1121 is the longest and most traded; 1509 and 1718 are lower-cost long grains; traditional basmati has the strongest aroma.',
           'Non-basmati: everyday medium and long grains such as Sona Masoori, IR64, Ponni, Kolam, Swarna and Matta, sold by price, grain type and broken percentage.',
@@ -115,6 +116,7 @@ export const RICE_PAGES = [
       },
       {
         title: 'Raw, steam or sella?',
+        link: { href: '/parboiled-rice-exporter-in-india/', text: 'Parboiled and sella rice exporter: specifications and range →' },
         paras: [
           'Raw (white) basmati is milled straight after ageing and has the most aroma. Steam basmati is lightly steamed before milling, so it cooks firmer. Sella (parboiled) basmati is soaked, steamed and dried before milling: golden sella has a yellow tint and stays very separate, which Gulf restaurants and caterers prefer; creamy (white) sella is lighter in colour.',
         ],
@@ -162,6 +164,7 @@ export const RICE_PAGES = [
       },
       {
         title: '1121 in four forms',
+        link: { href: '/parboiled-rice-exporter-in-india/', text: 'Parboiled and sella rice: the full range →' },
         list: [
           '1121 raw (white): the most aroma; for home cooking and retail.',
           '1121 steam: lightly steamed for firmer grains that hold up in restaurants.',
@@ -206,6 +209,7 @@ export const RICE_PAGES = [
     sections: [
       {
         title: 'Non-basmati rice for every market',
+        link: { href: '/parboiled-rice-exporter-in-india/', text: 'Parboiled IR64 and other parboiled non-basmati rice →' },
         paras: [
           'Non-basmati rice is the bulk of India’s rice exports, sold to Africa, the Middle East, Asia and Indian communities worldwide. It is traded mainly on variety, grain type, broken percentage and whether it is raw or parboiled.',
         ],
@@ -268,7 +272,17 @@ export const RICE_PAGES = [
       {
         title: 'Specifications',
         paras: [
-          'Broken percentage, moisture, purity, chalky and damaged grains, colour uniformity and, for sella basmati, grain length. Lots are Sortex-cleaned, and a sample of the lot is sent before you confirm.',
+          'These are usual trade values. The final specification is confirmed per contract and lot with a certificate of analysis, and a sample of the lot is sent before you confirm.',
+        ],
+        list: [
+          'Non-basmati parboiled (IR64 and similar): moisture max 14.0%, broken max 5% (other grades on request), purity min 95%, damaged or discoloured grains max 1.0%, chalky grains max 3.0%, Sortex cleaned.',
+          'Sella basmati (golden, creamy, white): average grain length min 7.0 mm (varies by variety), moisture max 13.0%, broken max 1% or 2%, purity min 90% basmati, damaged or discoloured grains max 1.0%, Sortex cleaned.',
+        ],
+      },
+      {
+        title: 'Packing and loading',
+        paras: [
+          'Parboiled rice is packed in 5, 10, 20 and 25 kg BOPP or non-woven bags for retail and wholesale, 50 kg PP bags for bulk, and private-label packs with your artwork. A 20 ft container takes roughly 24–25 MT and a 40 ft container about 26 MT, depending on bag size and the shipping line. Terms are FOB or CIF from Mumbai.',
         ],
       },
       whyUs('parboiled rice'),
@@ -279,6 +293,8 @@ export const RICE_PAGES = [
     related: others('parboiled-rice-exporter-in-india'),
     faqs: [
       q('Is sella rice the same as parboiled rice?', 'Sella is the name used for parboiled basmati. Golden sella is steamed longer and is yellower; white and creamy sella are lighter.'),
+      q('What broken percentage can I order in parboiled rice?', 'Non-basmati parboiled rice is usually ordered at 5% broken, with other grades up to 25% and more on request. Sella basmati is typically 1% or 2% broken. The final grade is confirmed per contract and lot with a certificate of analysis.'),
+      q('Can I get parboiled rice under my own brand?', 'Yes. Private-label packs with your artwork and custom packing are available for parboiled and sella rice. Pack sizes and order quantity are confirmed in the quote.'),
       q('Why is parboiled rice popular in Africa?', 'It cooks firm and separate, keeps well in heat and humidity, and holds more nutrients than raw white rice.'),
       ...riceFaqs('parboiled rice'),
     ],

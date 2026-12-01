@@ -49,6 +49,7 @@ function Section({ sec }) {
           {sec.list.map((li) => <li key={li.slice(0, 48)}><Icon name="check" size={16} /><span>{li}</span></li>)}
         </ul>
       )}
+      {sec.link && <p><Link href={sec.link.href}>{sec.link.text}</Link></p>}
     </div>
   );
 }
