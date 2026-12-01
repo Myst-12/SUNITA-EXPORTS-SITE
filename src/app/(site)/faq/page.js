@@ -2,7 +2,7 @@ import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
 import Icon from '@/components/Icon';
 import { faqs } from '@/data/faq';
-import { faqSchema } from '@/lib/schemas';
+import { faqSchema, speakableSchema } from '@/lib/schemas';
 import { CONTACT, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
 import EmailLinks from '@/components/EmailLinks';
@@ -25,6 +25,7 @@ export default function FaqPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/faq/', name: 'Importer FAQ', selectors: ['h1', '.faq-answer'] })) }} />
       <PageHero
         compact
         crumbs={[{ label: 'FAQ', href: '/faq/' }]}

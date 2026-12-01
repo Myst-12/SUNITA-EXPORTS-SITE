@@ -205,3 +205,29 @@ export function breadcrumbSchema(items) {
     })),
   };
 }
+
+/**
+ * WebPage with a SpeakableSpecification: the parts of the page a voice assistant can read aloud
+ * (the H1 and the first FAQ answer by default).
+ */
+export function speakableSchema({ path, name, selectors = ['h1', '.faq-item:first-child .faq-answer'] }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name,
+    url: `${SITE_URL}${path}`,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: selectors },
+  };
+}
+
+/** ItemList of pages (name + path), for hub pages that link to their core products. */
+export function itemListSchema({ name, path, items }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    url: `${SITE_URL}${path}`,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: `${SITE_URL}${it.path}` })),
+  };
+}

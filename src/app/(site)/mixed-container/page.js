@@ -8,6 +8,8 @@ import ContainerPlanner from '@/components/ContainerPlanner';
 import EnquirySection from '@/components/EnquirySection';
 import { COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
+import { productCategories } from '@/data/products';
+import { speakableSchema, itemListSchema } from '@/lib/schemas';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
@@ -38,6 +40,8 @@ const FAQS = PAGE_FAQS['mixed-container'];
 export default function MixedContainerPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/mixed-container/', name: 'Mixed container shipments from India' })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: 'Product categories that can share one container', path: '/mixed-container/', items: productCategories.map((c) => ({ name: c.name, path: `/products/${c.slug}/` })) })) }} />
       <PageHero
         crumbs={[{ label: 'Mixed Container', href: '/mixed-container/' }]}
         eyebrow="Our speciality since 2010"

@@ -7,6 +7,7 @@ import Icon from '@/components/Icon';
 import { blogPosts } from '@/data/blog';
 import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
+import { speakableSchema } from '@/lib/schemas';
 
 export const metadata = {
   title: 'Guides to Importing Food from India',
@@ -36,6 +37,7 @@ const FAQS = PAGE_FAQS['knowledge'];
 export default function KnowledgePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/knowledge/', name: 'Guides to importing food from India' })) }} />
       <PageHero
         crumbs={[{ label: 'Buyer Guides', href: '/knowledge/' }]}
         eyebrow="Knowledge centre"
