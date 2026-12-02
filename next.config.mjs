@@ -24,9 +24,9 @@ const nextConfig = {
     loader: 'custom',
     loaderFile: './src/lib/imageLoader.js',
     qualities: [75, 90],
-    // Only widths that exist as files: the pre-made sizes plus one for the ~1200px originals. Next's defaults
+    // The pre-made sizes, plus 1920 which serves the original to large screens. Next's defaults
     // (up to 3840) listed the same original five times in every srcset.
-    deviceSizes: [640, 828, 1200],
+    deviceSizes: [640, 828, 1200, 1920],
     imageSizes: [256, 384],
   },
   trailingSlash: true,
