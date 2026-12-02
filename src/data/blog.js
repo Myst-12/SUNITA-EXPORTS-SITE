@@ -51,7 +51,7 @@ const basePosts = [
       </ol>
       
       <h2>4. Choosing the Right Partner</h2>
-      <p>When selecting a spice exporter in India, prioritize companies with established infrastructure and certifications. Look for exporters who operate their own **in-house quality laboratory** and hold recognised certifications such as **ISO 22000** food safety, **FSSAI**, **APEDA** and **Spices Board** registration. Direct farmers sourcing ensures traceability, while processing capabilities like optical sorting (Sortex) and gravity separation guarantee physical purity.</p>
+      <p>When selecting a spice exporter in India, prioritize companies with established infrastructure and certifications. Look for exporters who have each lot tested by **accredited laboratories** and hold recognised certifications such as **ISO 22000** food safety, **FSSAI**, **APEDA** and **Spices Board** registration. Direct farmers sourcing ensures traceability, while processing capabilities like optical sorting (Sortex) and gravity separation guarantee physical purity.</p>
     `
   },
   {

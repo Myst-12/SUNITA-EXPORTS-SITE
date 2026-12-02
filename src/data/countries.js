@@ -101,7 +101,7 @@ export const exportDestinations = [
     flag: '🇪🇺',
     seoTitle: 'Indian Spices & Foodstuff Exporter to the EU',
     seoDescription: 'ISO 22000 certified exporter of Indian spices and agri-commodities to the European Union, with strict adherence to EU MRLs and food safety laws.',
-    introText: 'The European Union demands rigorous adherence to MRLs (Maximum Residue Levels) for pesticides and toxins. Our in-house testing and third-party Eurofins validation ensure every shipment meets EU standards.',
+    introText: 'The European Union demands rigorous adherence to MRLs (Maximum Residue Levels) for pesticides and toxins. Third-party laboratory testing against EU limits is arranged for shipments to this market.',
     keyProducts: ['Steam Sterilized Spices', 'Organic Spices', 'Dehydrated Vegetables', 'Oilseeds'],
     certificationsRequired: ['Health / phytosanitary certificate', 'Lab reports on request', 'EU compliant labelling'],
     shippingPorts: ['Rotterdam', 'Hamburg', 'Antwerp', 'Le Havre']
