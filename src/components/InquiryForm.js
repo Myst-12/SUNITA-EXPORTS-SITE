@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
 import { track } from '@/lib/track';
+import { sendToCrm } from '@/lib/sendToCrm';
 import { useBasket, clearBasket } from '@/lib/enquiryBasket';
 import { CONTACT, WEB3FORMS_KEY, whatsappLink } from '@/config/site';
 import styles from './InquiryForm.module.css';
@@ -98,6 +99,12 @@ export default function InquiryForm({ product = '' }) {
       const json = await res.json().catch(() => ({}));
       if (res.ok && json.success) {
         track('generate_lead', { form: mode, country: data.country, products: productList.slice(0, 100) });
+        sendToCrm({
+          reference, sample, name: data.name, company: data.company, email: data.email, phone: data.phone,
+          country: data.country, buyerType: data.buyerType, products: productList, quantity: data.estimatedQuantity,
+          packaging: data.packaging, incoterm: sample ? '' : data.incoterm, courier: sample ? data.courier : '',
+          port: data.port, message: data.message,
+        });
         if (fromBasket.current) clearBasket();
         setStatus('sent');
       } else {
