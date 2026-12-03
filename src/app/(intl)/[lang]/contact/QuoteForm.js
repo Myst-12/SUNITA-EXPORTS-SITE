@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { track } from '@/lib/track';
+import { sendToCrm } from '@/lib/sendToCrm';
 import { WEB3FORMS_KEY } from '@/config/site';
 import s from '../intl.module.css';
 
@@ -38,7 +39,12 @@ export default function QuoteForm({ lang, text }) {
         }),
       });
       const json = await res.json().catch(() => ({}));
-      if (res.ok && json.success) { track('generate_lead', { form: `quote_${lang}`, country: d.country }); setStatus('sent'); } else setStatus('error');
+      if (res.ok && json.success) {
+        sendToCrm({ reference, language: lang, name: d.name, company: d.company, email: d.email, phone: d.phone,
+          country: d.country, products: d.products, port: d.port, message: d.notes });
+        track('generate_lead', { form: `quote_${lang}`, country: d.country });
+        setStatus('sent');
+      } else setStatus('error');
     } catch { setStatus('error'); }
   };
 

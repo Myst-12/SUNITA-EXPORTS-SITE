@@ -8,7 +8,7 @@ export const metadata = {
   alternates: { canonical: '/privacy/' },
 };
 
-const UPDATED = '15 October 2026';
+const UPDATED = '4 December 2026';
 
 export default function PrivacyPage() {
   return (
@@ -38,8 +38,8 @@ export default function PrivacyPage() {
 
           <h2>Who we share it with</h2>
           <p>
-            Your enquiry is delivered to our inbox through a form-delivery service (Web3Forms) and the site is hosted by
-            Vercel. Once an order is placed, we share the details needed with logistics, inspection and banking partners
+            Your enquiry is delivered to our inbox through a form-delivery service (Web3Forms), recorded in our customer
+            relationship system (Zoho Bigin), and the site is hosted by Vercel. Once an order is placed, we share the details needed with logistics, inspection and banking partners
             to complete the shipment. These providers only process information to provide their service.
           </p>
 
