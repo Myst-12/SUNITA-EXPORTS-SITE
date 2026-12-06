@@ -5476,7 +5476,7 @@ export const products = [
   },
   {
     "slug": "cottonseed-meal",
-    "name": "Cottonseed Meal",
+    "name": "Cottonseed Meal & Cake",
     "category": "oilseeds",
     "subcategory": "oilseed-meals-de-oiled-cakes",
     "also": [
