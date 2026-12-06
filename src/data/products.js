@@ -26,6 +26,61 @@ export function fitDescription(head, body, tail, n = 158) {
 }
 
 export const shortName = (name) => name.split(' (')[0];
+
+// "Malabar Garbled 1 (MG-1)" → "MG-1"; "Singapore Grade (99% Purity)" → "Singapore"; "AGEB (Alleppey…)" → "AGEB".
+const shortGrade = (g) => {
+  const code = /\(([A-Z][A-Z0-9-]{1,6})\)/.exec(g)?.[1];
+  return code || g.replace(/\s*\([^)]*\)/g, '').replace(/\s+Grade$/i, '').trim();
+};
+const listOf = (items) => (items.length > 1 ? `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}` : items[0]);
+const firstSentence = (text) => String(text || '').split(/(?<=[.!?])\s+/)[0];
+// The longest start of a sentence that fits in `room` characters, cut only at a clause break and keeping at
+// least five words, so a long sentence still contributes a readable phrase. Commas count as a break only before
+// a new clause ("…, used for…"), never inside a list ("Kerala, Tamil Nadu and Karnataka" stays whole).
+const CLAUSE = / — | – |; |, (?=(?:used|for|with|sold|prized|graded|cleaned|supplied|packed|popular|traded|grown|milled|dried|made|ideal|known|valued|preferred|widely|mainly|mostly|often|also|which|then|ready|available)\b)/g;
+function clauseThatFits(sentence, room) {
+  if (sentence.length <= room) return sentence;
+  const breaks = [...sentence.matchAll(CLAUSE)].map((m) => m.index).reverse();
+  for (const i of breaks) {
+    const head = sentence.slice(0, i).trim();
+    if (head.length + 1 <= room && head.split(' ').length >= 5) return `${head}.`;
+  }
+  return '';
+}
+
+/**
+ * Meta description for a product page, from catalogue data only. It opens with the phrase buyers search
+ * ("<product> exporter, supplier & manufacturer in India"), then adds what fits of: the description's first
+ * sentence, grades or forms, HS code and minimum order; it always ends with the call to action. Max 158 characters.
+ */
+export function productDescription(p, n = 158) {
+  const fmcg = p.type === 'fmcg';
+  const cta = fmcg ? 'Mixed containers, quote in 24 h.' : 'Samples, FOB/CIF quote in 24 h.';
+  const budget = n - cta.length - 1;
+  const grades = (p.grades || []).map(shortGrade).filter(Boolean).slice(0, 3);
+  const forms = (p.forms || []).map((f) => f.replace(/\s*\([^)]*\)/g, '').trim().toLowerCase()).filter(Boolean).slice(0, 3);
+  const head = fmcg ? `${p.name} supplier & exporter in India.` : `${p.name} exporter, supplier & manufacturer in India.`;
+  // Three grades if they fit, else two, else one.
+  const gradeLine = grades.length ? [3, 2, 1].map((k) => `Grades: ${listOf(grades.slice(0, k))}.`).find((g) => `${head} ${g}`.length <= budget) : '';
+  const facts = [
+    gradeLine || (!grades.length && forms.length > 1 ? `Forms: ${listOf(forms)}.` : ''),
+    p.hsCode && !fmcg ? `HS ${p.hsCode}.` : '',
+    fmcg ? '' : 'MOQ 1 MT.',
+  ].filter(Boolean);
+  const sentence = firstSentence(p.description);
+  // Named grades are what buyers compare first. Without them, the whole first sentence reads best: keep it with
+  // the full or the short call to action when it fits.
+  for (const end of grades.length ? [] : [cta, 'Quote in 24 h.', '']) {
+    const whole = `${head} ${sentence} ${end}`.trim();
+    if (whole.length <= n && whole.length >= 120) return whole;
+  }
+  // Otherwise: a clause of the sentence plus grades or forms, HS code and minimum order, then the full call to action.
+  let out = head;
+  const keep = /^(Grades|Forms):/.test(facts[0] || '') ? facts[0].length + 1 : 0;
+  const lead = clauseThatFits(sentence, budget - out.length - 1 - keep);
+  for (const part of [lead, ...facts].filter(Boolean)) if (`${out} ${part}`.length <= budget) out = `${out} ${part}`;
+  return `${out} ${cta}`;
+}
 export const productUrl = (p) => `/products/${p.category}/${p.slug}/`;
 export const specSheetUrl = (p) => `/spec-sheets/${p.slug}.pdf`;
 export const quoteUrl = (p) => `/contact/?product=${encodeURIComponent(p.name)}`;
@@ -58,7 +113,7 @@ function normalize(raw) {
     // "in India" is how buyers search ("cumin seeds exporter in India"); "supplier" is the second most searched word.
     // Long names drop "Manufacturer" so the title still fits in Google's ~60 characters.
     metaTitle: p.type === 'fmcg' ? `${n} Supplier & Exporter in India` : `${n} Exporter, Supplier & Manufacturer in India`.length > 60 ? `${n} Exporter & Supplier in India` : `${n} Exporter, Supplier & Manufacturer in India`,
-    metaDescription: fitDescription(`${n} exporter, supplier & manufacturer in India${latin ? ` (${latin})` : ''}.`, p.description, 'Samples, spec sheet, FOB/CIF Mumbai.'),
+    metaDescription: productDescription(p),
   };
 }
 

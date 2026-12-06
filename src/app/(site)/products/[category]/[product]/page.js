@@ -67,6 +67,13 @@ function buildFaqs(p) {
   if (p.latin) {
     faqs.push({ question: `What is the botanical name of ${lower}?`, answer: `${p.name} is supplied as ${p.latin}. ${p.forms.length ? `Available forms: ${p.forms.join(', ')}.` : ''}`.trim() });
   }
+  // Buyers search "<product> HS code" and "HSN code" before they import; answer it in one line.
+  if (p.hsCode && p.type !== 'fmcg') {
+    faqs.push({
+      question: `What is the HS code (HSN) for ${lower}?`,
+      answer: `${p.name} is usually classified under HS code ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
+    });
+  }
   faqs.push(
     {
       question: `What is the minimum order quantity for ${lower}?`,
@@ -151,8 +158,8 @@ export default async function ProductDetailPage({ params }) {
     url,
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
     category: `${cat.name}${product.subcategoryName ? ` > ${product.subcategoryName}` : ''}`,
-    brand: { '@id': ORGANIZATION_ID },
-    manufacturer: { '@id': ORGANIZATION_ID },
+    // FMCG families are other companies' Indian brands that we supply, so we are not their brand or maker.
+    ...(isBulk ? { brand: { '@id': ORGANIZATION_ID }, manufacturer: { '@id': ORGANIZATION_ID } } : {}),
     countryOfOrigin: { '@type': 'Country', name: 'India' },
     additionalProperty: [
       product.botanicalName && { '@type': 'PropertyValue', name: 'Botanical name', value: product.botanicalName },
@@ -166,7 +173,6 @@ export default async function ProductDetailPage({ params }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
-      {/* No FAQPage markup here: the questions repeat on every product, and Google shows FAQ results for very few sites. */}
 
       <section className={styles.top}>
         <div className="container">
@@ -246,7 +252,7 @@ export default async function ProductDetailPage({ params }) {
 
             {content && (
               <div className={`${styles.block} ${x.anchor}`} id="overview">
-                <h2 className={styles.blockTitle}>{headTermPage(product) ? `About our ${labelInSentence(n)}` : `${n} exporter in India`}</h2>
+                <h2 className={styles.blockTitle}>{headTermPage(product) ? `About our ${labelInSentence(n)}` : `${n} export from India`}</h2>
                 <div className={x.overview}>{content.overview.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>
               </div>
             )}

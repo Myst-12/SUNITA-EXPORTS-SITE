@@ -11,6 +11,7 @@ import { articleSchema, speakableSchema } from '@/lib/schemas';
 import { CONTACT, whatsappLink } from '@/config/site';
 import styles from './post.module.css';
 import { seoTitle } from '@/lib/seoTitle';
+import { BLOG_SEO_TITLES } from '@/data/blog/seoTitles';
 import { specialistForProduct, labelInSentence } from '@/data/specialist';
 
 export const dynamicParams = false;
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }) {
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return { title: 'Article not found' };
   return {
-    title: seoTitle(post.title),
+    title: seoTitle(BLOG_SEO_TITLES[post.slug] || post.title),
     description: post.excerpt,
     keywords: [...(post.tags || []), post.title.split(':')[0]],
     alternates: { canonical: `/blog/${post.slug}/` },

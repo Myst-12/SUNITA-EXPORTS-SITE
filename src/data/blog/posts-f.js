@@ -145,7 +145,7 @@ export const postsF = [
     readTime: '4 min',
     tags: ['Animal Feed', 'Guar Meal'],
     content: `
-      <p>India grows most of the world’s guar, mainly in Rajasthan, Haryana and Gujarat. The seed is processed for guar gum, and the by-products — korma and churi — are protein-rich feed ingredients.</p>
+      <p>India grows most of the world’s guar, mainly in Rajasthan, Haryana and Gujarat. The seed is processed for <a href="/products/herbs-botanicals/guar-gum/">guar gum</a>, and the by-products — korma and churi — are protein-rich feed ingredients.</p>
       <h2>Korma and churi</h2>
       <ul>
         <li><strong>Guar korma:</strong> mainly the germ of the seed, with high protein — often roughly in the 50% range.</li>
