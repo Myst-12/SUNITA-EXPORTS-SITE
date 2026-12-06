@@ -91,7 +91,7 @@ export default function Footer({ categories = [] }) {
       <div className={`container ${styles.bottom}`}>
         <p>© {year} {COMPANY.legalName}</p>
         <p className={styles.regs}>
-          <Link href="/certifications/">Registered spice exporter, Spices Board of India: CRES/SBCB/23540/2024-2025</Link>
+          <Link href="/certifications/">Registered spice exporter, Spices Board of India: CRES/SBCB/23540/2024-2025 (valid to 23 Oct 2027)</Link>
           {' · '}APEDA RCMC 197351 · FSSAI 11524997000625 · IEC ABACS5343Q
         </p>
         <p className={styles.bottomLinks}>
