@@ -5,6 +5,7 @@ import { INTROS_SPICES } from './intros/spices.js';
 import { INTROS_STAPLES } from './intros/staples.js';
 import { INTROS_HERBS } from './intros/herbs.js';
 import { INTROS_FEED_FMCG } from './intros/feed-fmcg.js';
+import { PRODUCT_EXTRAS } from './productExtras.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -312,4 +313,11 @@ export const PRODUCT_CONTENT = {
 
 // Every other product has a one-paragraph introduction, shown as its overview.
 const INTROS = { ...INTROS_SPICES, ...INTROS_STAPLES, ...INTROS_HERBS, ...INTROS_FEED_FMCG };
-export const contentFor = (slug) => PRODUCT_CONTENT[slug] || (INTROS[slug] ? { overview: [INTROS[slug]] } : null);
+const base = (slug) => PRODUCT_CONTENT[slug] || (INTROS[slug] ? { overview: [INTROS[slug]] } : null);
+// Extra paragraphs go after the overview; extra questions go first.
+export const contentFor = (slug) => {
+  const own = base(slug);
+  const extra = PRODUCT_EXTRAS[slug];
+  if (!own || !extra) return own;
+  return { ...own, overview: [...own.overview, ...(extra.overview || [])], faqs: [...(extra.faqs || []), ...(own.faqs || [])] };
+};
