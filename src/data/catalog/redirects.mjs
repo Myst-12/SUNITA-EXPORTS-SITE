@@ -5,6 +5,13 @@ export const catalogueRedirects = [
   ['/products/rice/pusa-basmati-1509', '/products/rice/1509-basmati-rice/'], // same variety, merged (Nov 2026)
   ['/spec-sheets/pusa-basmati-1121.pdf', '/spec-sheets/1121-basmati-rice.pdf'],
   ['/spec-sheets/pusa-basmati-1509.pdf', '/spec-sheets/1509-basmati-rice.pdf'],
+  // PDFs of products that were removed or merged: Search Console still lists them as 404, so they follow the product page redirect.
+  ['/spec-sheets/dried-red-chillies.pdf', '/spec-sheets/guntur-chilli.pdf'],
+  ['/spec-sheets/crushed-chilli.pdf', '/spec-sheets/red-chilli-flakes.pdf'],
+  ['/spec-sheets/hibiscus-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/chamomile-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/mahua-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/Shipments.php', '/certifications/#logistics'], // old site page; /shipments already goes here
   ['/products/coconut-products/coconut-chips', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
   ['/products/coconut-products/coconut-flakes', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
   ['/products/coconut-products/coconut-powder', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
