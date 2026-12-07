@@ -2,7 +2,7 @@ import Link from '@/components/Link';
 import styles from './Breadcrumb.module.css';
 import { SITE_URL } from '@/config/site';
 
-export default function Breadcrumb({ items = [], inline = false }) {
+export default function Breadcrumb({ items = [], inline = false, noSchema = false }) {
   // Always prepend Home to the breadcrumbs list
   const allItems = [{ label: 'Home', href: '/' }, ...items];
 
@@ -19,10 +19,12 @@ export default function Breadcrumb({ items = [], inline = false }) {
 
   return (
     <div className={inline ? styles.inline : styles.breadcrumbContainer}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      {!noSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        />
+      )}
       <div className={inline ? undefined : 'container'}>
         <nav aria-label="Breadcrumb">
           <ol className={styles.breadcrumbList}>

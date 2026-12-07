@@ -1,5 +1,3 @@
-export const dynamic = 'force-static';
-
 import { productCategories, getAllProducts, productUrl } from '@/data/products';
 import { blogPosts } from '@/data/blog';
 import { exportDestinations } from '@/data/countries';
@@ -9,7 +7,8 @@ import { SPECIALIST_PAGES } from '@/data/specialist';
 
 // lastmod is only given where we know when the page really changed (blog posts). A build date on every URL
 // teaches Google to ignore lastmod, so other pages leave it out.
-export default function sitemap() {
+/** Entries grouped for the four sitemap files: pages, products, markets, blog. */
+export function sitemapGroups() {
   const baseUrl = SITE_URL;
   // Product photos go into the sitemap so Google Images finds them (buyers search images of grades and packing).
   const img = (list) => {
@@ -84,20 +83,53 @@ export default function sitemap() {
     ...img([post.image]),
   }));
 
-  const all = [...routes, ...specialistRoutes, ...categoryRoutes, ...productRoutes, ...countryRoutes, ...blogRoutes];
+  const groups = {
+    pages: [...routes, ...specialistRoutes, ...categoryRoutes],
+    products: productRoutes,
+    markets: countryRoutes,
+    blog: blogRoutes,
+  };
 
   // Pages with translations carry the full hreflang set, and each translated page is listed too.
   const pathOf = (url) => url.slice(baseUrl.length);
   const abs = (languages) => Object.fromEntries(Object.entries(languages).map(([l, p]) => [l, `${baseUrl}${p}`]));
-  const out = [];
-  for (const e of all) {
-    const languages = languagesFor(pathOf(e.url));
-    if (Object.keys(languages).length <= 2) { out.push(e); continue; }
-    const alternates = { languages: abs(languages) };
-    out.push({ ...e, alternates });
-    for (const l of LANG_CODES) {
-      if (languages[l]) out.push({ url: `${baseUrl}${languages[l]}`, changeFrequency: 'monthly', priority: e.priority, alternates });
+  const expand = (all) => {
+    const out = [];
+    for (const e of all) {
+      const languages = languagesFor(pathOf(e.url));
+      if (Object.keys(languages).length <= 2) { out.push(e); continue; }
+      const alternates = { languages: abs(languages) };
+      out.push({ ...e, alternates });
+      for (const l of LANG_CODES) {
+        if (languages[l]) out.push({ url: `${baseUrl}${languages[l]}`, changeFrequency: 'monthly', priority: e.priority, alternates });
+      }
     }
-  }
-  return out;
+    return out;
+  };
+  return Object.fromEntries(Object.entries(groups).map(([k, v]) => [k, expand(v)]));
+}
+
+const esc = (u) => u.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const iso = (d) => new Date(d).toISOString();
+
+/** Serialise one group as a sitemap XML document (with image and hreflang extensions). */
+export function sitemapXml(entries) {
+  const NL = '\n';
+  const body = entries.map((e) => [
+    '  <url>',
+    `    <loc>${esc(e.url)}</loc>`,
+    ...(e.alternates?.languages ? Object.entries(e.alternates.languages).map(([l, u]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${esc(u)}"/>`) : []),
+    ...(e.lastModified ? [`    <lastmod>${iso(e.lastModified)}</lastmod>`] : []),
+    `    <changefreq>${e.changeFrequency}</changefreq>`,
+    `    <priority>${e.priority}</priority>`,
+    ...(e.images || []).map((i) => `    <image:image><image:loc>${esc(i)}</image:loc></image:image>`),
+    '  </url>',
+  ].join(NL)).join(NL);
+  return ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">', body, '</urlset>', ''].join(NL);
+}
+
+export function sitemapIndexXml() {
+  const NL = '\n';
+  const items = ['pages', 'products', 'markets', 'blog'].map((n) => `  <sitemap><loc>${SITE_URL}/sitemap-${n}.xml</loc></sitemap>`);
+  return ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...items, '</sitemapindex>', ''].join(NL);
 }

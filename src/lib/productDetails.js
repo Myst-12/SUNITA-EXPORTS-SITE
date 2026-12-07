@@ -26,9 +26,14 @@ export function containerLoadText(p) {
   return { twenty: c.twenty || ON_REQUEST, forty: c.forty || ON_REQUEST };
 }
 
+const PER_CONTRACT = 'Per agreed specification';
+// First typical-spec value whose label matches (e.g. Moisture, Mesh), so the details table never invents a number.
+const specValue = (p, re) => Object.entries(p.specifications || {}).find(([k, v]) => re.test(k) && v)?.[1];
+
 /** Label/value rows for the "Product details" table. */
 export function detailRows(p) {
   const load = containerLoadText(p);
+  const bulk = p.type !== 'fmcg';
   return [
     ['Product', p.name],
     p.botanicalName && ['Botanical / technical name', p.botanicalName],
@@ -38,11 +43,14 @@ export function detailRows(p) {
     p.type !== 'fmcg' && ['Cultivation', 'Conventional, IPM and Organic'],
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
-    ['Packing', p.packaging.join('; ')],
+    bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
+    bulk && ['Moisture', specValue(p, /moisture/i) || PER_CONTRACT],
+    bulk && ['Mesh / size', specValue(p, /mesh|size|grain length|count/i) || PER_CONTRACT],
+    ['Packing', `${p.packaging.join('; ')}${bulk ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || ON_REQUEST],
-    ['Minimum order', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
+    ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
     ['Port & terms', `${CONTACT.port} · FOB, CFR, CIF`],
   ].filter(Boolean);
 }

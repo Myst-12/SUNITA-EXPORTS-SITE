@@ -1,4 +1,4 @@
-import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress } from '@/config/site';
+import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress, ukAddress } from '@/config/site';
 import { productCategories, getAllProducts } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
@@ -23,7 +23,7 @@ export function GET() {
     `- Countries served: ${COMPANY.countriesServed}, with market pages for ${exportDestinations.map((d) => d.name).join(', ')}`,
     '- Cultivation types (bulk products): conventional, IPM and organic',
     `- All company facts on one page: ${SITE_URL}/company-facts/`,
-    `- Business type: exporter and processor with two factories at Unjha (Gujarat) and processing units at Guntur (Andhra Pradesh) and Nizamabad (Telangana); also consolidates mixed containers — ${getAllProducts().length} products in ${productCategories.length} categories: ${productCategories.map((c) => c.name).join(', ')}`,
+    `- Business type: direct manufacturer, processor and Star Export House exporter (two factories at Unjha (Gujarat) and processing units at Guntur (Andhra Pradesh) and Nizamabad (Telangana)) for all non-FMCG categories; for branded third-party FMCG we are an authorised exporter, wholesale supplier and mixed-container consolidator — ${getAllProducts().length} products in ${productCategories.length} categories: ${productCategories.map((c) => c.name).join(', ')}`,
     '- Services: mixed / consolidated containers (many products in one 20ft or 40ft container), private label and custom consumer packaging, bulk packing, FOB / CFR / CIF shipments from Nhava Sheva (JNPT)',
     `- Certifications & memberships: ${CERTIFICATIONS.map((c) => c.name).join(', ')}`,
     ...EXHIBITIONS.map((e) => `- Exhibitor: ${e.name} ${e.edition}, ${e.city} (${e.stand})`),
@@ -32,7 +32,8 @@ export function GET() {
     `- Email: ${CONTACT.emails.join(' or ')}`,
     ...CONTACT.phones.map((p) => `- Phone (${p.label}): ${p.display}`),
     `- WhatsApp: +${CONTACT.whatsapp}`,
-    `- Address: ${fullAddress()}`,
+    `- Head office (Mumbai): ${fullAddress()}`,
+    `- UK office: ${ukAddress()}`,
     `- Request a quote: ${SITE_URL}/contact/`,
     '',
     '## Product categories',

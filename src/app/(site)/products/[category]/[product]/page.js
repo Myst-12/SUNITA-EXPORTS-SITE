@@ -32,6 +32,13 @@ const CONTAINERS = [
   { size: '40 ft', volume: '67.7 m³', key: 'forty' },
 ];
 const isBulkType = (p) => p.type !== 'fmcg';
+// What we do to a bulk lot. Only steps the company really performs; testing is by accredited outside labs, not our own.
+const MAKING = [
+  ['Cleaning and destoning', 'Raw material is machine-cleaned and destoned at our factories in Unjha, Guntur or Nizamabad.'],
+  ['Sortex colour sorting and grading', 'Optical sorting removes discoloured and foreign particles; lots are graded to the agreed specification.'],
+  ['Grinding and steam sterilisation', 'Powders are ground to the agreed mesh; steam sterilisation is available for markets with strict microbiological limits.'],
+  ['Testing and certificate of analysis', 'Every lot ships with a certificate of analysis. Pesticide residue, aflatoxin and microbiological tests are done by accredited third-party laboratories when your market needs them.'],
+];
 const bagIcon = (p) => (/carton|box|pack|pouch|jar|bottle/i.test(p) ? 'box' : 'bag');
 
 export const dynamicParams = false;
@@ -96,6 +103,16 @@ function buildFaqs(p) {
         : `Download the specification sheet (PDF) on this page for product details. ${SPEC_ON_REQUEST}`,
     },
     {
+      question: `Can you supply ${lower} under my private label?`,
+      answer: p.type === 'fmcg'
+        ? `Branded FMCG is supplied under the brand owner's own label. For your own label, see our private label range of spices, rice and staples.`
+        : `Yes. We pack ${lower} in bulk (${p.packaging[0] || '25–50 kg bags'}) or in retail packs with your brand, artwork and barcode. Ask for the minimum quantity per pack size.`,
+    },
+    {
+      question: `Which export documents come with ${lower}?`,
+      answer: `Commercial invoice, packing list, bill of lading, certificate of origin${p.type === 'fmcg' ? '' : ', phytosanitary certificate and a certificate of analysis for the lot'}, plus any importer paperwork your country asks for.`,
+    },
+    {
       question: `How do I get the current export price for ${lower}?`,
       answer: `Send your required grade, packing, quantity and destination port through the quote form or WhatsApp (${CONTACT.quotePhone.display}). We quote FOB ${CONTACT.port.split(' (')[0]}, CFR or CIF, usually within 24 hours.`,
     },
@@ -144,12 +161,12 @@ export default async function ProductDetailPage({ params }) {
     (product.grades.length > 0 || farming.length > 0) && ['grades', 'Varieties'],
     (product.packaging?.length > 0) && ['packing', 'Packing'],
     isBulk && ['containers', 'Container loads'],
+    isBulk && ['quality', 'How we make it'],
     ['faq', 'FAQ'],
     ['enquiry', 'Enquiry'],
   ].filter((t) => t && (t[0] !== 'uses' || uses.length));
 
   const productLd = {
-    '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
     sku: product.slug, // our own product code; bulk goods have no barcode (GTIN)
@@ -159,7 +176,7 @@ export default async function ProductDetailPage({ params }) {
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
     category: `${cat.name}${product.subcategoryName ? ` > ${product.subcategoryName}` : ''}`,
     // FMCG families are other companies' Indian brands that we supply, so we are not their brand or maker.
-    ...(isBulk ? { brand: { '@id': ORGANIZATION_ID }, manufacturer: { '@id': ORGANIZATION_ID } } : {}),
+    ...(isBulk ? { brand: { '@id': ORGANIZATION_ID }, manufacturer: { '@id': ORGANIZATION_ID } } : { seller: { '@id': ORGANIZATION_ID } }),
     countryOfOrigin: { '@type': 'Country', name: 'India' },
     additionalProperty: [
       product.botanicalName && { '@type': 'PropertyValue', name: 'Botanical name', value: product.botanicalName },
@@ -169,14 +186,19 @@ export default async function ProductDetailPage({ params }) {
     ].filter(Boolean),
   };
 
+  const crumbs = [{ label: 'Home', href: '/' }, { label: 'Products', href: '/products/' }, { label: cat.name, href: `/products/${cat.slug}/` }, { label: n, href: productUrl(product) }];
+  const breadcrumbLd = {
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, item: `${SITE_URL}${c.href}` })),
+  };
+
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [productLd, { '@type': 'FAQPage', ...faqSchema(faqs), '@context': undefined }, breadcrumbLd] }) }} />
 
       <section className={styles.top}>
         <div className="container">
-          <Breadcrumb inline items={[{ label: 'Products', href: '/products/' }, { label: cat.name, href: `/products/${cat.slug}/` }, { label: n, href: productUrl(product) }]} />
+          <Breadcrumb inline noSchema items={[{ label: 'Products', href: '/products/' }, { label: cat.name, href: `/products/${cat.slug}/` }, { label: n, href: productUrl(product) }]} />
           <div className={styles.topGrid}>
             {product.image ? (
               <ProductGallery images={product.gallery} alt={`${product.name}${product.forms[0] ? ` — ${product.forms[0].toLowerCase()}` : ''}, exporter in India`} />
@@ -188,7 +210,7 @@ export default async function ProductDetailPage({ params }) {
 
             <div className={styles.info}>
               <Link href={`/products/${cat.slug}/`} className="chip">{cat.name}{product.subcategoryName && cat.subcategories.length > 1 && !cat.flat ? ` · ${product.subcategoryName}` : ''}</Link>
-              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Exporter, supplier & manufacturer in India' : 'Supplier & exporter in India'}</span></h1>
+              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Manufacturer & exporter in India: bulk & private label' : 'Exporter from India: mixed container wholesale'}</span></h1>
               {product.latin && <p className={styles.botanical}>{product.latin}</p>}
               <p className={styles.desc}>{product.description}</p>
 
@@ -388,6 +410,15 @@ export default async function ProductDetailPage({ params }) {
                     </div>
                   ))}
                 </dl>
+              </div>
+            )}
+
+            {isBulk && (
+              <div className={`${styles.block} ${x.anchor}`} id="quality">
+                <h2 className={styles.blockTitle}>How we make and check {n.toLowerCase()}</h2>
+                <ul className={x.uses} role="list">
+                  {MAKING.map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
+                </ul>
               </div>
             )}
 
