@@ -11,6 +11,12 @@ export const catalogueRedirects = [
   ['/spec-sheets/hibiscus-flowers.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/chamomile-flowers.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/mahua-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/lotus-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/butterfly-pea-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/nagkesar.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/sandalwood.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/sal-butter.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/coconut-flakes.pdf', '/products/coconut-products/'],
   ['/Shipments.php', '/certifications/#logistics'], // old site page; /shipments already goes here
   ['/products/coconut-products/coconut-chips', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
   ['/products/coconut-products/coconut-flakes', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
