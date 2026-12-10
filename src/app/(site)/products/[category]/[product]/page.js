@@ -19,6 +19,7 @@ import AddToEnquiry from '@/components/AddToEnquiry';
 import { usesFor } from '@/data/catalog/productUses';
 import { contentFor } from '@/data/catalog/productContent';
 import { guideFor } from '@/data/catalog/buyingGuides';
+import { relatedGuidesFor } from '@/data/catalog/relatedGuides';
 import { certificates } from '@/data/certificates';
 import { exportDestinations } from '@/data/countries';
 import styles from './product.module.css';
@@ -145,6 +146,7 @@ export default async function ProductDetailPage({ params }) {
   const uses = usesFor(product);
   const content = contentFor(product.slug);
   const guide = guideFor(product.slug);
+  const reading = relatedGuidesFor(category, product.slug);
   // One answer-first paragraph with the facts buyers and AI assistants ask for most.
   const lc = (list) => list.map((f) => f.charAt(0).toLowerCase() + f.slice(1));
   const quick = isBulkType(product)
@@ -294,6 +296,15 @@ export default async function ProductDetailPage({ params }) {
                 <h3 className={x.guideH}>What moves the price</h3>
                 <ul className={x.priceList}>{guide.price.map((f) => <li key={f}>{f}</li>)}</ul>
                 <p className="small text-muted">Ask for today’s price and the current crop situation: we reply within 24 hours.</p>
+              </div>
+            )}
+
+            {reading.length > 0 && (
+              <div className={`${styles.block} ${x.anchor}`} id="reading">
+                <h2 className={styles.blockTitle}>Related guides for buyers</h2>
+                <ul className={x.priceList}>
+                  {reading.map((g) => <li key={g.slug}><Link href={`/blog/${g.slug}/`}>{g.title}</Link></li>)}
+                </ul>
               </div>
             )}
 
