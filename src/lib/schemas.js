@@ -79,6 +79,8 @@ export function organizationSchema({ full = false } = {}) {
       { '@type': 'PostalAddress', ...COMPANY.ukAddress },
     ],
     sameAs: COMPANY.sameAs,
+    // Credentials on every page (not only the long version) so AI assistants and Google see them early.
+    hasCredential: certificates.map((c) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, credentialCategory: 'certification', recognizedBy: { '@type': 'Organization', name: c.body || c.issuer } })),
     ...(full ? {
     // Who runs it, what it knows and where it sells: the facts AI assistants use to describe a company.
     employee: DIRECTORS.map((d) => ({ '@type': 'Person', name: d.name, jobTitle: d.role })),

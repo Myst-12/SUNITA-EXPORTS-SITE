@@ -22,9 +22,13 @@ if (keyBody !== KEY) {
   process.exit(1);
 }
 
-const xml = await (await fetch(`${SITE}/sitemap.xml`)).text();
-const urls = [...new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim()))];
-console.log(`${urls.length} URLs in ${SITE}/sitemap.xml`);
+// /sitemap.xml is an index of sitemap-pages / -products / -markets / -blog; read each child file.
+const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+const index = await (await fetch(`${SITE}/sitemap.xml`)).text();
+const children = index.includes('<sitemapindex') ? locs(index) : [`${SITE}/sitemap.xml`];
+const pages = await Promise.all(children.map(async (u) => locs(await (await fetch(u)).text())));
+const urls = [...new Set(pages.flat())].filter((u) => !/\.(webp|jpe?g|png)$/i.test(u));
+console.log(`${urls.length} URLs in ${children.length} sitemap file(s) under ${SITE}/sitemap.xml`);
 if (!urls.length) process.exit(1);
 if (DRY) {
   console.log(urls.slice(0, 5).join('\n') + '\n...');

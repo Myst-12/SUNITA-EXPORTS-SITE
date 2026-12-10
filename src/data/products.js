@@ -112,9 +112,18 @@ function normalize(raw) {
     // Short enough that Google shows the whole title with the " | Sunita Agri Exports" suffix (about 60 characters).
     // "in India" is how buyers search ("cumin seeds exporter in India"); "supplier" is the second most searched word.
     // Long names drop "Manufacturer" so the title still fits in Google's ~60 characters.
-    metaTitle: p.type === 'fmcg' ? `${n} Supplier & Exporter in India` : `${n} Exporter, Supplier & Manufacturer in India`.length > 60 ? `${n} Exporter & Supplier in India` : `${n} Exporter, Supplier & Manufacturer in India`,
+    metaTitle: metaTitleFor(p, n),
     metaDescription: productDescription(p),
   };
+}
+
+// Bulk products are made and packed by us; FMCG is other companies' brands that we supply in mixed containers.
+// Each title stays within about 60 characters so Google shows all of it; the longer wording is dropped first.
+function metaTitleFor(p, n) {
+  const pick = (list) => list.find((t) => t.length <= 60) || list[list.length - 1];
+  return p.type === 'fmcg'
+    ? pick([`${n} Exporter from India: Mixed Container`, `${n} Exporter from India`, `${n} Exporter in India`])
+    : pick([`${n} Manufacturer & Exporter in India`, `${n} Exporter in India`]);
 }
 
 const all = productList.map(normalize);

@@ -35,7 +35,7 @@ const MILESTONES = [
   { when: 'Today', what: `${getAllProducts().length} products, ISO 22000, ISO 9001 and Kosher certified, shipping to ${COMPANY.countriesServed} countries.` },
 ];
 
-// How an order is put together: a registered merchant exporter (APEDA, FSSAI) with two own factories in Unjha.
+// How an order is put together: a manufacturer and direct exporter (own factories at Unjha, units at Guntur and Nizamabad).
 const MODEL = [
   { title: 'Source', text: 'We buy each crop from the region it is known for (cumin from Unjha, chilli from Guntur, turmeric from Erode and Nizamabad, cardamom and pepper from Kerala, basmati from Punjab and Haryana) through suppliers we have worked with for years.' },
   { title: 'Process', text: 'Cleaning, Sortex sorting, grading and grinding are done at our own two factories in Unjha (Gujarat) and at processing units in Guntur and Nizamabad, to the specification agreed with the buyer.' },
@@ -149,8 +149,9 @@ export default function AboutPage() {
 
       <section className={`section ${s.tintLime}`} id="how-we-work">
         <div className="container">
-          <div className="section-head"><div><span className="eyebrow">How we work</span><h2>A merchant exporter, explained</h2></div></div>
-          <p style={{ maxWidth: '68ch' }}>We are registered with APEDA and FSSAI as a <strong>merchant exporter</strong>. That means we are not tied to one farm or one mill: we source each product where it is best, process it in our own two factories in Unjha or at specialist units, check it, and put it all on one invoice and one set of documents. You get one accountable supplier for a whole range.</p>
+          <div className="section-head"><div><span className="eyebrow">How we work</span><h2>Manufacturer &amp; direct exporter</h2></div></div>
+          <p style={{ maxWidth: '68ch' }}>For our core categories (spices, herbs and botanicals, dehydrated onion and garlic, coconut products, pulses, rice, flours, oilseeds, coffee, superfoods, animal and bird feed, jaggery and raisins) we are a <strong>direct manufacturer, processor and Star Export House exporter</strong>. Raw material is bought from the growing region it is known for, then cleaned, sorted, graded, ground and packed at our own two factories in Unjha (Gujarat) and our processing units in Guntur and Nizamabad, to the buyer’s specification. There is no trading middleman between the factory and your invoice: one accountable supplier, one set of export documents.</p>
+          <p style={{ maxWidth: '68ch' }}><strong>Branded FMCG is a separate division.</strong> The packaged groceries in our <Link href="/fmcg/">FMCG range</Link> are made by other Indian companies. For these we act as an authorised exporter, wholesale supplier and mixed-container consolidator: we do not manufacture them, and we only offer brands we are authorised to supply.</p>
           <ol className={`${s.steps} mt-3`} style={{ listStyle: 'none', padding: 0 }}>
             {MODEL.map((m, i) => <li key={m.title} className={s.step}><h3>{i + 1}. {m.title}</h3><p>{m.text}</p></li>)}
           </ol>
