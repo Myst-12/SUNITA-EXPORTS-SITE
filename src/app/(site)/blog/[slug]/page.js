@@ -45,6 +45,7 @@ export default async function BlogPostPage({ params }) {
   const more = [...others.filter(shares), ...others.filter((p) => !shares(p))].slice(0, 6);
   const all = getAllProducts();
   const products = (BLOG_PRODUCTS[post.slug] || []).map((s) => all.find((p) => p.slug === s)).filter(Boolean);
+  const specs = products.filter((p) => Object.keys(p.specifications || {}).length > 0).slice(0, 4);
   const supplier = products[0] ? specialistForProduct(products[0]) : [];
 
   return (
@@ -63,6 +64,22 @@ export default async function BlogPostPage({ params }) {
         <div className="container container-narrow">
           <div className={styles.cover}><Image src={post.image} alt={post.title} fill priority sizes="(max-width: 900px) 100vw, 860px" /></div>
           <div className={`prose ${styles.body}`} dangerouslySetInnerHTML={{ __html: post.content }} />
+          {specs.length > 0 && (
+            <section className={`prose ${styles.body}`}>
+              <h2>Typical specifications and HS codes</h2>
+              {specs.map((p) => (
+                <div key={p.slug}>
+                  <h3><Link href={`/products/${p.category}/${p.slug}/`}>{p.name}</Link>{p.hsCode && ` (HS ${p.hsCode})`}</h3>
+                  <table className="spec-table">
+                    <tbody>
+                      {Object.entries(p.specifications).map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}
+                    </tbody>
+                  </table>
+                </div>
+              ))}
+              <p>Values are typical. A certificate of analysis goes with each shipment, and we can supply to your specification.</p>
+            </section>
+          )}
           <aside className={styles.cta}>
             <div>
               <strong>Planning your next shipment from India?</strong>
