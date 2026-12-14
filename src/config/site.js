@@ -43,7 +43,7 @@ export const CONTACT = {
   whatsappMessage: 'Hello Sunita Agri Exports, I would like a quotation for',
   hours: 'Mon – Sat, 10:00 – 19:00 IST',
   address: {
-    street: '1014, Ghanshyam Enclave, Laljipada, Link Road, Kandivali (West)',
+    street: '10th floor, 1014, Ghanshyam Enclave, Laljipada, Link Road, Kandivali (West)',
     city: 'Mumbai',
     region: 'Maharashtra',
     postalCode: '400067',
