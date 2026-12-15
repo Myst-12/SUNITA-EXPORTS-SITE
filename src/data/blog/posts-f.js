@@ -306,4 +306,34 @@ export const postsF = [
       <p>See our <a href="/raisins-exporter-in-india/">raisins exporter page</a> for green, golden and black raisins.</p>
     `,
   },
+  {
+    slug: 'rnr-bpt-mtu-hmt-rice-full-forms',
+    image: img('rnr-rice'),
+    title: 'RNR, BPT, MTU 1010 and HMT Rice: Full Forms and Meaning',
+    excerpt: 'What the letters in RNR, BPT, MTU 1010, HMT and IR64 rice stand for, where each variety is grown and how buyers specify it.',
+    date: '2026-12-16',
+    author: team,
+    readTime: '4 min',
+    tags: ['Rice', 'Varieties'],
+    content: `
+      <p>Indian non-basmati rice is sold by variety code, not by brand. Most codes are the initials of the research station that bred the variety, which is why buyers ask what RNR, BPT or MTU "stands for". This guide answers that and shows how each variety is used.</p>
+      <h2>What the codes mean</h2>
+      <ul>
+        <li><strong>RNR (RNR 15048, Telangana Sona):</strong> RNR stands for Rajendranagar in Hyderabad, home of the rice research centre of Professor Jayashankar Telangana State Agricultural University. RNR 15048 was released in 2015. It is a fine, medium-grain rice with a low glycaemic profile, sold raw and steam. See <a href="/products/rice/rnr-rice/">RNR rice</a>.</li>
+        <li><strong>BPT (BPT 5204, Samba Mahsuri):</strong> BPT refers to Bapatla in Andhra Pradesh. It is a fine, medium-grain rice from Andhra Pradesh and Telangana, close to Sona Masoori in use. See <a href="/products/rice/bpt-rice/">BPT rice</a>.</li>
+        <li><strong>MTU (MTU 1010):</strong> MTU stands for Maruteru, the Andhra Pradesh Rice Research Institute in West Godavari district where the variety was bred. Farmers also call MTU 1010 Cotton Dora Sannalu. It is a long-grain rice traded raw and parboiled. See <a href="/products/rice/mtu-1010-rice/">MTU 1010 rice</a>.</li>
+        <li><strong>HMT:</strong> not a research-station code. The variety was selected in the 1980s by Dadaji Ramaji Khobragade, a farmer in Nagbhid, Maharashtra, and named after the HMT (Hindustan Machine Tools) wristwatch. It is a small, slender aromatic rice. See <a href="/products/rice/hmt-rice/">HMT rice</a>.</li>
+        <li><strong>IR (IR64):</strong> IR refers to the International Rice Research Institute (IRRI) in the Philippines, which released IR64 in 1985.</li>
+      </ul>
+      <h2>Where each is grown and who buys it</h2>
+      <ul>
+        <li>RNR and BPT: Telangana and Andhra Pradesh, mainly for Indian grocers and South Indian restaurants abroad.</li>
+        <li>MTU 1010: Andhra Pradesh, exported in volume to Africa and Asia.</li>
+        <li>HMT: Madhya Pradesh and Maharashtra, usually in 25 kg bags to Indian grocers abroad.</li>
+      </ul>
+      <h2>How to specify it when you buy</h2>
+      <p>For any of these varieties, state the crop year, raw or parboiled, broken percentage, moisture, whether you need Sortex cleaning, and the bag size. Ask for a sample before the first order.</p>
+      <p>See all <a href="/non-basmati-rice-exporter-in-india/">non-basmati rice varieties we export</a> or <a href="/contact/">send an enquiry</a>.</p>
+    `,
+  },
 ];
