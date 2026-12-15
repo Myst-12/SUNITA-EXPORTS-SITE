@@ -13,6 +13,15 @@ export const TOOLS = [
     description: 'Export costing: quick price, quotations, daily price lists, suppliers and purchase orders. Opens in a new tab.',
   },
   {
+    slug: 'erp',
+    name: 'Export Mania ERP',
+    short: 'ERP',
+    href: 'https://erp.sunitaexports.com/',
+    external: true,
+    icon: 'package',
+    description: 'Full export ERP: proformas, shipments, purchase, stock, order lists and all shipping documents. Opens in a new tab.',
+  },
+  {
     slug: 'docs',
     name: 'Export documents',
     short: 'Export docs',
