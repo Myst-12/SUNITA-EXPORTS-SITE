@@ -26,6 +26,7 @@ import styles from './product.module.css';
 import x from './extras.module.css';
 import { seoTitle } from '@/lib/seoTitle';
 import { enAlternates } from '@/lib/i18n';
+import { fmcgLine } from '@/lib/shop/fmcg';
 
 // Inside dimensions of standard dry containers; the weight that fits depends on the product and packing.
 const CONTAINERS = [
@@ -55,7 +56,10 @@ export async function generateMetadata({ params }) {
   const url = productUrl(product);
   const head = headTermPage(product);
   const title = head ? `${product.name}: Export Grades & Specifications` : product.metaTitle;
-  const description = head
+  const line = fmcgLine(product.slug);
+  const description = line
+    ? fitDescription(`${product.shortName} exporter from India: ${line.brands.slice(0, 4).join(', ')} and more.`, 'Mixed containers from Mumbai.', 'Quote in 24 h.')
+    : head
     ? fitDescription(`${product.shortName} export grades, specifications, packing and container loads, shipped from Mumbai.`, product.description, 'Samples and spec sheet on request.')
     : product.metaDescription;
   return {
@@ -68,6 +72,7 @@ export async function generateMetadata({ params }) {
 }
 
 function buildFaqs(p) {
+  const line = fmcgLine(p.slug);
   const n = p.shortName;
   const lower = n.toLowerCase();
   const load = containerLoadText(p);
@@ -120,6 +125,7 @@ function buildFaqs(p) {
   );
   // Product-specific questions from the write-up come first.
   const own = contentFor(p.slug)?.faqs || [];
+  if (line) faqs.unshift({ question: `Which ${p.shortName.toLowerCase()} brands can you supply?`, answer: `Brands in our product list include ${line.brands.join(', ')}. We source them for export and do not claim to be their authorised distributor. Availability depends on the brand and destination.` });
   return [...own, ...faqs];
 }
 
@@ -133,6 +139,7 @@ export default async function ProductDetailPage({ params }) {
   const related = getRelatedProducts(product.relatedProducts);
   const exporterPages = specialistForProduct(product);
   const faqs = buildFaqs(product);
+  const line = fmcgLine(product.slug);
   const specs = Object.entries(product.specifications);
   const rows = detailRows(product);
   const localNames = getLocalNames(product.slug);
@@ -232,6 +239,12 @@ export default async function ProductDetailPage({ params }) {
                 <div className={styles.optionRow}>
                   <span className={styles.optionLabel}>{product.type === 'fmcg' ? 'Packs' : 'Forms'}</span>
                   <div className="chip-row">{product.forms.map((f) => <span key={f} className="chip">{f}</span>)}</div>
+                </div>
+              )}
+              {line && (
+                <div className={styles.optionRow}>
+                  <span className={styles.optionLabel}>Brands</span>
+                  <div className="chip-row">{line.brands.map((b) => <Link key={b} rel="nofollow" href={`/fmcg/catalogue/?${new URLSearchParams({ q: b, c: line.cat })}`} className="chip">{b}</Link>)}</div>
                 </div>
               )}
               {product.grades.length > 0 && (
