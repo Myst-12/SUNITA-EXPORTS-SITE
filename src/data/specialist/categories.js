@@ -243,6 +243,9 @@ export const CATEGORY_PAGES = [
     guides: ['chakki-atta-explained-for-importers', 'besan-gram-flour-export-guide', 'mixed-container-checklist-for-importers'],
     related: [...CORE, 'pulses-exporter-in-india'],
     faqs: [
+      q('How much flour can you supply in a month?', '200 to 1,000 metric tons a month across chakki atta, maida, sooji, besan, rice flour and millet flours, depending on the flour and the season.'),
+      q('Can you export wheat atta, maida and sooji from India now?', 'Yes, we currently ship all three. India has changed wheat flour export rules several times, so we confirm the position for your order when we quote.'),
+      q('Which flour packing can you supply?', '1 to 10 kg retail packs, 25 or 50 kg bags, private label packs with your brand, and packs of Indian brands that we source.'),
       q('What is chakki atta?', 'Whole wheat flour ground between stones, which keeps the bran and gives soft rotis. It is the standard flour for Indian flatbreads.'),
       q('Can you pack atta under my brand?', 'Yes, in 1, 5 and 10 kg packs with your artwork, or 25–50 kg bags.'),
       ...commonFaqs('atta and flours', { steam: false }),
