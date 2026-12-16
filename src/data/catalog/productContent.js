@@ -243,7 +243,7 @@ export const PRODUCT_CONTENT = {
   '1121-basmati-rice': {
     overview: [
       '1121 basmati, officially Pusa Basmati 1121 (PB-1121), has one of the longest cooked grains of any rice, often stretching past 20 mm. It is the benchmark basmati in Saudi Arabia, the UAE, Kuwait and other Gulf markets, and in restaurants worldwide.',
-      'We supply it raw (white), steam, white sella and golden sella, aged and Sortex-cleaned, in bags from 1 kg retail to 50 kg. Specify average grain length, broken percentage, moisture, purity and crop year, and ask for a cooked-grain test from the sample before you confirm.',
+      'We supply it raw (white), steam, brown, golden sella, white sella, creamy sella and lemon sella, aged and Sortex-cleaned, in bags from 1 kg retail to 50 kg. Specify average grain length, broken percentage, moisture, purity and crop year, and ask for a cooked-grain test from the sample before you confirm.',
     ],
     faqs: [
       q('Is 1121 the same as Pusa Basmati 1121?', 'Yes. Pusa Basmati 1121 (PB-1121) is the official variety name; the trade calls it 1121 basmati.'),
