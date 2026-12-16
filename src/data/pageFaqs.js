@@ -18,6 +18,8 @@ export const PAGE_FAQS = {
     { question: 'Do you offer annual or contract supply?', answer: 'Yes. For regular buyers we can plan shipments across the season. Prices depend on the crop, so contracts are discussed case by case.' },
   ],
   'mixed-container': [
+    { question: 'Can you export a mix container of assorted products?', answer: 'Yes. A mix container (also called an assorted or consolidated container) carries groceries, spices, rice, pulses, snacks, pickles, pooja items, personal care and household goods together, with one invoice, packing list and bill of lading.' },
+    { question: 'Do you consolidate goods from several manufacturers?', answer: 'Yes. Send one list; we arrange the products, including branded FMCG subject to brand and export availability, check dates and labels, and stuff them into one container in Mumbai.' },
     { question: 'What is a mixed container?', answer: 'A mixed (consolidated) container is a single 20 ft or 40 ft shipping container carrying many different products — for example whole spices, basmati rice, dals, snacks and pickles — bought from one exporter on one invoice.' },
     { question: 'How many products can go in one container?', answer: 'There is no fixed limit. Our buyers typically combine 15 to 150 different items. We plan the load by weight and volume so the container is used efficiently and heavier goods are stowed safely.' },
     { question: 'What is the minimum for a mixed container?', answer: 'One 20 ft container. Within it, bulk items usually start from around 500 kg–1 MT and packaged goods from a few dozen cartons per SKU, depending on the product.' },
@@ -25,6 +27,7 @@ export const PAGE_FAQS = {
     { question: 'How long does a mixed container take?', answer: 'Typically 2–4 weeks from order confirmation to sailing, depending on the list, private-label printing and vessel schedules. Transit time then depends on the destination.' },
   ],
   'indian-grocery-exporter': [
+    { question: 'Are you an Indian grocery exporter for supermarkets?', answer: 'Yes. We supply supermarkets, wholesalers and distributors abroad with assorted Indian grocery containers: staples, spices, packaged foods and non-food items such as pooja, personal care and household goods.' },
     { question: 'What Indian grocery products do you export?', answer: 'Rice, flours, pulses and dals, spices and masalas, snacks and namkeen, biscuits, sweets, instant foods, pickles, papad, tea and coffee, ghee, jaggery, makhana, and personal and home care products.' },
     { question: 'Can I mix many products in one container?', answer: 'Yes. Mixed containers are our speciality — packaged FMCG cartons, bulk spices, rice and pulses all in one 20 ft or 40 ft load, with one invoice and one set of documents.' },
     { question: 'Do you export Indian grocery brands?', answer: 'Yes, we source genuine branded products from established Indian manufacturers, subject to brand and export availability. We can also pack staples under your own label.' },
