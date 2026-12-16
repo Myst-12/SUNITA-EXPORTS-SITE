@@ -41,6 +41,9 @@ export const PAGE_FAQS = {
     { question: 'Can I visit your office in Mumbai?', answer: `Yes — our office is at ${fullAddress()}. Please message us first so the right person is available.` },
   ],
   'fmcg': [
+    { question: 'What is the minimum order for FMCG goods?', answer: 'One full 20 ft or 40 ft container. It can mix several FMCG lines, and spices, rice and pulses, in the same container.' },
+    { question: 'Do you supply snacks, ready-to-eat foods, pickles and personal care together?', answer: 'Yes. Snacks and namkeen, ready-to-eat and instant foods, pickles, sauces and pastes, and personal and home care products can be loaded in one container, as Indian branded goods or under your private label.' },
+    { question: 'Which markets do you ship FMCG containers to?', answer: 'The UAE and the Gulf, the UK and Europe, the USA and Canada, Africa, Australia and others.' },
     { question: 'Which Indian FMCG products do you export?', answer: 'Snacks and namkeen, biscuits, instant foods and mixes, sweets, tea and beverages, pickles and pastes, papad, ghee, flours, rice, dals, spices and masalas, pooja items, personal care and household products. We source genuine products from established Indian manufacturers, subject to brand and export availability, or pack under your private label.' },
     { question: 'Can I combine FMCG with spices and rice in one container?', answer: 'Yes — that is our speciality. Most of our grocery buyers order a mixed 20 ft or 40 ft container combining packaged foods with bulk or retail spices, rice and pulses.' },
     { question: 'How do you manage shelf life for sea shipments?', answer: 'We plan stock so products leave India with the maximum possible remaining shelf life, check manufacturing dates before stuffing and share batch details with the packing list.' },
