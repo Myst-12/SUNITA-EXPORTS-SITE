@@ -71,6 +71,10 @@ export const SPICE_PAGES = [
     related: others('indian-spices-exporter'),
     faqTitle: 'Buying Indian spices',
     faqs: [
+      q('How many tonnes of spices can you supply in a month?', 'Over 200 metric tons a month across our spice range, including red chilli, turmeric, coriander, cumin, fennel, fenugreek, black cumin, nutmeg, green and black cardamom, dry ginger and tamarind. Availability of a single spice depends on the season.'),
+      q('Who do you supply spices to?', 'Importers and distributors, supermarkets and retailers, food manufacturers, and repackers and private label brands. Bulk goes in 25 or 50 kg bags; retail goes in pouches or jars.'),
+      q('What checks can a spice order include?', 'Machine and Sortex cleaning for whole seeds, steam sterilisation on request, and a third-party lab report for the lot. Organic lots are sourced from a certified supplier.'),
+      q('Are you a spices exporter in Mumbai?', 'Yes. Sunita Agri Exports is a Mumbai-based spices exporter and manufacturer. We ship from Nhava Sheva (JNPT) to importers and distributors, including in the UAE, UK and USA.'),
       q('Which Indian spices do you export?', 'Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, ajwain, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, nutmeg, star anise and blended masalas, among 50+ spice products. Each has its own page with grades and a specification sheet.'),
       q('Can you supply spices under my brand?', 'Yes. We pack spices in retail pouches, jars and bulk bags under your private label, with your design and your country’s labelling rules. Pouches run from 50 g to 5 kg.'),
       q('Are you registered with the Spices Board of India?', 'Yes. We are a Spices Board registered exporter and also hold FSSAI, APEDA, ISO 22000, ISO 9001 and Kosher certificates and One Star Export House status. The certificates can be downloaded on our certifications page.'),
