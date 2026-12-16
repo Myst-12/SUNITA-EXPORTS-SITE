@@ -191,6 +191,9 @@ export const CATEGORY_PAGES = [
     guides: ['indian-pulses-guide-for-importers', 'kabuli-chickpea-sizes-explained', 'toor-chana-moong-dal-specs-for-importers'],
     related: [...CORE, 'flour-exporter-in-india'],
     faqs: [
+      q('How many tonnes of pulses can you supply in a month?', '200 to 1,000 metric tons a month across chickpeas, toor and chana dal, moong, urad, masoor, rajma and other pulses, depending on the pulse and the season.'),
+      q('Which packing can you supply for pulses?', '25 or 50 kg bags, 500 g to 5 kg retail pouches, 1 MT jumbo bags, and private label packs with your brand.'),
+      q('What processing and testing can a pulses order include?', 'Sortex colour sorting, polished or unpolished finish, oil or water polish on dals such as toor, and a third-party lab report for the lot.'),
       q('Which kabuli chickpea sizes do you supply?', 'Common sizes are 7 mm, 8 mm and 9 mm and above; each is sold by count. Tell us the size or count you need.'),
       q('Polished or unpolished dal?', 'Both. Polished dal looks brighter; unpolished dal is preferred by buyers who want a more natural product.'),
       q('Are pulses fumigated?', 'Where the destination requires it, yes, with a fumigation certificate.'),
