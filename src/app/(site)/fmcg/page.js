@@ -6,14 +6,14 @@ import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import EnquirySection from '@/components/EnquirySection';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
-import { FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
+import { FMCG_BRANDS, FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
 import { COMPANY, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Indian FMCG & Grocery Exporter',
+  title: 'FMCG & Grocery Exporter from India',
   description:
     'Indian FMCG and grocery export: snacks, biscuits, instant food, sweets, tea, pickles, ghee and personal care, shipped with spices and rice in mixed containers.',
   keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
@@ -122,6 +122,24 @@ export default function FmcgPage() {
             </ul>
             <Link href="/mixed-container/" className="btn btn-outline mt-3">How mixed containers work <Icon name="arrow-right" /></Link>
           </ScrollReveal>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <div>
+              <span className="eyebrow">Brands</span>
+              <h2>Indian FMCG brands we source for export</h2>
+              <p className="lead">Haldiram, Dabur, Patanjali, MTR, Everest, MDH, Britannia and many more, alongside our own brand, Shree. Pick a brand to see its products. Availability depends on the brand and destination.</p>
+            </div>
+          </div>
+          <div className={c.catGrid}>
+            {FMCG_BRANDS.map((b) => (
+              <Link key={b.name} rel="nofollow" href={`/fmcg/catalogue/?q=${encodeURIComponent(b.name)}`} className={c.catTile}><b>{b.name}</b><span>{b.count.toLocaleString('en-IN')} products</span></Link>
+            ))}
+          </div>
+          <p>Brand names and trademarks belong to their owners. We are an exporter sourcing these goods and do not claim to be an authorised distributor.</p>
         </div>
       </section>
 

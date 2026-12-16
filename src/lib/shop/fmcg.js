@@ -14,6 +14,9 @@ const BY_KEY = new Map(ITEMS.map((i) => [i.key, i]));
 const strip = ({ hay: _, ...i }) => i;
 
 export const FMCG_TOTAL = ITEMS.length;
+// Well-known brands shown on /fmcg/; counts come from the product list, so a brand that leaves it drops off.
+export const FMCG_BRANDS = ['Haldiram', 'Patanjali', 'Himalaya', 'Dabur', 'Gits', 'MTR', 'Everest', 'MDH', 'Godrej', "Chheda's", "Mother's", 'Britannia', 'Tata', 'Badshah', 'Sunfeast', "Ching's", 'Maggi', 'Nestle', 'Kissan', 'Parachute', 'Priya', 'Suhana', 'Zandu', 'Amul', 'Cadbury', 'Pillsbury', 'Colgate']
+  .map((name) => ({ name, count: ITEMS.filter((i) => i.brand === name).length })).filter((b) => b.count);
 export const getFmcgItem = (key) => { const i = BY_KEY.get(String(key)); return i ? strip(i) : null; };
 /** Every product in a category (all of them when `cat` is empty), in list order. */
 export const fmcgItemsIn = (cat) => (cat ? ITEMS.filter((i) => i.cat === cat) : ITEMS).map(strip);
