@@ -339,6 +339,7 @@ export const CATEGORY_PAGES = [
     guides: ['indian-coffee-arabica-robusta-monsooned', 'indian-coffee-grades-plantation-cherry-robusta', 'importing-green-coffee-beans-from-india'],
     related: [...CORE, 'black-pepper-exporter-in-india', 'cardamom-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of coffee can you handle?', 'Our combined capacity for coffee, psyllium husk, jaggery and raisins is over 500 metric tons a month. Tell us your quantity of coffee and we confirm availability for your shipment month.'),
       q('What is Monsooned Malabar coffee?', 'Natural Arabica exposed to monsoon winds on India’s west coast, which gives large pale beans and a low-acid, full-bodied cup.'),
       q('Do you send cupping samples?', 'Yes, every lot is sampled and cupped before shipment.'),
       ...commonFaqs('coffee', { steam: false }),
@@ -388,6 +389,7 @@ export const CATEGORY_PAGES = [
     guides: ['psyllium-husk-purity-grades', 'moringa-leaf-powder-export-guide', 'makhana-fox-nut-export-guide'],
     related: [...CORE, 'herbs-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of psyllium husk can you handle?', 'Our combined capacity for coffee, psyllium husk, jaggery and raisins is over 500 metric tons a month. Tell us your quantity of psyllium husk and we confirm availability for your shipment month.'),
       q('Which psyllium purity should I buy?', '99% or 98% for pharmaceuticals and supplements, 95% for food use, and 85% for feed and economy uses.'),
       q('What is swell volume?', 'How much the husk swells in water, in ml per gram. Higher purity husk swells more.'),
       ...commonFaqs('psyllium husk', { steam: false }),
@@ -479,6 +481,7 @@ export const CATEGORY_PAGES = [
     guides: ['jaggery-export-guide', 'jaggery-powder-vs-blocks', 'organic-jaggery-from-india'],
     related: [...CORE, 'desiccated-coconut-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of jaggery can you handle?', 'Our combined capacity for coffee, psyllium husk, jaggery and raisins is over 500 metric tons a month. Tell us your quantity of jaggery and we confirm availability for your shipment month.'),
       q('Is your jaggery chemical-free?', 'Chemical-free jaggery made without sulphur or synthetic clarifiers is available on request, and organic jaggery with certification.'),
       q('How should jaggery be packed for export?', 'In moisture-proof packs or lined bags, because jaggery absorbs moisture in humid conditions.'),
       ...commonFaqs('jaggery', { steam: false }),
@@ -525,6 +528,7 @@ export const CATEGORY_PAGES = [
     guides: ['indian-raisins-green-golden-black', 'raisin-quality-specs-size-moisture'],
     related: [...CORE, 'jaggery-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of raisins can you handle?', 'Our combined capacity for coffee, psyllium husk, jaggery and raisins is over 500 metric tons a month. Tell us your quantity of raisins and we confirm availability for your shipment month.'),
       q('What is the difference between green and golden raisins?', 'Both come from seedless grapes. Green raisins are shade-dried and keep a green-gold colour; golden raisins are treated to stay bright yellow.'),
       q('Do you supply low-sulphur raisins?', 'Yes, low-SO2 raisins are available on request.'),
       ...commonFaqs('raisins', { steam: false }),
