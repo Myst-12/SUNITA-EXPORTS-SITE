@@ -76,6 +76,9 @@ export const RICE_PAGES = [
     related: others('indian-rice-exporter'),
     faqTitle: 'Buying Indian rice',
     faqs: [
+      q('Which basmati forms do you supply?', 'Basmati 1121, 1509, 1718, 1401, Pusa and traditional varieties, in golden sella, white sella, creamy sella, lemon sella, steam, raw and brown forms. Tell us the variety and form and we confirm availability.'),
+      q('How much rice can you supply in a month?', '500 to 2,000 metric tons a month across basmati and non-basmati rice, depending on variety and season.'),
+      q('Which markets do you ship rice to most?', 'The Middle East, Africa, the UK and Europe, and the USA and Canada. Non-basmati includes IR64, Swarna, Sona Masoori, Ponni, Parmal, PR11, PR14 and broken rice.'),
       q('Which rice varieties do you export?', '1121, 1509, 1718, traditional and other basmati varieties; Sona Masoori, IR64, IR36, Ponni, Kolam, Swarna, HMT, Matta, Jeera Samba, idli rice and more; in raw, steam, parboiled, sella, brown and broken forms.'),
       q('Can you pack rice under my brand?', 'Yes, in 1 kg to 25 kg bags with your artwork, or 50 kg bulk bags, with labelling for your market.'),
       q('Can rice ship with spices and groceries in one container?', 'Yes. Rice is often the base of a mixed container, with spices, pulses, atta and packaged foods on top, under one invoice and bill of lading.'),
