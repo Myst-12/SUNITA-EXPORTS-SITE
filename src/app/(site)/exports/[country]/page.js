@@ -56,6 +56,7 @@ export default async function CountryPage({ params }) {
     { question: `Which ports in ${name} do you ship to?`, answer: `We regularly quote CFR / CIF to ${c.shippingPorts.join(', ')}. Other ports can be quoted on request.` },
     { question: `What documents are needed to import into ${name}?`, answer: `Typically: ${c.certificationsRequired.join(', ')}, plus the commercial invoice, packing list and bill of lading. We prepare the export side and coordinate with your clearing agent.` },
     { question: `How do I get a price delivered to ${name}?`, answer: `Send your product list, quantities and destination port through the quote form or WhatsApp ${CONTACT.quotePhone.display}. We reply with FOB and CFR / CIF prices within 24 hours.` },
+    ...(['uae', 'uk', 'usa'].includes(c.slug) ? [{ question: `Can you supply Haldiram and Dabur products to ${name}?`, answer: `Yes. We source Haldiram and Dabur products along with spices, rice and pulses, and load them in one mixed container to ${name}, subject to brand availability and ${name} import rules.` }] : []),
     ...(extra.faqs || []),
   ];
   const others = exportDestinations.filter((d) => d.slug !== c.slug);
