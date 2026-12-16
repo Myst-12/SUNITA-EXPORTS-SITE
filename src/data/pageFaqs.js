@@ -58,6 +58,7 @@ export const PAGE_FAQS = {
     { question: 'Can private label products be mixed with other items in one container?', answer: 'Absolutely. Private label packs can be combined with bulk spices, rice, pulses and other groceries in the same mixed container.' },
   ],
   'indian-spices-exporter': [
+    { question: 'Are you a spices exporter in Mumbai?', answer: 'Yes. Sunita Agri Exports is a Mumbai-based spices exporter and manufacturer. We ship from Nhava Sheva (JNPT) to importers and distributors, including in the UAE, UK and USA.' },
     { question: 'Which Indian spices do you export?', answer: 'Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, ajwain and blended masalas, among 50+ spice products. Each one has its own page with origin, grades and a specification sheet.' },
     { question: 'What is your minimum order for spices?', answer: '1 MT per bulk spice, or one 20 ft mixed container if you want several spices, rice, pulses or groceries in smaller quantities. Within a mixed container, packaged lines start from a few dozen cartons per SKU, depending on the product.' },
     { question: 'Which price terms do you quote for spices?', answer: 'FOB Nhava Sheva (Mumbai), CFR or CIF to your port. Quotes are in US dollars and are sent in writing within 24 hours of a complete enquiry.' },

@@ -13,7 +13,7 @@ export const SPICE_PAGES = [
     categoryPage: true,
     category: 'indian-spices',
     crumb: 'Indian spices exporter',
-    metaTitle: 'Spices Exporter, Supplier & Manufacturer in India',
+    metaTitle: 'Spices Exporter & Supplier in Mumbai, India',
     description: `Indian spices exporter since ${COMPANY.foundingYear}: cumin, turmeric, chilli, coriander, cardamom, pepper and masalas. Bulk or private label, steam-sterilised, FOB/CIF Mumbai.`,
     keywords: ['spices exporter in India', 'Indian spices exporter', 'spice supplier in India', 'Indian spice exporters', 'bulk spices supplier India', 'whole spices exporter in India', 'spice powder exporter in India', 'private label spices India'],
     eyebrow: 'Indian spice export · Mumbai',
