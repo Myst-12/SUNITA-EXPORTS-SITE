@@ -291,6 +291,9 @@ export const CATEGORY_PAGES = [
     guides: ['hulled-vs-natural-sesame-seeds', 'black-sesame-seeds-from-india', 'indian-groundnut-export-guide-counts-aflatoxin'],
     related: [...CORE, 'animal-feed-exporter-in-india'],
     faqs: [
+      q('How much sesame and oil seeds can you supply in a month?', 'Over 1,000 metric tons a month across natural and hulled sesame, groundnuts, mustard and other oil seeds, depending on the seed and the crop season.'),
+      q('What processing can a sesame or oil seed order include?', 'Sortex cleaning to 99% purity or higher, mechanical hulling for sesame, steam sterilisation on request, and a third-party lab report, including salmonella testing.'),
+      q('Which markets do you ship sesame and oil seeds to?', 'Mainly the Middle East including Turkey, Europe, East Asia including Korea, Japan, China and Vietnam, and the USA and Canada.'),
       q('What is the difference between hulled and natural sesame?', 'Hulled sesame has the seed coat removed and is whiter and softer, for bakery and tahini. Natural sesame keeps the coat, for oil, snacks and toppings.'),
       q('Do you test sesame for Salmonella?', 'Yes, every lot, and steam-sterilised sesame is available for strict markets.'),
       ...commonFaqs('sesame seeds'),
