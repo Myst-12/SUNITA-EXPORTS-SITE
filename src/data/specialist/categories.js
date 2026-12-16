@@ -47,6 +47,7 @@ export const CATEGORY_PAGES = [
     guides: ['ashwagandha-root-export-guide', 'senna-leaves-and-pods-guide', 'sourcing-ayurvedic-herbs-from-india'],
     related: [...CORE, 'psyllium-husk-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of herbs can you handle?', 'Our combined capacity for herbs, dehydrated onion and garlic, desiccated coconut and animal feed is over 1,000 metric tons a month. Tell us your quantity of herbs and we confirm availability for your shipment month.'),
       q('Can you supply herbs as powder or extract?', 'Yes. Most herbs are available whole, cut, powdered or as standardised extracts to a stated marker level.'),
       q('Do you test herbs for heavy metals?', 'Yes, along with moisture, ash, pesticide residues, microbiology and, on request, identity and marker compounds.'),
       q('Can every Indian herb be exported?', 'No. A few are restricted under CITES or Indian rules. We confirm the status of each herb before quoting.'),
@@ -95,6 +96,7 @@ export const CATEGORY_PAGES = [
     guides: ['dehydrated-onion-grades-and-uses', 'dehydrated-garlic-flakes-granules-powder', 'red-white-pink-dehydrated-onion'],
     related: [...CORE, 'indian-masala-exporter'],
     faqs: [
+      q('What monthly quantity of dehydrated onion and garlic can you handle?', 'Our combined capacity for herbs, dehydrated onion and garlic, desiccated coconut and animal feed is over 1,000 metric tons a month. Tell us your quantity of dehydrated onion and garlic and we confirm availability for your shipment month.'),
       q('Where is Indian dehydrated onion made?', 'Mostly around Mahuva in Gujarat, India’s main onion dehydration centre.'),
       q('Do you supply red and pink onion too?', 'Yes, as flakes and powder, along with white onion.'),
       q('Can you supply sterilised onion powder?', 'Yes, with lower microbial counts for ready-to-eat use.'),
@@ -143,6 +145,7 @@ export const CATEGORY_PAGES = [
     guides: ['desiccated-coconut-grades-for-bakeries', 'copra-export-guide-milling-edible', 'cocopeat-blocks-export-guide'],
     related: [...CORE, 'jaggery-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of desiccated coconut can you handle?', 'Our combined capacity for herbs, dehydrated onion and garlic, desiccated coconut and animal feed is over 1,000 metric tons a month. Tell us your quantity of desiccated coconut and we confirm availability for your shipment month.'),
       q('What is the difference between fine and medium desiccated coconut?', 'The cut size. Fine is used in fillings, biscuits and confectionery; medium in toppings, cakes and coatings.'),
       q('Do you supply cocopeat?', 'Yes, as compressed blocks, briquettes or grow bags, washed or buffered to your EC level.'),
       ...commonFaqs('desiccated coconut', { steam: false }),
@@ -431,6 +434,7 @@ export const CATEGORY_PAGES = [
     guides: ['bird-seed-from-india-millet-canary-mixes', 'guar-meal-korma-churi-for-feed', 'container-loading-weights-20ft-40ft'],
     related: [...CORE, 'sesame-seeds-exporter-in-india'],
     faqs: [
+      q('What monthly quantity of animal feed can you handle?', 'Our combined capacity for herbs, dehydrated onion and garlic, desiccated coconut and animal feed is over 1,000 metric tons a month. Tell us your quantity of animal feed and we confirm availability for your shipment month.'),
       q('Do you supply bird seed mixes?', 'Yes, ready mixes or single seeds such as millets and canary seed, cleaned for retail packing.'),
       q('Is feed tested for aflatoxin?', 'Yes, against your market’s limits, with the report shared before shipment.'),
       ...commonFaqs('feed ingredients', { steam: false }),
