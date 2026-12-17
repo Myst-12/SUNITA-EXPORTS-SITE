@@ -40,3 +40,22 @@ export function findFmcgItems({ q = '', cat = '', page = 1, per = 40 } = {}) {
   const p = Math.min(Math.max(1, Math.floor(page) || 1), pages);
   return { items: list.slice((p - 1) * per, p * per).map(strip), total: list.length, all: all.length, counts, page: p, pages };
 }
+
+// The product-family pages that name their brands, and the part of the product list each one covers.
+const BRAND_LINES = {
+  'snacks-namkeen': 'snacks-and-namkeen',
+  'ready-to-eat-instant-food': 'instant-foods-and-ready-mixes',
+  'pickles-chutneys': 'pickles-chutneys-and-pastes',
+  'personal-care': 'personal-care',
+};
+
+/** The listed category and its biggest brands for a family page, or null for other products. */
+export function fmcgLine(slug) {
+  const cat = BRAND_LINES[slug];
+  if (!cat) return null;
+  const counts = {};
+  // Shan is not an Indian brand, so it is not named under goods from India.
+  for (const i of ITEMS) if (i.cat === cat && i.brand && i.brand !== 'Shan') counts[i.brand] = (counts[i.brand] || 0) + 1;
+  const brands = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 12);
+  return { cat, brands };
+}
