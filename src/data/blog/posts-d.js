@@ -188,7 +188,7 @@ export const postsD = [
     slug: 'basmati-rice-quality-specs-length-broken-moisture',
     image: img('traditional-basmati-rice', '/images/scenes/rice-farmer.webp'),
     title: 'Basmati Rice Quality Specs: Grain Length, Broken, Moisture and Ageing',
-    excerpt: 'What each line of a basmati rice specification means — average grain length, broken grains, purity, moisture, chalky grains, ageing and elongation — and typical values.',
+    excerpt: 'What each line of a basmati rice specification means — average grain length, broken grains, purity, moisture, chalk, ageing and elongation, with typical values.',
     date: '2026-11-27',
     author: team,
     readTime: '5 min',

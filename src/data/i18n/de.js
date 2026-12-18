@@ -26,7 +26,7 @@ const ui = {
   exportsLead: 'Wir liefern in über 40 Länder. Zu jedem Markt unten gibt es einen ausführlichen Leitfaden (auf Englisch): Häfen, Kennzeichnung und Dokumente.',
   meta: {
     homeTitle: 'Sunita Agri Exports | Exporteur für Gewürze und Reis aus Indien',
-    homeDesc: 'Indischer Exporteur von Gewürzen, Basmati-Reis, Hülsenfrüchten und Lebensmitteln aus Mumbai seit 2010. Volle oder gemischte Container, Eigenmarken, FOB/CIF-Angebot in 24 Stunden.',
+    homeDesc: 'Indischer Exporteur von Gewürzen, Basmati-Reis, Hülsenfrüchten und Lebensmitteln aus Mumbai seit 2010. Voll- oder Mischcontainer, FOB/CIF in 24 h.',
     productsTitle: 'Produkte: Gewürze, Basmati-Reis und Hülsenfrüchte aus Indien',
     productsDesc: 'Kreuzkümmel, Kurkuma, Kardamom, schwarzer Pfeffer, Basmati-Reis 1121, Kichererbsen und indische Gewürzmischungen, lose oder unter Ihrer Marke.',
     exportsTitle: 'Exportmärkte',

@@ -10,7 +10,7 @@ const basePosts = [
     slug: 'how-to-import-spices-from-india',
     image: '/images/scenes/port-crane.webp',
     title: 'How to Import Spices from India: A Complete Guide for International Buyers',
-    excerpt: 'An industry-focused, step-by-step guide for food procurement managers on navigating regulations, quality standards, shipping, and documentation when sourcing bulk spices from India.',
+    excerpt: 'A step-by-step guide for food buyers to regulations, quality standards, shipping and documents when sourcing bulk spices from India.',
     date: '2026-05-12',
     author: 'Sunita Agri Exports Export Team',
     readTime: '8 min',

@@ -466,7 +466,7 @@ export const SPICE_PAGES = [
     category: 'indian-spices',
     crumb: 'Indian masala exporter',
     metaTitle: 'Indian Masala Manufacturer & Exporter: Garam Masala & Blends',
-    description: 'Indian masala exporter: garam masala, curry powder, biryani, chaat, chole, pav bhaji and custom blends, in bulk or under your brand. Steam sterilised, FOB/CIF Mumbai.',
+    description: 'Indian masala exporter: garam masala, curry powder, biryani, chaat, chole, pav bhaji and custom blends, bulk or your brand. Steam sterilised, FOB/CIF Mumbai.',
     keywords: ['Indian masala exporter', 'garam masala exporter India', 'curry powder exporter India', 'spice blends manufacturer exporter', 'private label masala India', 'biryani masala supplier', 'chaat masala exporter', 'masala supplier in India'],
     eyebrow: 'Masalas · spice blends',
     h1: 'Indian masala exporter — standard and custom blends',
