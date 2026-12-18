@@ -224,15 +224,15 @@ export default async function ProductDetailPage({ params }) {
               <p className={styles.desc}>{product.description}</p>
 
               <dl className={styles.facts}>
-                <div className={styles.fact}><Icon name="pin" size={18} /><div><dt>Origin</dt><dd>{product.origin || 'Confirmed per lot'}</dd></div></div>
-                {product.hsCode && <div className={styles.fact}><Icon name="file" size={18} /><div><dt>HS code</dt><dd>{product.hsCode}</dd></div></div>}
+                <div className={styles.fact}><dt><Icon name="pin" size={18} />Origin</dt><dd>{product.origin || 'Confirmed per lot'}</dd></div>
+                {product.hsCode && <div className={styles.fact}><dt><Icon name="file" size={18} />HS code</dt><dd>{product.hsCode}</dd></div>}
                 {/* Show a known fact in each tile; when a value is still "on request", show what is always true instead. */}
                 {product.type !== 'fmcg' && product.containerLoad?.twenty
-                  ? <div className={styles.fact}><Icon name="container" size={18} /><div><dt>20 ft load</dt><dd>{containerLoadText(product).twenty}</dd></div></div>
-                  : <div className={styles.fact}><Icon name="scale" size={18} /><div><dt>Minimum order</dt><dd>{product.type === 'fmcg' ? 'Mixed container' : '1 MT or mixed container'}</dd></div></div>}
+                  ? <div className={styles.fact}><dt><Icon name="container" size={18} />20 ft load</dt><dd>{containerLoadText(product).twenty}</dd></div>
+                  : <div className={styles.fact}><dt><Icon name="scale" size={18} />Minimum order</dt><dd>{product.type === 'fmcg' ? 'Mixed container' : '1 MT or mixed container'}</dd></div>}
                 {product.shelfLife
-                  ? <div className={styles.fact}><Icon name="clock" size={18} /><div><dt>Shelf life</dt><dd>{product.shelfLife}</dd></div></div>
-                  : <div className={styles.fact}><Icon name="ship" size={18} /><div><dt>Ships from</dt><dd>{CONTACT.port.split(' (')[0]}, Mumbai</dd></div></div>}
+                  ? <div className={styles.fact}><dt><Icon name="clock" size={18} />Shelf life</dt><dd>{product.shelfLife}</dd></div>
+                  : <div className={styles.fact}><dt><Icon name="ship" size={18} />Ships from</dt><dd>{CONTACT.port.split(' (')[0]}, Mumbai</dd></div>}
               </dl>
 
               {product.forms.length > 0 && (

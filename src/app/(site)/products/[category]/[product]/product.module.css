@@ -16,8 +16,9 @@
 .alsoIn a { color: var(--green-700); font-weight: 650; }
 
 .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; width: 100%; margin: 0.5rem 0 1.1rem; }
-.fact { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.7rem 0.8rem; background: #fff; border: 1px solid transparent; border-radius: 12px; }
-.fact svg { color: var(--green-600); flex: none; margin-top: 2px; }
+.fact { position: relative; padding: 0.7rem 0.8rem 0.7rem 2.5rem; background: #fff; border: 1px solid transparent; border-radius: 12px; }
+.fact svg { color: var(--green-600); position: absolute; left: 0.8rem; top: calc(0.7rem + 2px); }
+.note a, .alsoIn a { text-decoration: underline; text-underline-offset: 3px; }
 .fact dt { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .fact dd { font-size: 0.88rem; font-weight: 650; color: var(--ink); line-height: 1.35; }
 
