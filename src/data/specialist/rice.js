@@ -304,6 +304,75 @@ export const RICE_PAGES = [
   },
 
   {
+    slug: 'rice-export-from-india-to-usa',
+    category: 'rice',
+    crumb: 'Rice export to the USA',
+    metaTitle: 'Rice Export from India to USA: Basmati & Non-Basmati',
+    description: 'Rice export from India to the USA: 1121, 1509 and traditional basmati, sella, steam and non-basmati rice for US importers. FDA paperwork guidance, FOB/CIF from Mumbai.',
+    keywords: ['rice export from India to USA', 'basmati rice exporter to USA', 'Indian rice supplier USA', 'import basmati rice from India to USA', 'bulk basmati rice USA importers', 'private label basmati rice USA', 'Indian rice FDA prior notice'],
+    eyebrow: 'Rice for US importers',
+    h1: 'Rice export from India to the USA',
+    lead: 'Basmati and non-basmati rice for US importers, distributors and brands, cleaned, packed under your label and shipped from Mumbai to the East Coast, Gulf and West Coast ports.',
+    image: '/images/scenes/ship-aerial.webp',
+    imageAlt: 'Container ship carrying Indian rice to the USA',
+    quote: 'Rice for the USA',
+    facts: [{ label: 'Varieties', value: '1121, 1509, 1718, traditional basmati; sella, steam; non-basmati' }, { label: 'Packing', value: '1 kg to 50 kg, private label' }, { label: 'Container', value: 'About 24–26 MT per load' }, { label: 'Sea transit', value: 'Roughly 25–35 days to the US East Coast' }, FACTS.terms, FACTS.port],
+    sections: [
+      {
+        title: 'Buying rice from India for the US market',
+        paras: [
+          `US buyers import Indian basmati for restaurants, South Asian and Middle Eastern grocery chains, distributors and packers who sell under their own brand. Sunita Agri Exports has shipped Indian rice from Mumbai since ${COMPANY.foundingYear}, and we ship rice alone or inside a mixed container with spices, pulses, atta and groceries.`,
+          'The US market asks for long, clean, aged grain, low breakage, consistent colour and reliable paperwork. We match the grade to how you sell: 1121 for premium and restaurant use, 1509 or 1718 for value long grain, and non-basmati for everyday and catering lines.',
+        ],
+        link: { href: '/exports/usa/', text: 'See all our products for the USA →' },
+      },
+      {
+        title: 'Which rice sells in the USA',
+        list: [
+          '1121 basmati (white, steam, golden sella, creamy sella): the longest grain and the most popular for restaurants and premium retail packs.',
+          '1509 and 1718 basmati: long grain at a lower cost, used in value and catering packs.',
+          'Traditional and Pusa basmati: stronger aroma, preferred by some specialist grocers.',
+          'Non-basmati (such as Sona Masoori, IR64, Ponni, long grain parboiled): everyday rice for Indian, Caribbean and African communities, and for catering.',
+        ],
+      },
+      {
+        title: 'Specifications and testing',
+        paras: [
+          'Typical trade values: basmati average grain length from 7.0 mm (1121 is longest), moisture max 13.0%, broken max 1% or 2%, Sortex cleaned. The final specification is confirmed per contract and lot with a certificate of analysis, and we send a sample before you confirm.',
+          'We arrange pesticide-residue testing against the limits your buyers ask for, so you know the result before the container sails. Tell us your retailer or customer specification when you enquire.',
+        ],
+      },
+      {
+        title: 'US import paperwork, in plain words',
+        paras: [
+          'Food shipments to the USA are regulated by the FDA. The importer or its customs broker normally files Prior Notice of the shipment before it arrives, and the US importer carries responsibilities under the Foreign Supplier Verification Program. The exporter prepares the commercial invoice, packing list, bill of lading and certificate of origin, plus phytosanitary and analysis certificates where needed.',
+          'Rules and fees change, so check the current requirements with your customs broker before you order. We give your broker the product, packing and shipping details they need.',
+        ],
+        link: { href: '/blog/how-to-import-basmati-rice-from-india/', text: 'Read the step-by-step guide to importing basmati from India →' },
+      },
+      {
+        title: 'Packing, private label and shipping',
+        paras: [
+          'Retail packs of 1, 2, 5 and 10 kg, wholesale bags of 20 and 25 kg, and 50 kg PP bags for bulk, with your artwork on BOPP or non-woven bags. A 20 ft container takes roughly 24–25 MT and a 40 ft about 26 MT. We quote FOB Mumbai, or CFR and CIF to your US port, and sea transit to the East Coast is roughly 25–35 days after sailing.',
+        ],
+      },
+      whyUs('rice for the USA'),
+    ],
+    table: { title: 'Rice for US importers', groups: [{ title: 'Basmati', slugs: ['1121-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'traditional-basmati-rice', 'golden-sella-rice', 'steam-rice'] }, { title: 'Non-basmati', slugs: ['sona-masuri-rice', 'ir64-rice', 'parboiled-rice', 'ponni-rice'] }] },
+    featured: ['1121-basmati-rice', '1509-basmati-rice', 'golden-sella-rice', 'sona-masuri-rice'],
+    guides: ['how-to-import-basmati-rice-from-india', 'basmati-rice-quality-specs-length-broken-moisture', 'export-documents-for-indian-food-imports'],
+    related: others('rice-export-from-india-to-usa'),
+    faqs: [
+      q('Do you ship basmati rice to the USA?', 'Yes. We ship basmati and non-basmati rice from Mumbai to US ports, as full containers or as part of a mixed container with other Indian foods.'),
+      q('What paperwork do US rice imports need?', 'The importer or its customs broker files FDA Prior Notice, and the US importer has Foreign Supplier Verification Program duties. We supply the invoice, packing list, bill of lading, certificate of origin and the phytosanitary and analysis certificates your shipment needs. Confirm current rules with your broker.'),
+      q('Can you test the rice for pesticide residues before shipping?', 'Yes. We arrange residue testing against the limits you or your buyer specify, and the report goes with the shipment documents.'),
+      q('Can I sell the rice under my own US brand?', 'Yes. Private-label packs with your artwork, in sizes from 1 kg to 25 kg, are available. Pack sizes and quantity are confirmed in the quote.'),
+      q('Can I mix rice with other Indian foods in one container?', 'Yes. Many US importers combine rice with spices, pulses, atta and groceries in one 20 ft mixed container.'),
+      ...riceFaqs('rice for the USA'),
+    ],
+  },
+
+  {
     slug: 'sona-masoori-rice-exporter',
     category: 'rice',
     crumb: 'Sona Masoori rice exporter',
