@@ -308,7 +308,7 @@ export const RICE_PAGES = [
     category: 'rice',
     crumb: 'Rice export to the USA',
     metaTitle: 'Rice Export from India to USA: Basmati & Non-Basmati',
-    description: 'Rice export from India to the USA: 1121, 1509 and traditional basmati, sella, steam and non-basmati rice for US importers. FDA paperwork guidance, FOB/CIF from Mumbai.',
+    description: 'Rice export from India to the USA: 1121, 1509 and traditional basmati, sella, steam and non-basmati rice. FDA paperwork help, FOB/CIF Mumbai.',
     keywords: ['rice export from India to USA', 'basmati rice exporter to USA', 'Indian rice supplier USA', 'import basmati rice from India to USA', 'bulk basmati rice USA importers', 'private label basmati rice USA', 'Indian rice FDA prior notice'],
     eyebrow: 'Rice for US importers',
     h1: 'Rice export from India to the USA',
