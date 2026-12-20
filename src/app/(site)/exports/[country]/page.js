@@ -132,6 +132,9 @@ export default async function CountryPage({ params }) {
           <div className="grid-4">
             {featured.map((p) => <ProductCard key={p.slug} product={p} />)}
           </div>
+          <p className="mt-1">
+            Also shipped to {name}: <Link href="/basmati-rice-exporter-in-india/">basmati rice</Link>, <Link href="/sesame-seeds-exporter-in-india/">sesame seeds</Link>, <Link href="/turmeric-exporter-in-india/">turmeric</Link>, <Link href="/cumin-seeds-exporter-in-india/">cumin seeds</Link> and <Link href="/red-chilli-exporter-in-india/">red chilli</Link>.
+          </p>
         </div>
       </section>
 
