@@ -8,7 +8,7 @@ import styles from './products.module.css';
 import { enAlternates } from '@/lib/i18n';
 
 export const metadata = {
-  title: 'Product Catalogue: Spices, Rice & FMCG',
+  title: 'Product Catalogue: Spices, Rice, FMCG',
   description:
     `Browse ${getAllProducts().length} export products from India in ${productCategories.length} categories: spices, herbs, dehydrated onion, rice, pulses, flours, oilseeds, coffee, superfoods, FMCG and more.`,
   keywords: ['Indian spices catalogue', 'Indian rice exporter', 'Indian pulses exporter', 'Indian spices exporter', 'Indian agri products exporter'],
