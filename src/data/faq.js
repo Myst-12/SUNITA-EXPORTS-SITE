@@ -39,7 +39,7 @@ export const faqs = [
     id: 7,
     category: 'shipping',
     question: 'What is your average lead time for shipments?',
-    answer: 'Our standard processing and loading lead time is 7 to 10 working days from the date of official order confirmation and payment clearance. The total transit time varies based on the shipping line schedule and the destination port.'
+    answer: 'Our standard processing and loading lead time is 7 to 10 working days for ready stock and 2 to 4 weeks for private label, from the date of official order confirmation and payment clearance. The total transit time varies based on the shipping line schedule and the destination port.'
   },
   {
     id: 8,

@@ -49,7 +49,7 @@ function docRef(p) {
 function keyFeatures(p) {
   if (p.type === 'fmcg') {
     return [
-      'Sourced from established Indian manufacturers we are authorised to supply.',
+      'Sourced from established Indian manufacturers.',
       'Export shelf life checked at dispatch; labelling for the destination market.',
       'Consolidated with bulk products in one mixed 20 ft or 40 ft container.',
       'Private label and custom pack sizes available on request.',

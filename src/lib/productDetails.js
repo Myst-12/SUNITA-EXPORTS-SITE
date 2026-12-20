@@ -9,7 +9,7 @@ export const FEED_NOTE = 'For animal feed use only. Not for human consumption.';
 export const REGULATED_NOTE =
   'Export of this item is regulated (Indian export policy / CITES). It is supplied only from legal, documented sources with the required permits, and only where export is allowed.';
 export const FMCG_NOTE =
-  'Product family. Exact brands, pack sizes, units per carton and destination eligibility are confirmed with each order; we only offer brands we are authorised to supply.';
+  'Product family. Exact brands, pack sizes, units per carton and destination eligibility are confirmed with each order.';
 export const SPEC_DISCLAIMER = 'Values are typical. Final specifications are confirmed per contract and lot, with a certificate of analysis.';
 
 // Every bulk (non-FMCG) product is offered in these three cultivation types.

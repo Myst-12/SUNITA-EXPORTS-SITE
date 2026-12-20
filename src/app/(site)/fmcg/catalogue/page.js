@@ -9,7 +9,7 @@ import s from './catalogue.module.css';
 
 export const metadata = {
   title: 'Indian FMCG Product List by Carton',
-  description: `${FMCG_TOTAL.toLocaleString('en-IN')} Indian grocery, snack, spice, personal care, pooja and household products with carton packing and shelf life. Search by brand and order by the carton.`,
+  description: `Indian grocery, snack, spice, personal care, pooja and household products with carton packing and shelf life. Search by brand and order by the carton.`,
   alternates: { canonical: '/fmcg/catalogue/' },
 };
 

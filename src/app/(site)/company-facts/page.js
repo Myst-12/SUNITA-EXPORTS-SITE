@@ -45,7 +45,7 @@ export default function CompanyFacts() {
         <div className={`container ${s.wrap}`}>
           <p className={s.summary}>
             <b>{COMPANY.legalName}</b> is a Mumbai-based exporter of Indian spices, herbs, rice, pulses, oilseeds,
-            dehydrated onion and garlic, and Indian FMCG groceries, founded in {COMPANY.foundingYear}. It is a {COMPANY.status}{' '}
+            dehydrated onion and garlic, and Indian FMCG groceries, founded in {COMPANY.foundingYear}. Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd. It is a {COMPANY.status}{' '}
             and ships full and mixed containers to {COMPANY.countriesServed} countries from {CONTACT.port.split(' (')[0]}.
           </p>
 

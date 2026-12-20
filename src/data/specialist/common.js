@@ -11,7 +11,7 @@ export const FACTS = {
   terms: { label: 'Price terms', value: 'FOB, CFR or CIF, in US$' },
   quote: { label: 'Quote', value: 'In writing within 24 hours' },
   since: { label: 'Exporting since', value: `${since}, Star Export House` },
-  lead: { label: 'Lead time', value: '2–4 weeks to sailing' },
+  lead: { label: 'Lead time', value: 'Ready stock 7–10 days; private label 2–4 weeks' },
 };
 
 // Questions every buyer asks, worded once. `what` is the product in lower case ("cumin seeds").
