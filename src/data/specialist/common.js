@@ -21,7 +21,7 @@ export const commonFaqs = (what, { steam = true } = {}) => [
   q(`Can I get a sample of ${what} before ordering?`, 'Yes. We courier a sample of the grade you would receive, with its specification sheet, so you can test it before you confirm the order.'),
   q('Which documents come with the shipment?', 'Commercial invoice, packing list, bill of lading and certificate of origin, plus phytosanitary, fumigation and analysis certificates where the product or your market needs them.'),
   ...(steam ? [q(`Do you offer steam-sterilised ${what}?`, 'Yes. Steam sterilisation lowers microbial counts without chemicals and is usually asked for by buyers in the USA, the EU, the UK, Australia and New Zealand, and by makers of seasonings and ready-to-eat food.')] : []),
-  q(`How long does it take to ship ${what} from Mumbai?`, `Usually 2 to 4 weeks from order confirmation to sailing from Nhava Sheva, depending on the quantity, any printed packaging and vessel schedules. Sea transit then takes roughly 5–10 days to the Gulf, 18–25 days to Europe and 25–35 days to the US East Coast.`),
+  q(`How long does it take to ship ${what} from Mumbai?`, `Ready stock usually sails from Nhava Sheva in 7 to 10 working days from order confirmation; private label takes 2 to 4 weeks. Vessel schedules can affect the date. Sea transit then takes roughly 5–10 days to the Gulf, 18–25 days to Europe and 25–35 days to the US East Coast.`),
 ];
 
 export const whyUs = (what) => ({

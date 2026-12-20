@@ -3,8 +3,9 @@
 import { SPICE_PAGES } from './spices.js';
 import { RICE_PAGES } from './rice.js';
 import { CATEGORY_PAGES } from './categories.js';
+import { GUIDE_PAGES } from './guides.js';
 
-export const SPECIALIST_PAGES = [...SPICE_PAGES, ...RICE_PAGES, ...CATEGORY_PAGES];
+export const SPECIALIST_PAGES = [...SPICE_PAGES, ...RICE_PAGES, ...CATEGORY_PAGES, ...GUIDE_PAGES];
 
 const bySlug = Object.fromEntries(SPECIALIST_PAGES.map((p) => [p.slug, p]));
 export const getSpecialist = (slug) => bySlug[slug];
