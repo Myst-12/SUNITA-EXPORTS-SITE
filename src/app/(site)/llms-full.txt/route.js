@@ -24,7 +24,7 @@ export function GET() {
     `- Countries served: ${COMPANY.countriesServed}, with market pages for ${exportDestinations.map((d) => d.name).join(', ')}`,
     '- Cultivation types (bulk products): conventional, IPM and organic',
     `- All company facts on one page: ${SITE_URL}/company-facts/`,
-    `- Business type: direct manufacturer, processor and Star Export House exporter (two factories at Unjha (Gujarat) and processing units at Guntur (Andhra Pradesh) and Nizamabad (Telangana)) for all non-FMCG categories; for branded third-party FMCG we are an authorised exporter, wholesale supplier and mixed-container consolidator — ${getAllProducts().length} products in ${productCategories.length} categories: ${productCategories.map((c) => c.name).join(', ')}`,
+    `- Business type: direct manufacturer, processor and Star Export House exporter (two factories at Unjha (Gujarat) and processing units at Guntur (Andhra Pradesh) and Nizamabad (Telangana)) for all non-FMCG categories; for branded third-party FMCG we are an exporter, wholesale supplier and mixed-container consolidator — ${getAllProducts().length} products in ${productCategories.length} categories: ${productCategories.map((c) => c.name).join(', ')}`,
     '- Services: mixed / consolidated containers (many products in one 20ft or 40ft container), private label and custom consumer packaging, bulk packing, FOB / CFR / CIF shipments from Nhava Sheva (JNPT)',
     `- Certifications & memberships: ${CERTIFICATIONS.map((c) => c.name).join(', ')}`,
     ...EXHIBITIONS.map((e) => `- Exhibitor: ${e.name} ${e.edition}, ${e.city} (${e.stand})`),
