@@ -14,7 +14,7 @@ import { speakableSchema, itemListSchema } from '@/lib/schemas';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Mixed Container Grocery Export from India',
+  title: 'Mixed Container Export from India',
   description:
     'Mix container export from India: assorted groceries, spices, rice and FMCG consolidated in one 20 ft or 40 ft load, shipped FOB or CIF from Mumbai.',
   keywords: ['mixed container exports India', 'mixed container exporter India', 'consolidated container India', 'mix container export', 'assorted products export', 'grocery export from India', 'mixed container spices rice FMCG', 'LCL and FCL Indian groceries'],

@@ -6,7 +6,7 @@ import VideoEmbed from '@/components/VideoEmbed';
 import x from './infrastructure.module.css';
 
 export const metadata = {
-  title: 'Factories at Unjha, Guntur & Nizamabad',
+  title: 'Factories: Unjha, Guntur, Nizamabad',
   description:
     'Two factories at Unjha, Gujarat and units at Guntur and Nizamabad, with machinery for cleaning, Sortex sorting, hulling, grinding and packing.',
   alternates: { canonical: '/infrastructure/' },
