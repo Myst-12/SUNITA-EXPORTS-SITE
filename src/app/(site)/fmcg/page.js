@@ -6,7 +6,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import EnquirySection from '@/components/EnquirySection';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
-import { FMCG_BRANDS, FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
+import { FMCG_BRANDS, FMCG_CATEGORIES } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
 import { COMPANY, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
@@ -63,7 +63,7 @@ export default function FmcgPage() {
           <div className="section-head">
             <div>
               <span className="eyebrow">Order online</span>
-              <h2>Order from {FMCG_TOTAL.toLocaleString('en-IN')} FMCG products</h2>
+              <h2>Order from our FMCG product list</h2>
               <p className="lead">Search by brand or product, enter the cartons you need and send your order. Log in once to send it; our team confirms prices, availability and shipping dates.</p>
             </div>
             <Link href="/account/" className="link-arrow">Your orders <Icon name="arrow-right" /></Link>
@@ -77,7 +77,7 @@ export default function FmcgPage() {
             {FMCG_CATEGORIES.map((cat) => (
               <Link key={cat.slug} href={`/fmcg/catalogue/?c=${cat.slug}`} className={c.catTile}><b>{cat.name}</b><span>{cat.count.toLocaleString('en-IN')} products</span></Link>
             ))}
-            <Link href="/fmcg/catalogue/" className={`${c.catTile} ${c.catAll}`}><b>See the full list</b><span>{FMCG_TOTAL.toLocaleString('en-IN')} products</span></Link>
+            <Link href="/fmcg/catalogue/" className={`${c.catTile} ${c.catAll}`}><b>See the full list</b><span>All categories</span></Link>
           </div>
         </div>
       </section>

@@ -92,7 +92,7 @@ export default function AboutPage() {
             <span className="eyebrow">Our story</span>
             <h2>Started for the Indian diaspora. Built on trust.</h2>
             <div className="prose">
-              <p>Sunita Agri Exports was established in {COMPANY.foundingYear} with one intent: to serve the Asian community all over the world — especially everyone who loves Indian food and flavours. From the start we dealt in food, spices, pulses and general provisions.</p>
+              <p>Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd. It began with one intent: to serve the Asian community all over the world — especially everyone who loves Indian food and flavours. From the start we dealt in food, spices, pulses and general provisions.</p>
               <p>Over the years the business has grown substantially, especially in the United States, Canada, Australia and Africa, promoting Indian tastes worldwide. Today we specialise in exports of Indian spices, rice and branded products, products in our customers’ own brands, and customised consumer packaging.</p>
               <p>Above all, we specialise in <strong>consolidated (miscellaneous) container stuffing</strong> to each customer’s needs — so every requirement from India can ship from under one roof.</p>
             </div>
