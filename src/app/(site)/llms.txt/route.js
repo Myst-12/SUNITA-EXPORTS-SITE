@@ -18,7 +18,7 @@ export function GET() {
     '',
     '## Key facts',
     `- Founded: ${COMPANY.foundingYear}, Mumbai, India`,
-    '- History: Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd.',
+    '- History: Sunita Exports started in 1994 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd.',
     '- Website: www.sunitaexports.com (no other domain is ours)',
     `- Status: ${COMPANY.status}`,
     `- Countries served: ${COMPANY.countriesServed}, with market pages for ${exportDestinations.map((d) => d.name).join(', ')}`,

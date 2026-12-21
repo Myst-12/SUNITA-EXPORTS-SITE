@@ -21,7 +21,7 @@ import { enAlternates } from '@/lib/i18n';
 // (Next.js replaces, not merges, openGraph and twitter set here, so the image is repeated.)
 const HOME_TITLE = 'Indian Spices Exporter & Grocery Supplier | Sunita Agri Exports';
 const HOME_DESCRIPTION =
-  'Indian spices exporter since 2010: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.';
+  'Indian spices exporter since 1994: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.';
 const HOME_IMAGE = { url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Sunita Agri Exports — Premium Indian Spices & Agri Commodities' };
 
 export const metadata = {
@@ -59,7 +59,8 @@ export default function HomePage() {
           <p className={styles.heroLead}><span className={styles.wide}>{hero.lead}</span><span className={styles.narrow}>{hero.leadShort}</span></p>
           <p className={styles.heroTrust}>{hero.trust}<span className={styles.wide}> · {hero.certs}</span></p>
           <div className={styles.heroActions}>
-            <Link href="/products/" className="btn btn-light btn-lg">{hero.cta} <Icon name="arrow-right" /></Link>
+            <Link href="/contact/" className="btn btn-light btn-lg">{hero.ctaQuote} <Icon name="arrow-right" /></Link>
+            <Link href="/products/" className="btn btn-ghost-light btn-lg">{hero.cta} <Icon name="arrow-right" /></Link>
             <Link href="/fmcg/#order" className="btn btn-ghost-light btn-lg">{hero.ctaFmcg} <Icon name="arrow-right" /></Link>
           </div>
         </div>

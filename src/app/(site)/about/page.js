@@ -13,9 +13,9 @@ import { organizationSchema } from '@/lib/schemas';
 import s from '../pages.module.css';
 
 export const metadata = {
-  title: 'About Us: Food Exporter Since 2010',
+  title: 'About Us: Food Exporter Since 1994',
   description:
-    'Sunita Agri Exports, a Govt. recognised Star Export House in Mumbai, has exported Indian spices, rice, pulses and FMCG since 2010. Our story and trade fairs.',
+    'Sunita Agri Exports, a Govt. recognised Star Export House in Mumbai, has exported Indian spices, rice, pulses and FMCG since 1994. Our story and trade fairs.',
   alternates: { canonical: '/about/' },
 };
 
@@ -69,7 +69,7 @@ export default function AboutPage() {
       <PageHero
         crumbs={[{ label: 'About Us', href: '/about/' }]}
         eyebrow={`Since ${COMPANY.foundingYear} · Mumbai, India`}
-        title="Bringing India’s flavours to the world since 2010"
+        title="Bringing India’s flavours to the world since 1994"
         lead={`${COMPANY.legalName} is a ${COMPANY.status} exporting Indian spices, rice, pulses, herbs and Indian groceries — one stop for all your food requirements from India.`}
         image="/images/scenes/market-sorting.webp"
         imageAlt="Spices being sorted and packed"
@@ -92,7 +92,7 @@ export default function AboutPage() {
             <span className="eyebrow">Our story</span>
             <h2>Started for the Indian diaspora. Built on trust.</h2>
             <div className="prose">
-              <p>Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd. It began with one intent: to serve the Asian community all over the world — especially everyone who loves Indian food and flavours. From the start we dealt in food, spices, pulses and general provisions.</p>
+              <p>Sunita Exports started in 1994 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd. It began with one intent: to serve the Asian community all over the world — especially everyone who loves Indian food and flavours. From the start we dealt in food, spices, pulses and general provisions.</p>
               <p>Over the years the business has grown substantially, especially in the United States, Canada, Australia and Africa, promoting Indian tastes worldwide. Today we specialise in exports of Indian spices, rice and branded products, products in our customers’ own brands, and customised consumer packaging.</p>
               <p>Above all, we specialise in <strong>consolidated (miscellaneous) container stuffing</strong> to each customer’s needs — so every requirement from India can ship from under one roof.</p>
             </div>
