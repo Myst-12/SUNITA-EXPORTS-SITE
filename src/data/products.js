@@ -112,7 +112,7 @@ function normalize(raw) {
     // Short enough that Google shows the whole title with the " | Sunita Agri Exports" suffix (about 60 characters).
     // "in India" is how buyers search ("cumin seeds exporter in India"); "supplier" is the second most searched word.
     // Long names drop "Manufacturer" so the title still fits in Google's ~60 characters.
-    metaTitle: metaTitleFor(p, n),
+    metaTitle: p.metaTitle || metaTitleFor(p, n),
     metaDescription: productDescription(p),
   };
 }
