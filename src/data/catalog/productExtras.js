@@ -81,6 +81,7 @@ export const PRODUCT_EXTRAS = {
       'There are two main types. Dabbi is short, plump and heavily wrinkled, with the deepest colour and the least heat; Kaddi is longer and thinner. Byadgi is also sold crushed and as powder, and is a common lower-cost alternative to Kashmiri chilli where a masala needs colour without heat.',
     ],
     faqs: [
+      q('Is Byadagi chilli the same as Byadgi?', 'Yes. Byadgi, Byadagi and Bedgi are spellings of the same Karnataka chilli, named after the town of Byadgi in Haveri district.'),
       q('Is Byadgi chilli spicy?', 'Only mildly. Byadgi is bought for colour, with pungency typically around 8,000–15,000 SHU, far milder than hot chillies such as Guntur Teja.'),
       q('What is the difference between Byadgi Dabbi and Kaddi?', 'Dabbi is short, plump and wrinkled with the deepest red colour and lowest heat. Kaddi is longer and thinner, a little hotter and lower in colour. Tell us your colour and heat targets and we offer the right type.'),
     ],
@@ -205,6 +206,162 @@ export const PRODUCT_EXTRAS = {
   },
   'black-cardamom': {
     overview: ["Black cardamom comes mainly from Sikkim and the eastern Himalaya. Its smoky flavour comes from drying over fire, so it does not replace green cardamom in sweets."],
-    faqs: [q("What is black cardamom called in Hindi?", "Badi elaichi."), q("What should importers specify?", "Pod size, moisture, foreign matter and the drying style, since smoke level varies.")],
+    faqs: [q("What is black cardamom called in Hindi?", "Badi elaichi or moti elaichi. In English it is also called large cardamom."), q("What should importers specify?", "Pod size, moisture, foreign matter and the drying style, since smoke level varies.")],
+  },
+  // ── Forms and varieties of the ten priority products (batch 1) ──
+  'guntur-chilli': {
+    faqs: [
+      q('Is Guntur Sannam the same as S4 or 334 chilli?', 'In the export trade these names are sold as one class: medium-hot Guntur chillies with good red colour, offered as Sannam, S4, 334 or S10. Name the type on your order if your recipe depends on one.'),
+    ],
+  },
+  'teja-chilli': {
+    faqs: [
+      q('Is Teja chilli spicy?', 'Yes, very. Teja (S17) is one of the hottest Indian chillies, typically about 75,000–100,000 SHU. It is bought for heat rather than colour, which is usually about 60–90 ASTA.'),
+      q('What is the difference between Teja and Guntur Sannam chilli?', 'Teja is smaller and much hotter. Sannam (S4 / 334) is medium-hot with good red colour and suits general chilli powder and whole-chilli packs. Teja is added when a blend needs more heat.'),
+    ],
+  },
+  'kashmiri-chilli': {
+    faqs: [
+      q('Is Kashmiri chilli hot?', 'No, it is mild: typically about 1,000–2,000 SHU. It is bought for its bright red colour, usually about 120–180 ASTA.'),
+      q('Is all Kashmiri chilli grown in Kashmir?', 'No. Most export supply is Kashmiri-type chilli grown outside Kashmir in similar varieties. If the growing area matters for your label, ask for it when you request a quote.'),
+    ],
+  },
+  'wrinkled-273-chilli': {
+    faqs: [
+      q('How hot is 273 chilli?', 'Medium: typically about 15,000–25,000 SHU, with colour of about 80–120 ASTA.'),
+      q('Wrinkled 273 or Byadgi: which should I buy?', 'Both are wrinkled red chillies. Byadgi is milder with deeper colour (about 150–200 ASTA), so it suits colour-led blends. Wrinkled 273 has more heat, so it suits powders that need both.'),
+    ],
+  },
+  'resham-patti-chilli': {
+    faqs: [
+      q('How hot is Resham Patti chilli?', 'Medium-hot: typically about 20,000–30,000 SHU, with colour of about 80–120 ASTA.'),
+      q('Is Resham Patta the same as Resham Patti?', 'Yes. Resham Patti, Resham Patta and Rasam Patti are spellings buyers use for the same Gujarat chilli.'),
+    ],
+  },
+  'endo-5-chilli': {
+    faqs: [
+      q('How hot is Endo 5 chilli?', 'Medium-hot: typically about 20,000–35,000 SHU, with colour of about 80–110 ASTA.'),
+      q('Is Endo 5 hotter than Teja?', 'No. Teja is much hotter, at about 75,000–100,000 SHU. Endo 5 is chosen for a bright red colour with moderate heat.'),
+    ],
+  },
+  'chilli-seeds': {
+    faqs: [
+      q('Are these chilli seeds for planting?', 'No. They are separated from dried chillies during destemming and crushing, and are sold for oil extraction, seasoning blends and feed, not for sowing.'),
+      q('What oil content do chilli seeds have?', 'Typically about 18–22%. Oil extractors should state the minimum they need, with moisture and purity, when asking for a quote.'),
+    ],
+  },
+  'coriander-powder': {
+    faqs: [
+      q('Is coriander powder the same as dhania powder?', 'Yes. Dhania is the Hindi name for coriander, and dhania powder is ground coriander seed.'),
+      q('Why does coriander powder vary in colour?', 'The seed decides it. Greener seed gives a brighter powder and browner seed a darker one. Send a reference sample or colour target with your enquiry.'),
+    ],
+  },
+  'cumin-powder': {
+    faqs: [
+      q('Is cumin powder the same as jeera powder?', 'Yes. Jeera is the Hindi name for cumin, and jeera powder is ground cumin seed.'),
+      q('Should I import cumin seed or cumin powder?', 'Seed keeps its aroma longer and suits buyers who grind locally. Powder saves the grinding step but loses aroma faster, so it is best ordered in fresh lots.'),
+    ],
+  },
+  'shahi-jeera': {
+    faqs: [
+      q('Is shahi jeera the same as kalonji?', 'No. Shahi jeera (Bunium persicum) is a slender, cumin-like seed. Kalonji is nigella (Nigella sativa), a small, black, angular seed. Both are sometimes sold as black cumin, so put the botanical name on your order.'),
+      q('How is shahi jeera different from regular cumin?', 'It is thinner, darker and sweeter-smelling than regular cumin (Cuminum cyminum), and is used in biryani, korma and other Mughlai dishes.'),
+    ],
+  },
+  'black-sesame': {
+    faqs: [
+      q('What is black sesame called in Hindi?', 'Kala til. Til is the Hindi name for sesame.'),
+      q('Is black sesame hulled?', 'No, it is normally sold unhulled. The black colour is in the seed coat, so hulling would remove it.'),
+    ],
+  },
+  'psyllium-husk-powder': {
+    faqs: [
+      q('Should I buy psyllium husk or husk powder?', 'Whole husk is used as it is or milled by the buyer. Powder is ready to mix, so it suits fibre supplements, drink mixes and baking.'),
+      q('What mesh is psyllium husk powder?', 'Commonly 40, 60 or 100 mesh. State the mesh with the purity and swell volume you need, because finer powder thickens faster.'),
+    ],
+  },
+  'psyllium-seeds': {
+    faqs: [
+      q('Are psyllium seeds the same as isabgol?', 'Isabgol is the Indian name for Plantago ovata and is used for both the seed and its husk. Write whole seed or husk on your order to avoid a mix-up.'),
+      q('Should I buy psyllium seed or husk?', 'Buy whole seed if you mill the husk yourself. Buy husk or husk powder if you need a product that is ready to pack or blend.'),
+    ],
+  },
+  'nutmeg': {
+    faqs: [
+      q('What does the nutmeg count mean?', 'It is the number of kernels in one pound. A lower count means larger nutmegs, so 80/90 count is bigger than 110/120.'),
+      q('Is jaiphal the same as nutmeg?', 'Yes. Jaiphal is the Hindi name for nutmeg. Javitri is mace, the red covering around the same seed.'),
+    ],
+  },
+  'nutmeg-powder': {
+    faqs: [
+      q('What mesh is nutmeg powder?', 'Usually 40–80 mesh, or ground to your specification.'),
+      q('How should nutmeg powder be stored?', 'Sealed, cool and dry, away from light. Its aroma comes from volatile oil, which fades faster after grinding than in whole kernels.'),
+    ],
+  },
+  'mace': {
+    faqs: [
+      q('Is javitri the same as mace?', 'Yes. Javitri is the Hindi name for mace. Its HS code is 0908.21 for whole or broken blades that are not ground, and 0908.22 when crushed or ground.'),
+      q('Should I buy whole or broken mace?', 'Whole blades suit retail packs and premium masalas, where appearance matters. Broken mace suits grinding and oleoresin.'),
+    ],
+  },
+  'tamarind': {
+    faqs: [
+      q('How much seed and fibre is left in seedless tamarind?', 'Typically no more than 2% in seedless pulp, with moisture up to about 20%. State your own limit when you ask for a quote.'),
+      q('Is imli the same as tamarind?', 'Yes. Imli is the Hindi name for tamarind.'),
+    ],
+  },
+  'tamarind-pulp-powder': {
+    faqs: [
+      q('Is tamarind pulp powder the same as tamarind kernel powder?', 'No. Pulp powder is dried from the fruit and tastes sour, so it is used for flavour. Kernel powder (TKP) is ground from the seed kernel and is used as a thickener.'),
+      q('Does tamarind pulp powder contain a carrier?', 'Dried fruit powders often do, because the pulp is sticky; maltodextrin is a common one. Ask for the carrier and its percentage, as it affects sourness and your ingredient label.'),
+    ],
+  },
+  'tamarind-kernel-powder': {
+    faqs: [
+      q('What is TKP?', 'TKP is tamarind kernel powder, ground from the inner kernel of the tamarind seed. It is a natural thickener used in textile printing, paper and jute, with food grade on request.'),
+      q('What should a TKP purchase specification include?', 'Food or industrial grade, viscosity with the test method, protein (typically 15% or more), moisture (typically 8% or less), mesh and packing.'),
+    ],
+  },
+  'tamarind-seed': {
+    faqs: [
+      q('Should I buy whole tamarind seed or decorticated kernel?', 'Whole seed still has its brown coat and suits processors who remove it themselves. Decorticated kernel has the coat removed and is ready to mill into kernel powder.'),
+      q('Who buys tamarind seed?', 'Mainly makers of tamarind kernel powder, gum and feed.'),
+    ],
+  },
+  'dry-ginger': {
+    faqs: [
+      q('Is saunth the same as dry ginger?', 'Yes. Sonth, saunth and sunth are Indian names for dried ginger.'),
+      q('What is unbleached dry ginger?', 'Ginger dried without lime or bleaching, so it keeps its natural buff colour. If your market needs unbleached ginger, state it on your order.'),
+    ],
+  },
+  'cut-ginger': {
+    faqs: [
+      q('What size are the ginger slices?', 'Typically 3–5 mm pieces, or tea-bag cut (TBC). Send the cut range you need with your enquiry.'),
+      q('Are ginger slices dried or fresh?', 'Dried, with moisture of typically 10% or less. They are not fresh, pickled or candied ginger.'),
+    ],
+  },
+  'curcumin-extract': {
+    faqs: [
+      q('Is turmeric extract the same as turmeric powder?', 'No. Turmeric powder is the whole ground rhizome, with about 2–5% curcumin. The extract is concentrated to at least 95% curcuminoids, measured by HPLC.'),
+      q('What should I specify for 95% curcumin?', 'Curcuminoid content by HPLC, solvent residues, heavy metals, mesh and microbiology, with the limits for your market.'),
+    ],
+  },
+  'black-turmeric': {
+    faqs: [
+      q('Is black turmeric the same as ordinary turmeric?', 'No. Black turmeric (Curcuma caesia) is a different plant with bluish-black flesh. It is sold for herbal and cosmetic use, not as a cooking spice.'),
+      q('Can I buy black turmeric by the tonne?', 'Supply is seasonal and limited, so large quantities are checked before we quote. Send the quantity, form (dried rhizome or powder) and destination.'),
+    ],
+  },
+  'wild-turmeric': {
+    faqs: [
+      q('Is wild turmeric used in food?', 'Not usually. Kasturi haldi (Curcuma aromatica) is used in face packs, soaps and other cosmetics. For cooking, choose turmeric fingers or powder.'),
+      q('How is kasturi haldi different from regular turmeric?', 'It is more fragrant and is known for not staining the skin the way cooking turmeric does.'),
+    ],
+  },
+  'mango-ginger': {
+    faqs: [
+      q('Is mango ginger a ginger or a turmeric?', 'It looks like ginger and smells of raw mango, but it is Curcuma amada, a relative of turmeric.'),
+      q('Is amba haldi the same as mango ginger?', 'Yes. Amba haldi is the Hindi name for mango ginger.'),
+    ],
   },
 };
