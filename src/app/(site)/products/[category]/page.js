@@ -48,7 +48,7 @@ export default async function CategoryPage({ params }) {
   const lower = labelInSentence(name);
   const grouped = !cat.flat && cat.subcategories.length > 1;
   // Cards per group before the rest become text links: all of them, unless the category is long.
-  const perGroup = cat.products.length > 60 ? 2 : Infinity;
+  const perGroup = cat.products.length > 100 ? 2 : Infinity;
   const isFmcg = cat.slug === 'foodstuff-fmcg';
   const faqs = [
     {
