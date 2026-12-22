@@ -120,7 +120,7 @@ function buildFaqs(p) {
     },
     {
       question: `How do I get the current export price for ${lower}?`,
-      answer: `Send your required grade, packing, quantity and destination port through the quote form or WhatsApp (${CONTACT.quotePhone.display}). We quote FOB ${CONTACT.port.split(' (')[0]}, CFR or CIF, usually within 24 hours.`,
+      answer: `Send your required grade, packing, quantity and destination port through the quote form or WhatsApp (${CONTACT.whatsappDisplay}). We quote FOB ${CONTACT.port.split(' (')[0]}, CFR or CIF, usually within 24 hours.`,
     },
   );
   // Product-specific questions from the write-up come first.
@@ -464,7 +464,7 @@ export default async function ProductDetailPage({ params }) {
               <h3>Price for {n}</h3>
               <p>Tell us grade, packing, quantity and destination port. We reply within 24 hours.</p>
               <Link rel="nofollow" href={quoteHref} className="btn btn-primary btn-block">Request quote <Icon name="arrow-right" /></Link>
-              <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-block"><Icon name="whatsapp" /> WhatsApp {CONTACT.quotePhone.display}</a>
+              <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-block"><Icon name="whatsapp" /> WhatsApp {CONTACT.whatsappDisplay}</a>
               {CONTACT.emails.map((e) => <a key={e} href={`mailto:${e}?subject=${encodeURIComponent(`Quote request: ${product.name}`)}`} className={styles.quoteMail}><Icon name="mail" size={16} /> {e}</a>)}
             </div>
             <a href={pdfHref} download={pdfName} className={styles.sideLink}>

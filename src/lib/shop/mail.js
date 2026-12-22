@@ -41,13 +41,13 @@ export function sendOrderConfirmation(order) {
     to: [c.email],
     reply_to: CONTACT.email,
     subject: `We have your order ${order.number} — ${COMPANY.name}`,
-    text: `Hello ${first},\n\nThank you for your order ${order.number}. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.\n\n${order.items.map(line).join('\n')}\n\nYour orders: ${SITE_URL}/account/\nWhatsApp: ${CONTACT.quotePhone.display}\nEmail: ${CONTACT.email}\n\n${COMPANY.name}, Mumbai`,
+    text: `Hello ${first},\n\nThank you for your order ${order.number}. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.\n\n${order.items.map(line).join('\n')}\n\nYour orders: ${SITE_URL}/account/\nWhatsApp: ${CONTACT.whatsappDisplay}\nEmail: ${CONTACT.email}\n\n${COMPANY.name}, Mumbai`,
     html: `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#1b2a22;max-width:600px">
       <p>Hello ${esc(first)},</p>
       <p>Thank you for your order <b>${esc(order.number)}</b>. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.</p>
       ${itemsTable(order.items)}
       <p><a href="${SITE_URL}/account/" style="color:#086639;font-weight:bold">See your orders</a></p>
-      <p style="color:#5b6660">WhatsApp ${esc(CONTACT.quotePhone.display)} · ${esc(CONTACT.emails.join(' · '))}<br>${esc(COMPANY.name)}, Mumbai</p>
+      <p style="color:#5b6660">WhatsApp ${esc(CONTACT.whatsappDisplay)} · ${esc(CONTACT.emails.join(' · '))}<br>${esc(COMPANY.name)}, Mumbai</p>
     </div>`,
   });
 }

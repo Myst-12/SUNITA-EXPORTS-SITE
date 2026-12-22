@@ -136,7 +136,7 @@ export default function MixedContainerPage() {
           <div className={s.band}>
             <div style={{ position: 'relative', zIndex: 1, maxWidth: 640 }}>
               <h2>Have a list ready?</h2>
-              <p>Send it on WhatsApp to {CONTACT.quotePhone.display} or through our quote form. We reply with a load plan and prices within 24 hours.</p>
+              <p>Send it on WhatsApp to {CONTACT.whatsappDisplay} or through our quote form. We reply with a load plan and prices within 24 hours.</p>
               <div className="btn-row mt-2">
                 <Link rel="nofollow" href="/contact/?product=Mixed%20container" className="btn btn-accent">Request a quote <Icon name="arrow-right" /></Link>
                 <Link href="/products/" className="btn btn-ghost-light">Browse products</Link>
