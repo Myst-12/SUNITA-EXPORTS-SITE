@@ -1236,7 +1236,8 @@ export const products = [
     "forms": [
       "Cut / sliced pieces"
     ],
-    "description": "Dried turmeric slices for tea blends, extraction and grinding.",
+    "description": "Dried turmeric slices in bulk for wholesale buyers, tea blenders, extractors and grinders.",
+    "metaTitle": "Turmeric Slices Wholesale Supplier & Exporter, India",
     "packaging": [
       "25 kg PP or multi-wall paper bags with inner liner",
       "10–20 kg cartons",
