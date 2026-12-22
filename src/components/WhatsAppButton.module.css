@@ -2,7 +2,7 @@
   position: fixed; right: calc(18px + env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 90;
   display: inline-flex; align-items: center; justify-content: center; gap: 0;
   height: 56px; min-width: 56px; padding: 0 14px;
-  border-radius: 999px; background: #1faa53; color: #fff;
+  border-radius: 999px; background: #15803d; color: #fff;
   box-shadow: 0 10px 28px rgba(31, 170, 83, 0.35);
   transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1), box-shadow 0.25s var(--ease);
   animation: fabIn 0.5s cubic-bezier(0.34, 1.3, 0.64, 1) 0.7s backwards;
@@ -40,7 +40,7 @@
 @keyframes panelIn { from { opacity: 0; transform: translateY(18px) scale(0.92); } }
 @keyframes panelOut { to { opacity: 0; transform: translateY(12px) scale(0.95); } }
 
-.head { display: flex; align-items: center; gap: 12px; padding: 14px 12px 14px 16px; background: #128c4a; color: #fff; }
+.head { display: flex; align-items: center; gap: 12px; padding: 14px 12px 14px 16px; background: #116b33; color: #fff; }
 .head > div { flex: 1; min-width: 0; }
 .avatar { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.16); }
 .title { margin: 0; font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: #fff; line-height: 1.25; }
@@ -66,10 +66,10 @@
 
 .send {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; margin-top: 2px;
-  border: 0; border-radius: 999px; background: #1faa53; color: #fff; font: inherit; font-weight: 800; font-size: 0.95rem; cursor: pointer;
+  border: 0; border-radius: 999px; background: #15803d; color: #fff; font: inherit; font-weight: 800; font-size: 0.95rem; cursor: pointer;
   transition: background-color 0.2s var(--ease), transform 0.15s var(--ease);
 }
-@media (hover: hover) and (pointer: fine) { .send:hover { background: #178f45; } }
+@media (hover: hover) and (pointer: fine) { .send:hover { background: #116b33; } }
 .send:active { transform: scale(0.97); }
 .send:focus-visible, .direct:focus-visible { outline: 3px solid var(--lime-500); outline-offset: 2px; }
 .direct { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; color: var(--green-700); text-decoration: none; }
