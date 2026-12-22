@@ -446,7 +446,7 @@ export default async function ProductDetailPage({ params }) {
             {isBulk && (
               <div className={`${styles.block} ${x.anchor}`} id="quality">
                 <h2 className={styles.blockTitle}>How we make and check {labelInSentence(n)}</h2>
-                <ul className={x.uses} role="list">
+                <ul className={`${x.uses} ${x.making}`} role="list">
                   {MAKING.map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
                 </ul>
               </div>
@@ -560,6 +560,7 @@ export default async function ProductDetailPage({ params }) {
 
       <div className={styles.mobileBar} data-mobilebar>
         <Link rel="nofollow" href={quoteHref} className="btn btn-primary">Request quote</Link>
+        <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" aria-label="Chat on WhatsApp"><Icon name="whatsapp" /></a>
         <a href={pdfHref} download={pdfName} className="btn btn-outline"><Icon name="download" /> Spec sheet</a>
       </div>
     </>

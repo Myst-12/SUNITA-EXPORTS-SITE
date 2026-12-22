@@ -15,9 +15,9 @@ export const HOME = {
   },
   process: {
     title: 'From India’s growing belts to your port',
-    text: 'Every step happens under one roof in Mumbai, so a single team answers for quality, timing and paperwork.',
-    image: '/images/catalog/process-facility.webp',
-    imageAlt: 'Clean food processing line with optical sorting machines',
+    text: 'We clean, grade and pack at our own units in Unjha, Guntur and Nizamabad. One team in Mumbai answers for quality, timing and paperwork.',
+    image: '/images/infrastructure/colour-sorter.webp',
+    imageAlt: 'Optical colour sorter in our processing unit',
     steps: [
       { title: 'Source', text: 'Direct from growing belts such as Unjha, Guntur, Kerala and Punjab.' },
       { title: 'Clean & grade', text: 'Destoner, gravity separator, Sortex and pulveriser lines, to your specification.' },

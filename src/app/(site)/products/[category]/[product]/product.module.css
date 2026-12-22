@@ -22,7 +22,7 @@
 .fact dt { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .fact dd { font-size: 0.88rem; font-weight: 650; color: var(--ink); line-height: 1.35; }
 
-.optionRow { display: grid; grid-template-columns: 64px 1fr; gap: 0.5rem; align-items: start; width: 100%; margin-bottom: 0.6rem; }
+.optionRow { display: grid; grid-template-columns: 72px 1fr; gap: 0.5rem; align-items: start; width: 100%; margin-bottom: 0.6rem; }
 .optionLabel { font-size: 0.8125rem; font-weight: 600; color: var(--muted); padding-top: 0.4rem; }
 .ctas { margin-top: 0.75rem; }
 .assurance { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 1rem; font-size: 0.84rem; font-weight: 600; color: var(--ink-2); }
@@ -43,7 +43,8 @@
 .why strong { color: var(--ink); display: block; margin-bottom: 2px; }
 .why p { font-size: 0.88rem; color: var(--muted); margin: 0; }
 
-.side { position: sticky; top: calc(var(--header-h) + 16px); display: grid; gap: 12px; }
+/* 68px = the "On this page" bar (52px) plus a 16px gap. */
+.side { position: sticky; top: calc(var(--header-h) + 68px); display: grid; gap: 12px; }
 .quoteCard { display: grid; gap: 10px; padding: 20px; border-radius: var(--radius-lg); background: var(--green-900); color: rgba(255, 255, 255, 0.78); box-shadow: var(--shadow-md); }
 .quoteCard h3 { color: #fff; font-family: var(--font-display); font-weight: 600; font-size: 1.4rem; margin: 0; }
 .quoteCard p { font-size: 0.9rem; margin: 0; }
@@ -65,12 +66,18 @@
   .ctas > * { flex: 1; }
   .mobileBar {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    display: grid; grid-template-columns: 1fr 50px 1fr; gap: 8px;
     padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
     background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--line);
     backdrop-filter: blur(10px);
   }
+  .mobileBar > a { padding-inline: 6px; }
   .top { padding-top: 12px; }
+}
+/* Smallest phones: no room for three; the spec sheet button is also at the top of the page. */
+@media (max-width: 359px) {
+  .mobileBar { grid-template-columns: 1fr 50px; }
+  .mobileBar > a:last-child { display: none; }
 }
 
 /* Product names in other languages — visible, crawlable, quiet. */

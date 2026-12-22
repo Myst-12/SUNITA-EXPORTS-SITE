@@ -12,7 +12,11 @@
 .no { color: var(--ink-2); border: 1px solid var(--line-strong); }
 .yes:active, .no:active { transform: scale(0.97); }
 /* Desktop: sit beside the WhatsApp button, clear of the left-aligned hero text and its button. */
-@media (min-width: 861px) { .bar { left: auto; right: 96px; } }
+@media (min-width: 861px) {
+  .bar { left: auto; right: 96px; }
+  /* Product pages have their buttons on the right, so there it sits on the left. */
+  body:has([data-mobilebar]) .bar { left: 16px; right: auto; }
+}
 /* Phones: above the WhatsApp button and the product page's sticky bar, and as short as it can be. */
 @media (max-width: 520px) {
   .bar { bottom: calc(84px + env(safe-area-inset-bottom)); padding: 12px 14px; }
