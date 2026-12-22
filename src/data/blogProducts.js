@@ -17,7 +17,7 @@ export const BLOG_PRODUCTS = {
   'hulled-vs-natural-sesame-seeds': ['hulled-white-sesame', 'natural-white-sesame', 'black-sesame', 'flax-seeds'],
   'non-basmati-rice-varieties-from-india': ['sona-masuri-rice', 'ponni-rice', 'ir64-rice', 'swarna-rice'],
   'indian-pulses-guide-for-importers': ['kabuli-chickpeas', 'split-toor-dal', 'yellow-moong-dal', 'split-red-lentils'],
-  'green-cardamom-sizes-and-colour': ['green-cardamom', 'green-cardamom-powder', 'black-cardamom', 'tea-masala'],
+  'green-cardamom-sizes-and-colour': ['green-cardamom', 'green-cardamom-powder', 'green-cardamom-husk', 'black-cardamom', 'tea-masala'],
   'black-pepper-density-garbled-ungarbled': ['black-pepper', 'black-pepper-powder', 'cassia', 'cloves'],
   'importing-indian-fmcg-groceries': ['snacks-namkeen', 'packaged-atta-flours', 'biscuits-bakery', 'pickles-chutneys'],
   'pesticide-residues-and-eu-mrls-for-spices': ['cumin-seeds', 'fennel-seeds', 'guntur-chilli', 'turmeric-powder'],

@@ -303,15 +303,15 @@ export default async function ProductDetailPage({ params }) {
             {guide && (
               <div className={`${styles.block} ${x.anchor}`} id="guide">
                 <h2 className={styles.blockTitle}>Buying guide: {labelInSentence(n)}</h2>
-                <h3 className={x.guideH}>Which grade to buy</h3>
+                <h3 className={x.guideH}>{guide.compare ? 'How it compares' : 'Which grade to buy'}</h3>
                 <div className={styles.tableWrap}>
                   <table className={`spec-table ${x.guideTable}`}>
-                    <thead><tr><th scope="col">Grade</th><th scope="col">What it is</th><th scope="col">Best for</th></tr></thead>
-                    <tbody>{guide.grades.map(([g, what, best, slug]) => <tr key={g}><th scope="row">{slug ? <Link href={`/products/${category}/${slug}/`}>{g}</Link> : g}</th><td>{what}</td><td>{best}</td></tr>)}</tbody>
+                    <thead><tr><th scope="col">{guide.compare ? 'Type' : 'Grade'}</th><th scope="col">What it is</th><th scope="col">Best for</th></tr></thead>
+                    <tbody>{guide.grades.map(([g, what, best, slug]) => <tr key={g}><th scope="row">{slug ? <Link href={productUrl(getRelatedProducts([slug])[0])}>{g}</Link> : g}</th><td>{what}</td><td>{best}</td></tr>)}</tbody>
                   </table>
                 </div>
-                <h3 className={x.guideH}>Crop calendar</h3>
-                <dl className={x.season}>{guide.season.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+                {guide.season && <h3 className={x.guideH}>Crop calendar</h3>}
+                {guide.season && <dl className={x.season}>{guide.season.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
                 <h3 className={x.guideH}>What moves the price</h3>
                 <ul className={x.priceList}>{guide.price.map((f) => <li key={f}>{f}</li>)}</ul>
                 <p className="small text-muted">Ask for today’s price and the current crop situation: we reply within 24 hours.</p>

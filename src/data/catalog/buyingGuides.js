@@ -4,6 +4,8 @@
 //
 // Shape: { season: [[label, text], …], grades: [[grade, what it is, best for], …], price: [factor, …] }
 
+import { MORE_GUIDES } from './buyingGuidesMore';
+
 export const BUYING_GUIDES = {
   'cumin-seeds': {
     season: [
@@ -553,4 +555,4 @@ export const BUYING_GUIDES = {
   },
 };
 
-export const guideFor = (slug) => BUYING_GUIDES[slug] || null;
+export const guideFor = (slug) => BUYING_GUIDES[slug] || MORE_GUIDES[slug] || null;

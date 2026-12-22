@@ -77,6 +77,8 @@ export const addedProducts = [
     'Very hot powder ground from Teja (S17) chillies, for hot sauces, noodles and snack seasonings.', { hsCode: '0904.22', packaging: POWDER, shelfLife: '12 months', steamSterilized: true }),
   item('indian-spices', 'spice-powders', 'green-cardamom-powder', 'Green Cardamom Powder', 'Elettaria cardamomum', ['Ground powder'],
     'Elaichi powder ground from Kerala green cardamom, for sweets, bakery, tea masala and coffee blends.', { hsCode: '0908.32', packaging: POWDER }),
+  item('indian-spices', 'whole-spices', 'green-cardamom-husk', 'Green Cardamom Husk (Elaichi Chilka)', 'Elettaria cardamomum', ['Dried husk'],
+    'Dry outer skin of green cardamom pods, left when the seeds are taken out — for tea masala, masala blends and extraction.', { hsCode: '0908.32', shelfLife: '12 months' }),
   item('indian-spices', 'spice-powders', 'mace-powder', 'Mace Powder (Javitri)', 'Myristica fragrans (aril)', ['Ground powder'],
     'Javitri powder ground from Kerala mace blades, for sausages, bakery, garam masala and biryani masala.', { hsCode: '0908.22', packaging: POWDER }),
   item('indian-spices', 'spice-powders', 'lakadong-turmeric-powder', 'Lakadong Turmeric Powder', 'Curcuma longa', ['Ground powder'],

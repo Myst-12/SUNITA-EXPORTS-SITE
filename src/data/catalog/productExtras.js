@@ -292,6 +292,14 @@ export const PRODUCT_EXTRAS = {
       q('How long does cardamom powder keep its aroma?', 'It fades faster than whole pods. Buy smaller lots, keep the packs sealed, cool and dark, and check the volatile oil on the lot report.'),
     ],
   },
+  'green-cardamom-husk': {
+    faqs: [
+      q('What is green cardamom husk used for?', 'Tea masala, flavoured tea, masala blends and oil extraction. It gives a lighter aroma than whole pods or seeds.'),
+      q('Can cardamom husk be sold as cardamom powder?', 'No. The Indian food standard (FSSAI 2.9.2) defines cardamom powder as ground seeds with nothing added. If you grind the husk, name it as husk on your label.'),
+      q('What is the HS code of cardamom husk?', 'India’s customs tariff lists cardamom husk at 0908.32.30, under crushed or ground cardamom (0908.32). Confirm the code for your country with your customs broker.'),
+      q('What is elaichi chilka?', 'It is the Hindi name for cardamom husk. Chilka means skin or peel.'),
+    ],
+  },
   'mace-powder': {
     faqs: [
       q('Is mace powder the same as nutmeg powder?', 'No. Both come from the same fruit: nutmeg is the seed and mace is the red covering around it. Mace is lighter in taste and colour.'),
