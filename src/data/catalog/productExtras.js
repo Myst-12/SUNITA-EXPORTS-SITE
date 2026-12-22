@@ -216,36 +216,42 @@ export const PRODUCT_EXTRAS = {
   },
   '334-chilli': {
     faqs: [
+      q('How hot is 334 chilli?', 'Medium-hot. Indian exporters usually quote about 18,000–40,000 SHU, with a colour of about 40–80 ASTA. Both change with the season, so we test the lot before shipment.'),
       q('Is 334 the same as Sannam S4 chilli?', 'They are close, and some sellers treat them as one. We list them separately: order 334 if your recipe or label was set on 334, and Sannam S4 if it was set on S4. A sample of the lot settles it.'),
       q('Is 334 chilli good for chilli powder?', 'Yes. It is commonly ground for everyday red chilli powder. For powder, choose stemless and state your colour, heat and mesh.'),
     ],
   },
   's10-chilli': {
     faqs: [
+      q('How hot is S10 chilli?', 'Medium-hot. Indian exporters usually quote about 18,000–40,000 SHU, with a colour of about 40–80 ASTA. That is close to Sannam S4. We test the lot before shipment.'),
       q('What is S10 chilli?', 'S10, or Super 10, is a red chilli traded at Guntur beside Sannam S4. It is ground, crushed or packed whole.'),
       q('S10 or S4: which should I buy?', 'They are used in the same way, so compare the two lots on offer: colour value, heat, pod length and price. We can send samples of both.'),
     ],
   },
   'wonder-hot-chilli': {
     faqs: [
+      q('What is the colour value of Wonder Hot chilli?', 'Indian exporters usually quote about 80–110 ASTA. We test the colour of the lot and send the result before shipment.'),
       q('Is Wonder Hot chilli very hot?', 'Do not rely on the name. Sellers publish very different figures. We test the heat (SHU) of the lot and agree a range with you before shipment.'),
       q('What is Wonder Hot chilli used for?', 'Whole-chilli packs, because the pods are long and deep red, and powders that need more colour.'),
     ],
   },
   'dd-chilli': {
     faqs: [
+      q('How hot is DD chilli?', 'Hot, with strong colour: usually about 30,000–40,000 SHU and 100–140 ASTA. We test both on the lot you buy.'),
       q('What does DD chilli mean?', 'DD stands for Devanur Deluxe, a dark red, slightly wrinkled Indian chilli used by masala makers.'),
-      q('DD or Byadgi: which has less heat?', 'Byadgi. It is a mild chilli bought for colour, at about 8,000–15,000 SHU. DD has more bite. The two can be blended for one powder.'),
+      q('DD or Byadgi: which has less heat?', 'Byadgi. It is a mild chilli bought for colour, at about 8,000–15,000 SHU. DD has more bite, at about 30,000–40,000 SHU. The two can be blended for one powder.'),
     ],
   },
   'mundu-chilli': {
     faqs: [
+      q('How hot is Mundu chilli?', 'Medium. Indian sellers quote about 10,000–35,000 SHU. The range is wide because Ramnad and Anantapur lots differ, so agree a tested range for your lot.'),
       q('What is Mundu chilli called in English?', 'Round chilli. In Tamil it is called gundu milagai, and Ramnad Mundu is the type from Ramanathapuram.'),
       q('Why is Mundu chilli sold whole?', 'South Indian cooks fry the round pods whole in oil. For this use, ask for a low share of broken pods.'),
     ],
   },
   'birds-eye-chilli': {
     faqs: [
+      q('How hot is Indian bird’s eye chilli?', 'Very hot. The Spices Board of India lists it at 0.589% capsaicin, which is about 94,000 SHU, with a colour value of about 42 ASTA. It is bought for heat, not colour.'),
       q('What is dhani chilli?', 'Dhani is the Indian name for bird’s eye chilli: a tiny, very hot chilli of the species Capsicum frutescens.'),
       q('Is Indian bird’s eye chilli the same as Teja?', 'No. Teja (S17) is a larger, slim chilli of the species Capsicum annuum, grown in Telangana and Andhra Pradesh. Bird’s eye pods are much smaller and come from the north-east.'),
     ],
@@ -314,6 +320,7 @@ export const PRODUCT_EXTRAS = {
   },
   'nizamabad-turmeric': {
     faqs: [
+      q('How much curcumin does Nizamabad turmeric have?', 'Usually about 2–4%, depending on the crop and the lot. If you need a minimum, state it with the test method and we select lots to match.'),
       q('What is Nizamabad turmeric best for?', 'Turmeric powder and wholesale trade. It is a volume origin, bought on price as well as colour.'),
       q('Does Sunita Agri Exports process turmeric at Nizamabad?', 'Yes. Our turmeric unit is at Nizamabad, where lots are cleaned, graded, ground where needed and packed.'),
     ],
@@ -326,6 +333,7 @@ export const PRODUCT_EXTRAS = {
   },
   'alleppey-turmeric': {
     faqs: [
+      q('How much curcumin does Alleppey turmeric have?', 'Usually about 4–7%, against about 2–5% for most Indian turmeric. Lakadong from Meghalaya is higher still, at 6.8–7.8%.'),
       q('Why do extractors buy Alleppey turmeric?', 'For its curcumin and deep colour. State the minimum curcumin and the test method (HPLC or spectrophotometric) when you ask for a quote.'),
       q('Is Alleppey turmeric grown in Alleppey?', 'The name comes from the port of Alleppey (Alappuzha) in Kerala, where it was traded. It is a Kerala turmeric.'),
     ],
@@ -362,7 +370,7 @@ export const PRODUCT_EXTRAS = {
   },
   'endo-5-chilli': {
     faqs: [
-      q('How hot is Endo 5 chilli?', 'Medium-hot: typically about 20,000–35,000 SHU, with colour of about 80–110 ASTA.'),
+      q('How hot is Endo 5 chilli?', 'Medium-hot to hot: typically about 30,000–50,000 SHU, with colour of about 80–110 ASTA.'),
       q('Is Endo 5 hotter than Teja?', 'No. Teja is much hotter, at about 75,000–100,000 SHU. Endo 5 is chosen for a bright red colour with moderate heat.'),
     ],
   },

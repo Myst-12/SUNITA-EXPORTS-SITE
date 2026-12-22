@@ -3,7 +3,7 @@ import { products as baseProducts } from './catalog/products.js';
 import { addedProducts, renamedProducts } from './catalog/products-added.js';
 import { productImages } from './catalog/images.js';
 import { PRODUCT_CONTENT } from './catalog/productContent.js';
-import { typicalSpecs } from './catalog/typicalSpecs.js';
+import { typicalSpecs, typicalSupply } from './catalog/typicalSpecs.js';
 
 /**
  * Catalogue API used by pages. Data lives in ./catalog/ (categories + products).
@@ -103,6 +103,7 @@ function normalize(raw) {
     ...p,
     // Typical specifications from the product write-up fill in products that had none listed.
     specifications: Object.keys(p.specifications || {}).length ? p.specifications : PRODUCT_CONTENT[p.slug]?.specs || typicalSpecs(p),
+    ...typicalSupply(p),
     origin: 'India', // owner: every product is listed with origin India
     shortName: n,
     latin,

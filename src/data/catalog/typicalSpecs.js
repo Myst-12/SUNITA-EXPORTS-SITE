@@ -2,6 +2,7 @@
 // plus product values that differ from the group (markers, colour, size). These are usual trade values; final
 // specifications are confirmed per contract and lot with a certificate of analysis (see SPEC_DISCLAIMER).
 // Packaged FMCG is left out on purpose: specifications there belong to each brand.
+import { ITEMS, CONTAINERS } from '../containerLoad.js';
 
 const MICRO = { 'Total Plate Count': 'Max 100,000 cfu/g', 'E. coli': 'Absent in 1 g', Salmonella: 'Absent in 25 g' };
 const HERB = { Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 2.0%', 'Foreign Matter': 'Max 2.0%', Identity: 'Macroscopic, microscopic and TLC', 'Heavy metals': 'Within market limits; tested on request' };
@@ -11,9 +12,9 @@ const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%
 const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
 // Ground chilli: FSSAI 2.9.3 limits; colour and heat are quoted for the whole pods, because the powder also depends on seed content.
 const CHILLI_POWDER = (asta, shu) => ({ 'Colour (ASTA)': `Set per order; whole pods ${asta}`, 'Pungency (SHU)': `Set per order; whole pods ${shu}`, 'Acid Insoluble Ash': 'Max 1.3%', 'Non-volatile ether extract': 'Min 12.0%', 'Crude fibre': 'Max 30.0%', 'Aflatoxin / Ochratoxin': 'Within market limits; tested per lot', 'Sudan Dye (1,2,3,4)': 'Strictly Negative' });
-// Heat and colour of these chillies are not published until the owner confirms figures.
-const HEAT_PER_LOT = { 'Colour (ASTA)': 'Tested per lot', 'Pungency (SHU)': 'Tested per lot' };
-// Curcumin by origin: GI ranges (ICRIER turmeric report) and TNAU for Salem.
+// Heat and colour: ranges published by Indian chilli exporters (S10, 334, DD, Mundu, Endo 5, Wonder Hot) and the Spices Board
+// of India (bird's eye). 'Tested per lot' stays where the published figures disagree or come from one seller only.
+// Curcumin by origin: GI ranges (ICRIER turmeric report), TNAU for Salem, exporters' published ranges for Nizamabad and Alleppey.
 const TURMERIC = { Purity: null, Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' };
 const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', ...MICRO };
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
@@ -92,19 +93,19 @@ export const PRODUCT_SPECS = {
   'resham-patti-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '20,000 – 30,000' },
   'kashmiri-chilli': { ...CHILLI, 'Colour (ASTA)': '120 – 180', 'Pungency (SHU)': '1,000 – 2,000' },
   'wrinkled-273-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '15,000 – 25,000' },
-  'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '20,000 – 35,000' },
+  'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '30,000 – 50,000' },
   'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Seed content': 'With or without seeds', ...MICRO },
-  's10-chilli': { ...CHILLI, ...HEAT_PER_LOT },
-  '334-chilli': { ...CHILLI, ...HEAT_PER_LOT },
-  'wonder-hot-chilli': { ...CHILLI, ...HEAT_PER_LOT },
-  'dd-chilli': { ...CHILLI, ...HEAT_PER_LOT },
-  'mundu-chilli': { ...CHILLI, ...HEAT_PER_LOT },
-  'birds-eye-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  's10-chilli': { ...CHILLI, 'Colour (ASTA)': '40 – 80', 'Pungency (SHU)': '18,000 – 40,000' },
+  '334-chilli': { ...CHILLI, 'Colour (ASTA)': '40 – 80', 'Pungency (SHU)': '18,000 – 40,000' },
+  'wonder-hot-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': 'Tested per lot' },
+  'dd-chilli': { ...CHILLI, 'Colour (ASTA)': '100 – 140', 'Pungency (SHU)': '30,000 – 40,000' },
+  'mundu-chilli': { ...CHILLI, 'Colour (ASTA)': 'Tested per lot', 'Pungency (SHU)': '10,000 – 35,000' },
+  'birds-eye-chilli': { ...CHILLI, 'Colour (ASTA)': 'About 42', 'Pungency (SHU)': 'About 94,000 (capsaicin 0.589%)' },
   'erode-turmeric': { ...TURMERIC, Curcumin: '2.5% – 4.5%' },
   'salem-turmeric': { ...TURMERIC, Curcumin: 'About 4.75%; tested per lot' },
-  'nizamabad-turmeric': { ...TURMERIC, Curcumin: 'Tested per lot' },
+  'nizamabad-turmeric': { ...TURMERIC, Curcumin: '2% – 4%' },
   'rajapuri-turmeric': { ...TURMERIC, Curcumin: '2.8% – 4.3%' },
-  'alleppey-turmeric': { ...TURMERIC, Curcumin: 'Tested per lot' },
+  'alleppey-turmeric': { ...TURMERIC, Curcumin: '4% – 7%' },
   'lakadong-turmeric': { ...TURMERIC, Curcumin: '6.8% – 7.8%' },
   'chilli-seeds': { Purity: 'Min 98%', Moisture: 'Max 10.0%', 'Oil content': '18% – 22%' },
   'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm slices; C&S and TBC to your sieve range' },
@@ -264,7 +265,7 @@ export const PRODUCT_SPECS = {
   'feed-maize': { Moisture: 'Max 14.0%', Protein: 'Min 7.5%' },
   'maize-grits': { 'Particle size': 'Coarse / medium / fine', Fat: 'Max 1.0%' },
   // Superfoods
-  'psyllium-seeds': { Purity: null }, // the group range is for husk
+  'psyllium-seeds': { Purity: '98% / 99%' }, // the group range is for husk
   // Coffee
   'roasted-coffee-beans': { Roast: 'Light to dark', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
   'ground-coffee': { Roast: 'Light to dark', Grind: 'Filter / espresso', Chicory: 'To blend', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
@@ -284,4 +285,24 @@ export function typicalSpecs(p) {
   if (!group && !own) return {};
   const merged = { ...(group || {}), ...(own || {}) };
   return Object.fromEntries(Object.entries(merged).filter(([, v]) => v)); // null removes a group value
+}
+
+// Container load and shelf life of whole goods that list none. Loads are the site's own planning estimates; shelf life is the
+// shortest that exporters publish for whole chilli, and for whole turmeric the same as our turmeric powder.
+const WHOLE_GOODS = [
+  [/-chilli$/, 'chilli', '12 months'],
+  [/(?<!^cut)-turmeric$|^turmeric-fingers$/, 'turmeric', '24 months'],
+  [/^cumin-seeds$/, 'cumin'],
+  [/^coriander-seeds$/, 'coriander'],
+  [/-sesame$/, 'sesame'],
+];
+export function typicalSupply(p) {
+  const goods = p.category === 'herbs-botanicals' ? null : WHOLE_GOODS.find(([re]) => re.test(p.slug));
+  if (!goods) return {};
+  const { vol } = ITEMS.find((i) => i.id === goods[1]);
+  const load = ({ maxT, maxV }) => `approx. ${Math.round(Math.min(maxT, maxV / vol))} MT`;
+  return {
+    containerLoad: { twenty: p.containerLoad?.twenty || load(CONTAINERS['20']), forty: p.containerLoad?.forty || load(CONTAINERS['40']) },
+    shelfLife: p.shelfLife || goods[2],
+  };
 }

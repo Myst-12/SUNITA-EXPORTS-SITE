@@ -53,8 +53,8 @@ export const BUYING_GUIDES = {
       ['Salem', 'Bright yellow-orange fingers with high curcumin.', 'Premium whole-finger buyers and colour-led grinding.'],
       ['Erode', 'Bright, well-polished fingers; the benchmark Indian trade grade.', 'Grinders and wholesalers in most markets.'],
       ['Rajapuri', 'Bold, plump fingers with deep colour (Sangli).', 'Markets that prefer large fingers and strong colour.'],
-      ['Nizamabad', 'Good colour, competitively priced.', 'Grinders and price-led buyers.'],
-      ['Alleppey', 'Deep colour from Kerala, bought for curcumin.', 'Extractors and food colour makers.'],
+      ['Nizamabad', 'Good colour, about 2–4% curcumin, competitively priced.', 'Grinders and price-led buyers.'],
+      ['Alleppey', 'Deep colour from Kerala, about 4–7% curcumin.', 'Extractors and food colour makers.'],
       ['Lakadong', 'High-curcumin turmeric from Meghalaya (6.8–7.8%).', 'Premium packs and extraction.'],
     ],
     price: [

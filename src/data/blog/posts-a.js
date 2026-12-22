@@ -100,12 +100,12 @@ export const postsA = [
       <ul>
         <li><strong><a href="/products/indian-spices/erode-turmeric/">Erode</a> (Tamil Nadu):</strong> short, slightly bent fingers with a deep orange core; 2.5–4.5% curcumin.</li>
         <li><strong><a href="/products/indian-spices/salem-turmeric/">Salem</a> (Tamil Nadu):</strong> bigger rhizomes and longer fingers; about 4.75% for the local type.</li>
-        <li><strong><a href="/products/indian-spices/nizamabad-turmeric/">Nizamabad</a> (Telangana):</strong> the volume origin for powder; curcumin is tested per lot.</li>
+        <li><strong><a href="/products/indian-spices/nizamabad-turmeric/">Nizamabad</a> (Telangana):</strong> the volume origin for powder; usually about 2–4%.</li>
         <li><strong><a href="/products/indian-spices/rajapuri-turmeric/">Rajapuri</a> (Sangli, Maharashtra):</strong> bold, plump fingers; 2.8–4.3% for Sangli turmeric.</li>
-        <li><strong><a href="/products/indian-spices/alleppey-turmeric/">Alleppey</a> (Kerala):</strong> deep colour, bought for extraction and food colour.</li>
+        <li><strong><a href="/products/indian-spices/alleppey-turmeric/">Alleppey</a> (Kerala):</strong> deep colour, bought for extraction and food colour; usually about 4–7%.</li>
         <li><strong><a href="/products/indian-spices/lakadong-turmeric/">Lakadong</a> (Meghalaya):</strong> the highest of the known origins, at 6.8–7.8%.</li>
       </ul>
-      <p>The Erode, Sangli and Lakadong ranges are those of their geographical indications, listed in the <a href="https://icrier.org/pdf/Making-India-the-Global-Hub-for_Turmeric.pdf" target="_blank" rel="noopener noreferrer">ICRIER turmeric report</a>. The Salem figure is from <a href="https://agritech.tnau.ac.in/horticulture/horti_spice_turmeric_varieties.html" target="_blank" rel="noopener noreferrer">Tamil Nadu Agricultural University</a>. A crop can fall outside them, so buy on the lot report.</p>
+      <p>The Erode, Sangli and Lakadong ranges are those of their geographical indications, listed in the <a href="https://icrier.org/pdf/Making-India-the-Global-Hub-for_Turmeric.pdf" target="_blank" rel="noopener noreferrer">ICRIER turmeric report</a>. The Salem figure is from <a href="https://agritech.tnau.ac.in/horticulture/horti_spice_turmeric_varieties.html" target="_blank" rel="noopener noreferrer">Tamil Nadu Agricultural University</a>. The Nizamabad and Alleppey ranges are the ones Indian exporters publish. A crop can fall outside them, so buy on the lot report.</p>
       <h2>Fingers, bulbs and powder</h2>
       <ul>
         <li><strong>Fingers:</strong> the main side shoots, boiled, dried and polished. Preferred for grinding and for whole sale.</li>
@@ -136,17 +136,17 @@ export const postsA = [
       <h2>The main varieties</h2>
       <ul>
         <li><strong><a href="/products/indian-spices/guntur-chilli/">Guntur Sannam (S4)</a>:</strong> also spelled Sanam; the volume chilli from Andhra Pradesh, with medium-high heat and good red colour. Used for chilli powder, sauces and general cooking.</li>
-        <li><strong><a href="/products/indian-spices/s10-chilli/">S10</a> and <a href="/products/indian-spices/334-chilli/">334</a>:</strong> Guntur chillies close to Sannam, sold as separate types. Compare them on the lot: colour, heat, pod length and price.</li>
+        <li><strong><a href="/products/indian-spices/s10-chilli/">S10</a> and <a href="/products/indian-spices/334-chilli/">334</a>:</strong> Guntur chillies close to Sannam, sold as separate types, at about 18,000–40,000 SHU. Compare them on the lot: colour, heat, pod length and price.</li>
         <li><strong><a href="/products/indian-spices/teja-chilli/">Teja (S17)</a>:</strong> small and very hot. Bought for pungency, hot sauces and capsaicin extraction.</li>
         <li><strong><a href="/products/indian-spices/byadgi-chilli/">Byadgi</a>:</strong> from Karnataka; wrinkled skin, deep red colour, low heat. Prized for colour and for paprika oleoresin.</li>
         <li><strong><a href="/products/indian-spices/kashmiri-chilli/">Kashmiri</a>:</strong> bright red with mild heat; used for tandoori dishes and colour in curries.</li>
         <li><strong><a href="/products/indian-spices/resham-patti-chilli/">Resham Patti</a>:</strong> from Gujarat, bought for its mix of colour and heat.</li>
         <li><strong><a href="/products/indian-spices/wonder-hot-chilli/">Wonder Hot</a>:</strong> long, deep red pods from the Warangal and Khammam area of Telangana. Sellers publish very different heat figures, so agree a tested range.</li>
-        <li><strong><a href="/products/indian-spices/dd-chilli/">DD (Devanur Deluxe)</a>:</strong> dark red and slightly wrinkled; ground by masala makers.</li>
+        <li><strong><a href="/products/indian-spices/dd-chilli/">DD (Devanur Deluxe)</a>:</strong> dark red and slightly wrinkled, at about 30,000–40,000 SHU and 100–140 ASTA; ground by masala makers.</li>
         <li><strong><a href="/products/indian-spices/wrinkled-273-chilli/">Wrinkled 273</a>:</strong> long and deeply wrinkled, with medium heat of about 15,000–25,000 SHU. It has more heat than Byadgi and less colour.</li>
-        <li><strong><a href="/products/indian-spices/endo-5-chilli/">Endo 5</a>:</strong> bright red and medium-hot, at about 20,000–35,000 SHU. Used whole, crushed or ground.</li>
-        <li><strong><a href="/products/indian-spices/mundu-chilli/">Mundu (round chilli)</a>:</strong> small, round pods from Tamil Nadu and Anantapur in Andhra Pradesh, fried whole in South Indian cooking.</li>
-        <li><strong><a href="/products/indian-spices/birds-eye-chilli/">Bird’s eye (dhani)</a>:</strong> tiny and very hot, from Mizoram and Manipur. It is a different species, <em>Capsicum frutescens</em>.</li>
+        <li><strong><a href="/products/indian-spices/endo-5-chilli/">Endo 5</a>:</strong> bright red and medium-hot to hot, at about 30,000–50,000 SHU. Used whole, crushed or ground.</li>
+        <li><strong><a href="/products/indian-spices/mundu-chilli/">Mundu (round chilli)</a>:</strong> small, round pods from Tamil Nadu and Anantapur in Andhra Pradesh, fried whole in South Indian cooking. About 10,000–35,000 SHU.</li>
+        <li><strong><a href="/products/indian-spices/birds-eye-chilli/">Bird’s eye (dhani)</a>:</strong> tiny and very hot, from Mizoram and Manipur. It is a different species, <em>Capsicum frutescens</em>, with 0.589% capsaicin (about 94,000 SHU) in the Spices Board’s figures.</li>
       </ul>
       <h2>How chillies are specified</h2>
       <p><strong>Colour</strong> is measured in ASTA units: the higher the number, the deeper the red. <strong>Heat</strong> is measured in Scoville heat units (SHU) or as capsaicin content. Buyers also state whether they want the stem on or off (stemless chillies cost more but save labour), the share of broken pods allowed, moisture, and aflatoxin limits.</p>
