@@ -136,6 +136,7 @@ export default async function CategoryPage({ params }) {
             ))
           ) : (
             <div className="grid-4">
+              <h2 className="visually-hidden">{name} products</h2>
               {cat.products.map((p, i) => <ProductCard key={p.slug} product={p} priority={i < 4} {...listLink(p)} />)}
             </div>
           )}

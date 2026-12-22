@@ -77,6 +77,7 @@ export default async function CountryPage({ params }) {
 
       <section className={`section-sm ${s.tintLime}`}>
         <div className="container">
+          <h2 className="visually-hidden">Products and ports for {name}</h2>
           <div className={s.features}>
             <div className={s.feature}>
               <span className="icon-tile lime"><Icon name="package" /></span>
