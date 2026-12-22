@@ -19,14 +19,14 @@ const ui = {
   packingText: 'Sacos de 25 y 50 kg a granel, o envases minoristas con su propia marca y etiquetado en el idioma de su mercado.',
   specNote: 'Valores típicos; cada envío incluye un certificado de análisis y podemos suministrar según su especificación.',
   englishVersion: 'Versión en inglés y ficha técnica (PDF)',
-  footer: 'Exportador de especias, arroz, legumbres y alimentos de la India desde Bombay, desde 1994.',
+  footer: 'Exportador de especias, arroz, legumbres y alimentos de la India desde Bombay, desde 2010.',
   productsHubText: 'Estos son nuestros productos más solicitados. Tenemos más de 380 productos: consulte el catálogo completo en inglés o envíenos su lista.',
   fullCatalogue: 'Catálogo completo (inglés)',
   sendList: 'Enviar su lista',
   exportsLead: 'Enviamos a más de 40 países. Cada mercado de abajo tiene una guía detallada (en inglés): puertos, etiquetado y documentos.',
   meta: {
     homeTitle: 'Sunita Agri Exports | Exportador de especias y basmati de India',
-    homeDesc: 'Exportador indio de especias, arroz basmati, legumbres y alimentos desde Bombay desde 1994. Contenedores completos o mixtos, marca propia, FOB/CIF en 24 h.',
+    homeDesc: 'Exportador indio de especias, arroz basmati, legumbres y alimentos desde Bombay desde 2010. Contenedores completos o mixtos, marca propia, FOB/CIF en 24 h.',
     productsTitle: 'Productos: especias, arroz basmati y legumbres de la India',
     productsDesc: 'Comino, cúrcuma, cardamomo, pimienta negra, arroz basmati 1121, garbanzos y mezclas de especias indias, a granel o con su marca.',
     exportsTitle: 'Mercados de exportación',
@@ -63,8 +63,8 @@ const products = {
 
 const home = {
   title: 'Especias y arroz de la India, a todo el mundo',
-  lead: 'Exportamos desde 1994 especias, arroz basmati, legumbres y alimentos de la India, en contenedores completos o mixtos, y con su propia marca si lo desea.',
-  facts: [['Desde 1994', 'exportando'], ['40+ países', 'atendidos'], ['24 horas', 'para una cotización escrita'], ['1 tonelada', 'mínimo por producto a granel']],
+  lead: 'Exportamos desde 2010 especias, arroz basmati, legumbres y alimentos de la India, en contenedores completos o mixtos, y con su propia marca si lo desea.',
+  facts: [['Desde 2010', 'exportando'], ['40+ países', 'atendidos'], ['24 horas', 'para una cotización escrita'], ['1 tonelada', 'mínimo por producto a granel']],
   whyTitle: 'Por qué nos eligen los importadores',
   why: [
     ['Un solo contenedor mixto', 'Especias, arroz, legumbres y productos envasados en un mismo contenedor, con una factura y un juego de documentos.'],

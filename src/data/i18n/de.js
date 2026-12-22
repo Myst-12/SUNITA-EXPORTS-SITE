@@ -19,14 +19,14 @@ const ui = {
   packingText: 'Säcke zu 25 und 50 kg als Bulkware oder Einzelhandelspackungen unter Ihrer eigenen Marke, mit Etikett in der Sprache Ihres Marktes.',
   specNote: 'Typische Werte; jede Lieferung erhält ein Analysezertifikat, und wir liefern auch nach Ihrer Spezifikation.',
   englishVersion: 'Englische Version und Datenblatt (PDF)',
-  footer: 'Exporteur indischer Gewürze, Reis, Hülsenfrüchte und Lebensmittel aus Mumbai seit 1994.',
+  footer: 'Exporteur indischer Gewürze, Reis, Hülsenfrüchte und Lebensmittel aus Mumbai seit 2010.',
   productsHubText: 'Das sind unsere meistgefragten Produkte. Insgesamt führen wir über 380 Produkte: Sehen Sie sich den vollständigen Katalog auf Englisch an oder senden Sie uns Ihre Liste.',
   fullCatalogue: 'Vollständiger Katalog (Englisch)',
   sendList: 'Ihre Liste senden',
   exportsLead: 'Wir liefern in über 40 Länder. Zu jedem Markt unten gibt es einen ausführlichen Leitfaden (auf Englisch): Häfen, Kennzeichnung und Dokumente.',
   meta: {
     homeTitle: 'Sunita Agri Exports | Exporteur für Gewürze und Reis aus Indien',
-    homeDesc: 'Indischer Exporteur von Gewürzen, Basmati-Reis, Hülsenfrüchten und Lebensmitteln aus Mumbai seit 1994. Voll- oder Mischcontainer, FOB/CIF in 24 h.',
+    homeDesc: 'Indischer Exporteur von Gewürzen, Basmati-Reis, Hülsenfrüchten und Lebensmitteln aus Mumbai seit 2010. Voll- oder Mischcontainer, FOB/CIF in 24 h.',
     productsTitle: 'Produkte: Gewürze, Basmati-Reis und Hülsenfrüchte aus Indien',
     productsDesc: 'Kreuzkümmel, Kurkuma, Kardamom, schwarzer Pfeffer, Basmati-Reis 1121, Kichererbsen und indische Gewürzmischungen, lose oder unter Ihrer Marke.',
     exportsTitle: 'Exportmärkte',
@@ -63,8 +63,8 @@ const products = {
 
 const home = {
   title: 'Gewürze und Reis aus Indien, weltweit geliefert',
-  lead: 'Seit 1994 exportieren wir indische Gewürze, Basmati-Reis, Hülsenfrüchte und Lebensmittel, in vollen oder gemischten Containern und auf Wunsch unter Ihrer eigenen Marke.',
-  facts: [['Seit 1994', 'im Export'], ['40+ Länder', 'beliefert'], ['24 Stunden', 'bis zum schriftlichen Angebot'], ['1 Tonne', 'Mindestmenge je Bulkprodukt']],
+  lead: 'Seit 2010 exportieren wir indische Gewürze, Basmati-Reis, Hülsenfrüchte und Lebensmittel, in vollen oder gemischten Containern und auf Wunsch unter Ihrer eigenen Marke.',
+  facts: [['Seit 2010', 'im Export'], ['40+ Länder', 'beliefert'], ['24 Stunden', 'bis zum schriftlichen Angebot'], ['1 Tonne', 'Mindestmenge je Bulkprodukt']],
   whyTitle: 'Warum Importeure bei uns kaufen',
   why: [
     ['Ein gemischter Container', 'Gewürze, Reis, Hülsenfrüchte und verpackte Waren in einem Container, mit einer Rechnung und einem Satz Dokumente.'],

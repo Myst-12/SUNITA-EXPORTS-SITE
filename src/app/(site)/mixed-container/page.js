@@ -45,7 +45,7 @@ export default function MixedContainerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: 'Product categories that can share one container', path: '/mixed-container/', items: productCategories.map((c) => ({ name: c.name, path: `/products/${c.slug}/` })) })) }} />
       <PageHero
         crumbs={[{ label: 'Mixed Container', href: '/mixed-container/' }]}
-        eyebrow="Our speciality since 1994"
+        eyebrow="Our speciality since 2010"
         title="Many products. One container. One supplier."
         lead="Combine whole and ground spices, rice, pulses, oilseeds and Indian FMCG groceries in a single 20 ft or 40 ft load — consolidated, documented and shipped from Mumbai."
         image="/images/scenes/port-day.webp"

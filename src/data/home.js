@@ -6,7 +6,7 @@ export const HOME = {
     // Phones show the short lead and only the first part of the trust line, so the first screen isn't crowded.
     leadShort: 'Spices, rice, pulses and Indian groceries, packed in bulk, under your own label or in one mixed container.',
     // The Star Export House status leads the trust line (it also sits under the name in the header).
-    trust: 'Govt. recognised Star Export House · Since 1994 · 40+ countries',
+    trust: 'Govt. recognised Star Export House · Since 2010 · 40+ countries',
     certs: 'ISO 22000 · ISO 9001 · Kosher · FSSAI · APEDA · Spices Board',
     ctaQuote: 'Get a quote',
     cta: 'Explore our products',
@@ -35,7 +35,7 @@ export const HOME = {
   directors: {
     quote: 'We’re a business bringing the taste of India’s farms to kitchens around the world — and every buyer is treated like family.',
     paras: [
-      'We started Sunita Agri Exports in 1994 with one promise to our buyers: what we show in the sample is what arrives in the container. Today, that promise still decides how we source, grade and pack every order.',
+      'We started Sunita Agri Exports in 2010 with one promise to our buyers: what we show in the sample is what arrives in the container. Today, that promise still decides how we source, grade and pack every order.',
       'Whether you buy one mixed container of groceries or a full load of spices, you deal with us directly — one team in Mumbai answering for quality, timing and paperwork.',
     ],
     sign: 'Alok Dhanuka & Ankit Dhanuka, Directors',

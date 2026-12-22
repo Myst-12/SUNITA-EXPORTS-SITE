@@ -38,7 +38,7 @@ export const postsD = [
       <h2>10. One accountable contact</h2>
       <p>When something needs fixing, you want one person who answers for quality, timing and documents. Ask who that is before you order.</p>
       <h2>How we work</h2>
-      <p>Sunita Agri Exports is a Spices Board registered <a href="/indian-spices-exporter/">spices exporter in India</a>, exporting from Mumbai since 1994. We send a sample from the lot, a specification sheet for every product and a certificate of analysis with every container.</p>
+      <p>Sunita Agri Exports is a Spices Board registered <a href="/indian-spices-exporter/">spices exporter in India</a>, exporting from Mumbai since 2010. We send a sample from the lot, a specification sheet for every product and a certificate of analysis with every container.</p>
     `,
   },
   {

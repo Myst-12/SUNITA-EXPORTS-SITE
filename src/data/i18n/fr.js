@@ -19,14 +19,14 @@ const ui = {
   packingText: 'Sacs de 25 et 50 kg pour le vrac, ou emballages de détail à votre marque, avec étiquetage dans la langue de votre marché.',
   specNote: 'Valeurs typiques ; un certificat d’analyse accompagne chaque expédition et nous pouvons livrer selon votre cahier des charges.',
   englishVersion: 'Version anglaise et fiche technique (PDF)',
-  footer: 'Exportateur d’épices, de riz, de légumineuses et de produits alimentaires indiens depuis Mumbai, depuis 1994.',
+  footer: 'Exportateur d’épices, de riz, de légumineuses et de produits alimentaires indiens depuis Mumbai, depuis 2010.',
   productsHubText: 'Voici nos produits les plus demandés. Notre gamme compte plus de 380 produits : consultez le catalogue complet en anglais ou envoyez-nous votre liste.',
   fullCatalogue: 'Catalogue complet (anglais)',
   sendList: 'Envoyer votre liste',
   exportsLead: 'Nous expédions vers plus de 40 pays. Chaque marché ci-dessous dispose d’un guide détaillé (en anglais) : ports, étiquetage et documents.',
   meta: {
     homeTitle: 'Sunita Agri Exports | Exportateur d’épices et de basmati d’Inde',
-    homeDesc: 'Exportateur indien d’épices, de riz basmati, de légumineuses et d’aliments à Mumbai depuis 1994. Conteneurs complets ou mixtes, marque privée, FOB/CIF en 24 h.',
+    homeDesc: 'Exportateur indien d’épices, de riz basmati, de légumineuses et d’aliments à Mumbai depuis 2010. Conteneurs complets ou mixtes, marque privée, FOB/CIF en 24 h.',
     productsTitle: 'Produits : épices, riz basmati et légumineuses d’Inde',
     productsDesc: 'Cumin, curcuma, cardamome, poivre noir, riz basmati 1121, pois chiches et mélanges d’épices indiens, en vrac ou sous votre marque.',
     exportsTitle: 'Marchés d’exportation',
@@ -63,8 +63,8 @@ const products = {
 
 const home = {
   title: 'Épices et riz d’Inde, expédiés dans le monde entier',
-  lead: 'Nous exportons depuis 1994 épices, riz basmati, légumineuses et produits alimentaires indiens, en conteneurs complets ou mixtes, et sous votre marque si vous le souhaitez.',
-  facts: [['Depuis 1994', 'à l’export'], ['40+ pays', 'desservis'], ['24 heures', 'pour un devis écrit'], ['1 tonne', 'minimum par produit en vrac']],
+  lead: 'Nous exportons depuis 2010 épices, riz basmati, légumineuses et produits alimentaires indiens, en conteneurs complets ou mixtes, et sous votre marque si vous le souhaitez.',
+  facts: [['Depuis 2010', 'à l’export'], ['40+ pays', 'desservis'], ['24 heures', 'pour un devis écrit'], ['1 tonne', 'minimum par produit en vrac']],
   whyTitle: 'Pourquoi les importateurs nous choisissent',
   why: [
     ['Un seul conteneur mixte', 'Épices, riz, légumineuses et produits emballés dans un même conteneur, avec une seule facture et un seul jeu de documents.'],

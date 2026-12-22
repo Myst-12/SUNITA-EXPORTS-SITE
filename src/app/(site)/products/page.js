@@ -29,7 +29,7 @@ export default function ProductsPage() {
           <Breadcrumb inline items={[{ label: 'Products', href: '/products/' }]} />
           <h1>Indian Agri Products Exporter</h1>
           <p className="lead">
-            {products.length} products exported from Mumbai since 1994: spices, herbs and botanicals, dehydrated onion and garlic, coconut, pulses, rice,
+            {products.length} products exported from Mumbai since 2010: spices, herbs and botanicals, dehydrated onion and garlic, coconut, pulses, rice,
             flours, oilseeds, coffee, superfoods, feeds, jaggery, raisins and Indian FMCG — every product with a specification
             sheet and a quote button.
           </p>
