@@ -127,7 +127,7 @@ export default function InquiryForm({ product = '' }) {
         {ref && <p>Your reference: <strong>{ref}</strong>. Please quote it in any reply.</p>}
         <p>Our export team will reply to <strong>{data.email}</strong> within 24 hours (Mon–Sat). For anything urgent, message us on WhatsApp.</p>
         <div className="btn-row">
-          <a href={whatsappLink(`Hello, following up on ${ref}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp"><Icon name="whatsapp" /> WhatsApp {CONTACT.quotePhone.display}</a>
+          <a href={whatsappLink(`Hello, following up on ${ref}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp"><Icon name="whatsapp" /> WhatsApp {CONTACT.whatsappDisplay}</a>
           <button type="button" className="btn btn-outline" onClick={() => { setData(EMPTY); setLines([{ ...LINE }]); setRef(''); setStatus('idle'); }}>Send another enquiry</button>
         </div>
       </div>

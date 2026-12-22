@@ -12,7 +12,7 @@ import { enAlternates } from '@/lib/i18n';
 export const metadata = {
   title: 'Get an Export Quote for Indian Food',
   description:
-    'Request an export price for Indian spices, rice, pulses or a mixed FMCG container. FOB, CFR or CIF quotes within 24 hours. WhatsApp +91 81692 82942.',
+    'Request an export price for Indian spices, rice, pulses or a mixed FMCG container. FOB, CFR or CIF quotes within 24 hours. WhatsApp +91 90047 57453.',
   alternates: enAlternates('/contact/'),
 };
 
