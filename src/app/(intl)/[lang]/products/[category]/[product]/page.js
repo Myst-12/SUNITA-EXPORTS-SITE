@@ -37,6 +37,10 @@ export default async function LangProduct({ params }) {
   if (!p) notFound();
   const { ui, specLabels } = TEXT[lang];
   const specs = Object.entries(p.specifications || {});
+  // The next six in catalogue order, wrapping round, so every translated product gets six inbound links.
+  const all = langProducts(lang);
+  const at = all.findIndex((x) => x.slug === p.slug && x.category === p.category);
+  const more = Array.from({ length: Math.min(6, all.length - 1) }, (_, i) => all[(at + i + 1) % all.length]);
   const path = `/products/${p.category}/${p.slug}/`;
   const ld = {
     '@context': 'https://schema.org', '@type': 'Product', name: p.t.name, alternateName: p.name, inLanguage: lang,
@@ -79,6 +83,10 @@ export default async function LangProduct({ params }) {
         <div style={{ marginTop: 32, maxWidth: 820 }}>
           <h2 className={s.h2}>{ui.packing}</h2>
           <p className={s.text}>{ui.packingText}</p>
+          <h2 className={s.h2}>{ui.nav[1][1]}</h2>
+          <div className="chip-row">
+            {more.map((x) => <Link key={x.slug} href={`/${lang}/products/${x.category}/${x.slug}/`} className="chip">{x.t.name}</Link>)}
+          </div>
           <p className={s.note}><a href={path} hrefLang="en">{ui.englishVersion}</a></p>
         </div>
       </div>

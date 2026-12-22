@@ -28,6 +28,8 @@ const OURS = {
 // Slugs, not {href,label}: SpecialistLanding only shows related pages it can look up.
 const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-indian-food-exporters', 'best-indian-grocery-exporter', 'mixed-container-supplier-india'];
 
+const TOPS = ['spices', 'cumin-seeds', 'turmeric', 'red-chilli', 'sesame-seeds'].map((s) => `top-${s}-exporters-in-india`);
+
 const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs }) => ({
   slug, category, crumb, metaTitle, description, keywords, h1, lead,
   eyebrow: 'Buyer guide',
@@ -39,7 +41,7 @@ const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywor
   table: { title: 'Products buyers ask about', groups: [{ title: 'Popular lines', slugs }] },
   featured: slugs.slice(0, 4),
   guides: ['export-documents-for-indian-food-imports', 'fob-cfr-cif-explained-for-food-buyers', 'mixed-container-checklist-for-importers'],
-  related: GUIDES.filter((s) => s !== slug),
+  related: [...GUIDES, ...TOPS].filter((s) => s !== slug),
   faqs: [...faqs, ...commonFaqs(what, { steam: false })],
 });
 
