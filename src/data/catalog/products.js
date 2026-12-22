@@ -530,9 +530,9 @@ export const products = [
     "description": "Kerala nutmeg graded by count per pound, supplied shelled or in shell for grinding, bakery and spice blends.",
     "specifications": {
       "Moisture": "Max 10.0%",
-      "Volatile Oil": "Min 6.0% v/w",
+      "Volatile Oil": "Min 6.5% v/w",
       "Aflatoxin": "Within market limits; tested per lot",
-      "Foreign Matter": "Max 0.5%",
+      "Foreign Matter": "Absent",
       "Mouldy kernels": "Max 1.0%"
     },
     "shelfLife": "24 months",
@@ -776,7 +776,7 @@ export const products = [
       "Total Ash": "Max 8.0%",
       "Acid Insoluble Ash": "Max 1.0%",
       "Lead (Pb)": "Within market limits (EU: max 1.50 mg/kg); tested per lot",
-      "Starch/Foreign Matter": "Nil (100% Pure)"
+      "Starch/Foreign Matter": "No added starch or foreign matter"
     },
     "shelfLife": "24 months",
     "packaging": [
@@ -857,7 +857,7 @@ export const products = [
       "Pungency": "20,000 - 80,000 SHU (customized)",
       "ASTA Color": "80 - 130 ASTA (customized)",
       "Acid Insoluble Ash": "Max 1.25%",
-      "Aflatoxin / Ochratoxin": "Below detection limit / FDA compliant",
+      "Aflatoxin / Ochratoxin": "Within market limits; tested per lot",
       "Sudan Dye (1,2,3,4)": "Strictly Negative"
     },
     "shelfLife": "12 months",

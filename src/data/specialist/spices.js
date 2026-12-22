@@ -172,7 +172,7 @@ export const SPICE_PAGES = [
         title: 'Curcumin, colour and what to specify',
         list: [
           'Curcumin: usually about 2% to 5% depending on origin. Grinders and colour buyers look for higher curcumin; whole-finger packers look at size and polish.',
-          'Moisture: typically max 10% for fingers and lower for powder.',
+          'Moisture: typically max 10% for fingers and powder.',
           'Lead and other heavy metals: tested per lot, to rule out added colours.',
           'Pesticide residues, aflatoxin and microbiology: tested against your market’s limits; steam sterilisation on request.',
         ],
