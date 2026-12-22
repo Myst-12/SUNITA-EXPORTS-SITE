@@ -8,7 +8,7 @@ const HERB = { Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble A
 const PULSE = { Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged / discoloured': 'Max 2.0%', 'Weevilled grains': 'Max 1.0%', 'Other edible grains': 'Max 1.0%', Cleaning: 'Machine-cleaned / Sortex' };
 const SEEDSPICE = { Purity: '99% / 99.5% (Sortex on request)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 9.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%' };
 const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
-const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
+const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
 const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', ...MICRO };
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
 const BASMATI = { 'Average grain length': 'Min 7.0 mm', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 90% basmati', 'Damaged / discoloured': 'Max 1.0%', Ageing: '6 – 12 months on request' };
@@ -66,11 +66,13 @@ export const GROUP_SPECS = {
 
 // Values that differ from the group for a particular product.
 export const PRODUCT_SPECS = {
-  // Spices
+  // Spices: chilli, mace, nutmeg, coriander, black cardamom and ginger follow FSSAI chapter 2.9 (01.08.2025)
   // Purity: null where the group's Sortex seed purity does not fit (pods, bark, blades, slices)
-  'black-cardamom': { Purity: null, Size: '15 mm+ / 12–15 mm', Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w' },
+  'black-cardamom': { Purity: null, Size: '15 mm+ / 12–15 mm', Moisture: 'Max 12.0%', 'Total Ash': 'Max 8.0%', 'Volatile Oil': 'Min 1.5% v/w' },
   cassia: { Purity: null, Thickness: '1 – 3 mm bark', 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 13.0%' },
-  mace: { Purity: null, Colour: 'Orange-red', 'Volatile Oil': 'Min 5.0% v/w', Moisture: 'Max 10.0%' },
+  mace: { Purity: null, Colour: 'Orange-red', 'Volatile Oil': 'Min 7.5% v/w', Moisture: 'Max 10.0%', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Foreign Matter': 'Max 0.5%' },
+  'nutmeg-powder': { Moisture: 'Max 8.0%', 'Total Ash': 'Max 3.0%', 'Acid Insoluble Ash': 'Max 0.5%' },
+  'coriander-powder': { Moisture: 'Max 9.0%', 'Total Ash': 'Max 7.0%' },
   'dry-ginger': { Purity: null, Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w', 'Total Ash': 'Max 8.0%' },
   'byadgi-chilli': { ...CHILLI, 'Colour (ASTA)': '150 – 200', 'Pungency (SHU)': '8,000 – 15,000' },
   'teja-chilli': { ...CHILLI, 'Colour (ASTA)': '60 – 90', 'Pungency (SHU)': '75,000 – 100,000' },
@@ -78,10 +80,10 @@ export const PRODUCT_SPECS = {
   'kashmiri-chilli': { ...CHILLI, 'Colour (ASTA)': '120 – 180', 'Pungency (SHU)': '1,000 – 2,000' },
   'wrinkled-273-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '15,000 – 25,000' },
   'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '20,000 – 35,000' },
-  'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Seed content': 'With or without seeds', ...MICRO },
+  'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Seed content': 'With or without seeds', ...MICRO },
   'chilli-seeds': { Purity: 'Min 98%', Moisture: 'Max 10.0%', 'Oil content': '18% – 22%' },
-  'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
-  'cut-ginger': { Purity: null, 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
+  'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },
+  'cut-ginger': { Purity: null, 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },
   tamarind: { Purity: null, 'Acid Insoluble Ash': null, Moisture: 'Max 20.0%', 'Seeds & fibre': 'Max 2% (seedless pulp)', Acidity: '12% – 16% (as tartaric acid)' },
   'shahi-jeera': { Purity: 'Min 99%', 'Volatile Oil': 'Min 3.0% v/w', Moisture: 'Max 10.0%' },
   'nigella-seeds': { Purity: '99% / 99.5% Sortex', Moisture: 'Max 8.0%', 'Volatile Oil': 'Min 0.5% v/w' },
@@ -215,7 +217,7 @@ export const PRODUCT_SPECS = {
   'wheat-bran': { Protein: '14% – 16%', Fibre: '10% – 12%' },
   'rice-bran': { 'Oil content': '14% – 18% (raw)', Protein: '12% – 14%' },
   // Oilseeds and meals
-  'black-sesame': { Purity: '99% / 99.5%', 'Oil content': 'Min 46%', 'Brown seeds': 'Max 3%' },
+  'black-sesame': { Purity: '99% / 99.5%', Moisture: 'Max 6.0%', 'Oil content': 'Min 46%', 'Brown seeds': 'Max 3%' },
   'raw-groundnuts': { Count: '38/42 … 80/90 per oz (Bold / Java)', Moisture: 'Max 7.0%', Aflatoxin: 'Max 4 ppb (EU) / 20 ppb' },
   soybeans: { 'Oil content': 'Min 18%', Protein: 'Min 35%', Moisture: 'Max 12.0%', GMO: 'Non-GM' },
   'niger-seeds': { Purity: 'Min 99%', Germination: 'Heat-treated for bird food on request' },
