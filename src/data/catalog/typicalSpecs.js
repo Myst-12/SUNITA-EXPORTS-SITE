@@ -9,6 +9,10 @@ const PULSE = { Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged / 
 const SEEDSPICE = { Purity: '99% / 99.5% (Sortex on request)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 9.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%' };
 const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
 const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
+// Heat and colour of these chillies are not published until the owner confirms figures.
+const HEAT_PER_LOT = { 'Colour (ASTA)': 'Tested per lot', 'Pungency (SHU)': 'Tested per lot' };
+// Curcumin by origin: GI ranges (ICRIER turmeric report) and TNAU for Salem.
+const TURMERIC = { Purity: null, Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' };
 const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', ...MICRO };
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
 const BASMATI = { 'Average grain length': 'Min 7.0 mm', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 90% basmati', 'Damaged / discoloured': 'Max 1.0%', Ageing: '6 – 12 months on request' };
@@ -81,6 +85,18 @@ export const PRODUCT_SPECS = {
   'wrinkled-273-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '15,000 – 25,000' },
   'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '20,000 – 35,000' },
   'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Seed content': 'With or without seeds', ...MICRO },
+  's10-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  '334-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  'wonder-hot-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  'dd-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  'mundu-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  'birds-eye-chilli': { ...CHILLI, ...HEAT_PER_LOT },
+  'erode-turmeric': { ...TURMERIC, Curcumin: '2.5% – 4.5%' },
+  'salem-turmeric': { ...TURMERIC, Curcumin: 'About 4.75%; tested per lot' },
+  'nizamabad-turmeric': { ...TURMERIC, Curcumin: 'Tested per lot' },
+  'rajapuri-turmeric': { ...TURMERIC, Curcumin: '2.8% – 4.3%' },
+  'alleppey-turmeric': { ...TURMERIC, Curcumin: 'Tested per lot' },
+  'lakadong-turmeric': { ...TURMERIC, Curcumin: '6.8% – 7.8%' },
   'chilli-seeds': { Purity: 'Min 98%', Moisture: 'Max 10.0%', 'Oil content': '18% – 22%' },
   'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },
   'cut-ginger': { Purity: null, 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },

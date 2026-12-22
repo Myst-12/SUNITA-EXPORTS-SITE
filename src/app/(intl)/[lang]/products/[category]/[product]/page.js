@@ -1,6 +1,7 @@
 import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { TEXT } from '@/data/i18n';
+import { specValue } from '@/data/i18n/specValues';
 import { fitTitle } from '@/lib/seoTitle';
 import { langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
@@ -75,7 +76,7 @@ export default async function LangProduct({ params }) {
         {specs.length > 0 && (
           <div style={{ marginTop: 40, maxWidth: 820 }}>
             <h2 className={s.h2}>{ui.specs}</h2>
-            <table className={s.table}><tbody>{specs.map(([k, v]) => <tr key={k}><th scope="row">{specLabels[k] || k}</th><td>{v}</td></tr>)}</tbody></table>
+            <table className={s.table}><tbody>{specs.map(([k, v]) => <tr key={k}><th scope="row">{specLabels[k] || k}</th><td><bdi>{specValue(lang, v)}</bdi></td></tr>)}</tbody></table>
             <p className={s.note}>{ui.specNote}</p>
           </div>
         )}

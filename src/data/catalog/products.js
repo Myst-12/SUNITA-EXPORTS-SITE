@@ -290,14 +290,15 @@ export const products = [
     "grades": [
       "AGEB (Alleppey Green Extra Bold)",
       "AGB (Alleppey Green Bold)",
-      "AGS-1 (Alleppey Green Superior)",
+      "AGS (Alleppey Green Superior)",
+      "AGS-1 (Alleppey Green Shipment Green-1)",
       "Cardamom Seeds (decorticated)"
     ],
-    "description": "Green cardamom pods from the Idukki hills, graded by diameter (6–8 mm+) and colour for retail, sweets, coffee and spice blends.",
+    "description": "Green cardamom pods from the Idukki hills, graded by diameter (4–8 mm+) and colour for retail, sweets, coffee and spice blends.",
     "specifications": {
       "Moisture": "Max 12.0%",
       "Volatile Oil": "Min 4.0% v/w",
-      "Size (Diameter)": "6mm - 7mm - 8mm+ (Bold / Extra Bold)",
+      "Size (Diameter)": "4 – 8 mm+ (by grade)",
       "Immaturity": "Max 2.0% by count",
       "Thrips/Damaged": "Max 1.0% by count",
       "Foreign Matter": "Max 0.5%"
@@ -617,7 +618,9 @@ export const products = [
       "Salem",
       "Erode",
       "Rajapuri",
-      "Nizamabad"
+      "Nizamabad",
+      "Alleppey",
+      "Lakadong"
     ],
     "description": "Boiled, sun-dried and polished turmeric fingers from Sangli, Nizamabad and Erode, graded by curcumin for grinding units and repackers.",
     "specifications": {
@@ -663,8 +666,8 @@ export const products = [
   },
   {
     "slug": "guntur-chilli",
-    "name": "334 / S4 / Sannam / S10 Chilli",
-    "metaTitle": "Guntur Sannam Chilli (S4 / 334) Exporter in India",
+    "name": "Guntur Sannam Chilli (S4)",
+    "metaTitle": "Guntur Sannam Chilli (S4 Sanam) Exporter in India",
     "category": "indian-spices",
     "subcategory": "whole-spices",
     "type": "bulk",
@@ -675,7 +678,7 @@ export const products = [
       "With stem",
       "Stemless"
     ],
-    "description": "Guntur's 334 / S4 / Sannam / S10 chilli — medium-hot with good red colour, India's highest-volume export chilli.",
+    "description": "Guntur's Sannam (S4) chilli — medium-hot with good red colour, India's highest-volume export chilli.",
     "packaging": [
       "25 kg PP or multi-wall paper bags with inner liner",
       "10–20 kg cartons",
@@ -5351,15 +5354,15 @@ export const products = [
       "Hulled"
     ],
     "grades": [
-      "Hulled, auto-dry process",
-      "Hulled, 99.95% purity"
+      "Auto-dry hulled",
+      "99.95% purity hulled"
     ],
     "description": "Mechanically or auto-dry hulled white sesame, Sortex-cleaned for bakery, tahini and confectionery.",
     "specifications": {
       "Purity": "99.9% Sortex Cleaned",
       "Moisture": "Max 6.0%",
-      "Oil Content": "Min 48.0% - 50.0%",
-      "Free Fatty Acids (FFA)": "Max 1.0% - 1.5%",
+      "Oil Content": "Min 48.0%",
+      "Free Fatty Acids (FFA)": "Max 1.5%",
       "Dark Seeds": "Max 0.05% (for Sortex grade)",
       "E. coli / Salmonella": "Absent"
     },

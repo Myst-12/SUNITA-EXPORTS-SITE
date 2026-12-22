@@ -39,7 +39,7 @@ export const PRODUCT_CONTENT = {
     ],
     specs: { Curcumin: '2.0% – 5.0% (by origin)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' },
     faqs: [
-      q('Which turmeric origin has the highest curcumin?', 'Rajapuri and Lakadong-type turmeric are known for high curcumin. Erode and Nizamabad are the volume origins. State your minimum curcumin and we match the origin.'),
+      q('Which turmeric origin has the highest curcumin?', 'Lakadong from Meghalaya, at 6.8–7.8% in its GI range. Alleppey turmeric from Kerala is also bought for curcumin. Erode (2.5–4.5%), Sangli (2.8–4.3%) and Nizamabad are the volume origins. State your minimum curcumin and we match the origin.'),
       q('Do you test turmeric for lead?', 'Yes. Because of lead-chromate adulteration cases in some markets, many buyers ask for a heavy-metals test, and we share it with the certificate of analysis.'),
       q('Fingers or bulbs: which should I buy?', 'Fingers are preferred for grinding and whole sale; bulbs (the central rhizome) are cheaper and also ground.'),
     ],
@@ -68,7 +68,7 @@ export const PRODUCT_CONTENT = {
   },
   'guntur-chilli': {
     overview: [
-      'Guntur chilli from Andhra Pradesh is the volume dried chilli of India, mainly the S4 Sannam / 334 type with medium-high heat and good red colour. Importers use it for chilli powder, sauces, pickles and general cooking, whole or crushed.',
+      'Guntur chilli from Andhra Pradesh is the volume dried chilli of India, mainly the Sannam type, also written Sanam or S4, with medium-high heat and good red colour. Importers use it for chilli powder, sauces, pickles and general cooking, whole or crushed.',
       'Chillies are traded with stem or stemless, graded by colour, pod length and broken percentage. The new crop arrives from January, with peak trading from February to April. Each lot is tested for moisture, aflatoxins and pesticide residues.',
     ],
     specs: { 'Colour (ASTA)': '60 – 100', 'Pungency (SHU)': '25,000 – 40,000', Moisture: 'Max 11.0%', 'Broken pods': 'Max 5%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' },
@@ -80,7 +80,7 @@ export const PRODUCT_CONTENT = {
   },
   'green-cardamom': {
     overview: [
-      'Green cardamom from the Idukki hills of Kerala and neighbouring Tamil Nadu and Karnataka is sorted by pod size (8 mm and above, 7–8 mm, 6–7 mm) and by colour. Large green pods go to Gulf coffee and gifting markets; smaller sizes and seeds are used for grinding and food manufacturing.',
+      'Green cardamom from the Idukki hills of Kerala and neighbouring Tamil Nadu and Karnataka is sorted by pod size (from 8 mm and above down to about 4 mm) and by colour. Large green pods go to Gulf coffee and gifting markets; smaller sizes and seeds are used for grinding and food manufacturing.',
       'We check colour, litre weight, moisture and the share of open or empty pods, and test pesticide residues for EU-bound lots. Prices follow weather and auction results, so we confirm a price validity with each quote.',
     ],
     faqs: [

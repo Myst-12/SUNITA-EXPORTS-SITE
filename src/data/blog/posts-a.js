@@ -26,6 +26,8 @@ export const postsA = [
         <li><strong>Total and acid-insoluble ash:</strong> limits sand and soil.</li>
         <li><strong>Pesticide residues and microbiology:</strong> state the market (EU MRLs, US FDA) so the lot is tested against the right limits; ask for steam sterilisation if you need low microbial counts.</li>
       </ul>
+      <h2>EU border checks on Indian cumin</h2>
+      <p>The EU checks cumin seeds and cumin powder from India in two ways. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 50% of consignments are checked for pesticide residues and 20% for ethylene oxide. For ethylene oxide, each consignment also needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
       <h2>How to choose</h2>
       <p>If you grind, Singapore grade usually gives the best value. If you pack whole seed for supermarkets, choose Europe or Sortex. Whatever you pick, ask for a pre-shipment sample from the actual lot and a certificate of analysis with the container.</p>
     `,
@@ -95,6 +97,15 @@ export const postsA = [
       <p>India grows most of the world's turmeric, and quality varies more by origin and processing than many buyers expect. The two numbers that matter most are curcumin content and safety test results.</p>
       <h2>Origins and curcumin</h2>
       <p>Curcumin, the compound that gives turmeric its colour, commonly ranges from about 2% to 5% depending on variety and region. Erode and Salem turmeric from Tamil Nadu, Rajapuri from Maharashtra, Nizamabad from Telangana and Lakadong from Meghalaya each have their own colour and curcumin profile. Buyers who sell on colour, or who extract curcumin, should state a minimum curcumin percentage and the test method (usually spectrophotometric or HPLC).</p>
+      <ul>
+        <li><strong><a href="/products/indian-spices/erode-turmeric/">Erode</a> (Tamil Nadu):</strong> short, slightly bent fingers with a deep orange core; 2.5–4.5% curcumin.</li>
+        <li><strong><a href="/products/indian-spices/salem-turmeric/">Salem</a> (Tamil Nadu):</strong> bigger rhizomes and longer fingers; about 4.75% for the local type.</li>
+        <li><strong><a href="/products/indian-spices/nizamabad-turmeric/">Nizamabad</a> (Telangana):</strong> the volume origin for powder; curcumin is tested per lot.</li>
+        <li><strong><a href="/products/indian-spices/rajapuri-turmeric/">Rajapuri</a> (Sangli, Maharashtra):</strong> bold, plump fingers; 2.8–4.3% for Sangli turmeric.</li>
+        <li><strong><a href="/products/indian-spices/alleppey-turmeric/">Alleppey</a> (Kerala):</strong> deep colour, bought for extraction and food colour.</li>
+        <li><strong><a href="/products/indian-spices/lakadong-turmeric/">Lakadong</a> (Meghalaya):</strong> the highest of the known origins, at 6.8–7.8%.</li>
+      </ul>
+      <p>The Erode, Sangli and Lakadong ranges are those of their geographical indications, listed in the <a href="https://icrier.org/pdf/Making-India-the-Global-Hub-for_Turmeric.pdf" target="_blank" rel="noopener noreferrer">ICRIER turmeric report</a>. The Salem figure is from <a href="https://agritech.tnau.ac.in/horticulture/horti_spice_turmeric_varieties.html" target="_blank" rel="noopener noreferrer">Tamil Nadu Agricultural University</a>. A crop can fall outside them, so buy on the lot report.</p>
       <h2>Fingers, bulbs and powder</h2>
       <ul>
         <li><strong>Fingers:</strong> the main side shoots, boiled, dried and polished. Preferred for grinding and for whole sale.</li>
@@ -103,6 +114,8 @@ export const postsA = [
       </ul>
       <h2>Safety tests to request</h2>
       <p>Ask for a certificate of analysis covering moisture, total ash, acid-insoluble ash, curcumin, microbiology (Salmonella absent), aflatoxins and pesticide residues against your market's limits. Because some markets have found lead chromate added to fake colour, many buyers now also ask for a heavy-metals test including lead. A reliable exporter will test every lot and share the reports.</p>
+      <h2>EU border checks on Indian turmeric</h2>
+      <p>The EU lists turmeric from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 20% of consignments are checked, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
       <h2>Polished or unpolished</h2>
       <p>Polishing removes the outer skin and gives a smoother, brighter finger. It should be done mechanically, with nothing added. If you want natural, unpolished turmeric for organic or clean-label lines, say so on the order.</p>
       <h2>Plants that are not cooking turmeric</h2>
@@ -122,13 +135,18 @@ export const postsA = [
       <p>India is the largest exporter of dried red chillies, and the varieties differ a lot. Some are bought for heat, some for colour, and some for a balance of both.</p>
       <h2>The main varieties</h2>
       <ul>
-        <li><strong><a href="/products/indian-spices/guntur-chilli/">Guntur Sannam (S4 / 334)</a>:</strong> the volume chilli from Andhra Pradesh, with medium-high heat and good red colour. Used for chilli powder, sauces and general cooking.</li>
+        <li><strong><a href="/products/indian-spices/guntur-chilli/">Guntur Sannam (S4)</a>:</strong> also spelled Sanam; the volume chilli from Andhra Pradesh, with medium-high heat and good red colour. Used for chilli powder, sauces and general cooking.</li>
+        <li><strong><a href="/products/indian-spices/s10-chilli/">S10</a> and <a href="/products/indian-spices/334-chilli/">334</a>:</strong> Guntur chillies close to Sannam, sold as separate types. Compare them on the lot: colour, heat, pod length and price.</li>
         <li><strong><a href="/products/indian-spices/teja-chilli/">Teja (S17)</a>:</strong> small and very hot. Bought for pungency, hot sauces and capsaicin extraction.</li>
         <li><strong><a href="/products/indian-spices/byadgi-chilli/">Byadgi</a>:</strong> from Karnataka; wrinkled skin, deep red colour, low heat. Prized for colour and for paprika oleoresin.</li>
         <li><strong><a href="/products/indian-spices/kashmiri-chilli/">Kashmiri</a>:</strong> bright red with mild heat; used for tandoori dishes and colour in curries.</li>
-        <li><strong><a href="/products/indian-spices/resham-patti-chilli/">Resham Patti</a> and Wonder Hot:</strong> from Gujarat and Karnataka respectively, bought for their mix of colour and heat.</li>
+        <li><strong><a href="/products/indian-spices/resham-patti-chilli/">Resham Patti</a>:</strong> from Gujarat, bought for its mix of colour and heat.</li>
+        <li><strong><a href="/products/indian-spices/wonder-hot-chilli/">Wonder Hot</a>:</strong> long, deep red pods from the Warangal and Khammam area of Telangana. Sellers publish very different heat figures, so agree a tested range.</li>
+        <li><strong><a href="/products/indian-spices/dd-chilli/">DD (Devanur Deluxe)</a>:</strong> dark red and slightly wrinkled; ground by masala makers.</li>
         <li><strong><a href="/products/indian-spices/wrinkled-273-chilli/">Wrinkled 273</a>:</strong> long and deeply wrinkled, with medium heat of about 15,000–25,000 SHU. It has more heat than Byadgi and less colour.</li>
         <li><strong><a href="/products/indian-spices/endo-5-chilli/">Endo 5</a>:</strong> bright red and medium-hot, at about 20,000–35,000 SHU. Used whole, crushed or ground.</li>
+        <li><strong><a href="/products/indian-spices/mundu-chilli/">Mundu (round chilli)</a>:</strong> small, round pods from Tamil Nadu and Anantapur in Andhra Pradesh, fried whole in South Indian cooking.</li>
+        <li><strong><a href="/products/indian-spices/birds-eye-chilli/">Bird’s eye (dhani)</a>:</strong> tiny and very hot, from Mizoram and Manipur. It is a different species, <em>Capsicum frutescens</em>.</li>
       </ul>
       <h2>How chillies are specified</h2>
       <p><strong>Colour</strong> is measured in ASTA units: the higher the number, the deeper the red. <strong>Heat</strong> is measured in Scoville heat units (SHU) or as capsaicin content. Buyers also state whether they want the stem on or off (stemless chillies cost more but save labour), the share of broken pods allowed, moisture, and aflatoxin limits.</p>
@@ -138,6 +156,8 @@ export const postsA = [
       <p><a href="/products/indian-spices/red-chilli-flakes/">Red chilli flakes</a> are crushed chillies, sold with or without seeds and cut to the size you state. <a href="/products/indian-spices/chilli-seeds/">Chilli seeds</a> are separated during destemming and crushing. They go to oil extraction, seasoning blends and feed.</p>
       <h2>Food safety</h2>
       <p>Chillies are prone to aflatoxin if dried or stored badly. Ask for test results on every lot, and for steam sterilisation if your market has strict microbiological limits.</p>
+      <h2>EU border checks on Indian chilli</h2>
+      <p>The EU checks dried chilli from India, whole or ground, for ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 20% of consignments are checked. This check does not need an official certificate. The same update ended the extra aflatoxin checks on Indian chilli, but the EU aflatoxin limits still apply. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
     `,
   },
   {

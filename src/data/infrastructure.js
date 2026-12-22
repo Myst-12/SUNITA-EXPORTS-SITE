@@ -47,7 +47,7 @@ export const UNITS = {
 
 const BY_UNIT = {
   unjha: ['cumin-seeds', 'cumin-powder', 'shahi-jeera', 'fennel-seeds', 'fennel-powder', 'coriander-seeds', 'coriander-powder', 'fenugreek-seeds', 'fenugreek-powder', 'ajwain-seeds', 'ajwain-powder', 'mustard-seeds', 'mustard-powder', 'dill-seeds', 'celery-seeds', 'nigella-seeds', 'hulled-white-sesame', 'natural-white-sesame', 'black-sesame'],
-  guntur: ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
-  nizamabad: ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric'],
+  guntur: ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
+  nizamabad: ['turmeric-fingers', 'turmeric-powder', 'nizamabad-turmeric', 'cut-turmeric'],
 };
 export const unitForProduct = (slug) => Object.keys(BY_UNIT).find((u) => BY_UNIT[u].includes(slug)) || null;

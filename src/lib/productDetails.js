@@ -44,7 +44,7 @@ export function detailRows(p) {
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
     bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
-    bulk && ['Moisture', specValue(p, /moisture/i) || PER_CONTRACT],
+    bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
     bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^count/i) || PER_CONTRACT],
     ['Packing', `${p.packaging.join('; ')}${bulk ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],

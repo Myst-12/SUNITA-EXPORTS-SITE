@@ -1,5 +1,5 @@
 import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress, ukAddress } from '@/config/site';
-import { productCategories, getAllProducts } from '@/data/products';
+import { productCategories, getAllProducts, productUrl } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
 import { SPECIALIST_PAGES } from '@/data/specialist';
@@ -7,6 +7,9 @@ import { TEXT } from '@/data/i18n';
 import { LANG_CODES } from '@/lib/i18n';
 
 export const dynamic = 'force-static';
+
+// Every form and variety of the ten main products, matched on the product's address.
+const MAIN = [['Red chilli', /chilli/], ['Turmeric', /turmeric|curcumin/], ['Coriander', /coriander/], ['Cumin', /^cumin|shahi-jeera/], ['Sesame', /sesame/], ['Psyllium', /psyllium/], ['Nutmeg and mace', /nutmeg|^mace$/], ['Cardamom', /cardamom/], ['Tamarind', /tamarind/], ['Ginger', /ginger/]];
 
 // Short plain-language index for AI assistants and LLM crawlers (llmstxt.org convention), kept under ~10 KB.
 // The full catalogue (every product and spec sheet, every guide) is /llms-full.txt.
@@ -45,6 +48,9 @@ export function GET() {
     '',
     '## Exporter pages (one per product)',
     ...SPECIALIST_PAGES.map((p) => `- [${p.quote}](${SITE_URL}/${p.slug}/)`),
+    '',
+    '## Forms and varieties of our main products',
+    ...MAIN.map(([name, slugs]) => `- ${name}: ${getAllProducts().filter((p) => slugs.test(p.slug)).map((p) => `[${p.name}](${SITE_URL}${productUrl(p)})`).join(', ')}`),
     '',
     '## Services',
     `- [Mixed container consolidation](${SITE_URL}/mixed-container/)`,

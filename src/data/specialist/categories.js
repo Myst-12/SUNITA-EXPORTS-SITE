@@ -355,7 +355,7 @@ export const CATEGORY_PAGES = [
     description: 'Psyllium husk exporter in India: 85% to 99% purity husk and powder, seeds, plus moringa powder, basil seeds, makhana and quinoa. Tested, FOB/CIF Mumbai.',
     keywords: ['psyllium husk exporter in India', 'psyllium husk supplier India', 'isabgol exporter', 'psyllium husk powder 99%', 'moringa powder exporter India', 'basil seeds exporter', 'makhana exporter India', 'superfoods exporter India'],
     eyebrow: 'Psyllium · moringa · superfoods',
-    h1: 'Psyllium husk and superfoods exporter in India',
+    h1: 'Psyllium husk exporter in India',
     lead: 'Psyllium husk and powder from 85% to 99% purity, psyllium seeds, moringa leaf powder, basil seeds, makhana, quinoa and amaranth.',
     image: '/images/catalog/psyllium-husk.webp',
     imageAlt: 'Psyllium husk',

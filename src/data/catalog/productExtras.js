@@ -211,13 +211,85 @@ export const PRODUCT_EXTRAS = {
   // ── Forms and varieties of the ten priority products (batch 1) ──
   'guntur-chilli': {
     faqs: [
-      q('Is Guntur Sannam the same as S4 or 334 chilli?', 'In the export trade these names are sold as one class: medium-hot Guntur chillies with good red colour, offered as Sannam, S4, 334 or S10. Name the type on your order if your recipe depends on one.'),
+      q('Is Guntur Sannam the same as S4 chilli?', 'Yes. Sannam, also spelled Sanam, and S4 are two names for the same Guntur chilli. 334 and S10 are close to it and are sold as separate items, so name the type on your order.'),
+    ],
+  },
+  '334-chilli': {
+    faqs: [
+      q('Is 334 the same as Sannam S4 chilli?', 'They are close, and some sellers treat them as one. We list them separately: order 334 if your recipe or label was set on 334, and Sannam S4 if it was set on S4. A sample of the lot settles it.'),
+      q('Is 334 chilli good for chilli powder?', 'Yes. It is commonly ground for everyday red chilli powder. For powder, choose stemless and state your colour, heat and mesh.'),
+    ],
+  },
+  's10-chilli': {
+    faqs: [
+      q('What is S10 chilli?', 'S10, or Super 10, is a red chilli traded at Guntur beside Sannam S4. It is ground, crushed or packed whole.'),
+      q('S10 or S4: which should I buy?', 'They are used in the same way, so compare the two lots on offer: colour value, heat, pod length and price. We can send samples of both.'),
+    ],
+  },
+  'wonder-hot-chilli': {
+    faqs: [
+      q('Is Wonder Hot chilli very hot?', 'Do not rely on the name. Sellers publish very different figures. We test the heat (SHU) of the lot and agree a range with you before shipment.'),
+      q('What is Wonder Hot chilli used for?', 'Whole-chilli packs, because the pods are long and deep red, and powders that need more colour.'),
+    ],
+  },
+  'dd-chilli': {
+    faqs: [
+      q('What does DD chilli mean?', 'DD stands for Devanur Deluxe, a dark red, slightly wrinkled Indian chilli used by masala makers.'),
+      q('DD or Byadgi: which has less heat?', 'Byadgi. It is a mild chilli bought for colour, at about 8,000–15,000 SHU. DD has more bite. The two can be blended for one powder.'),
+    ],
+  },
+  'mundu-chilli': {
+    faqs: [
+      q('What is Mundu chilli called in English?', 'Round chilli. In Tamil it is called gundu milagai, and Ramnad Mundu is the type from Ramanathapuram.'),
+      q('Why is Mundu chilli sold whole?', 'South Indian cooks fry the round pods whole in oil. For this use, ask for a low share of broken pods.'),
+    ],
+  },
+  'birds-eye-chilli': {
+    faqs: [
+      q('What is dhani chilli?', 'Dhani is the Indian name for bird’s eye chilli: a tiny, very hot chilli of the species Capsicum frutescens.'),
+      q('Is Indian bird’s eye chilli the same as Teja?', 'No. Teja (S17) is a larger, slim chilli of the species Capsicum annuum, grown in Telangana and Andhra Pradesh. Bird’s eye pods are much smaller and come from the north-east.'),
+    ],
+  },
+  'erode-turmeric': {
+    faqs: [
+      q('How much curcumin does Erode turmeric have?', 'The geographical indication (GI) range is 2.5–4.5%. Tell us your minimum and we test the lot against it.'),
+      q('What is the difference between Erode and Salem turmeric?', 'Both come from Tamil Nadu. Erode fingers are shorter and slightly bent. Salem has bigger rhizomes and longer fingers.'),
+    ],
+  },
+  'salem-turmeric': {
+    faqs: [
+      q('Does Salem turmeric have more curcumin than Erode turmeric?', 'Often, yes. Tamil Nadu Agricultural University lists Salem local at about 4.75% and Erode local at 3.9%. The lot result decides, so ask for the report.'),
+      q('Who should buy Salem turmeric?', 'Packers who sell whole fingers, because the fingers are long and even, and grinders who want strong colour.'),
+    ],
+  },
+  'nizamabad-turmeric': {
+    faqs: [
+      q('What is Nizamabad turmeric best for?', 'Turmeric powder and wholesale trade. It is a volume origin, bought on price as well as colour.'),
+      q('Does Sunita Agri Exports process turmeric at Nizamabad?', 'Yes. Our turmeric unit is at Nizamabad, where lots are cleaned, graded, ground where needed and packed.'),
+    ],
+  },
+  'rajapuri-turmeric': {
+    faqs: [
+      q('Is Rajapuri turmeric the same as Sangli turmeric?', 'Rajapuri is a type of turmeric and Sangli is the market in Maharashtra where it is traded, so buyers often use both names for the same goods.'),
+      q('How much curcumin does Sangli turmeric have?', 'The geographical indication (GI) range for Sangli turmeric is 2.8–4.3%. We confirm the figure on the lot you buy.'),
+    ],
+  },
+  'alleppey-turmeric': {
+    faqs: [
+      q('Why do extractors buy Alleppey turmeric?', 'For its curcumin and deep colour. State the minimum curcumin and the test method (HPLC or spectrophotometric) when you ask for a quote.'),
+      q('Is Alleppey turmeric grown in Alleppey?', 'The name comes from the port of Alleppey (Alappuzha) in Kerala, where it was traded. It is a Kerala turmeric.'),
+    ],
+  },
+  'lakadong-turmeric': {
+    faqs: [
+      q('Why does Lakadong turmeric cost more?', 'The crop is small, comes from one hilly area of Meghalaya and carries about 6.8–7.8% curcumin, well above most Indian turmeric.'),
+      q('Can I get Lakadong turmeric as powder?', 'Yes. Ask for a curcumin test on the powder itself, because it is the figure your label or recipe depends on.'),
     ],
   },
   'teja-chilli': {
     faqs: [
       q('Is Teja chilli spicy?', 'Yes, very. Teja (S17) is one of the hottest Indian chillies, typically about 75,000–100,000 SHU. It is bought for heat rather than colour, which is usually about 60–90 ASTA.'),
-      q('What is the difference between Teja and Guntur Sannam chilli?', 'Teja is smaller and much hotter. Sannam (S4 / 334) is medium-hot with good red colour and suits general chilli powder and whole-chilli packs. Teja is added when a blend needs more heat.'),
+      q('What is the difference between Teja and Guntur Sannam chilli?', 'Teja is smaller and much hotter. Sannam (S4) is medium-hot with good red colour and suits general chilli powder and whole-chilli packs. Teja is added when a blend needs more heat.'),
     ],
   },
   'kashmiri-chilli': {

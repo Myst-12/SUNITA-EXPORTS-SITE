@@ -39,6 +39,7 @@ const ui = {
 };
 
 const specLabels = {
+  'Cleaning': 'Очистка', 'Damaged / discoloured': 'Повреждённые / обесцвеченные', 'Other edible grains': 'Другие съедобные зёрна', 'Starch/Foreign Matter': 'Крахмал / посторонние примеси', 'Sudan Dye (1,2,3,4)': 'Красители Судан (1, 2, 3, 4)', 'Thrips/Damaged': 'Повреждённые трипсом / повреждённые', 'Weevilled grains': 'Зёрна, повреждённые долгоносиком',
   Purity: 'Чистота', Moisture: 'Влажность', 'Volatile Oil': 'Эфирное масло', 'Total Ash': 'Общая зола',
   'Acid Insoluble Ash': 'Зола, нерастворимая в кислоте', 'Foreign Matter': 'Посторонние примеси', 'Curcumin Content': 'Содержание куркумина',
   'Lead (Pb)': 'Свинец (Pb)', Pungency: 'Острота (SHU)', 'ASTA Color': 'Цвет (ASTA)', 'Aflatoxin / Ochratoxin': 'Афлатоксин / охратоксин',

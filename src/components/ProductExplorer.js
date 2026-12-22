@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import ProductCard from './ProductCard';
 import Icon from './Icon';
+import { labelInSentence } from '@/lib/sentenceCase';
 import styles from './ProductExplorer.module.css';
 
 // Unfiltered, each category shows its first products (`preview`) and a link to the rest, which keeps this page light.
@@ -71,7 +72,7 @@ export default function ProductExplorer({ preview, total, categories }) {
                 {items.length < count && (
                   <div className={styles.more}>
                     <button type="button" className="btn btn-outline btn-sm" onClick={() => { setCat(c.slug); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>
-                      Show all {count} {c.name.toLowerCase()}
+                      Show all {count} {labelInSentence(c.name)}
                     </button>
                     <a href={`/products/${c.slug}/`} className="link-arrow">{c.name} page <Icon name="arrow-right" /></a>
                   </div>

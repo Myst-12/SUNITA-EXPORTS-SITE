@@ -159,19 +159,19 @@ export const SPICE_PAGES = [
     image: '/images/catalog/turmeric-powder.webp',
     imageAlt: 'Indian turmeric powder',
     quote: 'Turmeric',
-    facts: [{ label: 'Forms', value: 'Fingers, bulbs, cut, powder' }, { label: 'Curcumin', value: 'About 2–5%, by origin' }, { label: 'HS code', value: '0910.30' }, { label: 'Origins', value: 'Erode, Sangli, Nizamabad, Rajapuri' }, FACTS.moq(), FACTS.terms],
+    facts: [{ label: 'Forms', value: 'Fingers, bulbs, cut, powder' }, { label: 'Curcumin', value: 'About 2–5%; Lakadong 6.8–7.8%' }, { label: 'HS code', value: '0910.30' }, { label: 'Origins', value: 'Erode, Salem, Nizamabad, Rajapuri, Alleppey, Lakadong' }, FACTS.moq(), FACTS.terms],
     sections: [
       {
         title: 'India, the home of turmeric',
         paras: [
-          'India grows and exports more turmeric than any other country. We supply it from the main trading origins: Erode and Salem in Tamil Nadu, Sangli and the Rajapuri crop in Maharashtra, and Nizamabad in Telangana. Each origin has its own colour, size and curcumin level, so the origin you choose depends on what you make.',
+          'India grows and exports more turmeric than any other country. We supply it from the main trading origins: Erode and Salem in Tamil Nadu, Sangli and the Rajapuri crop in Maharashtra, and Nizamabad in Telangana, plus Alleppey turmeric from Kerala and Lakadong from Meghalaya. Each origin has its own colour, size and curcumin level, so the origin you choose depends on what you make.',
           'Fingers are boiled, dried and polished (or left unpolished for clean-label lines), then graded for size and colour. Powder is ground from selected fingers to your mesh size; cut turmeric suits tea blends and extraction.',
         ],
       },
       {
         title: 'Curcumin, colour and what to specify',
         list: [
-          'Curcumin: usually about 2% to 5% depending on origin. Grinders and colour buyers look for higher curcumin; whole-finger packers look at size and polish.',
+          'Curcumin: usually about 2% to 5% depending on origin; Lakadong is higher, at 6.8–7.8%. Grinders and colour buyers look for higher curcumin; whole-finger packers look at size and polish.',
           'Moisture: typically max 10% for fingers and powder.',
           'Lead and other heavy metals: tested per lot, to rule out added colours.',
           'Pesticide residues, aflatoxin and microbiology: tested against your market’s limits; steam sterilisation on request.',
@@ -191,12 +191,12 @@ export const SPICE_PAGES = [
       },
       whyUs('turmeric'),
     ],
-    table: { title: 'Turmeric products and specifications', groups: [{ title: 'Turmeric', slugs: ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric', 'curcumin-extract', 'wild-turmeric', 'black-turmeric', 'mango-ginger'] }] },
+    table: { title: 'Turmeric products and specifications', groups: [{ title: 'Turmeric', slugs: ['turmeric-fingers', 'turmeric-powder', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'cut-turmeric', 'curcumin-extract', 'wild-turmeric', 'black-turmeric', 'mango-ginger'] }] },
     featured: ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric', 'curcumin-extract'],
     guides: ['turmeric-powder-vs-fingers-for-importers', 'turmeric-curcumin-what-buyers-check', 'steam-sterilised-spices-explained', 'pesticide-residues-and-eu-mrls-for-spices'],
     related: [...others('turmeric-exporter-in-india'), 'top-turmeric-exporters-in-india'],
     faqs: [
-      q('What curcumin level does Indian turmeric have?', 'Usually about 2% to 5%, depending on origin and crop. Tell us the minimum you need and we offer the origin and lot that meets it, with a test report.'),
+      q('What curcumin level does Indian turmeric have?', 'Usually about 2% to 5%, depending on origin and crop. Lakadong turmeric from Meghalaya is higher, at 6.8–7.8%. Tell us the minimum you need and we offer the origin and lot that meets it, with a test report.'),
       q('Do you test turmeric for lead?', 'Yes. Lead and other heavy metals are tested per lot, along with pesticide residues, aflatoxin and microbiology for your market.'),
       q('Polished or unpolished turmeric fingers?', 'Polished fingers look brighter and are the usual trade form. Unpolished fingers suit clean-label and organic lines. Both are available.'),
       q('Can you supply turmeric powder under my brand?', 'Yes, in pouches, jars or cartons with your artwork, or in 25 kg bags for repacking.'),
@@ -210,7 +210,7 @@ export const SPICE_PAGES = [
     category: 'indian-spices',
     crumb: 'Red chilli exporter',
     metaTitle: 'Red Chilli Exporter & Manufacturer in India',
-    description: 'Red chilli exporters in India: Guntur S4/334, Teja, Byadgi and Kashmiri, whole, crushed and powder, graded by ASTA colour and SHU heat. FOB/CIF Mumbai.',
+    description: 'Red chilli exporters in India: Guntur Sannam S4, Teja, Byadgi and Kashmiri, whole, crushed and powder, graded by ASTA colour and SHU heat. FOB/CIF Mumbai.',
     keywords: ['red chilli exporter in India', 'dry red chilli supplier India', 'Guntur chilli exporter', 'Teja chilli exporter', 'Byadgi chilli supplier', 'red chilli powder exporter in India', 'Kashmiri chilli exporter', 'chilli flakes exporter India', 'red chilli exporters in India', 'red chilli suppliers in India'],
     eyebrow: 'Dried chillies · Guntur · Byadgi',
     h1: 'Red chilli exporter in India — whole, crushed and powder',
@@ -218,7 +218,7 @@ export const SPICE_PAGES = [
     image: '/images/scenes/chilli-drying.webp',
     imageAlt: 'Red chillies drying in the sun',
     quote: 'Red chilli',
-    facts: [{ label: 'Varieties', value: 'S4/334, Teja, Byadgi, Kashmiri' }, { label: 'Graded by', value: 'ASTA colour, SHU heat' }, { label: 'HS code', value: '0904.21 / 0904.22' }, { label: 'New crop', value: 'From about February' }, FACTS.moq(), FACTS.terms],
+    facts: [{ label: 'Varieties', value: 'Sannam S4, S10, 334, Teja, Byadgi, Kashmiri and more' }, { label: 'Graded by', value: 'ASTA colour, SHU heat' }, { label: 'HS code', value: '0904.21 / 0904.22' }, { label: 'New crop', value: 'From about February' }, FACTS.moq(), FACTS.terms],
     sections: [
       {
         title: 'Indian dried chillies, by variety',
@@ -226,10 +226,13 @@ export const SPICE_PAGES = [
           'India is the world’s largest producer and exporter of dried chilli, and Guntur in Andhra Pradesh is its biggest market. The variety you choose decides colour, heat and price, so we start every enquiry with how you use the chilli.',
         ],
         list: [
-          'Guntur S4 / 334 / Sannam: medium heat and good red colour, the most traded Indian chilli.',
+          'Guntur Sannam (S4): medium heat and good red colour, the most traded Indian chilli. S10 and 334 are close to it and sold as separate types.',
           'Teja (S17): very hot, bright red; used for heat in sauces, seasonings and extracts.',
           'Byadgi: deep red with low heat, valued for colour in masalas and oleoresin.',
           'Kashmiri type: mild with rich colour, used in curries and tandoori blends.',
+          'Wonder Hot and DD (Devanur Deluxe): deep red chillies for whole packs and masala powders.',
+          'Mundu (round chilli): fried whole in South Indian cooking.',
+          'Bird’s eye (dhani): tiny and very hot, from the north-east.',
         ],
       },
       {
@@ -246,12 +249,12 @@ export const SPICE_PAGES = [
       },
       whyUs('red chilli'),
     ],
-    table: { title: 'Chilli products and specifications', groups: [{ title: 'Chilli', slugs: ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'] }] },
+    table: { title: 'Chilli products and specifications', groups: [{ title: 'Chilli', slugs: ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'] }] },
     featured: ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'red-chilli-powder'],
     guides: ['red-chilli-powder-asta-shu-sudan-dye', 'indian-chilli-varieties-guide', 'steam-sterilised-spices-explained', 'pesticide-residues-and-eu-mrls-for-spices'],
     related: [...others('red-chilli-exporter-in-india'), 'top-red-chilli-exporters-in-india'],
     faqs: [
-      q('Which Indian chilli is the hottest?', 'Of the main trade varieties, Teja (S17) is the hottest. Guntur S4/334 is medium, while Byadgi and Kashmiri types are mild and bought mainly for colour.'),
+      q('Which Indian chilli is the hottest?', 'Of the main trade varieties, Teja (S17) is the hottest; bird’s eye (dhani) from the north-east is also very hot. Guntur Sannam S4 is medium, while Byadgi and Kashmiri types are mild and bought mainly for colour.'),
       q('Do you test chilli for Sudan dye and aflatoxin?', 'Yes. Lots are tested for Sudan dyes, aflatoxin and pesticide residues against your market’s limits, and the reports are shared before shipment.'),
       q('Can you match a colour and heat specification?', 'Yes. Give us the ASTA and SHU range you need; we choose the variety or blend and confirm with a sample.'),
       q('Do you supply stemless chilli?', 'Yes, most varieties are available with stem or stemless.'),

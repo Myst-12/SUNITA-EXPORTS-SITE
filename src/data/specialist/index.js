@@ -27,8 +27,8 @@ export function specialistForCategory(category) {
 // Product → the single-spice or rice-variety page it belongs to (linked from the product page, above the category page).
 const OWN = {
   'cumin-seeds-exporter-in-india': ['cumin-seeds', 'cumin-powder', 'shahi-jeera'],
-  'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric'],
-  'red-chilli-exporter-in-india': ['guntur-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
+  'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'cut-turmeric'],
+  'red-chilli-exporter-in-india': ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
   'coriander-seeds-exporter-in-india': ['coriander-seeds', 'coriander-powder'],
   'cardamom-exporter-in-india': ['green-cardamom', 'black-cardamom'],
   'black-pepper-exporter-in-india': ['black-pepper', 'black-pepper-powder'],

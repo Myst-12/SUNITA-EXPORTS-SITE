@@ -39,6 +39,7 @@ const ui = {
 };
 
 const specLabels = {
+  'Cleaning': 'Nettoyage', 'Damaged / discoloured': 'Endommagés / décolorés', 'Other edible grains': 'Autres grains comestibles', 'Starch/Foreign Matter': 'Amidon / matières étrangères', 'Sudan Dye (1,2,3,4)': 'Colorants Soudan (1, 2, 3, 4)', 'Thrips/Damaged': 'Attaque de thrips / endommagées', 'Weevilled grains': 'Grains charançonnés',
   Purity: 'Pureté', Moisture: 'Humidité', 'Volatile Oil': 'Huile essentielle', 'Total Ash': 'Cendres totales',
   'Acid Insoluble Ash': 'Cendres insolubles dans l’acide', 'Foreign Matter': 'Matières étrangères', 'Curcumin Content': 'Teneur en curcumine',
   'Lead (Pb)': 'Plomb (Pb)', Pungency: 'Piquant (SHU)', 'ASTA Color': 'Couleur (ASTA)', 'Aflatoxin / Ochratoxin': 'Aflatoxine / ochratoxine',
