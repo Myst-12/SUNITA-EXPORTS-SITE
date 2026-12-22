@@ -294,9 +294,49 @@ const WHOLE_GOODS = [
   [/(?<!^cut)-turmeric$|^turmeric-fingers$/, 'turmeric', '24 months'],
   [/^cumin-seeds$/, 'cumin'],
   [/^coriander-seeds$/, 'coriander'],
+  [/^(black|natural-white)-sesame$/, 'sesame', '12 months'],
   [/-sesame$/, 'sesame'],
 ];
+// Other goods: [20 ft load, 40 ft load, shelf life] as published by Indian exporters for the same product (December 2026).
+// Where sellers disagree, a middle load and the shorter usual shelf life. A gap means no reliable figure was found.
+const SPICE_POWDER = ['approx. 10–12 MT', 'approx. 20–22 MT'];
+const TURMERIC_POWDER = ['approx. 12–14 MT', 'approx. 24–26 MT'];
+const SUPPLY = {
+  'red-chilli-powder': SPICE_POWDER,
+  'kashmiri-chilli-powder': SPICE_POWDER,
+  'byadgi-chilli-powder': SPICE_POWDER,
+  'guntur-chilli-powder': SPICE_POWDER,
+  'teja-chilli-powder': SPICE_POWDER,
+  'dry-ginger-powder': SPICE_POWDER,
+  'coriander-powder': [...SPICE_POWDER, '12 months'],
+  'cumin-powder': [...SPICE_POWDER, '12 months'],
+  'nutmeg-powder': [...SPICE_POWDER, '12 months'],
+  'mace-powder': [...SPICE_POWDER, '18 months'],
+  'turmeric-powder': TURMERIC_POWDER,
+  'lakadong-turmeric-powder': [...TURMERIC_POWDER, '24 months'],
+  'red-chilli-flakes': ['approx. 10 MT', 'approx. 20 MT', '12 months'],
+  'green-cardamom': ['approx. 10 MT', 'approx. 20 MT'],
+  'green-cardamom-powder': ['approx. 10 MT', 'approx. 20 MT', '18 months'],
+  'black-cardamom': ['approx. 10–12 MT', 'approx. 18–22 MT', '18 months'],
+  mace: ['approx. 6–8 MT', 'approx. 14–16 MT', '24 months'],
+  nutmeg: ['approx. 14–15 MT', 'approx. 25 MT'],
+  'dry-ginger': ['approx. 12–14 MT', 'approx. 25 MT', '24 months'],
+  'cut-ginger': ['approx. 12–15 MT', 'approx. 22–25 MT', '24 months'],
+  'shahi-jeera': ['approx. 12 MT', 'approx. 24 MT', '18 months'],
+  tamarind: [null, null, '18 months'],
+  'tamarind-kernel-powder': [null, null, '12 months'],
+  'tamarind-pulp-powder': ['approx. 15 MT', 'approx. 25 MT'],
+  'psyllium-husk': ['approx. 9 MT', 'approx. 20 MT', '18 months'],
+  'psyllium-husk-powder': ['approx. 16–18 MT', 'approx. 25–26 MT', '18 months'],
+  'psyllium-seeds': ['approx. 18–20 MT', 'approx. 26 MT', '24 months'],
+  'curcumin-extract': [null, null, '24 months'],
+  'ginger-extract': [null, null, '36 months'],
+};
 export function typicalSupply(p) {
+  if (SUPPLY[p.slug]) {
+    const [twenty, forty, life] = SUPPLY[p.slug];
+    return { ...(twenty && { containerLoad: p.containerLoad || { twenty, forty } }), shelfLife: p.shelfLife || life };
+  }
   const goods = p.category === 'herbs-botanicals' ? null : WHOLE_GOODS.find(([re]) => re.test(p.slug));
   if (!goods) return {};
   const { vol } = ITEMS.find((i) => i.id === goods[1]);
