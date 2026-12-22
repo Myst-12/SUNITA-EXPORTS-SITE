@@ -58,7 +58,7 @@ const products = {
   '1121-basmati-rice': { category: 'rice', name: 'Riz basmati 1121', description: 'Riz basmati 1121 à grain extra-long, blanc, étuvé (sella) ou doré, d’une longueur moyenne supérieure à 8,3 mm avant cuisson.', uses: 'Biryani, pilafs et restauration.' },
   'split-toor-dal': { category: 'pulses-legumes', name: 'Toor dal (pois d’Angole décortiqués)', description: 'Pois d’Angole décortiqués et cassés, nettoyés, polis ou non polis.', uses: 'Dal, soupes et épiceries indiennes.' },
   'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Pois chiches Kabuli', description: 'Pois chiches blancs Kabuli de 7, 8 et 9 mm, nettoyés et calibrés.', uses: 'Houmous, falafels, conserves et plats cuisinés.' },
-  'garam-masala': { category: 'indian-spices', name: 'Garam masala', description: 'Mélange d’épices indien à base de cumin, coriandre, poivre noir, cardamome, cannelle et clou de girofle, en vrac ou sous votre marque.', uses: 'Restaurants, cuisines centrales et conditionnement de détail.' },
+  'garam-masala': { category: 'indian-spices', name: 'Garam masala (mélange d’épices)', description: 'Mélange d’épices indien à base de cumin, coriandre, poivre noir, cardamome, cannelle et clou de girofle, en vrac ou sous votre marque.', uses: 'Restaurants, cuisines centrales et conditionnement de détail.' },
 };
 
 const home = {
