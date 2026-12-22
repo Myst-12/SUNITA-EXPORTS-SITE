@@ -68,7 +68,7 @@ export const SPICE_PAGES = [
     featured: ['turmeric-powder', 'red-chilli-powder', 'cumin-seeds', 'coriander-seeds', 'green-cardamom', 'black-pepper', 'garam-masala', 'guntur-chilli'],
     featuredTitle: 'Best-selling spices',
     guides: ['how-to-choose-an-indian-spices-exporter', 'top-spices-exported-from-india', 'indian-spice-harvest-calendar', 'steam-sterilised-spices-explained', 'pesticide-residues-and-eu-mrls-for-spices', 'how-to-evaluate-a-spice-sample'],
-    related: [...others('indian-spices-exporter'), 'top-spices-exporters-in-india'],
+    related: [...others('indian-spices-exporter'), 'top-spices-exporters-in-india', 'best-indian-spices-exporter', 'top-indian-food-exporters', 'best-indian-grocery-exporter', 'mixed-container-supplier-india'],
     faqTitle: 'Buying Indian spices',
     faqs: [
       q('How many tonnes of spices can you supply in a month?', 'Over 200 metric tons a month across our spice range, including red chilli, turmeric, coriander, cumin, fennel, fenugreek, black cumin, nutmeg, green and black cardamom, dry ginger and tamarind. Availability of a single spice depends on the season.'),
