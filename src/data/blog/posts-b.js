@@ -77,6 +77,8 @@ export const postsB = [
       <p>Coriander seed can also be split (dal). Splits are used in mukhwas and some snack recipes, and grind more evenly.</p>
       <h2>What to specify</h2>
       <p>Besides the grade, ask for moisture, purity (foreign matter), volatile oil (aroma), split percentage and pesticide test results for your market. For powder, add mesh size and colour.</p>
+      <h2>EU border checks on Indian coriander</h2>
+      <p>The EU lists coriander from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 20% of consignments are checked, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
       <h2>Season</h2>
       <p>The new crop arrives around March and April. Prices and colour are usually best soon after harvest, so many buyers plan their larger orders for the second quarter.</p>
     `,
@@ -100,6 +102,8 @@ export const postsB = [
       <p>Used in Asian desserts, toppings and pastes. Colour and the share of mixed brown seed are key quality points.</p>
       <h2>Quality and safety</h2>
       <p>Sesame shipped to the EU must meet strict limits on Salmonella and pesticide residues, and buyers test arrivals regularly. Ask for a certificate of analysis for each lot covering purity, moisture, free fatty acid, oil content (for crushers), microbiology and residues.</p>
+      <h2>EU border checks on Indian sesame</h2>
+      <p>The EU lists sesame seeds from India for extra checks on Salmonella and on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 30% of consignments are checked for Salmonella and 20% for ethylene oxide, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
       <h2>Packing</h2>
       <p>Usually 25 kg or 50 kg PP or paper bags. Hulled sesame for bakeries is often packed in paper bags with inner liners to protect it from moisture and smells.</p>
     `,
@@ -170,7 +174,7 @@ export const postsB = [
     content: `
       <p>Indian green cardamom, mostly from the Idukki hills of Kerala and parts of Tamil Nadu and Karnataka, is one of the most valuable spices by weight. It is priced mainly by size and colour.</p>
       <h2>Size grades</h2>
-      <p>Pods are sorted by diameter: 8 mm and above (often called extra bold), 7–8 mm (bold), 6–7 mm and smaller. Bigger pods cost more and are preferred in the Gulf for coffee and gifting. Smaller sizes and splits are used for grinding and in food manufacturing.</p>
+      <p>Pods are sorted by diameter: 8 mm and above (often called extra bold), 7–8 mm (bold), 6–7 mm and smaller. Export lots also use the Alleppey Green names: AGEB from about 7 mm, AGB from 6 mm, AGS from 5 mm and AGS-1 from 4 mm. Bigger pods cost more and are preferred in the Gulf for coffee and gifting. Smaller sizes and splits are used for grinding and in food manufacturing.</p>
       <h2>Colour</h2>
       <p>A deep, even green shows careful drying and freshness. Pale or yellow pods may be old or over-dried. Be careful with any lot whose colour looks unnaturally bright; ask for a test showing no added colour.</p>
       <h2>Other points</h2>
@@ -179,6 +183,8 @@ export const postsB = [
         <li><strong>Moisture</strong> and the share of open, split or empty pods.</li>
         <li><strong>Pesticide residues:</strong> important for the EU, where limits are strict.</li>
       </ul>
+      <h2>EU border checks on Indian cardamom</h2>
+      <p>The EU lists cardamom from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 30% of consignments are checked, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
       <h2>Seeds and powder</h2>
       <p>Cardamom seeds (decorticated) and powder are sold to food makers and spice packers. Powder loses aroma faster than whole pods, so buy it in smaller, fresher lots.</p>
       <h2>Prices</h2>

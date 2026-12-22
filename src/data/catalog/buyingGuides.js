@@ -54,6 +54,8 @@ export const BUYING_GUIDES = {
       ['Erode', 'Bright, well-polished fingers; the benchmark Indian trade grade.', 'Grinders and wholesalers in most markets.'],
       ['Rajapuri', 'Bold, plump fingers with deep colour (Sangli).', 'Markets that prefer large fingers and strong colour.'],
       ['Nizamabad', 'Good colour, competitively priced.', 'Grinders and price-led buyers.'],
+      ['Alleppey', 'Deep colour from Kerala, bought for curcumin.', 'Extractors and food colour makers.'],
+      ['Lakadong', 'High-curcumin turmeric from Meghalaya (6.8–7.8%).', 'Premium packs and extraction.'],
     ],
     price: [
       'Curcumin content: higher curcumin earns a premium.',
@@ -112,7 +114,7 @@ export const BUYING_GUIDES = {
     ],
     price: [
       'Crop size and cold-storage stocks in Guntur.',
-      'Variety (334, S4/Sannam, S10): each has its own heat and colour.',
+      'Variety: Sannam S4, S10 and 334 are priced separately.',
       'Colour, gloss and share of discoloured pods.',
       'Aflatoxin limits of your market, which narrow the usable lots.',
     ],
@@ -126,7 +128,8 @@ export const BUYING_GUIDES = {
     grades: [
       ['AGEB (Alleppey Green Extra Bold)', 'Largest pods, about 7 mm and above, deep green.', 'Premium retail and the Gulf coffee market.'],
       ['AGB (Alleppey Green Bold)', 'Bold pods, about 6–7 mm.', 'Wholesale and retail packs.'],
-      ['AGS-1 (Alleppey Green Superior)', 'Smaller pods, good aroma.', 'Grinding, blends and price-led buyers.'],
+      ['AGS (Alleppey Green Superior)', 'Pods of about 5 mm and above.', 'Wholesale packs and blends.'],
+      ['AGS-1 (Alleppey Green Shipment Green-1)', 'Smaller pods, about 4 mm and above.', 'Grinding, blends and price-led buyers.'],
       ['Cardamom Seeds (decorticated)', 'Seeds without the husk.', 'Food manufacturers and spice blenders.'],
     ],
     price: [
@@ -199,8 +202,8 @@ export const BUYING_GUIDES = {
       ['Best time to book', 'October–December and May–July, after each harvest.'],
     ],
     grades: [
-      ['Hulled, auto-dry process', 'Husk removed by machine and dried in a continuous dryer; even colour, low moisture.', 'Tahini, halwa and bakery makers who need consistent volume.'],
-      ['Hulled, 99.95% purity', 'Cleaned and sorted to the highest purity, very low foreign matter.', 'Bakery toppings, retail packs and strict EU, US or Japan buyers.'],
+      ['Auto-dry hulled', 'Husk removed by machine and dried in a continuous dryer; even colour, low moisture.', 'Tahini, halwa and bakery makers who need consistent volume.'],
+      ['99.95% purity hulled', 'Cleaned and sorted to the highest purity, very low foreign matter.', 'Bakery toppings, retail packs and strict EU, US or Japan buyers.'],
     ],
     price: [
       'Size of the Indian crop and supply from African origins (Sudan, Nigeria, Ethiopia).',

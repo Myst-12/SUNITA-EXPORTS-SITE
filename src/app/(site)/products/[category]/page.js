@@ -45,7 +45,7 @@ export default async function CategoryPage({ params }) {
 
   const name = cat.name;
   const specialist = specialistForCategory(cat.slug);
-  const lower = name.toLowerCase();
+  const lower = labelInSentence(name);
   const grouped = !cat.flat && cat.subcategories.length > 1;
   // Cards per group before the rest become text links: all of them, unless the category is long.
   const perGroup = cat.products.length > 60 ? 2 : Infinity;

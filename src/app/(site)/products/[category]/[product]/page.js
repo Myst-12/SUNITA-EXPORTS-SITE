@@ -74,7 +74,7 @@ export async function generateMetadata({ params }) {
 function buildFaqs(p) {
   const line = fmcgLine(p.slug);
   const n = p.shortName;
-  const lower = n.toLowerCase();
+  const lower = labelInSentence(n);
   const load = containerLoadText(p);
   const faqs = [];
   if (p.latin) {
@@ -84,7 +84,7 @@ function buildFaqs(p) {
   if (p.hsCode && p.type !== 'fmcg') {
     faqs.push({
       question: `What is the HS code (HSN) for ${lower}?`,
-      answer: `${p.name} is usually classified under HS code ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
+      answer: `The usual HS code for ${lower} is ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
     });
   }
   faqs.push(
@@ -302,7 +302,7 @@ export default async function ProductDetailPage({ params }) {
 
             {guide && (
               <div className={`${styles.block} ${x.anchor}`} id="guide">
-                <h2 className={styles.blockTitle}>Buying guide: {n.toLowerCase()}</h2>
+                <h2 className={styles.blockTitle}>Buying guide: {labelInSentence(n)}</h2>
                 <h3 className={x.guideH}>Which grade to buy</h3>
                 <div className={styles.tableWrap}>
                   <table className={`spec-table ${x.guideTable}`}>
@@ -329,7 +329,7 @@ export default async function ProductDetailPage({ params }) {
 
             {uses.length > 0 && (
               <div className={`${styles.block} ${x.anchor}`} id="uses">
-                <h2 className={styles.blockTitle}>Uses of {n.toLowerCase()}</h2>
+                <h2 className={styles.blockTitle}>Uses of {labelInSentence(n)}</h2>
                 <ul className={x.uses} role="list">
                   {uses.map((u, i) => (
                     <li key={u.title}>
@@ -445,7 +445,7 @@ export default async function ProductDetailPage({ params }) {
 
             {isBulk && (
               <div className={`${styles.block} ${x.anchor}`} id="quality">
-                <h2 className={styles.blockTitle}>How we make and check {n.toLowerCase()}</h2>
+                <h2 className={styles.blockTitle}>How we make and check {labelInSentence(n)}</h2>
                 <ul className={x.uses} role="list">
                   {MAKING.map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
                 </ul>
@@ -514,7 +514,7 @@ export default async function ProductDetailPage({ params }) {
       <section className="section-sm">
         <div className={`container ${x.markets}`}>
           <div>
-            <h2 className={styles.blockTitle}>Exporting {n.toLowerCase()} to 40+ countries</h2>
+            <h2 className={styles.blockTitle}>Exporting {labelInSentence(n)} to 40+ countries</h2>
             <p className={x.marketText}>We ship from {CONTACT.port.split(' (')[0]}, Mumbai with the export documents each market asks for: phytosanitary and origin certificates, lab reports and importer paperwork.{exporterPages.length > 0 && <> More on our {exporterPages.map((sp, i) => <span key={sp.href}>{i > 0 && ' and '}<Link href={sp.href}>{labelInSentence(sp.label)}</Link></span>)} page{exporterPages.length > 1 ? 's' : ''}.</>} Some of our regular markets:</p>
           </div>
           <ul className={x.flags} role="list">

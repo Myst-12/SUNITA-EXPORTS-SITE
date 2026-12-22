@@ -6,7 +6,7 @@ export const BLOG_PRODUCTS = {
   '1121-vs-1509-vs-1718-basmati-rice': ['1121-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'golden-sella-rice'],
   'mixed-container-checklist-for-importers': ['1121-basmati-rice', 'chana-dal', 'garam-masala', 'snacks-namkeen'],
   'turmeric-curcumin-what-buyers-check': ['turmeric-fingers', 'turmeric-powder', 'cut-turmeric', 'curcumin-extract'],
-  'indian-chilli-varieties-guide': ['guntur-chilli', 'byadgi-chilli', 'teja-chilli', 'kashmiri-chilli'],
+  'indian-chilli-varieties-guide': ['guntur-chilli', 'byadgi-chilli', 'teja-chilli', 's10-chilli'],
   'steam-sterilised-spices-explained': ['black-pepper-powder', 'red-chilli-powder', 'turmeric-powder', 'cumin-powder'],
   'export-documents-for-indian-food-imports': ['1121-basmati-rice', 'cumin-seeds', 'kabuli-chickpeas', 'hulled-white-sesame'],
   'fob-cfr-cif-explained-for-food-buyers': ['1121-basmati-rice', 'turmeric-powder', 'chana-dal', 'hulled-white-sesame'],

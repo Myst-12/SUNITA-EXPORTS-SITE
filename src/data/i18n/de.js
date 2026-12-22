@@ -39,6 +39,7 @@ const ui = {
 };
 
 const specLabels = {
+  'Cleaning': 'Reinigung', 'Damaged / discoloured': 'Beschädigt / verfärbt', 'Other edible grains': 'Andere essbare Körner', 'Starch/Foreign Matter': 'Stärke / Fremdbestandteile', 'Sudan Dye (1,2,3,4)': 'Sudanfarbstoffe (1, 2, 3, 4)', 'Thrips/Damaged': 'Thripsschäden / beschädigt', 'Weevilled grains': 'Käferbefallene Körner',
   Purity: 'Reinheit', Moisture: 'Feuchtigkeit', 'Volatile Oil': 'Ätherisches Öl', 'Total Ash': 'Gesamtasche',
   'Acid Insoluble Ash': 'Säureunlösliche Asche', 'Foreign Matter': 'Fremdbestandteile', 'Curcumin Content': 'Curcumingehalt',
   'Lead (Pb)': 'Blei (Pb)', Pungency: 'Schärfe (SHU)', 'ASTA Color': 'Farbe (ASTA)', 'Aflatoxin / Ochratoxin': 'Aflatoxin / Ochratoxin',

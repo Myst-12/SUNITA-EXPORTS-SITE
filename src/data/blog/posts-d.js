@@ -65,6 +65,7 @@ export const postsD = [
       </ul>
       <h2>Safety tests</h2>
       <p>Chilli has had problems with illegal Sudan dyes and with aflatoxin, so EU and UK buyers test it closely. Ask for each lot to be tested for Sudan I–IV and other illegal dyes, total aflatoxin and aflatoxin B1, pesticide residues against your market’s limits, and microbiology. Chilli powder used in ready-to-eat food is often <a href="/blog/steam-sterilised-spices-explained/">steam sterilised</a>.</p>
+      <p>The EU also checks 20% of dried chilli consignments from India, whole or ground, for ethylene oxide. The <a href="/blog/indian-chilli-varieties-guide/">chilli varieties guide</a> explains the rule and links to it.</p>
       <h2>Keeping lots consistent</h2>
       <p>The best way to get the same powder every time is to agree a reference sample and a range for ASTA, SHU, moisture and mesh, and to ask for a certificate of analysis with each shipment.</p>
       <p>We supply <a href="/products/indian-spices/red-chilli-powder/">red chilli powder</a>, whole Guntur, Teja, Byadgi and Kashmiri chillies and <a href="/products/indian-spices/red-chilli-flakes/">chilli flakes</a> — see our <a href="/red-chilli-exporter-in-india/">red chilli exporter page</a> for grades and testing.</p>
@@ -89,6 +90,8 @@ export const postsD = [
       <p>Curcumin, the colour compound, usually ranges from about 2% to 5% depending on origin and crop. Erode and Salem turmeric is prized for colour and finish, Sangli and Rajapuri for bold fingers, and Nizamabad for volume. If curcumin matters to you, state a minimum and ask for a test report from the lot.</p>
       <h2>Always ask about lead</h2>
       <p>Turmeric has been adulterated with lead chromate in some supply chains to brighten its colour. Lead testing per lot, and buying from an exporter who sources from known processors, protects your brand. Our guide on <a href="/blog/turmeric-curcumin-what-buyers-check/">what buyers check in turmeric</a> goes deeper.</p>
+      <h2>Shipping to the EU</h2>
+      <p>The EU checks 20% of turmeric consignments from India for ethylene oxide, and each one needs an official certificate and laboratory results. This applies to fingers and powder. Our <a href="/blog/turmeric-curcumin-what-buyers-check/">turmeric buying guide</a> links to the rule.</p>
       <h2>Or buy both</h2>
       <p>Many importers take fingers for their own mill and powder for a retail range in the same container. Cut turmeric is a third option for tea blends and extraction.</p>
       <p>See our <a href="/turmeric-exporter-in-india/">turmeric exporter page</a> for origins, forms and specifications.</p>
@@ -118,7 +121,7 @@ export const postsD = [
       <h2>How importers plan</h2>
       <p>Many buyers book part of their yearly need soon after harvest, when choice and colour are best, and the rest through the season. Others agree shipments spread over several months. Either way, it helps to agree the grade — <a href="/blog/cumin-seed-grades-singapore-europe-sortex/">Singapore, Europe or Sortex</a> — and the specification early, so you can compare offers like for like.</p>
       <h2>What to put in the contract</h2>
-      <p>Grade and purity, moisture, volatile oil, the pesticide and microbiology limits of your market, packing, shipment month and price terms. A written quote should state how long the price is valid, because cumin prices can move within days.</p>
+      <p>Grade and purity, moisture, volatile oil, the pesticide and microbiology limits of your market, packing, shipment month and price terms. A written quote should state how long the price is valid, because cumin prices can move within days. For the EU, allow time for the <a href="/blog/cumin-seed-grades-singapore-europe-sortex/">border checks on Indian cumin</a>.</p>
       <p>We supply <a href="/products/indian-spices/cumin-seeds/">cumin seeds</a> and cumin powder from Unjha in all grades — see our <a href="/cumin-seeds-exporter-in-india/">cumin seeds exporter page</a>.</p>
     `,
   },

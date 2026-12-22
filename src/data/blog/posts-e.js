@@ -308,6 +308,7 @@ export const postsE = [
         <li>Salmonella and E. coli, which are tested closely for sesame; steam sterilisation on request.</li>
         <li>Pesticide residues for your market.</li>
       </ul>
+      <p>For the EU, Indian sesame of every colour is on the border-check list for Salmonella and ethylene oxide, and needs an official certificate. The <a href="/blog/hulled-vs-natural-sesame-seeds/">sesame guide</a> has the details.</p>
       <h2>Uses</h2>
       <p>Black sesame paste and desserts, rice dishes, bakery toppings, cold-pressed oil and health-food mixes.</p>
       <p>Our <a href="/blog/hulled-vs-natural-sesame-seeds/">guide to hulled and natural sesame</a> covers white sesame. See <a href="/products/oilseeds/black-sesame/">black sesame</a> and our <a href="/sesame-seeds-exporter-in-india/">sesame seeds exporter page</a>.</p>
