@@ -561,7 +561,7 @@ export const SPICE_PAGES = [
     faqs: [
       q('Do you supply seedless tamarind?', 'Yes, as seedless pulp and blocks. State the maximum seeds and fibre you accept.'),
       q('What is tamarind kernel powder used for?', 'It is used as a sizing agent in textiles and paper, and food thickener grade is available on request.'),
-      ...commonFaqs('tamarind'),
+      ...commonFaqs('tamarind', { steam: false }),
     ],
   },
   {
