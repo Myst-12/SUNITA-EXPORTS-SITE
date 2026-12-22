@@ -105,6 +105,8 @@ export const postsA = [
       <p>Ask for a certificate of analysis covering moisture, total ash, acid-insoluble ash, curcumin, microbiology (Salmonella absent), aflatoxins and pesticide residues against your market's limits. Because some markets have found lead chromate added to fake colour, many buyers now also ask for a heavy-metals test including lead. A reliable exporter will test every lot and share the reports.</p>
       <h2>Polished or unpolished</h2>
       <p>Polishing removes the outer skin and gives a smoother, brighter finger. It should be done mechanically, with nothing added. If you want natural, unpolished turmeric for organic or clean-label lines, say so on the order.</p>
+      <h2>Plants that are not cooking turmeric</h2>
+      <p>Three relatives of turmeric have similar names, so check the botanical name on the offer. <a href="/products/herbs-botanicals/wild-turmeric/">Wild turmeric</a> (kasturi haldi, <em>Curcuma aromatica</em>) is used in face packs and soaps. <a href="/products/herbs-botanicals/black-turmeric/">Black turmeric</a> (<em>Curcuma caesia</em>) has bluish-black flesh and is sold for herbal and cosmetic use. <a href="/products/herbs-botanicals/mango-ginger/">Mango ginger</a> (amba haldi, <em>Curcuma amada</em>) smells of raw mango. Turmeric for cooking is <em>Curcuma longa</em>.</p>
     `,
   },
   {
@@ -120,16 +122,20 @@ export const postsA = [
       <p>India is the largest exporter of dried red chillies, and the varieties differ a lot. Some are bought for heat, some for colour, and some for a balance of both.</p>
       <h2>The main varieties</h2>
       <ul>
-        <li><strong>Guntur Sannam (S4 / 334):</strong> the volume chilli from Andhra Pradesh, with medium-high heat and good red colour. Used for chilli powder, sauces and general cooking.</li>
-        <li><strong>Teja (S17):</strong> small and very hot. Bought for pungency, hot sauces and capsaicin extraction.</li>
-        <li><strong>Byadgi:</strong> from Karnataka; wrinkled skin, deep red colour, low heat. Prized for colour and for paprika oleoresin.</li>
-        <li><strong>Kashmiri:</strong> bright red with mild heat; used for tandoori dishes and colour in curries.</li>
-        <li><strong>Resham Patti and Wonder Hot:</strong> from Gujarat and Karnataka respectively, bought for their mix of colour and heat.</li>
+        <li><strong><a href="/products/indian-spices/guntur-chilli/">Guntur Sannam (S4 / 334)</a>:</strong> the volume chilli from Andhra Pradesh, with medium-high heat and good red colour. Used for chilli powder, sauces and general cooking.</li>
+        <li><strong><a href="/products/indian-spices/teja-chilli/">Teja (S17)</a>:</strong> small and very hot. Bought for pungency, hot sauces and capsaicin extraction.</li>
+        <li><strong><a href="/products/indian-spices/byadgi-chilli/">Byadgi</a>:</strong> from Karnataka; wrinkled skin, deep red colour, low heat. Prized for colour and for paprika oleoresin.</li>
+        <li><strong><a href="/products/indian-spices/kashmiri-chilli/">Kashmiri</a>:</strong> bright red with mild heat; used for tandoori dishes and colour in curries.</li>
+        <li><strong><a href="/products/indian-spices/resham-patti-chilli/">Resham Patti</a> and Wonder Hot:</strong> from Gujarat and Karnataka respectively, bought for their mix of colour and heat.</li>
+        <li><strong><a href="/products/indian-spices/wrinkled-273-chilli/">Wrinkled 273</a>:</strong> long and deeply wrinkled, with medium heat of about 15,000–25,000 SHU. It has more heat than Byadgi and less colour.</li>
+        <li><strong><a href="/products/indian-spices/endo-5-chilli/">Endo 5</a>:</strong> bright red and medium-hot, at about 20,000–35,000 SHU. Used whole, crushed or ground.</li>
       </ul>
       <h2>How chillies are specified</h2>
       <p><strong>Colour</strong> is measured in ASTA units: the higher the number, the deeper the red. <strong>Heat</strong> is measured in Scoville heat units (SHU) or as capsaicin content. Buyers also state whether they want the stem on or off (stemless chillies cost more but save labour), the share of broken pods allowed, moisture, and aflatoxin limits.</p>
       <h2>Blending for powder</h2>
       <p>Many powder makers blend a high-colour chilli such as Byadgi with a hotter chilli such as Teja to reach a target colour and heat. If you sell powder, specify the final ASTA and SHU you need and let the exporter propose a blend.</p>
+      <h2>Flakes and seeds</h2>
+      <p><a href="/products/indian-spices/red-chilli-flakes/">Red chilli flakes</a> are crushed chillies, sold with or without seeds and cut to the size you state. <a href="/products/indian-spices/chilli-seeds/">Chilli seeds</a> are separated during destemming and crushing. They go to oil extraction, seasoning blends and feed.</p>
       <h2>Food safety</h2>
       <p>Chillies are prone to aflatoxin if dried or stored badly. Ask for test results on every lot, and for steam sterilisation if your market has strict microbiological limits.</p>
     `,

@@ -1,9 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
-import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
-import { getAllProducts, getProduct, productUrl } from '@/data/products';
-import { COMPANY, CONTACT, CERTIFICATIONS, SITE_URL } from '@/config/site';
+import { PDFDocument, PDFString, StandardFonts, rgb } from 'pdf-lib';
+import { getAllProducts, getProduct, productUrl, quoteUrl } from '@/data/products';
+import { COMPANY, CONTACT, CERTIFICATIONS, SITE_URL, whatsappLink } from '@/config/site';
 import { containerLoadText, ON_REQUEST, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE } from '@/lib/productDetails';
 
 // One PDF technical specification per product, generated at build time (no external service).
@@ -93,6 +93,17 @@ async function buildPdf(p) {
   };
   const text = (pg, s, x, yy, size, f = font, color = INK) => pg.drawText(safe(f, s), { x, y: yy, size, font: f, color });
   const right = (pg, s, xr, yy, size, f = font, color = INK) => text(pg, s, xr - f.widthOfTextAtSize(safe(f, s), size), yy, size, f, color);
+
+  /** Text that opens `url` when clicked. Returns the x where the text ends. */
+  const link = (pg, s, x, yy, size, url, f = font) => {
+    const end = x + f.widthOfTextAtSize(safe(f, s), size);
+    text(pg, s, x, yy, size, f, GREEN);
+    pg.node.addAnnot(doc.context.register(doc.context.obj({
+      Type: 'Annot', Subtype: 'Link', Rect: [x, yy - 2, end, yy + size], Border: [0, 0, 0],
+      A: { Type: 'Action', S: 'URI', URI: PDFString.of(url) },
+    })));
+    return end;
+  };
 
   let page, y;
 
@@ -267,10 +278,20 @@ async function buildPdf(p) {
     text(pg, `${COMPANY.legalName}, Mumbai, India`, M, fy - 20, 7.6, font, MUTED);
     const cx = A4[0] / 2 + 20;
     text(pg, 'Trade desk:', cx, fy, 7.6, bold, INK);
-    text(pg, `Email: ${CONTACT.emails.join(' / ')}`, cx, fy - 10, 7.6, font, MUTED);
-    text(pg, `WhatsApp: ${CONTACT.whatsappDisplay} · Web: ${SITE_URL.replace(/^https?:\/\//, '')}`, cx, fy - 20, 7.6, font, MUTED);
-    const line = `${SITE_URL}${productUrl(p)} · © ${issued.getFullYear()} ${COMPANY.legalName} · Page ${i + 1} of ${pages.length}`;
-    text(pg, line, M, M - 4, 6.8, font, MUTED);
+    link(pg, 'Request a quote', cx + bold.widthOfTextAtSize('Trade desk: ', 7.6) + 2, fy, 7.6, `${SITE_URL}${quoteUrl(p)}`, bold);
+    const subject = encodeURIComponent(`Quote request: ${p.name}`);
+    let x = cx;
+    CONTACT.emails.forEach((e, j) => {
+      const label = j ? ' / ' : 'Email: ';
+      text(pg, label, x, fy - 10, 7.6, font, MUTED);
+      x = link(pg, e, x + font.widthOfTextAtSize(label, 7.6), fy - 10, 7.6, `mailto:${e}?subject=${subject}`);
+    });
+    text(pg, 'WhatsApp: ', cx, fy - 20, 7.6, font, MUTED);
+    x = link(pg, CONTACT.whatsappDisplay, cx + font.widthOfTextAtSize('WhatsApp: ', 7.6), fy - 20, 7.6, whatsappLink(`${CONTACT.whatsappMessage} ${p.name}`));
+    text(pg, ' · Web: ', x, fy - 20, 7.6, font, MUTED);
+    link(pg, SITE_URL.replace(/^https?:\/\//, ''), x + font.widthOfTextAtSize(' · Web: ', 7.6) + 2, fy - 20, 7.6, `${SITE_URL}/`);
+    const end = link(pg, `${SITE_URL}${productUrl(p)}`, M, M - 4, 6.8, `${SITE_URL}${productUrl(p)}`);
+    text(pg, ` · © ${issued.getFullYear()} ${COMPANY.legalName} · Page ${i + 1} of ${pages.length}`, end, M - 4, 6.8, font, MUTED);
   });
 
   return doc.save();

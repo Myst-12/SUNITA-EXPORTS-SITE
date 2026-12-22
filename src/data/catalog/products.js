@@ -530,8 +530,8 @@ export const products = [
     "description": "Kerala nutmeg graded by count per pound, supplied shelled or in shell for grinding, bakery and spice blends.",
     "specifications": {
       "Moisture": "Max 10.0%",
-      "Volatile Oil": "Min 6.0% v/w (Nutmeg) / Min 10.0% v/w (Mace)",
-      "Aflatoxin": "Strictly negative (tested as per EU standards)",
+      "Volatile Oil": "Min 6.0% v/w",
+      "Aflatoxin": "Within market limits; tested per lot",
       "Foreign Matter": "Max 0.5%",
       "Mouldy kernels": "Max 1.0%"
     },
@@ -775,7 +775,7 @@ export const products = [
       "Curcumin Content": "Min 3.0% (premium grades up to 5.5%)",
       "Total Ash": "Max 8.0%",
       "Acid Insoluble Ash": "Max 1.0%",
-      "Lead (Pb)": "Max 2.5 ppm",
+      "Lead (Pb)": "Within market limits (EU: max 1.50 mg/kg); tested per lot",
       "Starch/Foreign Matter": "Nil (100% Pure)"
     },
     "shelfLife": "24 months",
