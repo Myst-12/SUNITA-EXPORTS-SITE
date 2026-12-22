@@ -67,7 +67,7 @@ export const postsD = [
       <p>Chilli has had problems with illegal Sudan dyes and with aflatoxin, so EU and UK buyers test it closely. Ask for each lot to be tested for Sudan I–IV and other illegal dyes, total aflatoxin and aflatoxin B1, pesticide residues against your market’s limits, and microbiology. Chilli powder used in ready-to-eat food is often <a href="/blog/steam-sterilised-spices-explained/">steam sterilised</a>.</p>
       <h2>Keeping lots consistent</h2>
       <p>The best way to get the same powder every time is to agree a reference sample and a range for ASTA, SHU, moisture and mesh, and to ask for a certificate of analysis with each shipment.</p>
-      <p>We supply <a href="/products/indian-spices/red-chilli-powder/">red chilli powder</a>, whole Guntur, Teja, Byadgi and Kashmiri chillies and chilli flakes — see our <a href="/red-chilli-exporter-in-india/">red chilli exporter page</a> for grades and testing.</p>
+      <p>We supply <a href="/products/indian-spices/red-chilli-powder/">red chilli powder</a>, whole Guntur, Teja, Byadgi and Kashmiri chillies and <a href="/products/indian-spices/red-chilli-flakes/">chilli flakes</a> — see our <a href="/red-chilli-exporter-in-india/">red chilli exporter page</a> for grades and testing.</p>
     `,
   },
   {
@@ -238,6 +238,153 @@ export const postsD = [
       <h2>Terms and logistics</h2>
       <p>Get a written FOB, CFR or CIF price with the validity and shipment window. Rice loads by weight: roughly 24–25 MT in a 20 ft container.</p>
       <p>Sunita Agri Exports is an APEDA-registered <a href="/indian-rice-exporter/">rice exporter in India</a>, shipping <a href="/basmati-rice-exporter-in-india/">basmati</a> and <a href="/non-basmati-rice-exporter-in-india/">non-basmati rice</a> from Mumbai.</p>
+    `,
+  },
+  {
+    slug: 'nutmeg-and-mace-buying-guide',
+    image: img('nutmeg'),
+    title: 'Nutmeg and Mace from India: Grades, Aflatoxin and EU Checks',
+    excerpt: 'How Indian nutmeg is graded by count, what to check in mace, the EU aflatoxin and lead limits, and the border checks to plan for.',
+    date: '2026-12-22',
+    author: team,
+    readTime: '5 min',
+    tags: ['Nutmeg', 'Quality Grades'],
+    content: `
+      <p>Nutmeg and mace come from the same fruit. Nutmeg (jaiphal) is the dried kernel of the seed of <em>Myristica fragrans</em>. Mace (javitri) is the lacy red covering around that seed. In India both come mainly from Kerala.</p>
+      <h2>Which form should you buy?</h2>
+      <ul>
+        <li><strong>Shelled nutmeg:</strong> ready to grind or pack. This is what most buyers order.</li>
+        <li><strong>Nutmeg in shell:</strong> the shell protects the kernel, so it keeps longer, but you pay freight on the shell.</li>
+        <li><strong><a href="/products/indian-spices/nutmeg-powder/">Nutmeg powder</a>:</strong> ready to use. Its oil escapes faster than from whole nutmeg, so buy smaller, fresher lots.</li>
+        <li><strong>Whole mace blades:</strong> for retail packs and premium masalas, where looks matter.</li>
+        <li><strong>Broken mace:</strong> for grinding and oleoresin.</li>
+      </ul>
+      <h2>How nutmeg is graded</h2>
+      <p>Whole <a href="/products/indian-spices/nutmeg/">nutmeg</a> is graded by count, which is the number of kernels in one pound. A lower count means bigger nutmegs, so 80/90 is bigger than 110/120. Shrivelled kernels cost less and are used for grinding or oil. If an offer looks cheap, ask what share of the lot is shrivelled, broken, mouldy or insect-damaged.</p>
+      <h2>How to check mace</h2>
+      <p>Good <a href="/products/indian-spices/mace/">mace</a> is orange-red, dry and mostly whole. Also check that it is true mace. Indian food standards do not allow Bombay mace (<em>Myristica malabarica</em>) or wild mace (<em>Myristica argentea</em>) to be sold as mace.</p>
+      <h2>What to write in the specification</h2>
+      <ul>
+        <li>Count for nutmeg, or whole and broken share for mace.</li>
+        <li>Moisture. Indian food standards allow up to 10% for whole nutmeg and whole mace.</li>
+        <li>Volatile oil, with the test method, because this is the flavour you pay for.</li>
+        <li>Mouldy, shrivelled and insect-damaged kernels, each with its own limit.</li>
+      </ul>
+      <h2>Aflatoxin, ochratoxin and lead limits in the EU</h2>
+      <p>Mould is the main risk with nutmeg. EU <a href="https://eur-lex.europa.eu/eli/reg/2023/915" target="_blank" rel="noopener noreferrer">Regulation 2023/915</a> limits aflatoxin in nutmeg to 5.0 µg/kg for B1 and 10.0 µg/kg in total. Dried spices may contain up to 15 µg/kg of ochratoxin A, and seed spices up to 0.90 mg/kg of lead. Ask for test results from the lot you are buying.</p>
+      <h2>EU border checks on Indian nutmeg and mace</h2>
+      <p>The EU lists nutmeg and mace from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 30% of consignments are checked, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment and allow time for sampling.</p>
+      <h2>HS codes</h2>
+      <p>Whole nutmeg is 0908.11 and ground nutmeg is 0908.12. Whole mace is 0908.21 and ground mace is 0908.22.</p>
+      <p>See our <a href="/nutmeg-exporter-in-india/">nutmeg exporter page</a> for forms, packing and quotes.</p>
+    `,
+  },
+  {
+    slug: 'tamarind-from-india-buying-guide',
+    image: img('tamarind'),
+    title: 'Tamarind from India: Pulp, Pods, Powder and Kernel Powder',
+    excerpt: 'Seedless pulp, whole pods, pulp powder or kernel powder: what each tamarind product is for, and the seed, moisture and acidity limits to agree.',
+    date: '2026-12-22',
+    author: team,
+    readTime: '4 min',
+    tags: ['Tamarind', 'Importing Guide'],
+    content: `
+      <p>Tamarind (imli) is sold in several forms that do very different jobs. Two of them, pulp powder and kernel powder, are often mixed up. This guide explains which one to order and what to put in the contract.</p>
+      <h2>The forms and what they are for</h2>
+      <ul>
+        <li><strong><a href="/products/indian-spices/tamarind/">Seedless tamarind</a>:</strong> pulp with the seeds and most of the fibre removed, usually packed in blocks. Used in sauces, chutneys, curries and drinks.</li>
+        <li><strong>Whole pods:</strong> for fresh and ethnic retail, or for buyers who clean the pulp themselves.</li>
+        <li><strong><a href="/products/herbs-botanicals/tamarind-pulp-powder/">Tamarind pulp powder</a>:</strong> dried pulp for seasonings and instant mixes. It is sour.</li>
+        <li><strong><a href="/products/herbs-botanicals/tamarind-seed/">Tamarind seed</a>:</strong> whole seed or kernel with the coat removed, for gum and powder makers.</li>
+        <li><strong><a href="/products/herbs-botanicals/tamarind-kernel-powder/">Tamarind kernel powder (TKP)</a>:</strong> ground from the seed kernel. It thickens and is not sour. Used in textiles and paper, with food grade on request.</li>
+      </ul>
+      <h2>Pulp powder or kernel powder?</h2>
+      <p>If you want a sour taste, order pulp powder. If you want a thickener or sizing agent, order kernel powder. Write the full name on the order, because “tamarind powder” can mean either.</p>
+      <h2>What to agree for seedless tamarind</h2>
+      <ul>
+        <li><strong>Seeds and fibre:</strong> typically no more than 2% in seedless pulp.</li>
+        <li><strong>Moisture:</strong> typically up to 20%. More moisture means more weight and a shorter life.</li>
+        <li><strong>Acidity:</strong> typically 12–16%, measured as tartaric acid.</li>
+        <li><strong>Colour:</strong> India’s Agmark rules grade light red to brown tamarind separately from black or mixed colour. Pulp darkens as it ages, so state the colour you want.</li>
+      </ul>
+      <h2>What to agree for the powders</h2>
+      <p>For pulp powder, ask which carrier is used and how much, because it lowers the sourness and must appear on your ingredient label. For kernel powder, agree food or industrial grade, viscosity with the test method, protein, moisture and mesh.</p>
+      <h2>Season and storage</h2>
+      <p>Indian tamarind comes mainly from Karnataka, Tamil Nadu, Andhra Pradesh and Telangana, and is harvested from about January to April. New-crop pulp has the lightest colour. Keep blocks cool and dry, in sealed liners, because the pulp takes up moisture.</p>
+      <h2>HS code</h2>
+      <p>Dried tamarind fruit is usually declared under 0813.40. Pulp powder, seed and kernel powder can fall under other headings, so confirm the code with your customs broker before shipment.</p>
+      <p>See our <a href="/tamarind-exporter-in-india/">tamarind exporter page</a> for all forms and packing.</p>
+    `,
+  },
+  {
+    slug: 'dry-ginger-from-india-buying-guide',
+    image: img('dry-ginger'),
+    title: 'Dry Ginger from India: Unbleached, Bleached, Slices, Powder',
+    excerpt: 'How to tell bleached from unbleached dry ginger, choose between whole, slices, powder and oleoresin, and meet EU limits and border checks.',
+    date: '2026-12-22',
+    author: team,
+    readTime: '5 min',
+    tags: ['Ginger', 'Quality Grades'],
+    content: `
+      <p>Dry ginger (sonth or saunth) is the dried rhizome of <em>Zingiber officinale</em>. India sells it whole, sliced, ground and as an extract. The first thing to settle is whether you want it bleached or unbleached.</p>
+      <h2>Bleached or unbleached?</h2>
+      <p>Some dry ginger is treated with lime, which makes it whiter. Unbleached ginger keeps its natural pale brown colour. You can check which one you have from the lab report. Indian food standards allow unbleached ginger up to 8% total ash and 1.1% calcium oxide, and bleached ginger up to 12% total ash and 2.5% calcium oxide. If your market wants unbleached ginger, write those limits into the order.</p>
+      <h2>Which form should you buy?</h2>
+      <ul>
+        <li><strong><a href="/products/indian-spices/dry-ginger/">Whole dry ginger</a>:</strong> for grinders and extractors. It keeps its flavour longest. Cochin and Calicut are the best-known trade types; ask for samples of both.</li>
+        <li><strong><a href="/products/indian-spices/cut-ginger/">Ginger slices</a>:</strong> typically 3–5 mm pieces or tea-bag cut, for herbal teas and easier grinding.</li>
+        <li><strong><a href="/products/indian-spices/dry-ginger-powder/">Ginger powder</a>:</strong> for bakery, drinks and spice blends. Agree the mesh size and microbiology.</li>
+        <li><strong><a href="/products/herbs-botanicals/ginger-extract/">Ginger extract and oleoresin</a>:</strong> concentrated flavour for drinks, seasonings and supplements.</li>
+      </ul>
+      <p><a href="/products/herbs-botanicals/mango-ginger/">Mango ginger</a> (amba haldi) looks similar but is a relative of turmeric, so it cannot replace ginger.</p>
+      <h2>What to write in the specification</h2>
+      <ul>
+        <li><strong>Moisture:</strong> Indian food standards allow up to 12%.</li>
+        <li><strong>Volatile oil:</strong> at least 1.5% for whole dry ginger. This carries the aroma.</li>
+        <li><strong>Total ash and calcium oxide:</strong> as above, to confirm unbleached ginger.</li>
+        <li><strong>Insect damage, mould and foreign matter:</strong> each with its own limit.</li>
+      </ul>
+      <h2>EU limits for dried ginger</h2>
+      <p>EU <a href="https://eur-lex.europa.eu/eli/reg/2023/915" target="_blank" rel="noopener noreferrer">Regulation 2023/915</a> limits aflatoxin in dried ginger to 5.0 µg/kg for B1 and 10.0 µg/kg in total. Ochratoxin A is limited to 15 µg/kg in dried spices, and lead to 1.50 mg/kg in root and rhizome spices.</p>
+      <h2>EU border checks on Indian ginger</h2>
+      <p>The EU lists dried ginger from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 20% of consignments are checked, and each consignment needs an official certificate and laboratory results. If you need low microbiology, ask for <a href="/blog/steam-sterilised-spices-explained/">steam sterilisation</a>. Ethylene oxide is not permitted for food in the EU.</p>
+      <h2>HS codes</h2>
+      <p>Whole and sliced dry ginger is 0910.11. Crushed or ground ginger is 0910.12.</p>
+      <p>See our <a href="/dry-ginger-exporter-in-india/">dry ginger exporter page</a> for types and packing.</p>
+    `,
+  },
+  {
+    slug: 'black-cardamom-buying-guide',
+    image: img('black-cardamom'),
+    title: 'Black Cardamom from India: Grades, Smoke and EU Checks',
+    excerpt: 'What badadana and chotadana mean, how fire-curing changes black cardamom, and the moisture, pod and residue checks to agree before you buy.',
+    date: '2026-12-22',
+    author: team,
+    readTime: '4 min',
+    tags: ['Cardamom', 'Quality Grades'],
+    content: `
+      <p>Black cardamom, also called large cardamom or badi elaichi, is the dried pod of <em>Amomum subulatum</em>. It grows in Sikkim and the Darjeeling hills of West Bengal. It is dried over fire, so it tastes smoky, and it does not replace <a href="/products/indian-spices/green-cardamom/">green cardamom</a> in sweets or coffee.</p>
+      <h2>Trade grades: badadana and chotadana</h2>
+      <p>The Spices Board of India publishes auction prices for two grades, from Singtam and Gangtok in Sikkim and Siliguri in West Bengal. <strong>Badadana</strong> means large pods and <strong>chotadana</strong> means small pods. Large, whole pods suit retail packs and biryani masala. Smaller pods and seeds suit grinding.</p>
+      <h2>Why curing matters</h2>
+      <p>Fresh pods hold about 80% moisture and are dried in a wood-fired kiln called a bhatti. Too much heat chars the pods and drives off the oil. Too little heat dries them slowly and lets mould grow. Ask for a sample and check that the pods are dry, evenly dark brown and not burnt. Smoke level varies from lot to lot, so keep an approved sample to compare with the shipment.</p>
+      <h2>What to write in the specification</h2>
+      <p>These are the limits in Indian food standards for whole large cardamom. You can ask for tighter ones.</p>
+      <ul>
+        <li><strong>Moisture:</strong> up to 12%.</li>
+        <li><strong>Foreign matter:</strong> up to 1%.</li>
+        <li><strong>Empty and malformed pods:</strong> up to 2% by count.</li>
+        <li><strong>Immature and shrivelled pods:</strong> up to 2% by weight.</li>
+        <li><strong>Insect-damaged pods:</strong> up to 1% by weight.</li>
+      </ul>
+      <p>Also agree the pod size, the share of split pods and the volatile oil in the seeds.</p>
+      <h2>EU border checks on Indian cardamom</h2>
+      <p>The EU lists cardamom from India for extra checks on ethylene oxide residues. Under the list published in <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1206/oj/eng" target="_blank" rel="noopener noreferrer">June 2026</a>, 30% of consignments are checked, and each consignment needs an official certificate and laboratory results. The list is reviewed regularly, so confirm the current rule before shipment.</p>
+      <h2>Smoke residues</h2>
+      <p>Fire-drying leaves traces of smoke compounds called PAHs. The EU limit for PAHs in dried spices does not apply to cardamom under <a href="https://eur-lex.europa.eu/eli/reg/2023/915" target="_blank" rel="noopener noreferrer">Regulation 2023/915</a>, but some food makers set their own. If yours does, send the limit with your enquiry.</p>
+      <h2>HS codes and price</h2>
+      <p>Whole cardamom, black or green, is 0908.31. Crushed or ground cardamom is 0908.32. Prices move with the auctions, so agree how long a quote stays valid.</p>
+      <p>See <a href="/products/indian-spices/black-cardamom/">black cardamom</a> and our <a href="/cardamom-exporter-in-india/">cardamom exporter page</a>. For green cardamom, read our <a href="/blog/green-cardamom-sizes-and-colour/">guide to sizes and colour</a>.</p>
     `,
   },
 ];

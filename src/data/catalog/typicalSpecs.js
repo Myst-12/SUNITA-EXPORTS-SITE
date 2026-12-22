@@ -67,10 +67,11 @@ export const GROUP_SPECS = {
 // Values that differ from the group for a particular product.
 export const PRODUCT_SPECS = {
   // Spices
-  'black-cardamom': { Size: '15 mm+ / 12–15 mm', Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w' },
-  cassia: { Thickness: '1 – 3 mm bark', 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 13.0%' },
-  mace: { Colour: 'Orange-red', 'Volatile Oil': 'Min 5.0% v/w', Moisture: 'Max 10.0%' },
-  'dry-ginger': { Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w', 'Total Ash': 'Max 8.0%' },
+  // Purity: null where the group's Sortex seed purity does not fit (pods, bark, blades, slices)
+  'black-cardamom': { Purity: null, Size: '15 mm+ / 12–15 mm', Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w' },
+  cassia: { Purity: null, Thickness: '1 – 3 mm bark', 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 13.0%' },
+  mace: { Purity: null, Colour: 'Orange-red', 'Volatile Oil': 'Min 5.0% v/w', Moisture: 'Max 10.0%' },
+  'dry-ginger': { Purity: null, Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w', 'Total Ash': 'Max 8.0%' },
   'byadgi-chilli': { ...CHILLI, 'Colour (ASTA)': '150 – 200', 'Pungency (SHU)': '8,000 – 15,000' },
   'teja-chilli': { ...CHILLI, 'Colour (ASTA)': '60 – 90', 'Pungency (SHU)': '75,000 – 100,000' },
   'resham-patti-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '20,000 – 30,000' },
@@ -79,8 +80,8 @@ export const PRODUCT_SPECS = {
   'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '20,000 – 35,000' },
   'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Seed content': 'With or without seeds', ...MICRO },
   'chilli-seeds': { Purity: 'Min 98%', Moisture: 'Max 10.0%', 'Oil content': '18% – 22%' },
-  'cut-turmeric': { Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
-  'cut-ginger': { 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
+  'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
+  'cut-ginger': { Purity: null, 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or TBC' },
   tamarind: { Purity: null, 'Acid Insoluble Ash': null, Moisture: 'Max 20.0%', 'Seeds & fibre': 'Max 2% (seedless pulp)', Acidity: '12% – 16% (as tartaric acid)' },
   'shahi-jeera': { Purity: 'Min 99%', 'Volatile Oil': 'Min 3.0% v/w', Moisture: 'Max 10.0%' },
   'nigella-seeds': { Purity: '99% / 99.5% Sortex', Moisture: 'Max 8.0%', 'Volatile Oil': 'Min 0.5% v/w' },
@@ -235,6 +236,8 @@ export const PRODUCT_SPECS = {
   'cassia-tora-meal': { Protein: 'Min 18%' },
   'feed-maize': { Moisture: 'Max 14.0%', Protein: 'Min 7.5%' },
   'maize-grits': { 'Particle size': 'Coarse / medium / fine', Fat: 'Max 1.0%' },
+  // Superfoods
+  'psyllium-seeds': { Purity: null }, // the group range is for husk
   // Coffee
   'roasted-coffee-beans': { Roast: 'Light to dark', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
   'ground-coffee': { Roast: 'Light to dark', Grind: 'Filter / espresso', Chicory: 'To blend', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
