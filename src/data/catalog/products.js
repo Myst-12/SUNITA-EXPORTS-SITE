@@ -664,6 +664,7 @@ export const products = [
   {
     "slug": "guntur-chilli",
     "name": "334 / S4 / Sannam / S10 Chilli",
+    "metaTitle": "Guntur Sannam Chilli (S4 / 334) Exporter in India",
     "category": "indian-spices",
     "subcategory": "whole-spices",
     "type": "bulk",
