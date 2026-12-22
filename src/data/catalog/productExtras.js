@@ -120,4 +120,88 @@ export const PRODUCT_EXTRAS = {
   'mini-mogra-basmati': {
     faqs: [q('What is mini mogra rice?', 'Mini mogra is the smallest broken grade of basmati. It keeps the basmati aroma and suits rice flour, kheer and food manufacturing.')],
   },
+  'bajra-flour': {
+    overview: ["Bajra is pearl millet, grown mainly in Rajasthan, Gujarat, Haryana and Maharashtra. The flour has a high natural oil content and turns rancid sooner than wheat flour, so buyers order close to the shipment date and specify moisture-barrier packing."],
+    faqs: [q("Is bajra flour gluten-free?", "Pearl millet contains no gluten. If your label claims gluten-free, ask for testing, because milling on shared equipment can introduce traces."), q("How should bajra flour be shipped?", "In lined bags, kept cool and dry. Order freshly milled lots, as the flour has a shorter shelf life than wheat flour.")],
+  },
+  'maida': {
+    overview: ["Maida is refined wheat flour milled from the endosperm, with the bran and germ removed. Bakeries and snack makers usually specify protein, ash and mesh to suit the product."],
+    faqs: [q("Is maida the same as all-purpose flour?", "They are close. Maida is a finely milled white wheat flour used much like all-purpose flour, though protein and ash vary by mill, so compare specifications."), q("What protein level should I ask for?", "Soft products such as biscuits use lower protein, and breads and naan use higher protein. Tell us the end use.")],
+  },
+  'kala-chana': {
+    overview: ["Kala chana is the desi type of chickpea, smaller and darker than kabuli, with a thicker seed coat. It is grown widely in Madhya Pradesh, Rajasthan and Maharashtra."],
+    faqs: [q("What is the difference between kala chana and kabuli chana?", "Kala chana is small and dark with a thick skin; kabuli chana is larger and cream coloured. Kala chana is also split to make chana dal and milled into besan."), q("What should I specify when ordering?", "Size, moisture, foreign matter, damaged grains and the cleaning standard, plus the pack size.")],
+  },
+  'dry-ginger-powder': {
+    overview: ["Dry ginger powder is milled from dried ginger rhizomes, known as sonth in India. Kerala and the north-eastern states are important growing areas."],
+    faqs: [q("Is dry ginger powder the same as sonth?", "Yes. Sonth or saunth is the Hindi name for dried ginger."), q("What do importers check?", "Volatile oil, moisture, total ash, mesh size and microbiology. Steam sterilisation can be requested where low counts are needed.")],
+  },
+  'red-kidney-beans': {
+    overview: ["Red kidney beans, or rajma, are sold by type, including Chitra, Jammu and dark red. Size and colour differ between types, so name the type in your enquiry."],
+    faqs: [q("What is rajma called in English?", "Rajma is the Hindi name for kidney beans."), q("Which type should I choose?", "Dark red types suit canning and retail where colour matters; speckled Chitra is popular in North Indian cooking. Ask for a sample of each.")],
+  },
+  'urad-gota': {
+    overview: ["Urad gota is black gram with the black skin removed and the kernel left whole. Batter and papad makers buy it for its white colour and binding quality."],
+    faqs: [q("What is urad gota?", "Whole urad dal without its skin, also called white whole urad."), q("How is it different from split urad dal?", "Gota is the whole kernel; dhuli urad dal is split into two halves. Both are skinless.")],
+  },
+  'dhuli-urad-dal': {
+    overview: ["Dhuli urad dal is split black gram with the skin washed off. It is the base of idli and dosa batter, medu vada and many papads."],
+    faqs: [q("What does dhuli urad dal mean?", "Dhuli means washed: the split dal has had its black skin removed."), q("What matters for batter makers?", "Clean white colour, even splits, low foreign matter and recent crop, which affects fermentation and yield.")],
+  },
+  'black-pepper': {
+    overview: ["Indian black pepper is grown mainly in Kerala and Karnataka. Bulk lots are traded by density in grams per litre, and by berry size for Tellicherry grades."],
+    faqs: [q("What is the difference between Malabar and Tellicherry pepper?", "Malabar is the general grade of pepper from the Malabar coast; Tellicherry is the selection of larger berries."), q("What does 550 g/l mean?", "It is the bulk density: one litre of the pepper weighs 550 grams. Higher density generally means fuller, heavier berries.")],
+  },
+  'garden-cress-seeds': {
+    overview: ["Garden cress seeds are small reddish-brown seeds, called halim or aliv in India. They swell and form a gel in water."],
+    faqs: [q("Are garden cress seeds the same as halim or aliv?", "Yes. Halim, aliv and asaliya are Indian names for garden cress (Lepidium sativum) seed."), q("What should the specification cover?", "Purity, moisture, foreign matter and microbiology.")],
+  },
+  'ragi-flour': {
+    overview: ["Ragi is finger millet, grown largely in Karnataka and Tamil Nadu. Food makers buy it plain or ask for sprouted or roasted versions."],
+    faqs: [q("Is ragi the same as finger millet?", "Yes. Ragi, nachni and finger millet are the same grain."), q("Is ragi flour gluten-free?", "Finger millet contains no gluten. Ask for testing if your label makes the claim.")],
+  },
+  'reetha-soapnut': {
+    overview: ["Soapnut shells contain saponins that lather in water, which is why they are used in shampoos and laundry products."],
+    faqs: [q("Is reetha the same as soapnut?", "Yes. Reetha or aritha is the Indian name for soapnut (Sapindus)."), q("Should I buy whole, deseeded or powder?", "Processors usually prefer deseeded shells or powder, as the saponins are in the shell; whole fruit suits retail packing.")],
+  },
+  'ponni-rice': {
+    overview: ["Ponni is a South Indian medium-grain rice named after the Kaveri river. It is sold raw or boiled, and aged lots cook less sticky."],
+    faqs: [q("Is Ponni rice basmati?", "No. Ponni is a non-basmati medium-grain rice without the basmati aroma."), q("Should I order raw or boiled Ponni?", "Boiled Ponni keeps separate grains and is popular for daily meals; raw Ponni cooks softer. State which you want.")],
+  },
+  'psyllium-husk': {
+    overview: ["Psyllium husk, or isabgol, is the outer coat of Plantago ovata seed. India is the leading supplier, with processing centred in north Gujarat."],
+    faqs: [q("Is psyllium husk the same as isabgol?", "Yes. Isabgol is the Indian name for psyllium husk."), q("How do I choose a purity grade?", "Higher purity has more swell and less extraneous matter and is used in pharmaceuticals and supplements; 85% grades are common in food and feed. Ask for swell volume with the quote.")],
+  },
+  'cut-turmeric': {
+    overview: ["Cut turmeric is dried turmeric sliced or cut into small pieces, which saves a crushing step for extractors, grinders and tea blenders."],
+    faqs: [q("Why buy cut turmeric instead of fingers?", "It is ready for tea bags, extraction or grinding, and pieces are easier to dose."), q("What should I specify?", "Curcumin level, cut size, moisture and whether you need sorting or sterilisation.")],
+  },
+  'jaggery-powder': {
+    overview: ["Jaggery powder is made from sugarcane juice boiled down without separating the molasses, then granulated and sieved."],
+    faqs: [q("How is jaggery powder different from brown sugar?", "Jaggery is unrefined cane juice solids; most brown sugar is refined sugar with molasses added back."), q("How should it be packed for export?", "In moisture-proof liners, because jaggery absorbs moisture and can cake in humid conditions.")],
+  },
+  'ashwagandha-root': {
+    overview: ["Ashwagandha is a dryland crop, with Madhya Pradesh and Rajasthan the main trading belt. Roots are sorted by thickness and texture, and extractors pay attention to withanolide content."],
+    faqs: [q("Which part of ashwagandha do you supply?", "The dried root, whole, cut or powdered."), q("Can withanolide content be tested?", "Yes, ask for a laboratory test on the lot. State the method your buyer uses.")],
+  },
+  'parboiled-rice': {
+    overview: ["Parboiling moves some nutrients from the bran into the grain and hardens it, so it breaks less in milling and stays separate when cooked."],
+    faqs: [q("Is parboiled rice the same as sella rice?", "Sella is the Indian trade name for parboiled rice, used especially for basmati."), q("What is the difference from white raw rice?", "Raw rice is milled without soaking and steaming; it is whiter and cooks softer.")],
+  },
+  '1509-basmati-rice': {
+    overview: ["1509 is a Pusa basmati variety that matures earlier than 1121, so new crop reaches the market sooner."],
+    faqs: [q("What is the difference between 1509 and 1121 basmati?", "Both are long-grain basmati. 1121 is known for longer cooked grain; 1509 is usually the lower-cost choice."), q("Is 1509 available as sella?", "Ask us for steam, sella or raw processing and we confirm what is available for your shipment.")],
+  },
+  'date-palm-jaggery': {
+    overview: ["Date-palm jaggery, called nolen gur or khejur gur in Bengali, is made from date-palm sap tapped in the winter months."],
+    faqs: [q("Is date palm jaggery the same as cane jaggery?", "No. It comes from date-palm sap and has its own aroma."), q("When is it available?", "The sap is tapped in winter, so fresh supply is seasonal. Enquire ahead.")],
+  },
+  'fennel-powder': {
+    overview: ["Fennel powder is ground saunf. Green, evenly sized seed gives the best colour and aroma."],
+    faqs: [q("Is fennel powder the same as saunf powder?", "Yes. Saunf is the Hindi name for fennel."), q("Can fennel powder be confused with aniseed?", "They taste similar but are different plants. State fennel (Foeniculum vulgare) on your order.")],
+  },
+  'black-cardamom': {
+    overview: ["Black cardamom comes mainly from Sikkim and the eastern Himalaya. Its smoky flavour comes from drying over fire, so it does not replace green cardamom in sweets."],
+    faqs: [q("What is black cardamom called in Hindi?", "Badi elaichi."), q("What should importers specify?", "Pod size, moisture, foreign matter and the drying style, since smoke level varies.")],
+  },
 };
