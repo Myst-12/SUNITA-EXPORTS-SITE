@@ -89,19 +89,19 @@ export const PRODUCT_EXTRAS = {
 
   // ── Rice: answers to "what does BPT / RNR / MTU / HMT / IR mean" searches ──
   'bpt-rice': {
-    faqs: [q('What does BPT mean in BPT rice?', 'BPT stands for Bapatla, the Agricultural Research Station in Andhra Pradesh where BPT 5204 was bred and released in 1986. The rice is also sold as Samba Mahsuri.')],
+    faqs: [q('What is the full form of BPT in BPT rice?', 'BPT stands for Bapatla, the Agricultural Research Station in Andhra Pradesh where BPT 5204 was bred and released in 1986. The rice is also sold as Samba Mahsuri.')],
   },
   'rnr-rice': {
-    faqs: [q('What does RNR mean in RNR rice?', 'RNR stands for Rajendranagar in Hyderabad, home of the rice research centre of Professor Jayashankar Telangana State Agricultural University, which released RNR 15048 in 2015. It is also called Telangana Sona.')],
+    faqs: [q('What is the full form of RNR in RNR rice?', 'RNR stands for Rajendranagar in Hyderabad, home of the rice research centre of Professor Jayashankar Telangana State Agricultural University, which released RNR 15048 in 2015. It is also called Telangana Sona.')],
   },
   'mtu-1010-rice': {
-    faqs: [q('What does MTU mean in MTU 1010 rice?', 'MTU stands for Maruteru, the Andhra Pradesh Rice Research Institute in West Godavari district where the variety was bred. Farmers also call MTU 1010 Cotton Dora Sannalu.')],
+    faqs: [q('What is the full form of MTU in MTU 1010 rice?', 'MTU stands for Maruteru, the Andhra Pradesh Rice Research Institute in West Godavari district where the variety was bred. Farmers also call MTU 1010 Cotton Dora Sannalu.')],
   },
   'swarna-rice': {
     faqs: [q('Is Swarna rice the same as MTU 7029?', 'Yes. Swarna is the popular name of MTU 7029, bred at the Andhra Pradesh Rice Research Institute, Maruteru.')],
   },
   'hmt-rice': {
-    faqs: [q('Why is it called HMT rice?', 'The variety was selected in the 1980s by Dadaji Ramaji Khobragade, a farmer in Nagbhid, Maharashtra, and named after the HMT (Hindustan Machine Tools) wristwatch, a popular brand at the time.')],
+    faqs: [q('What is the full form of HMT in HMT rice?', 'HMT stands for Hindustan Machine Tools, the maker of a popular wristwatch. Dadaji Ramaji Khobragade, a farmer in Nagbhid, Maharashtra, selected the variety in the 1980s and named it after the watch.')],
   },
   'ir64-rice': {
     faqs: [q('What does IR mean in IR64 rice?', 'IR refers to the International Rice Research Institute (IRRI) in the Philippines, which released IR64 in 1985. It became one of the most widely grown rice varieties in Asia.')],

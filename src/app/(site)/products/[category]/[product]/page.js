@@ -312,7 +312,7 @@ export default async function ProductDetailPage({ params }) {
                 </div>
                 {guide.season && <h3 className={x.guideH}>Crop calendar</h3>}
                 {guide.season && <dl className={x.season}>{guide.season.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
-                <h3 className={x.guideH}>What moves the price</h3>
+                <h3 className={x.guideH}>{guide.compare ? 'What to check and what moves the price' : 'What moves the price'}</h3>
                 <ul className={x.priceList}>{guide.price.map((f) => <li key={f}>{f}</li>)}</ul>
                 <p className="small text-muted">Ask for today’s price and the current crop situation: we reply within 24 hours.</p>
               </div>

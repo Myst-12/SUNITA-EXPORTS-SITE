@@ -3,7 +3,7 @@
 // Heat, colour and curcumin ranges repeat typicalSpecs.js. Crop months are the site's own spice guides or: Vikaspedia (chilli
 // varieties, Lakadong, black turmeric, nutmeg), TNAU (Mundu, samba rice), Kerala Agricultural University (kasturi), Spices Board
 // (ginger), arowest.com (shahi jeera). No `season` means no source was found: do not add months from memory.
-const g = (grades, season, price) => ({ compare: true, grades, ...(season && { season }), price });
+export const g = (grades, season, price) => ({ compare: true, grades, ...(season && { season }), price });
 
 export const MORE_GUIDES = {
   // ── Whole chillies ──

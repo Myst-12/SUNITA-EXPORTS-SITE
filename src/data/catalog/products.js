@@ -2030,7 +2030,7 @@ export const products = [
       "Dried leaves",
       "Powder"
     ],
-    "description": "Dried gymnema (gudmar) leaves and powder for herbal supplement and tea manufacturers.",
+    "description": "Dried gymnema (gudmar or gurmar) leaves and powder for herbal supplement and tea manufacturers.",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -6239,7 +6239,7 @@ export const products = [
     "forms": [
       "Retail packs"
     ],
-    "description": "Household cleaning products such as detergents, dishwash and floor cleaners, mosquito repellents and other home-care goods.",
+    "description": "Detergents, dishwash, floor cleaners and mosquito repellents. Also fresheners and other home-care goods.",
     "packaging": [
       "Retail packs to brand or buyer specification",
       "Export master cartons",
@@ -6328,7 +6328,7 @@ export const products = [
     "forms": [
       "Retail packs"
     ],
-    "description": "Agarbatti and dhoop, camphor, kumkum and haldi, cotton wicks, diyas, pooja thalis and other prayer essentials.",
+    "description": "Agarbatti, dhoop, camphor, kumkum, cotton wicks and diyas. Also haldi, pooja thalis and other prayer essentials.",
     "packaging": [
       "Retail packs to brand or buyer specification",
       "Export master cartons",
@@ -6362,7 +6362,7 @@ export const products = [
     "forms": [
       "Pieces & sets"
     ],
-    "description": "Stainless steel and aluminium utensils, kadhai, tawa, pressure cookers, containers, brassware and traditional Indian kitchen tools.",
+    "description": "Steel and aluminium utensils, tawa, kadhai and pressure cookers. Also containers, brassware and traditional Indian kitchen tools.",
     "packaging": [
       "Retail packs to brand or buyer specification",
       "Export master cartons",
