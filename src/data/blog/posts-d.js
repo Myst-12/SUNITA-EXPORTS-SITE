@@ -69,6 +69,7 @@ export const postsD = [
       <h2>Keeping lots consistent</h2>
       <p>The best way to get the same powder every time is to agree a reference sample and a range for ASTA, SHU, moisture and mesh, and to ask for a certificate of analysis with each shipment.</p>
       <p>We supply <a href="/products/indian-spices/red-chilli-powder/">red chilli powder</a>, whole Guntur, Teja, Byadgi and Kashmiri chillies and <a href="/products/indian-spices/red-chilli-flakes/">chilli flakes</a> — see our <a href="/red-chilli-exporter-in-india/">red chilli exporter page</a> for grades and testing.</p>
+      <p>If your label names one variety, order it that way: <a href="/products/indian-spices/kashmiri-chilli-powder/">Kashmiri</a>, <a href="/products/indian-spices/byadgi-chilli-powder/">Byadgi</a>, <a href="/products/indian-spices/guntur-chilli-powder/">Guntur</a> and <a href="/products/indian-spices/teja-chilli-powder/">Teja</a> chilli powder are each ground on their own.</p>
     `,
   },
   {

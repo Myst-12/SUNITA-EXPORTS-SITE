@@ -9,6 +9,8 @@ const PULSE = { Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged / 
 const SEEDSPICE = { Purity: '99% / 99.5% (Sortex on request)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 9.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%' };
 const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
 const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
+// Ground chilli: FSSAI 2.9.3 limits; colour and heat are quoted for the whole pods, because the powder also depends on seed content.
+const CHILLI_POWDER = (asta, shu) => ({ 'Colour (ASTA)': `Set per order; whole pods ${asta}`, 'Pungency (SHU)': `Set per order; whole pods ${shu}`, 'Acid Insoluble Ash': 'Max 1.3%', 'Non-volatile ether extract': 'Min 12.0%', 'Crude fibre': 'Max 30.0%', 'Aflatoxin / Ochratoxin': 'Within market limits; tested per lot', 'Sudan Dye (1,2,3,4)': 'Strictly Negative' });
 // Heat and colour of these chillies are not published until the owner confirms figures.
 const HEAT_PER_LOT = { 'Colour (ASTA)': 'Tested per lot', 'Pungency (SHU)': 'Tested per lot' };
 // Curcumin by origin: GI ranges (ICRIER turmeric report) and TNAU for Salem.
@@ -76,6 +78,13 @@ export const PRODUCT_SPECS = {
   cassia: { Purity: null, Thickness: '1 – 3 mm bark', 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 13.0%' },
   mace: { Purity: null, Colour: 'Orange-red', 'Volatile Oil': 'Min 7.5% v/w', Moisture: 'Max 10.0%', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Foreign Matter': 'Max 0.5%' },
   'nutmeg-powder': { Moisture: 'Max 8.0%', 'Total Ash': 'Max 3.0%', 'Acid Insoluble Ash': 'Max 0.5%' },
+  'mace-powder': { 'Volatile Oil': 'Min 5.0% v/w', 'Total Ash': 'Max 3.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Crude fibre': 'Max 10.0%' },
+  'green-cardamom-powder': { 'Volatile Oil': 'Min 3.0% v/w', Moisture: 'Max 11.0%', 'Acid Insoluble Ash': 'Max 3.0%' },
+  'kashmiri-chilli-powder': CHILLI_POWDER('120 – 180', '1,000 – 2,000'),
+  'byadgi-chilli-powder': CHILLI_POWDER('150 – 200', '8,000 – 15,000'),
+  'guntur-chilli-powder': CHILLI_POWDER('60 – 100', '25,000 – 40,000'),
+  'teja-chilli-powder': CHILLI_POWDER('60 – 90', '75,000 – 100,000'),
+  'lakadong-turmeric-powder': { Curcumin: '6.8% – 7.8% (GI range); tested per lot', Lead: 'Within market limits; tested per lot' },
   'coriander-powder': { Moisture: 'Max 9.0%', 'Total Ash': 'Max 7.0%' },
   'dry-ginger': { Purity: null, Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w', 'Total Ash': 'Max 8.0%' },
   'byadgi-chilli': { ...CHILLI, 'Colour (ASTA)': '150 – 200', 'Pungency (SHU)': '8,000 – 15,000' },
@@ -98,7 +107,7 @@ export const PRODUCT_SPECS = {
   'alleppey-turmeric': { ...TURMERIC, Curcumin: 'Tested per lot' },
   'lakadong-turmeric': { ...TURMERIC, Curcumin: '6.8% – 7.8%' },
   'chilli-seeds': { Purity: 'Min 98%', Moisture: 'Max 10.0%', 'Oil content': '18% – 22%' },
-  'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },
+  'cut-turmeric': { Purity: null, Curcumin: '2.0% – 4.0%', Moisture: 'Max 10.0%', 'Cut size': '3 – 5 mm slices; C&S and TBC to your sieve range' },
   'cut-ginger': { Purity: null, 'Volatile Oil': 'Min 1.5% v/w', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Cut size': '3 – 5 mm or tea-bag cut (TBC)' },
   tamarind: { Purity: null, 'Acid Insoluble Ash': null, Moisture: 'Max 20.0%', 'Seeds & fibre': 'Max 2% (seedless pulp)', Acidity: '12% – 16% (as tartaric acid)' },
   'shahi-jeera': { Purity: 'Min 99%', 'Volatile Oil': 'Min 3.0% v/w', Moisture: 'Max 10.0%' },

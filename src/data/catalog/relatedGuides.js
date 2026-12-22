@@ -8,7 +8,7 @@ const RULES = [
   [/coriander/, 'coriander-seed-grades-eagle-scooter-parrot'],
   [/black-cardamom/, 'black-cardamom-buying-guide'],
   [/cardamom/, 'green-cardamom-sizes-and-colour'],
-  [/nutmeg|\/mace$/, 'nutmeg-and-mace-buying-guide'],
+  [/nutmeg|\/mace/, 'nutmeg-and-mace-buying-guide'],
   [/tamarind/, 'tamarind-from-india-buying-guide'],
   [/(dry|cut)-ginger|ginger-extract/, 'dry-ginger-from-india-buying-guide'],
   [/black-pepper/, 'black-pepper-density-garbled-ungarbled'],

@@ -71,11 +71,12 @@ export const BUYING_GUIDES = {
       ['Best time to book', 'April–June, when new-crop fingers give the brightest colour.'],
     ],
     grades: [
-      ['Alleppey Finger', 'High-curcumin powder with deep colour.', 'Colour-led uses and markets that ask for Alleppey.'],
-      ['Erode Finger', 'Bright, consistent powder from Erode fingers.', 'Retail packs and general food use.'],
-      ['Salem Finger', 'Bright yellow-orange powder with good curcumin.', 'Premium retail and blends.'],
-      ['Rajapore Finger', 'Deep colour from bold Sangli fingers.', 'Buyers who want strong colour.'],
+      ['Alleppey Finger', 'High-curcumin powder with deep colour.', 'Colour-led uses and markets that ask for Alleppey.', 'alleppey-turmeric'],
+      ['Erode Finger', 'Bright, consistent powder from Erode fingers.', 'Retail packs and general food use.', 'erode-turmeric'],
+      ['Salem Finger', 'Bright yellow-orange powder with good curcumin.', 'Premium retail and blends.', 'salem-turmeric'],
+      ['Rajapore Finger', 'Deep colour from bold Sangli fingers.', 'Buyers who want strong colour.', 'rajapuri-turmeric'],
       ['Standard Ground Powder', 'Blended fingers ground to a set specification.', 'Food manufacturers and price-led buyers.'],
+      ['Lakadong Turmeric Powder', 'From Meghalaya, with a GI range of 6.8–7.8% curcumin.', 'Premium packs and drinks.', 'lakadong-turmeric-powder'],
     ],
     price: [
       'Price of the fingers it is ground from.',
@@ -94,6 +95,10 @@ export const BUYING_GUIDES = {
       ['Hot Chilli Powder', 'High pungency (SHU) from Teja and Guntur-type chillies.', 'Sauces, snacks and spicy blends.'],
       ['Medium Hot Chilli Powder', 'Balanced heat and colour.', 'Everyday retail packs and restaurants.'],
       ['Bright Red Mild Chilli (Kashmiri Type)', 'Deep red colour (high ASTA), mild heat.', 'Tandoori, curry colour and markets that want colour without heat.'],
+      ['Kashmiri Chilli Powder', 'One variety. Pods about 120–180 ASTA and 1,000–2,000 SHU.', 'Bright red colour with very little heat.', 'kashmiri-chilli-powder'],
+      ['Byadgi Chilli Powder', 'One variety. Pods about 150–200 ASTA and 8,000–15,000 SHU.', 'The deepest colour, with a mild bite.', 'byadgi-chilli-powder'],
+      ['Guntur Chilli Powder', 'One variety (Sannam S4). Pods about 60–100 ASTA and 25,000–40,000 SHU.', 'Everyday hot chilli powder.', 'guntur-chilli-powder'],
+      ['Teja Chilli Powder', 'One variety (S17). Pods about 60–90 ASTA and 75,000–100,000 SHU.', 'Adding heat in small amounts.', 'teja-chilli-powder'],
     ],
     price: [
       'Chilli crop size and cold-storage stocks in Guntur and Khammam.',

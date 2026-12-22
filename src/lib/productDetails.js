@@ -51,6 +51,8 @@ export function detailRows(p) {
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || ON_REQUEST],
     ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
+    bulk && ['Delivery time', 'Ready stock 7–10 working days; private label 2–4 weeks'],
+    bulk && ['Payment terms', 'T/T with an advance and the balance against documents, or irrevocable L/C at sight'],
     ['Port & terms', `${CONTACT.port} · FOB, CFR, CIF`],
   ].filter(Boolean);
 }

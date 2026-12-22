@@ -374,6 +374,13 @@ export const CATEGORY_PAGES = [
           'Purity and light extraneous matter.',
           'Swell volume (ml per gram), which shows how well the husk absorbs water.',
           'Moisture, ash, mesh size for powder, and microbiology including Salmonella.',
+          'Pesticide residues, tested by accredited outside laboratories when your market needs them.',
+        ],
+      },
+      {
+        title: 'Uses and crop season',
+        paras: [
+          'Psyllium husk goes into fibre supplements, gluten-free baking, cereals, food thickeners and feed. The crop is sown in November and reaches Unjha from February to April, so March to June is the best time to book.',
         ],
       },
       {

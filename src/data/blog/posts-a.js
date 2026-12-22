@@ -151,7 +151,7 @@ export const postsA = [
       <h2>How chillies are specified</h2>
       <p><strong>Colour</strong> is measured in ASTA units: the higher the number, the deeper the red. <strong>Heat</strong> is measured in Scoville heat units (SHU) or as capsaicin content. Buyers also state whether they want the stem on or off (stemless chillies cost more but save labour), the share of broken pods allowed, moisture, and aflatoxin limits.</p>
       <h2>Blending for powder</h2>
-      <p>Many powder makers blend a high-colour chilli such as Byadgi with a hotter chilli such as Teja to reach a target colour and heat. If you sell powder, specify the final ASTA and SHU you need and let the exporter propose a blend.</p>
+      <p>Many powder makers blend a high-colour chilli such as Byadgi with a hotter chilli such as Teja to reach a target colour and heat. If you sell powder, specify the final ASTA and SHU you need and let the exporter propose a blend. If you want one variety only, <a href="/products/indian-spices/kashmiri-chilli-powder/">Kashmiri</a>, <a href="/products/indian-spices/byadgi-chilli-powder/">Byadgi</a>, <a href="/products/indian-spices/guntur-chilli-powder/">Guntur</a> and <a href="/products/indian-spices/teja-chilli-powder/">Teja</a> are also sold as single-variety powders.</p>
       <h2>Flakes and seeds</h2>
       <p><a href="/products/indian-spices/red-chilli-flakes/">Red chilli flakes</a> are crushed chillies, sold with or without seeds and cut to the size you state. <a href="/products/indian-spices/chilli-seeds/">Chilli seeds</a> are separated during destemming and crushing. They go to oil extraction, seasoning blends and feed.</p>
       <h2>Food safety</h2>

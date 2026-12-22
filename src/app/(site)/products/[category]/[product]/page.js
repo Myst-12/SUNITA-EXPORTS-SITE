@@ -307,7 +307,7 @@ export default async function ProductDetailPage({ params }) {
                 <div className={styles.tableWrap}>
                   <table className={`spec-table ${x.guideTable}`}>
                     <thead><tr><th scope="col">Grade</th><th scope="col">What it is</th><th scope="col">Best for</th></tr></thead>
-                    <tbody>{guide.grades.map(([g, what, best]) => <tr key={g}><th scope="row">{g}</th><td>{what}</td><td>{best}</td></tr>)}</tbody>
+                    <tbody>{guide.grades.map(([g, what, best, slug]) => <tr key={g}><th scope="row">{slug ? <Link href={`/products/${category}/${slug}/`}>{g}</Link> : g}</th><td>{what}</td><td>{best}</td></tr>)}</tbody>
                   </table>
                 </div>
                 <h3 className={x.guideH}>Crop calendar</h3>

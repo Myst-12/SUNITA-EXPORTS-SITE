@@ -48,10 +48,15 @@ export default async function LangProduct({ params }) {
     description: p.t.description, url: `${SITE_URL}/${lang}${path}`, image: p.image ? `${SITE_URL}${p.image}` : undefined,
     brand: { '@type': 'Brand', name: 'Sunita Agri Exports' }, countryOfOrigin: { '@type': 'Country', name: 'India' },
   };
+  const crumbs = [[ui.nav[0][1], '/'], [ui.nav[1][1], '/products/'], [p.t.name, path]];
+  const breadcrumbLd = {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE_URL}/${lang}${href}` })),
+  };
 
   return (
     <section className={s.page}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([ld, breadcrumbLd]) }} />
       <div className="container">
         <nav className={s.crumbs}><Link href={`/${lang}/`}>{ui.nav[0][1]}</Link> / <Link href={`/${lang}/products/`}>{ui.nav[1][1]}</Link> / <span>{p.t.name}</span></nav>
         <div className={s.pgrid}>
