@@ -23,6 +23,7 @@ export default async function LangMarkets({ params }) {
         <nav className={s.crumbs}><Link href={`/${lang}/`}>{ui.nav[0][1]}</Link> / <span>{ui.nav[2][1]}</span></nav>
         <h1 className={s.h2}>{home.marketsTitle}</h1>
         <p className={s.text}>{ui.exportsLead}</p>
+        <h2 className={s.h2}>{ui.nav[2][1]}</h2>
         <div className={s.cards}>
           {markets.length
             ? markets.map((m) => <Link key={m.slug} href={`/${lang}/exports/${m.slug}/`} className={s.card}><h3>{m.t.name}</h3><p>{m.t.lead}</p></Link>)
