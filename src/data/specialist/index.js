@@ -27,14 +27,14 @@ export function specialistForCategory(category) {
 // Product → the single-spice or rice-variety page it belongs to (linked from the product page, above the category page).
 const OWN = {
   'cumin-seeds-exporter-in-india': ['cumin-seeds', 'cumin-powder', 'shahi-jeera'],
-  'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'cut-turmeric'],
-  'red-chilli-exporter-in-india': ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli', 'red-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
+  'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'lakadong-turmeric-powder', 'cut-turmeric'],
+  'red-chilli-exporter-in-india': ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli', 'red-chilli-powder', 'kashmiri-chilli-powder', 'byadgi-chilli-powder', 'guntur-chilli-powder', 'teja-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
   'coriander-seeds-exporter-in-india': ['coriander-seeds', 'coriander-powder'],
-  'cardamom-exporter-in-india': ['green-cardamom', 'black-cardamom'],
+  'cardamom-exporter-in-india': ['green-cardamom', 'green-cardamom-powder', 'black-cardamom'],
   'black-pepper-exporter-in-india': ['black-pepper', 'black-pepper-powder'],
   'fennel-seeds-exporter-in-india': ['fennel-seeds', 'fennel-powder'],
   'indian-masala-exporter': ['garam-masala', 'kitchen-king-masala', 'biryani-masala', 'chaat-masala', 'tea-masala', 'curry-powder', 'pav-bhaji-masala', 'chole-masala'],
-  'nutmeg-exporter-in-india': ['nutmeg', 'nutmeg-powder', 'mace'],
+  'nutmeg-exporter-in-india': ['nutmeg', 'nutmeg-powder', 'mace', 'mace-powder'],
   'tamarind-exporter-in-india': ['tamarind', 'tamarind-pulp-powder', 'tamarind-seed', 'tamarind-kernel-powder'],
   'dry-ginger-exporter-in-india': ['dry-ginger', 'dry-ginger-powder'],
   '1121-basmati-rice-exporter': ['1121-basmati-rice'],

@@ -177,8 +177,8 @@ export const PRODUCT_EXTRAS = {
     faqs: [q("Is crushed red pepper the same as red chilli flakes?", "Yes. Crushed red pepper is the name used mainly in the USA for dried red chillies crushed into flakes. Tell us the heat (SHU), colour and particle size you need, and whether you want seeds in or out.")],
   },
   'cut-turmeric': {
-    overview: ["Cut turmeric is dried turmeric sliced or cut into small pieces, which saves a crushing step for extractors, grinders and tea blenders."],
-    faqs: [q("Why buy cut turmeric instead of fingers?", "It is ready for tea bags, extraction or grinding, and pieces are easier to dose."), q("What should I specify?", "Curcumin level, cut size, moisture and whether you need sorting or sterilisation."), q("Do you supply turmeric slices in bulk for wholesale?", "Yes. Turmeric slices are packed in 25 kg PP or multi-wall paper bags with an inner liner, or 10–20 kg cartons, from 1 MT or as part of a mixed container."), q("Can you supply cut and sifted or tea-bag cut turmeric?", "Slice size is agreed per order, typically 3–5 mm. If you need a cut and sifted (C/S) or tea-bag cut range, send the size you need and we confirm whether we can meet it before quoting.")],
+    overview: ["Cut turmeric is dried turmeric sliced or cut into small pieces, which saves a crushing step for extractors, grinders and tea blenders. It is sold as slices, as cut and sifted (C&S) and as tea-bag cut (TBC)."],
+    faqs: [q("Why buy cut turmeric instead of fingers?", "It is ready for tea bags, extraction or grinding, and pieces are easier to dose."), q("What should I specify?", "Curcumin level, cut size, moisture and whether you need sorting or sterilisation."), q("Do you supply turmeric slices in bulk for wholesale?", "Yes. Turmeric slices are packed in 25 kg PP or multi-wall paper bags with an inner liner, or 10–20 kg cartons, from 1 MT or as part of a mixed container."), q("Do you supply C&S and TBC turmeric?", "Yes, both. Cut and sifted (C&S, also written C/S) is turmeric cut to a size range with the dust sieved out. Tea-bag cut (TBC) is cut finer, to flow into tea bags. Send the sieve range you need and we quote on it."), q("Is organic turmeric C&S or TBC available?", "Yes. Slices, C&S and TBC can be supplied from conventional, IPM or certified organic lots. Organic lots ship with their organic certificates.")],
   },
   'jaggery-powder': {
     overview: ["Jaggery powder is made from sugarcane juice boiled down without separating the molasses, then granulated and sieved."],
@@ -206,7 +206,7 @@ export const PRODUCT_EXTRAS = {
   },
   'black-cardamom': {
     overview: ["Black cardamom comes mainly from Sikkim and the eastern Himalaya. Its smoky flavour comes from drying over fire, so it does not replace green cardamom in sweets."],
-    faqs: [q("What is black cardamom called in Hindi?", "Badi elaichi or moti elaichi. In English it is also called large cardamom."), q("What should importers specify?", "Pod size, moisture, foreign matter and the drying style, since smoke level varies.")],
+    faqs: [q("What is black cardamom called in Hindi?", "Badi elaichi or moti elaichi. In English it is also called large cardamom."), q("What should importers specify?", "Pod size, moisture, foreign matter and the drying style, since smoke level varies."), q("Do you supply black cardamom powder?", "Yes. The Indian food standard defines it as ground seeds with nothing added, with at most 11% moisture and at least 1% volatile oil. The HS code for ground cardamom is 0908.32.")],
   },
   // ── Forms and varieties of the ten priority products (batch 1) ──
   'guntur-chilli': {
@@ -248,6 +248,56 @@ export const PRODUCT_EXTRAS = {
     faqs: [
       q('What is dhani chilli?', 'Dhani is the Indian name for bird’s eye chilli: a tiny, very hot chilli of the species Capsicum frutescens.'),
       q('Is Indian bird’s eye chilli the same as Teja?', 'No. Teja (S17) is a larger, slim chilli of the species Capsicum annuum, grown in Telangana and Andhra Pradesh. Bird’s eye pods are much smaller and come from the north-east.'),
+    ],
+  },
+  'kashmiri-chilli-powder': {
+    faqs: [
+      q('Is Kashmiri chilli powder hot?', 'No. It is ground from mild pods of about 1,000–2,000 SHU. Teja pods, by comparison, run at about 75,000–100,000 SHU.'),
+      q('What is the difference between Kashmiri and Byadgi chilli powder?', 'Both are bought for red colour. Byadgi is deeper in colour (pods about 150–200 ASTA) with more bite (about 8,000–15,000 SHU). Kashmiri is brighter and milder. The two can be blended.'),
+      q('How do I know no colour is added?', 'Ask for the Sudan dye report with the certificate of analysis. Our chilli powder specification is strictly negative for Sudan dyes 1 to 4.'),
+      q('Is Kashmiri chilli powder made from chillies grown in Kashmir?', 'Usually not. Most export supply is a Kashmiri-type chilli grown in other states. If your label will name Kashmir as the origin, tell us before you order.'),
+    ],
+  },
+  'byadgi-chilli-powder': {
+    faqs: [
+      q('Which Byadgi is better for powder, Dabbi or Kaddi?', 'Dabbi gives the deepest colour and the least heat. Kaddi is a little hotter and lower in colour. Send your ASTA and SHU targets and we choose the pods to suit.'),
+      q('Can Byadgi chilli powder replace paprika?', 'For colour, often yes. It has more heat than sweet paprika, so test it in your recipe with a sample first.'),
+      q('How do I keep the red colour in storage?', 'Colour fades with light, heat and air. Keep the lined bags closed in a cool, dark store and order what you will use within the shelf life.'),
+    ],
+  },
+  'guntur-chilli-powder': {
+    faqs: [
+      q('Is Guntur chilli powder the same as red chilli powder?', 'It is one type of it. Red chilli powder can be a blend of several chillies. Guntur chilli powder is ground from Guntur Sannam (S4), so write the variety on your order if your label names it.'),
+      q('How hot is Guntur chilli powder?', 'Medium-hot. The pods are typically about 25,000–40,000 SHU, and the powder also depends on how much seed is ground in. Agree a range and we test the lot against it.'),
+      q('Can I get Guntur powder with more colour?', 'Yes. It can be blended with Byadgi or Kashmiri powder to raise the ASTA. The product is then a blended red chilli powder, not single-variety Guntur.'),
+    ],
+  },
+  'teja-chilli-powder': {
+    faqs: [
+      q('What is the SHU of Teja chilli powder?', 'The pods are typically 75,000–100,000 SHU. The powder depends on the lot and on the seed content, so agree a range and ask for the test result.'),
+      q('Teja or Guntur chilli powder: which should I buy?', 'Buy Teja to add heat in small amounts. Buy Guntur for an all-round chilli powder with more colour and about half the heat or less.'),
+      q('How should very hot chilli powder be handled?', 'Use gloves, a dust mask and eye protection when opening and mixing bags, and keep the dust down.'),
+    ],
+  },
+  'green-cardamom-powder': {
+    faqs: [
+      q('Is cardamom powder ground from the seeds or the whole pod?', 'The Indian food standard (FSSAI 2.9.2) defines it as ground seeds with nothing added. Powder ground with the husk is weaker, so write “seeds only” on your order.'),
+      q('Why is cardamom powder not bright green?', 'The green part is the husk. The seeds inside are dark brown, so pure seed powder is greyish brown.'),
+      q('How long does cardamom powder keep its aroma?', 'It fades faster than whole pods. Buy smaller lots, keep the packs sealed, cool and dark, and check the volatile oil on the lot report.'),
+    ],
+  },
+  'mace-powder': {
+    faqs: [
+      q('Is mace powder the same as nutmeg powder?', 'No. Both come from the same fruit: nutmeg is the seed and mace is the red covering around it. Mace is lighter in taste and colour.'),
+      q('What should I specify for mace powder?', 'Volatile oil, moisture, ash, mesh and your aflatoxin limit. The Indian food standard asks for at least 5% volatile oil and not more than 10% moisture.'),
+      q('Is javitri powder mace powder?', 'Yes. Javitri is the Hindi name for mace. The spelling jaipatri is also used.'),
+    ],
+  },
+  'lakadong-turmeric-powder': {
+    faqs: [
+      q('How can I check that Lakadong powder is genuine?', 'Ask for a curcumin test by HPLC on the powder you will receive, and for the origin on the documents. A result well below the 6.8–7.8% GI range suggests blending with other turmeric.'),
+      q('How is Lakadong powder different from normal turmeric powder?', 'It has more curcumin: about 6.8–7.8%, against about 2–5% for most Indian turmeric. The colour is deeper, so you use less.'),
+      q('Can I print the curcumin level on my pack?', 'Print a figure that every lot can meet, and check your market’s label rules. We send the test report for each lot.'),
     ],
   },
   'erode-turmeric': {
@@ -336,6 +386,7 @@ export const PRODUCT_EXTRAS = {
   },
   'shahi-jeera': {
     faqs: [
+      q('Do you supply shahi jeera powder?', 'Yes, whole or ground. The aroma fades faster after grinding, so order powder in smaller, fresher lots.'),
       q('Is shahi jeera the same as kalonji?', 'No. Shahi jeera (Bunium persicum) is a slender, cumin-like seed. Kalonji is nigella (Nigella sativa), a small, black, angular seed. Both are sometimes sold as black cumin, so put the botanical name on your order.'),
       q('How is shahi jeera different from regular cumin?', 'It is thinner, darker and sweeter-smelling than regular cumin (Cuminum cyminum), and is used in biryani, korma and other Mughlai dishes.'),
     ],

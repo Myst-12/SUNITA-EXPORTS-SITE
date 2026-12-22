@@ -285,7 +285,8 @@ export const products = [
     "origin": "Kerala, Tamil Nadu, Karnataka",
     "forms": [
       "Whole pods",
-      "Seeds"
+      "Seeds",
+      "Powder"
     ],
     "grades": [
       "AGEB (Alleppey Green Extra Bold)",
@@ -325,7 +326,8 @@ export const products = [
     "origin": "Sikkim, Darjeeling (West Bengal)",
     "forms": [
       "Whole pods",
-      "Seeds"
+      "Seeds",
+      "Powder"
     ],
     "grades": [
       "Bold",
@@ -558,7 +560,8 @@ export const products = [
     "origin": "Kerala",
     "forms": [
       "Whole blades",
-      "Broken"
+      "Broken",
+      "Powder"
     ],
     "grades": [
       "Whole blades (premium red)",
@@ -650,7 +653,8 @@ export const products = [
     "origin": "Karnataka (Haveri)",
     "forms": [
       "With stem",
-      "Stemless"
+      "Stemless",
+      "Powder"
     ],
     "description": "Wrinkled, deep-red Byadgi chilli from Karnataka, prized for colour with low heat — used for colour in masalas and for oleoresin extraction.",
     "packaging": [
@@ -676,7 +680,8 @@ export const products = [
     "origin": "Andhra Pradesh (Guntur)",
     "forms": [
       "With stem",
-      "Stemless"
+      "Stemless",
+      "Powder"
     ],
     "description": "Guntur's Sannam (S4) chilli — medium-hot with good red colour, India's highest-volume export chilli.",
     "packaging": [
@@ -701,7 +706,8 @@ export const products = [
     "origin": "Telangana (Khammam), Andhra Pradesh",
     "forms": [
       "With stem",
-      "Stemless"
+      "Stemless",
+      "Powder"
     ],
     "description": "Small, very pungent Teja (S17) chilli, chosen when heat matters — for hot sauces, chilli powders and capsaicin extraction.",
     "packaging": [
@@ -743,7 +749,8 @@ export const products = [
     "origin": "Jammu & Kashmir, Karnataka",
     "forms": [
       "With stem",
-      "Stemless"
+      "Stemless",
+      "Powder"
     ],
     "description": "Mild Kashmiri-type chilli valued for its bright red colour rather than heat — used in tandoori marinades, curries and colour-led blends.",
     "packaging": [
@@ -1238,10 +1245,12 @@ export const products = [
     "hsCode": "0910.30",
     "origin": "Maharashtra, Telangana, Tamil Nadu",
     "forms": [
-      "Cut / sliced pieces"
+      "Slices",
+      "Cut and sifted (C&S)",
+      "Tea-bag cut (TBC)"
     ],
-    "description": "Dried turmeric slices in bulk for wholesale buyers, tea blenders, extractors and grinders.",
-    "metaTitle": "Turmeric Slices Wholesale Supplier & Exporter, India",
+    "description": "Dried turmeric in bulk as slices, cut and sifted (C&S) or tea-bag cut (TBC), for herbal-tea blenders, extractors and grinders.",
+    "metaTitle": "Turmeric Slices, C&S and TBC Wholesale Exporter, India",
     "packaging": [
       "25 kg PP or multi-wall paper bags with inner liner",
       "10–20 kg cartons",

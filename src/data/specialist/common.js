@@ -18,6 +18,7 @@ export const FACTS = {
 export const commonFaqs = (what, { steam = true } = {}) => [
   q(`What is the minimum order for ${what}?`, `1 MT per product for bulk ${what}, or one 20 ft mixed container if you want ${what} together with other spices, rice, pulses or groceries in smaller quantities.`),
   q(`Which price terms do you quote for ${what}?`, 'FOB Nhava Sheva (Mumbai), CFR or CIF to your port, in US dollars. A written quote reaches you within 24 hours of a complete enquiry: product, grade, packing, quantity and destination port.'),
+  q('What payment terms do you accept?', 'Typically T/T with an advance and the balance against shipping documents, or an irrevocable L/C at sight. Terms for repeat buyers are discussed case by case.'),
   q(`Can I get a sample of ${what} before ordering?`, 'Yes. We courier a sample of the grade you would receive, with its specification sheet, so you can test it before you confirm the order.'),
   q('Which documents come with the shipment?', 'Commercial invoice, packing list, bill of lading and certificate of origin, plus phytosanitary, fumigation and analysis certificates where the product or your market needs them.'),
   ...(steam ? [q(`Do you offer steam-sterilised ${what}?`, 'Yes. Steam sterilisation lowers microbial counts without chemicals and is usually asked for by buyers in the USA, the EU, the UK, Australia and New Zealand, and by makers of seasonings and ready-to-eat food.')] : []),
