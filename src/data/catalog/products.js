@@ -628,7 +628,7 @@ export const products = [
     "description": "Boiled, sun-dried and polished turmeric fingers from Sangli, Nizamabad and Erode, graded by curcumin for grinding units and repackers.",
     "specifications": {
       "Moisture": "Max 10%",
-      "Curcumin": "2.5% – 5% (grade dependent)",
+      "Curcumin": "2% – 7.8% (grade dependent)",
       "Foreign matter": "Max 1%"
     },
     "packaging": [
@@ -928,7 +928,6 @@ export const products = [
       "Moisture": "Max 10.0%",
       "Volatile Oil": "Min 1.5% v/w",
       "Total Ash": "Max 7.0%",
-      "Water Soluble Extract": "Min 10.0%",
       "Cold Water Soluble Extract": "Min 12.0%",
       "Starch": "Max 60%"
     },
@@ -5368,7 +5367,7 @@ export const products = [
     ],
     "description": "Mechanically or auto-dry hulled white sesame, Sortex-cleaned for bakery, tahini and confectionery.",
     "specifications": {
-      "Purity": "99.9% Sortex Cleaned",
+      "Purity": "99.9% / 99.95% Sortex Cleaned",
       "Moisture": "Max 6.0%",
       "Oil Content": "Min 48.0%",
       "Free Fatty Acids (FFA)": "Max 1.5%",

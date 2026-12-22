@@ -39,7 +39,7 @@ export const PRODUCT_CONTENT = {
     ],
     specs: { Curcumin: '2.0% – 5.0% (by origin)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' },
     faqs: [
-      q('Which turmeric origin has the highest curcumin?', 'Lakadong from Meghalaya, at 6.8–7.8% in its GI range. Alleppey turmeric from Kerala is also bought for curcumin. Erode (2.5–4.5%), Sangli (2.8–4.3%) and Nizamabad are the volume origins. State your minimum curcumin and we match the origin.'),
+      q('Which turmeric origin has the highest curcumin?', 'Lakadong from Meghalaya, at 6.8–7.8% in its GI range. Alleppey turmeric from Kerala is next, at about 4–7%. Erode (2.5–4.5%), Sangli (2.8–4.3%) and Nizamabad (about 2–4%) are the volume origins. State your minimum curcumin and we match the origin.'),
       q('Do you test turmeric for lead?', 'Yes. Because of lead-chromate adulteration cases in some markets, many buyers ask for a heavy-metals test, and we share it with the certificate of analysis.'),
       q('Fingers or bulbs: which should I buy?', 'Fingers are preferred for grinding and whole sale; bulbs (the central rhizome) are cheaper and also ground.'),
     ],
@@ -50,7 +50,7 @@ export const PRODUCT_CONTENT = {
       'Every lot ships with a certificate of analysis covering curcumin, moisture, ash, microbiology, aflatoxins and pesticide residues, and heavy metals including lead on request. Private-label retail packs from 50 g are available alongside 25 kg bulk bags.',
     ],
     faqs: [
-      q('What curcumin level is available?', 'Standard powders are around 2–3% curcumin; higher-curcumin origins give 3–5%. Tell us your target and test method (spectrophotometric or HPLC).'),
+      q('What curcumin level is available?', 'Standard powder has at least 3% curcumin, and premium grades reach about 5.5%. India’s food standard (FSSAI) asks for at least 2%. Tell us your target and test method (spectrophotometric or HPLC).'),
       q('Is your turmeric powder free of added colour?', 'Yes. It is pure ground turmeric, and lots can be tested for lead chromate and other adulterants.'),
       q('What mesh sizes do you grind?', 'Commonly 60 to 80 mesh; finer or coarser to your specification.'),
     ],
