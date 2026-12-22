@@ -3,7 +3,7 @@
 import { COMPANY } from '@/config/site';
 import { FACTS, q, commonFaqs, whyUs } from './common.js';
 
-const RICE_RELATED = ['indian-rice-exporter', 'basmati-rice-exporter-in-india', '1121-basmati-rice-exporter', 'non-basmati-rice-exporter-in-india', 'parboiled-rice-exporter-in-india', 'sona-masoori-rice-exporter'];
+const RICE_RELATED = ['indian-rice-exporter', 'basmati-rice-exporter-in-india', '1121-basmati-rice-exporter', 'non-basmati-rice-exporter-in-india', 'parboiled-rice-exporter-in-india', 'sona-masoori-rice-exporter', 'rice-export-from-india-to-usa'];
 const others = (slug) => [...RICE_RELATED.filter((s) => s !== slug), 'indian-spices-exporter', 'pulses-exporter-in-india'];
 
 const riceFaqs = (what) => [
