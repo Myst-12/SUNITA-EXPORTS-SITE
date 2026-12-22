@@ -3,7 +3,7 @@
 import { COMPANY } from '@/config/site';
 import { FACTS, q, commonFaqs, whyUs } from './common.js';
 
-const SPICE_RELATED = ['indian-spices-exporter', 'cumin-seeds-exporter-in-india', 'turmeric-exporter-in-india', 'red-chilli-exporter-in-india', 'coriander-seeds-exporter-in-india', 'cardamom-exporter-in-india', 'black-pepper-exporter-in-india', 'fennel-seeds-exporter-in-india', 'indian-masala-exporter'];
+const SPICE_RELATED = ['indian-spices-exporter', 'cumin-seeds-exporter-in-india', 'turmeric-exporter-in-india', 'red-chilli-exporter-in-india', 'coriander-seeds-exporter-in-india', 'cardamom-exporter-in-india', 'black-pepper-exporter-in-india', 'fennel-seeds-exporter-in-india', 'indian-masala-exporter', 'nutmeg-exporter-in-india', 'tamarind-exporter-in-india', 'dry-ginger-exporter-in-india'];
 const others = (slug) => SPICE_RELATED.filter((s) => s !== slug);
 
 export const SPICE_PAGES = [
@@ -506,6 +506,90 @@ export const SPICE_PAGES = [
       q('Do you pack masalas under my brand?', 'Yes, in pouches, jars or cartons with your artwork and your market’s labelling rules.'),
       q('Are your masalas tested for microbiology?', 'Yes, for Salmonella, E. coli and total counts, and they can be made from steam-sterilised spices.'),
       ...commonFaqs('masalas'),
+    ],
+  },
+  {
+    slug: 'nutmeg-exporter-in-india',
+    category: 'indian-spices',
+    crumb: 'Nutmeg exporter',
+    metaTitle: 'Nutmeg & Mace Exporter and Supplier in India',
+    description: 'Nutmeg exporter in India: Kerala nutmeg shelled or in shell, nutmeg powder and mace blades. Samples and FOB/CIF quote from Mumbai.',
+    keywords: ['nutmeg exporter in India', 'Indian nutmeg exporter', 'nutmeg supplier India', 'mace exporter India', 'nutmeg powder exporter'],
+    eyebrow: 'Nutmeg · mace · Kerala',
+    h1: 'Nutmeg exporter in India',
+    lead: 'Nutmeg from Kerala, shelled or in shell, with nutmeg powder and mace for grinders, bakeries and spice blenders.',
+    image: '/images/catalog/nutmeg.webp',
+    imageAlt: 'Indian nutmeg',
+    quote: 'Nutmeg',
+    facts: [{ label: 'Forms', value: 'Shelled, in shell, powder, mace' }, { label: 'HS code', value: '0908.11 / 0908.12 / 0908.21' }, { label: 'Origin', value: 'Kerala' }, FACTS.moq(), FACTS.terms],
+    sections: [
+      { title: 'Nutmeg, mace and powder', paras: ['Nutmeg is the seed of Myristica fragrans and mace is the red aril around it. Nutmeg is graded by count per pound.'], list: ['Shelled whole kernels for grinding and retail.', 'In-shell nutmeg.', 'Nutmeg powder milled from whole kernels.', 'Mace blades, whole or broken.'] },
+      { title: 'Specification and testing', paras: ['Buyers usually specify count, moisture, volatile oil, mouldy kernels and aflatoxin. Importers in the EU pay close attention to aflatoxin, so state your limit with the enquiry.'] },
+      whyUs('nutmeg'),
+    ],
+    table: { title: 'Nutmeg products and specifications', groups: [{ title: 'Nutmeg', slugs: ['nutmeg', 'nutmeg-powder', 'mace'] }] },
+    featured: ['nutmeg', 'nutmeg-powder', 'mace'],
+    related: others('nutmeg-exporter-in-india'),
+    faqs: [
+      q('What is the difference between nutmeg and mace?', 'Nutmeg is the seed kernel; mace is the lacy red covering around the seed, with a lighter aroma.'),
+      q('What is the HS code for nutmeg?', '0908.11 for whole nutmeg, 0908.12 for crushed or ground, and 0908.21 for whole mace.'),
+      ...commonFaqs('nutmeg'),
+    ],
+  },
+  {
+    slug: 'tamarind-exporter-in-india',
+    category: 'indian-spices',
+    crumb: 'Tamarind exporter',
+    metaTitle: 'Tamarind Exporter and Supplier in India',
+    description: 'Tamarind exporter in India: seedless pulp, whole pods and blocks, tamarind pulp powder, seeds and kernel powder. Samples and FOB/CIF quote from Mumbai.',
+    keywords: ['tamarind exporter in India', 'tamarind supplier India', 'seedless tamarind exporter', 'tamarind seeds exporter', 'tamarind powder exporter'],
+    eyebrow: 'Tamarind · South India',
+    h1: 'Tamarind exporter in India',
+    lead: 'South Indian tamarind as seedless pulp, whole pods and blocks, plus pulp powder, seeds and kernel powder.',
+    image: '/images/catalog/tamarind.webp',
+    imageAlt: 'Indian tamarind',
+    quote: 'Tamarind',
+    facts: [{ label: 'Forms', value: 'Seedless pulp, pods, blocks, powder, seed' }, { label: 'HS code', value: '0813.40 (tamarind fruit)' }, { label: 'Origin', value: 'South India' }, FACTS.moq(), FACTS.terms],
+    sections: [
+      { title: 'Tamarind products', paras: ['One crop supplies several different buyers: food processors take pulp and powder, while industry takes the seed.'], list: ['Seedless pulp and blocks for sauces, chutneys and food service.', 'Whole pods.', 'Tamarind pulp powder for seasonings and instant mixes.', 'Tamarind seed, decorticated kernel and kernel powder.'] },
+      { title: 'What to specify', paras: ['For pulp, state the maximum seeds and fibre, moisture and acidity. For seed and kernel powder, state the end use, because textile, paper and food buyers need different specifications.'] },
+      whyUs('tamarind'),
+    ],
+    table: { title: 'Tamarind products and specifications', groups: [{ title: 'Tamarind', slugs: ['tamarind', 'tamarind-pulp-powder', 'tamarind-seed', 'tamarind-kernel-powder'] }] },
+    featured: ['tamarind', 'tamarind-pulp-powder', 'tamarind-seed', 'tamarind-kernel-powder'],
+    related: others('tamarind-exporter-in-india'),
+    faqs: [
+      q('Do you supply seedless tamarind?', 'Yes, as seedless pulp and blocks. State the maximum seeds and fibre you accept.'),
+      q('What is tamarind kernel powder used for?', 'It is used as a sizing agent in textiles and paper, and food thickener grade is available on request.'),
+      ...commonFaqs('tamarind'),
+    ],
+  },
+  {
+    slug: 'dry-ginger-exporter-in-india',
+    category: 'indian-spices',
+    crumb: 'Dry ginger exporter',
+    metaTitle: 'Dry Ginger and Ginger Powder Exporter in India',
+    description: 'Dry ginger exporter in India: whole and sliced dried ginger and ginger powder, Cochin and Calicut types. Samples and FOB/CIF quote from Mumbai.',
+    keywords: ['dry ginger exporter in India', 'ginger powder export from India', 'dry ginger supplier India', 'ginger powder manufacturers in India', 'sonth exporter'],
+    eyebrow: 'Dry ginger · sonth',
+    h1: 'Dry ginger exporter in India',
+    lead: 'Peeled, sun-dried ginger, whole or sliced, and fine ginger powder for spice blends, tea, bakery and beverages.',
+    image: '/images/catalog/dry-ginger.webp',
+    imageAlt: 'Indian dry ginger',
+    quote: 'Dry ginger',
+    facts: [{ label: 'Forms', value: 'Whole, sliced, powder' }, { label: 'HS code', value: '0910.11 / 0910.12' }, { label: 'Types', value: 'Cochin, Calicut' }, FACTS.moq(), FACTS.terms],
+    sections: [
+      { title: 'Whole and ground ginger', paras: ['Dried ginger is sold whole for grinders and sliced for tea blends, or milled to powder for food manufacturers.'], list: ['Whole dried rhizomes.', 'Sliced dry ginger.', 'Dry ginger powder.'] },
+      { title: 'Specification and testing', paras: ['Buyers usually specify moisture, volatile oil, total ash and, for powder, mesh size and microbiology. Steam sterilisation can be requested where low counts are required.'] },
+      whyUs('dry ginger'),
+    ],
+    table: { title: 'Dry ginger products and specifications', groups: [{ title: 'Dry ginger', slugs: ['dry-ginger', 'dry-ginger-powder'] }] },
+    featured: ['dry-ginger', 'dry-ginger-powder'],
+    related: others('dry-ginger-exporter-in-india'),
+    faqs: [
+      q('What is the HS code for dry ginger?', '0910.11 for ginger neither crushed nor ground, and 0910.12 for crushed or ground ginger.'),
+      q('What is the difference between Cochin and Calicut ginger?', 'They are trade names for dried ginger from the Kerala coast. Ask for samples of each to compare.'),
+      ...commonFaqs('dry ginger'),
     ],
   },
 ];
