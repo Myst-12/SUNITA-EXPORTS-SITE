@@ -54,7 +54,7 @@ export default async function LangProduct({ params }) {
       <div className="container">
         <nav className={s.crumbs}><Link href={`/${lang}/`}>{ui.nav[0][1]}</Link> / <Link href={`/${lang}/products/`}>{ui.nav[1][1]}</Link> / <span>{p.t.name}</span></nav>
         <div className={s.pgrid}>
-          <img className={s.pimg} src={p.image} alt={p.t.name} fetchPriority="high" />
+          <img className={s.pimg} src={p.image} alt={p.t.name} fetchPriority="high" width={800} height={800} />
           <div>
             <h1>{p.t.name}</h1>
             <p className={s.latin} lang="en" dir="ltr">{p.name}{p.botanicalName ? ` · ${p.botanicalName}` : ''}</p>

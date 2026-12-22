@@ -58,7 +58,7 @@ const products = {
   '1121-basmati-rice': { category: 'rice', name: 'Basmati-Reis 1121', description: 'Extralanger Basmati-Reis 1121, weiß, parboiled (Sella) oder golden, mit einer durchschnittlichen Kornlänge von über 8,3 mm vor dem Kochen.', uses: 'Biryani, Pilaw und Gastronomie.' },
   'split-toor-dal': { category: 'pulses-legumes', name: 'Toor Dal (geschälte Straucherbsen)', description: 'Geschälte, halbierte Straucherbsen, gereinigt, poliert oder unpoliert.', uses: 'Dal, Suppen und indische Lebensmittelgeschäfte.' },
   'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Kabuli-Kichererbsen', description: 'Weiße Kabuli-Kichererbsen in 7, 8 und 9 mm, gereinigt und kalibriert.', uses: 'Hummus, Falafel, Konserven und Fertiggerichte.' },
-  'garam-masala': { category: 'indian-spices', name: 'Garam Masala', description: 'Indische Gewürzmischung aus Kreuzkümmel, Koriander, schwarzem Pfeffer, Kardamom, Zimt und Nelken, lose oder unter Ihrer Marke.', uses: 'Restaurants, Großküchen und Einzelhandelsabpackung.' },
+  'garam-masala': { category: 'indian-spices', name: 'Garam Masala (Gewürzmischung)', description: 'Indische Gewürzmischung aus Kreuzkümmel, Koriander, schwarzem Pfeffer, Kardamom, Zimt und Nelken, lose oder unter Ihrer Marke.', uses: 'Restaurants, Großküchen und Einzelhandelsabpackung.' },
 };
 
 const home = {

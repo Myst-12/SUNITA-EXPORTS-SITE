@@ -7,7 +7,7 @@ export default function ProductCards({ lang, products }) {
     <div className={s.cards}>
       {products.map((p) => (
         <Link key={p.slug} href={`/${lang}/products/${p.category}/${p.slug}/`} className={s.prod}>
-          <img src={p.image} alt={p.t.name} loading="lazy" />
+          <img src={p.image} alt={p.t.name} loading="lazy" width={400} height={300} />
           <span><b>{p.t.name}</b><small lang="en" dir="ltr">{p.name}</small></span>
         </Link>
       ))}
