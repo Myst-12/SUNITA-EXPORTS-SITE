@@ -38,6 +38,10 @@ export default async function LangMarket({ params }) {
         <p className={s.text} lang="en" dir="ltr">{m.shippingPorts.join(' · ')}</p>
         <h2 className={s.h2} style={{ marginTop: 32 }}>{home.productsTitle}</h2>
         <ProductCards lang={lang} products={langProducts(lang).slice(0, 8)} />
+        <h2 className={s.h2} style={{ marginTop: 32 }}>{ui.nav[2][1]}</h2>
+        <div className="chip-row">
+          {langMarkets(lang).filter((x) => x.slug !== m.slug).map((x) => <Link key={x.slug} href={`/${lang}/exports/${x.slug}/`} className="chip">{x.t.name}</Link>)}
+        </div>
         <p style={{ marginTop: 28 }}><Link href={`/${lang}/contact/`} className="btn btn-primary btn-lg">{ui.quote}</Link></p>
       </div>
     </section>

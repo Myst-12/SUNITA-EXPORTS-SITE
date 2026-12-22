@@ -136,7 +136,11 @@ export default async function ProductDetailPage({ params }) {
   if (!product || !cat) notFound();
 
   const n = product.shortName;
-  const related = getRelatedProducts(product.relatedProducts);
+  // Plus the next two in the same category, wrapping round, so no product is left with only the listing link.
+  const peers = getAllProducts().filter((x) => x.category === product.category);
+  const at = peers.findIndex((x) => x.slug === product.slug);
+  const next = [1, 2].map((i) => peers[(at + i) % peers.length]).filter((x) => x.slug !== product.slug);
+  const related = [...new Set([...getRelatedProducts(product.relatedProducts), ...next])];
   const exporterPages = specialistForProduct(product);
   const faqs = buildFaqs(product);
   const line = fmcgLine(product.slug);
