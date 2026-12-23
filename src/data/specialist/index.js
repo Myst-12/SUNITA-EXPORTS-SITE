@@ -43,6 +43,7 @@ const OWN = {
   'parboiled-rice-exporter-in-india': ['parboiled-rice', 'golden-sella-rice', 'cream-sella-rice', 'white-sella-rice'],
   'sona-masoori-rice-exporter': ['sona-masuri-rice'],
   'non-basmati-rice-exporter-in-india': ['ir64-rice', 'ir36-rice', 'swarna-rice', 'ponni-rice', 'hmt-rice', 'kolam-rice', 'pr11-rice', 'pr14-rice', 'parmal-rice', 'mtu-1010-rice', 'rnr-rice', 'bpt-rice', 'jeera-samba-rice', 'idli-rice', 'matta-rice', 'kalanamak-rice', 'sharbati-rice', 'sugandha-rice', 'gobindobhog-rice', 'black-rice', 'red-rice', 'broken-rice', '100-broken-rice'],
+  'millets-exporter-in-india': ['finger-millet', 'sorghum-jowar', 'pearl-millet-bajra', 'foxtail-millet', 'little-millet', 'kodo-millet', 'barnyard-millet', 'proso-millet', 'ragi-flour', 'jowar-flour', 'bajra-flour'],
 };
 const productMap = {};
 for (const [page, slugs] of Object.entries(OWN)) for (const s of slugs) productMap[s] = page;

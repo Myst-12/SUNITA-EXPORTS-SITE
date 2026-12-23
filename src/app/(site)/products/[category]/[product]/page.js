@@ -12,7 +12,7 @@ import NameCard from '@/components/NameCard';
 import Icon from '@/components/Icon';
 import { SITE_URL, COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import { getLocalNames } from '@/data/catalog/localNames';
-import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor, indianRiceCode, RICE_EXPORT_RULES } from '@/lib/productDetails';
+import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor, indianCode, RICE_EXPORT_RULES, WHEAT_EXPORT_RULES, WHEAT_GOODS, proteinAnswer } from '@/lib/productDetails';
 import Image from 'next/image';
 import InquiryForm from '@/components/InquiryForm';
 import AddToEnquiry from '@/components/AddToEnquiry';
@@ -49,7 +49,39 @@ const MAKING_RICE = [
   ['Sortex colour sorting', 'Optical sorting removes discoloured, damaged and foreign grains.'],
   MAKING[3],
 ];
-const makingFor = (p) => (p.slug.startsWith('asafoetida') ? MAKING_HING : p.category === 'rice' ? MAKING_RICE : MAKING);
+const MAKING_PULSES = [
+  MAKING[0],
+  ['Hulling and splitting', 'For dal, the pulse is conditioned, hulled and split. Whole pulses skip this step. Polish is added only when you order it.'],
+  ['Sortex colour sorting and sizing', 'Optical sorting removes discoloured, damaged and foreign grains; sieves bring the lot to the size or count in your contract.'],
+  MAKING[3],
+];
+const MAKING_FLOUR = [
+  ['Grain cleaning', 'Grain or pulse is cleaned and destoned before milling, because sand cannot be removed from flour later.'],
+  ['Milling and sieving', 'Flour is ground to the agreed fineness and sieved. Whole-grain flours are milled close to the shipment date.'],
+  MAKING[3],
+];
+const MAKING_GRAIN = [MAKING[0], MAKING[1], MAKING[3]];
+const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
+const FIRST_STEP = {
+  'roasted-chana': ['Roasting', 'Cleaned chickpeas are roasted in hot sand or hot air, then skinned if you order them without skin.'],
+  'corn-starch': STARCH_STEP, 'tapioca-starch': STARCH_STEP,
+  'poha-flattened-rice': ['Soaking, roasting and flattening', 'Paddy is soaked, roasted and pressed flat to the thickness you order, then sieved to remove dust and broken flakes.'],
+  'puffed-rice-murmura': ['Puffing', 'Parboiled rice is puffed on hot sand or in hot air, sieved and packed in sealed liners.'],
+  'sabudana-tapioca-pearls': ['Starch to pearls', 'Settled cassava starch is rolled into pearls, roasted or steamed, dried and graded by size.'],
+  'broken-wheat-dalia': ['Cracking and sieving', 'Cleaned wheat is cracked and sieved into fine, medium or coarse grades.'],
+  'pearl-barley': ['Hulling and pearling', 'The husk and part of the bran are rubbed off until the grain is round and pale.'],
+  'idli-rava': ['Grinding and sieving', 'Rice is ground to granules and sieved to an even size.'],
+  'wheat-bran': ['Separated in milling', 'Bran is sieved out as wheat is milled into flour, then packed as flakes or pellets.'],
+  'rice-bran': ['Separated in milling', 'Bran comes off when brown rice is whitened. It is sold raw, or de-oiled after the oil is extracted.'],
+};
+function makingFor(p) {
+  if (FIRST_STEP[p.slug]) return [FIRST_STEP[p.slug], MAKING[3]];
+  if (p.slug.startsWith('asafoetida')) return MAKING_HING;
+  if (p.category === 'rice') return MAKING_RICE;
+  if (p.category === 'pulses-legumes') return MAKING_PULSES;
+  if (p.category === 'flours-milling') return p.subcategory === 'whole-millets' || p.slug === 'indian-wheat' ? MAKING_GRAIN : MAKING_FLOUR;
+  return MAKING;
+}
 const bagIcon = (p) => (/carton|box|pack|pouch|jar|bottle/i.test(p) ? 'box' : 'bag');
 
 export const dynamicParams = false;
@@ -93,12 +125,15 @@ function buildFaqs(p) {
   if (p.hsCode && p.type !== 'fmcg') {
     faqs.push({
       question: `What is the HS code (HSN) for ${lower}?`,
-      answer: p.category === 'rice'
-        ? `The usual HS code for ${lower} is ${p.hsCode}. Indian 8-digit code since May 2025: ${indianRiceCode(p)}. The code for your lot is stated on the invoice and shipping bill.`
+      answer: indianCode(p)
+        ? `The usual HS code for ${lower} is ${p.hsCode}. Indian 8-digit code${p.category === 'rice' ? ' since May 2025' : ''}: ${indianCode(p)}. The code for your lot is stated on the invoice and shipping bill.`
         : `The usual HS code for ${lower} is ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
     });
   }
-  if (p.category === 'rice') faqs.push({ question: `Is there a ban on exporting ${lower} from India?`, answer: `No, not as of December 2026. ${RICE_EXPORT_RULES}` });
+  const protein = proteinAnswer(p);
+  if (protein) faqs.push({ question: `How much protein is in ${lower}, and is it gluten-free?`, answer: protein });
+  const rules = p.category === 'rice' ? RICE_EXPORT_RULES : WHEAT_GOODS.has(p.slug) && WHEAT_EXPORT_RULES;
+  if (rules) faqs.push({ question: `Is there a ban on exporting ${lower} from India?`, answer: `No, not as of December 2026. ${rules}` });
   faqs.push(
     {
       question: `What is the minimum order quantity for ${lower}?`,

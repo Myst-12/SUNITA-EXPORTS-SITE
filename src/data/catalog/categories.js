@@ -107,17 +107,19 @@ export const categoryList = [
   },
   {
     slug: 'flours-milling',
-    name: 'Flours & Milling Products',
+    name: 'Flours, Millets & Staples',
     shortName: 'Flours',
     image: '/images/catalog/categories/flours-milling.webp',
     description:
-      'Chakki atta, maida, sooji, besan, rice flour and millet flours, plus wheat and rice bran — food-grade and feed-grade products clearly separated.',
-    metaTitle: 'Indian Flours: Atta, Besan, Sooji & More',
+      'Chakki atta, maida, sooji, besan and other flours; whole millets such as ragi, jowar, bajra and foxtail; poha, sabudana, dalia and starches; plus wheat and rice bran.',
+    metaTitle: 'Indian Flours & Millets: Atta, Besan, Ragi, Poha',
     metaDescription:
-      'Whole wheat chakki atta, wheat flour, maida, sooji (rava), besan, rice flour, bajra, jowar, ragi and corn flour, plus wheat and rice bran, from India.',
+      'Indian flour and millet exporter: chakki atta, besan, maida, sooji, ragi, jowar, bajra and foxtail millet, poha, sabudana, dalia, corn and tapioca starch.',
     subcategories: [
       { slug: 'wheat-flour', name: 'Wheat Flour' },
       { slug: 'pulse-rice-millet-flours', name: 'Pulse, Rice & Millet Flours' },
+      { slug: 'whole-millets', name: 'Whole Millets' },
+      { slug: 'flakes-grits-starches', name: 'Poha, Sabudana, Dalia & Starches' },
       { slug: 'milling-by-products', name: 'Milling By-products' },
     ],
   },

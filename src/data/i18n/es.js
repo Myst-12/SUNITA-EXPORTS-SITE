@@ -58,7 +58,7 @@ const products = {
   'coriander-seeds': { category: 'indian-spices', name: 'Semillas de cilantro', description: 'Semillas de cilantro de Rajastán y Gujarat, enteras o partidas, limpias y clasificadas para molienda y envasado.', uses: 'Mezclas de especias, encurtidos y embutidos.' },
   '1121-basmati-rice': { category: 'rice', name: 'Arroz basmati 1121', description: 'Arroz basmati 1121 de grano extralargo, blanco, vaporizado (sella) o dorado, con una longitud media superior a 8,3 mm antes de cocinar.', uses: 'Biryani, pilaf y restauración.' },
   'split-toor-dal': { category: 'pulses-legumes', name: 'Toor dal (guandú pelado y partido)', description: 'Guandú pelado y partido, limpio, pulido o sin pulir.', uses: 'Dal, sopas y tiendas de alimentación india.' },
-  'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Garbanzos Kabuli', description: 'Garbanzos blancos Kabuli de 7, 8 y 9 mm, limpios y calibrados.', uses: 'Hummus, falafel, conservas y platos preparados.' },
+  'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Garbanzos Kabuli', description: 'Garbanzos blancos Kabuli de 7 a 12 mm, limpios y calibrados.', uses: 'Hummus, falafel, conservas y platos preparados.' },
   'garam-masala': { category: 'indian-spices', name: 'Garam masala (mezcla de especias)', description: 'Mezcla de especias india de comino, cilantro, pimienta negra, cardamomo, canela y clavo, a granel o con su marca.', uses: 'Restaurantes, cocinas centrales y envasado minorista.' },
 };
 

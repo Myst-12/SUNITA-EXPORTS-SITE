@@ -21,6 +21,10 @@ const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)'
 // Basmati shape, elongation, amylose, foreign matter: India's basmati export rules (S.O. 67(E) 2016, APEDA eligibility sheet).
 const BASMATI = { 'Average grain length': 'Min 7.0 mm', 'Length-to-breadth ratio': 'Min 3.5', 'Elongation on cooking': 'Min 1.7 times (raw), 1.5 times (sella)', Amylose: '20% – 25%', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 95% basmati', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0% (raw)', 'Foreign Matter': 'Max 0.1%', Ageing: '6 – 12 months on request' };
 const FLOUR = { Moisture: 'Max 13.0%', 'Total Ash': 'Max 1.5%', 'Acid Insoluble Ash': 'Max 0.1%', Mesh: 'To specification', ...MICRO };
+// Whole food millets: inside the FSSAI limits (moisture 13%, extraneous 1%, other grains 2%), at the tighter values sellers publish.
+const MILLET = { Purity: '99% (99.5% Sortex on request)', Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Other edible grains': 'Max 1.0%', 'Weevilled grains': 'Max 1.0%', Cleaning: 'Machine-cleaned, destoned / Sortex' };
+const HULLED = { Form: 'Hulled, ready to cook, or in the husk' };
+const STAPLE = { Moisture: 'Max 13.0%', 'Foreign Matter': 'Max 0.5%', ...MICRO };
 const OILSEED = { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Oil content': 'To specification', 'Foreign Matter': 'Max 1.0%', 'Damaged seeds': 'Max 2.0%' };
 const MEAL = { Protein: 'To specification', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 12.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', Aflatoxin: 'Max 50 ppb' };
 const FEEDGRAIN = { Moisture: 'Max 14.0%', 'Foreign Matter': 'Max 2.0%', 'Damaged grains': 'Max 3.0%', 'Broken grains': 'Max 3.0%', Aflatoxin: 'Max 20 ppb' };
@@ -61,6 +65,8 @@ export const GROUP_SPECS = {
   'flours-milling/wheat-flour': FLOUR,
   'flours-milling/pulse-rice-millet-flours': FLOUR,
   'flours-milling/milling-by-products': MEAL,
+  'flours-milling/whole-millets': MILLET,
+  'flours-milling/flakes-grits-starches': STAPLE,
   'oilseeds/sesame-seeds': OILSEED,
   'oilseeds/groundnuts-other-oilseeds': OILSEED,
   'oilseeds/oilseed-meals-de-oiled-cakes': MEAL,
@@ -290,12 +296,37 @@ export const PRODUCT_SPECS = {
   'mogra-basmati': { Broken: 'Small pieces' },
   'mini-mogra-basmati': { Broken: 'Smallest pieces' },
   'brown-rice': { 'Grain length': 'Basmati min 7.0 mm; others by variety', Milling: 'Husked, bran on', 'Chalky grains': null },
-  // Flours
-  maida: { 'Total Ash': 'Max 0.6%', Protein: '9% – 11%' },
-  'chakki-atta': { 'Total Ash': 'Max 2.0%', 'Gluten (wet)': 'Min 25%' },
-  'sooji-rava': { Granulation: 'Fine / medium / coarse' },
-  besan: { Mesh: '60 – 80 mesh', Protein: 'Min 20%' },
-  'corn-starch': { Moisture: 'Max 13.0%', pH: '4.5 – 7.0', Whiteness: 'Min 90%', 'Total Ash': 'Max 0.15%' },
+  // Flours: FSSAI chapter 2.4 (May 2025) where a standard exists; tighter trade values kept
+  maida: { 'Total Ash': 'Max 0.6%', Protein: '9% – 11%', 'Gluten (dry)': 'Min 7.5%', Mesh: '98% through 212 micron' },
+  'chakki-atta': { 'Total Ash': 'Max 2.0%', 'Acid Insoluble Ash': 'Max 0.15%', 'Gluten (wet)': 'Min 25%', Mesh: '98% through 500 micron' },
+  'sooji-rava': { 'Total Ash': 'Max 1.0%', 'Gluten (dry)': 'Min 6.0%', Granulation: 'Fine / medium / coarse' },
+  besan: { Moisture: 'Max 12.0%', 'Total Ash': 'Max 5.0%', 'Acid Insoluble Ash': 'Max 0.3%', Mesh: '60 – 80 mesh', Protein: 'Min 20%' },
+  'rice-flour': { Mesh: 'Min 90% through 60 mesh; finer on request' },
+  'bajra-flour': { 'Total Ash': null },
+  'ragi-flour': { Moisture: 'Max 10.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Max 0.15%', Protein: 'Min 7.0%', 'Crude fibre': 'Max 4.5%' },
+  'corn-flour': { 'Total Ash': 'Max 3.0%', Protein: 'Min 8.0%', Aflatoxin: 'Within market limits; tested per lot' },
+  'corn-starch': { Starch: 'Min 98% (dry basis)', Moisture: 'Max 12.0%', pH: '4.5 – 7.0', Whiteness: 'Min 90%', 'Total Ash': 'Max 0.15%', 'Sulphur dioxide': 'Max 70 ppm' },
+  sattu: { Moisture: 'Max 8.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Max 0.5%', Protein: 'Min 20%', 'Crude fibre': 'Max 3.0%', Mesh: '100% through 35 mesh' },
+  'moong-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
+  'urad-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
+  'rajgira-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
+  'singhara-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
+  'kuttu-flour': { 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
+  // Whole millets, flakes, grits and starches. Sabudana: FSSAI limits for sago; pearl barley and tapioca: FSSAI 2.4.
+  'sorghum-jowar': { Colour: 'White to cream' },
+  'pearl-millet-bajra': { Colour: 'Grey to yellow-grey', Ergot: 'Tested on request' },
+  'foxtail-millet': HULLED,
+  'little-millet': HULLED,
+  'kodo-millet': HULLED,
+  'barnyard-millet': HULLED,
+  'proso-millet': HULLED,
+  'poha-flattened-rice': { Moisture: 'Max 12.0%', Thickness: 'Nylon / thin / medium / thick', 'Broken flakes': 'Max 3% (agreed per order)' },
+  'puffed-rice-murmura': { Moisture: 'Max 12.0% (lower limit for crispness agreed per order)', Grain: 'Round, or long and thin' },
+  'sabudana-tapioca-pearls': { Starch: 'Min 96.0% (dry basis)', Moisture: 'Max 12.0%', 'Total Ash': 'Max 0.40%', 'Sulphur dioxide': 'Max 100 ppm', 'Pearl size': 'To your sample' },
+  'broken-wheat-dalia': { Granulation: 'Fine / medium / coarse' },
+  'idli-rava': { Granulation: 'Even, to your sample' },
+  'pearl-barley': { Colour: 'Whitish', 'Other edible grains': 'Max 1.0%' },
+  'tapioca-starch': { pH: '4.5 – 7.0', 'Sulphur dioxide': 'Within market limits; tested per lot', 'Hydrocyanic acid': 'Within market limits; tested per lot' },
   'indian-wheat': { Protein: '11% – 13%', 'Test weight': 'Min 76 kg/hl', Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': null, Mesh: null, 'Total Plate Count': null, 'E. coli': null, Salmonella: null },
   'wheat-bran': { Protein: '14% – 16%', Fibre: '10% – 12%' },
   'rice-bran': { 'Oil content': '14% – 18% (raw)', Protein: '12% – 14%' },
@@ -360,6 +391,10 @@ const WHOLE_GOODS = [
 // Where sellers disagree, a middle load and the shorter usual shelf life. A gap means no reliable figure was found.
 const SPICE_POWDER = ['approx. 10–12 MT', 'approx. 20–22 MT'];
 const TURMERIC_POWDER = ['approx. 12–14 MT', 'approx. 24–26 MT'];
+// Flours without a published load use the besan and rice-flour figures; shelf life is the shorter one sellers give.
+const MILLED = ['approx. 17–19 MT', 'approx. 25–26 MT', '6 months'];
+const GRAIN = ['approx. 24 MT', 'approx. 26 MT (weight-limited)', '12 months'];
+const STARCH = ['approx. 18 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
   'red-chilli-powder': SPICE_POWDER,
   'kashmiri-chilli-powder': SPICE_POWDER,
@@ -415,6 +450,18 @@ const SUPPLY = {
   'psyllium-husk': ['approx. 9 MT', 'approx. 20 MT', '18 months'],
   'psyllium-husk-powder': ['approx. 16–18 MT', 'approx. 25–26 MT', '18 months'],
   'psyllium-seeds': ['approx. 18–20 MT', 'approx. 26 MT', '24 months'],
+  'roasted-chana': [null, null, '6 months'],
+  'chakki-atta': [null, null, '3 months'],
+  ...Object.fromEntries(['maida', 'wheat-flour', 'sooji-rava', 'broken-wheat-dalia', 'idli-rava', 'poha-flattened-rice', 'puffed-rice-murmura'].map((s) => [s, [null, null, '6 months']])),
+  ...Object.fromEntries(['rice-flour', 'jowar-flour', 'ragi-flour', 'corn-flour', 'sattu', 'moong-flour', 'urad-flour', 'rajgira-flour', 'singhara-flour'].map((s) => [s, MILLED])),
+  besan: ['approx. 17–18 MT', 'approx. 24–25 MT', '6 months'],
+  'bajra-flour': [MILLED[0], MILLED[1], '3 months; best used fresh'],
+  'kuttu-flour': [MILLED[0], MILLED[1], '3 months; best used fresh'],
+  ...Object.fromEntries(['finger-millet', 'sorghum-jowar', 'pearl-millet-bajra', 'foxtail-millet', 'little-millet', 'kodo-millet', 'barnyard-millet', 'proso-millet', 'pearl-barley', 'indian-wheat'].map((s) => [s, GRAIN])),
+  'corn-starch': STARCH,
+  'tapioca-starch': STARCH,
+  'sabudana-tapioca-pearls': [null, null, '12 months'],
+  'wheat-bran': [null, null, '3 months'],
   'curcumin-extract': [null, null, '24 months'],
   'ginger-extract': [null, null, '36 months'],
 };
@@ -431,6 +478,7 @@ export function typicalSupply(p) {
     const [twenty, forty, life] = SUPPLY[p.slug];
     return { ...(twenty && { containerLoad: p.containerLoad || { twenty, forty } }), shelfLife: p.shelfLife || life };
   }
+  if (p.category === 'pulses-legumes') return { shelfLife: p.shelfLife || '12 months' }; // WDRA storage life for pulses
   const goods = p.category === 'herbs-botanicals' ? null : WHOLE_GOODS.find(([re]) => re.test(p.slug));
   if (!goods) return {};
   const { vol } = ITEMS.find((i) => i.id === goods[1]);

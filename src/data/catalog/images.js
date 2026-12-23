@@ -412,4 +412,7 @@ export const productImages = {
   'clove-powder': '/images/catalog/clove-powder.webp', // stock (commons, CC BY-SA 4.0)
   'cinnamon-powder': '/images/catalog/cinnamon-powder.webp', // stock (commons, CC BY 2.0)
   'sambar-masala': '/images/catalog/sambar-masala.webp', // stock (commons, CC BY-SA 4.0)
+  'sabudana-tapioca-pearls': '/images/catalog/sabudana-tapioca-pearls.webp', // client (own shipment photo)
+  'pearl-millet-bajra': '/images/catalog/feed-millet.webp', // same grain as feed millet
+  'proso-millet': '/images/catalog/bird-feed-millet.webp', // same grain as bird-feed millet
 };

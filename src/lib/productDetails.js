@@ -13,6 +13,28 @@ export const FMCG_NOTE =
 // Position checked on 23 Dec 2026: DGFT Notifications 33/2025-26 and 47/2026-27; APEDA country requirements.
 export const RICE_EXPORT_RULES =
   'Export contracts are registered with APEDA first, and shipments to the EU, the UK, Switzerland, Norway, Iceland and Liechtenstein also need an official certificate of inspection. India has changed its rice rules several times, so we confirm the position for your port in every quote.';
+// Position checked on 23 Dec 2026: DGFT Notifications 34/2026-27 (flour products) and 35/2026-27 (wheat, durum).
+export const WHEAT_EXPORT_RULES =
+  'India stopped these exports in 2022 and made them free again on 24 August 2026 (DGFT notifications 34 and 35 of 2026-27). Rules can change with the harvest, so we confirm the position in every quote.';
+export const WHEAT_GOODS = new Set(['indian-wheat', 'wheat-flour', 'chakki-atta', 'maida', 'sooji-rava']);
+// Protein, g per 100 g of dry grain. Pulses: Tamil Nadu Agricultural University composition table
+// (agritech.tnau.ac.in/postharvest/pht_pulses_composition.html). Millets: FAO, Sorghum and millets in human nutrition, table 17.
+const PULSE_PROTEIN = {
+  'kabuli-chickpeas': 17, 'desi-chickpeas': 17, 'kala-chana': 17, 'chana-dal': 21, 'roasted-chana': 22,
+  'whole-black-urad': 24, 'whole-white-urad': 24, 'urad-dal-split-with-skin': 24, 'dhuli-urad-dal': 24, 'urad-gota': 24, 'urad-mogar': 24,
+  'whole-green-moong': 24, 'split-moong': 24, 'moong-chilka': 24, 'yellow-moong-dal': 24, 'whole-toor': 22, 'split-toor-dal': 22,
+  'whole-masoor': 25, 'red-lentils': 25, 'split-red-lentils': 25, 'green-peas': 20, 'white-peas': 20,
+  'red-kidney-beans': 23, 'black-kidney-beans': 23, 'black-eyed-beans': 24, 'field-beans': 25, 'horse-gram': 22, 'moth-beans': 24,
+};
+const MILLET_PROTEIN = {
+  'sorghum-jowar': 10.4, 'pearl-millet-bajra': 11.8, 'finger-millet': 7.7, 'foxtail-millet': 11.2,
+  'proso-millet': 12.5, 'little-millet': 9.7, 'barnyard-millet': 11, 'kodo-millet': 9.8,
+};
+export function proteinAnswer(p) {
+  if (PULSE_PROTEIN[p.slug]) return `About ${PULSE_PROTEIN[p.slug]} g per 100 g of the dry pulse (Tamil Nadu Agricultural University figures); it varies with variety and crop. Pulses contain no gluten by nature. If your label says gluten-free, ask us for a test on the lot.`;
+  if (MILLET_PROTEIN[p.slug]) return `About ${MILLET_PROTEIN[p.slug]} g per 100 g, against 11.6 g for wheat (FAO table, grain at 12% moisture). It contains no gluten by nature. If your label says gluten-free, ask us for a test on the lot.`;
+  return null;
+}
 export const SPEC_DISCLAIMER = 'Values are typical. Final specifications are confirmed per contract and lot, with a certificate of analysis.';
 
 // Every bulk (non-FMCG) product is offered in these three cultivation types.
@@ -33,7 +55,30 @@ const RICE_LINES = {
   'kalanamak-rice': GI_RICE, 'gobindobhog-rice': GI_RICE,
   'parboiled-rice': PARBOILED, 'white-sella-rice': PARBOILED, 'cream-sella-rice': PARBOILED, 'golden-sella-rice': PARBOILED,
 };
-export function indianRiceCode(p) {
+// Pulses, grains and flours: lines of the Indian ITC-HS schedule. Hulled millet is worked grain, so it leaves chapter 10 (chapter note 1).
+const MUNG = '0713 31 90';
+const URAD = '0713 31 10';
+const millet = (line) => `In the husk ${line}; hulled 1104 29 00`;
+const OTHER_LINES = {
+  'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
+  'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
+  'whole-green-moong': MUNG, 'yellow-moong-dal': MUNG, 'split-moong': MUNG, 'moong-chilka': MUNG,
+  'whole-black-urad': URAD, 'whole-white-urad': URAD, 'urad-dal-split-with-skin': URAD, 'dhuli-urad-dal': URAD, 'urad-gota': URAD, 'urad-mogar': URAD,
+  'whole-masoor': '0713 40 00', 'red-lentils': '0713 40 00', 'split-red-lentils': '0713 40 00',
+  'green-peas': '0713 10 20', 'white-peas': '0713 10 90 (yellow peas 0713 10 10)', 'red-kidney-beans': '0713 33 00', 'black-kidney-beans': '0713 33 00',
+  'black-eyed-beans': '0713 35 00', 'moth-beans': '0713 39 90', 'horse-gram': '0713 90 90', 'field-beans': '0713 90 90', 'broad-beans': '0713 50 00', 'adzuki-beans': '0713 32 00',
+  'chakki-atta': '1101 00 00', 'wheat-flour': '1101 00 00', maida: '1101 00 00', 'indian-wheat': '1001 99 10; durum 1001 19 00',
+  'sooji-rava': '1103 11 10 (groats) or 1103 11 20 (meal)', 'broken-wheat-dalia': '1103 11 10 (groats) or 1103 11 20 (meal)',
+  besan: '1106 10 90', sattu: '1106 10 90', 'moong-flour': '1106 10 90', 'urad-flour': '1106 10 90', 'singhara-flour': '1106 30 20',
+  'rice-flour': '1102 90 22 (white rice) or 1102 90 21 (brown rice)', 'bajra-flour': '1102 90 90', 'jowar-flour': '1102 90 90', 'ragi-flour': '1102 90 90',
+  'rajgira-flour': '1102 90 90', 'kuttu-flour': '1102 90 90', 'corn-flour': '1102 20 00', 'corn-starch': '1108 12 00', 'tapioca-starch': '1108 14 00',
+  'wheat-bran': '2302 30 00', 'rice-bran': '2302 40 00 (raw bran)',
+  'finger-millet': '1008 29 30', 'sorghum-jowar': '1007 90 00 or 1008 29 10 (jawar)', 'pearl-millet-bajra': '1008 29 20',
+  'barnyard-millet': millet('1008 29 40'), 'proso-millet': millet('1008 29 50'), 'foxtail-millet': millet('1008 29 60'), 'kodo-millet': millet('1008 29 70'), 'little-millet': millet('1008 29 80'),
+  'poha-flattened-rice': '1904 10 20', 'puffed-rice-murmura': '1904 10 20', 'sabudana-tapioca-pearls': '1903 00 00', 'pearl-barley': '1104 29 00', 'idli-rava': '1103 19 00',
+};
+export function indianCode(p) {
+  if (OTHER_LINES[p.slug]) return OTHER_LINES[p.slug];
   if (p.category !== 'rice') return null;
   if (p.hsCode !== '1006.30') return `${p.hsCode.replace('.', ' ')} 00`;
   if (RICE_LINES[p.slug]) return RICE_LINES[p.slug];
@@ -65,7 +110,7 @@ export function detailRows(p) {
     farmingFor(p).length > 0 && ['Cultivation', 'Conventional, IPM and Organic'],
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
-    p.category === 'rice' && ['Indian ITC-HS code (8-digit)', indianRiceCode(p)],
+    indianCode(p) && ['Indian ITC-HS code (8-digit)', indianCode(p)],
     bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
     bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
     bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^grain type|^count/i) || PER_CONTRACT],

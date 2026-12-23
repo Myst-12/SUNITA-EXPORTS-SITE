@@ -13,6 +13,8 @@ const EXTRACT = ['25 kg fibre drums with double poly liner', 'Smaller packs for 
 const FEED = ['50 kg PP bags', 'Bulk in containers for large orders'];
 
 const RICE_PACK = ['5 / 10 / 20 / 25 kg BOPP or non-woven bags', '50 kg PP bags', 'Private-label retail packs'];
+const GRAIN_PACK = ['25 kg / 50 kg PP bags', 'Retail packs 500 g – 5 kg, private label available'];
+const FLOUR_PACK = ['25 kg PP or paper bags with inner liner', 'Retail packs 200 g – 5 kg, private label available'];
 const RICE_LOAD = { twenty: 'approx. 24–25 MT', forty: 'approx. 26 MT (weight-limited)' };
 
 const item = (category, subcategory, slug, name, botanicalName, forms, description, extra = {}) => ({
@@ -154,9 +156,53 @@ export const addedProducts = [
 
   // ── Flours & grains ───────────────────────────────────────────
   item('flours-milling', 'wheat-flour', 'indian-wheat', 'Indian Wheat (Grain)', 'Triticum aestivum', ['Milling wheat', 'Durum (on request)'],
-    'Indian milling wheat — Lokwan, Sharbati and other varieties subject to export policy — cleaned and bagged for flour mills and traders.', { hsCode: '1001.99', packaging: FEED }),
+    'Indian milling wheat — Lokwan, Sharbati and other varieties — cleaned and bagged for flour mills and traders.', { hsCode: '1001.99', packaging: FEED }),
   item('flours-milling', 'pulse-rice-millet-flours', 'corn-starch', 'Corn Starch (Maize Starch)', 'Zea mays', ['Native starch powder'],
     'Native maize starch for food thickening, bakery, confectionery and industrial use, in 25–50 kg bags.', { hsCode: '1108.12', packaging: POWDER }),
+
+  // Added 23 Dec 2026 (full-site audit, batch 3): grains and staples buyers search for that the list lacked.
+  item('flours-milling', 'whole-millets', 'finger-millet', 'Finger Millet (Ragi)', 'Eleusine coracana', ['Whole grain'],
+    'Whole ragi (nachni), a small red-brown finger millet, cleaned and destoned for flour mills, malt makers and Indian grocers.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Finger Millet (Ragi) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'sorghum-jowar', 'Sorghum (Jowar)', 'Sorghum bicolor', ['Whole grain'],
+    'Food-grade white jowar for bhakri flour, popping, gluten-free milling and whole-grain packs.', { hsCode: '1007.90', packaging: GRAIN_PACK, metaTitle: 'Sorghum (Jowar) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'pearl-millet-bajra', 'Pearl Millet (Bajra)', 'Pennisetum glaucum', ['Whole grain'],
+    'Whole bajra from India’s dry north-west, cleaned for flour mills, porridge makers and grocery packs.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Pearl Millet (Bajra) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'foxtail-millet', 'Foxtail Millet (Kangni)', 'Setaria italica', ['Hulled', 'In the husk'],
+    'Pale yellow foxtail millet (thinai, korra, navane), hulled and ready to cook in place of rice, or in the husk for millers.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Foxtail Millet (Kangni) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'little-millet', 'Little Millet (Kutki)', 'Panicum sumatrense', ['Hulled', 'In the husk'],
+    'Small, creamy-white little millet (kutki, samai) that cooks soft like broken rice, for health-food and Indian grocery packs.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Little Millet (Kutki) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'kodo-millet', 'Kodo Millet (Kodra)', 'Paspalum scrobiculatum', ['Hulled', 'In the husk'],
+    'Chewy, light-brown kodo millet (varagu, arikelu), hulled polished or unpolished, for health-food brands and grocers.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Kodo Millet (Kodra) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'barnyard-millet', 'Barnyard Millet (Samak)', 'Echinochloa frumentacea', ['Hulled', 'In the husk'],
+    'White barnyard millet, the samak rice of fasting days, hulled and cleaned for festival packs and health-food shelves.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Barnyard Millet (Samak) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'whole-millets', 'proso-millet', 'Proso Millet (Chena)', 'Panicum miliaceum', ['Hulled', 'In the husk'],
+    'Bright yellow proso or common millet, hulled for cooking and food makers, or in the husk for millers.', { hsCode: '1008.29', packaging: GRAIN_PACK, metaTitle: 'Proso Millet (Chena) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'sattu', 'Sattu (Roasted Gram Flour)', 'Cicer arietinum', ['Fine flour'],
+    'Flour of roasted Bengal gram for sattu drinks, parathas and litti, in retail pouches or bulk bags.', { hsCode: '1106.10', packaging: FLOUR_PACK, metaTitle: 'Sattu (Roasted Gram Flour) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'moong-flour', 'Moong Flour (Green Gram Flour)', 'Vigna radiata', ['From skinless dal', 'Whole, with skin'],
+    'Mung bean flour from skinless moong dal or whole green gram, for chilla, dhokla, noodles, snacks and protein mixes.', { hsCode: '1106.10', packaging: FLOUR_PACK, metaTitle: 'Moong Flour (Green Gram Flour) Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'urad-flour', 'Urad Flour (Black Gram Flour)', 'Vigna mungo', ['Fine flour'],
+    'White urad flour milled from skinless black gram for papad makers, idli and dosa mixes, vada and murukku.', { hsCode: '1106.10', packaging: FLOUR_PACK, metaTitle: 'Urad Flour (Black Gram Flour) Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'rajgira-flour', 'Amaranth Flour (Rajgira Atta)', 'Amaranthus hypochondriacus', ['Fine flour'],
+    'Rajgira atta for fasting-day puri and paratha and for gluten-free bakers, in small retail packs or bulk bags.', { hsCode: '1102.90', packaging: FLOUR_PACK, metaTitle: 'Amaranth Flour (Rajgira Atta) Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'singhara-flour', 'Water Chestnut Flour (Singhara Atta)', 'Trapa natans', ['Fine flour'],
+    'Off-white singhara flour from dried Indian water chestnuts, for fasting foods, halwa and thickening.', { hsCode: '1106.30', packaging: FLOUR_PACK, metaTitle: 'Water Chestnut Flour (Singhara Atta) Exporter in India' }),
+  item('flours-milling', 'pulse-rice-millet-flours', 'kuttu-flour', 'Buckwheat Flour (Kuttu Atta)', 'Fagopyrum esculentum', ['Whole flour', 'Light flour from hulled groats'],
+    'Kuttu ka atta for Navratri packs, noodles, pancakes and gluten-free baking, milled close to shipment.', { hsCode: '1102.90', packaging: FLOUR_PACK, metaTitle: 'Buckwheat Flour (Kuttu Atta) Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'poha-flattened-rice', 'Poha (Flattened Rice)', 'Oryza sativa', ['Thick', 'Medium', 'Thin', 'Nylon'],
+    'Flattened rice flakes in thick, medium, thin and nylon grades for breakfast poha, chivda and snack makers.', { hsCode: '1904.10', packaging: ['15 / 20 / 25 kg PP bags with inner liner', 'Retail packs 500 g – 1 kg, private label available'], metaTitle: 'Poha (Flattened Rice) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'puffed-rice-murmura', 'Puffed Rice (Murmura)', 'Oryza sativa', ['Plain', 'Salted'],
+    'Light, crisp murmura (kurmura, mamra, muri) for bhel puri, chikki and snack mixes, packed in sealed liners.', { hsCode: '1904.10', packaging: ['Large PP bags with sealed inner liner', 'Retail packs 200 g – 500 g, private label available'], metaTitle: 'Puffed Rice (Murmura) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'sabudana-tapioca-pearls', 'Sabudana (Tapioca Sago)', 'Manihot esculenta', ['Roasted pearls', 'Nylon (steamed) pearls'],
+    'White sabudana pearls of cassava starch from Tamil Nadu for khichdi, vada, kheer and papad, in small and large sizes.', { hsCode: '1903.00', packaging: GRAIN_PACK, metaTitle: 'Sabudana (Tapioca Sago) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'broken-wheat-dalia', 'Broken Wheat (Dalia)', 'Triticum aestivum', ['Fine', 'Medium', 'Coarse (lapsi)'],
+    'Cracked whole wheat with its bran in fine, medium and coarse grades for porridge, upma, khichdi and lapsi.', { hsCode: '1103.11', packaging: GRAIN_PACK, metaTitle: 'Broken Wheat (Dalia) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'pearl-barley', 'Pearl Barley (Jau)', 'Hordeum vulgare', ['Pearled', 'Lightly pearled (pot barley)'],
+    'Hulled and pearled Indian barley, cream-white and even, for soups, barley water, salads and health-food packs.', { hsCode: '1104.29', packaging: GRAIN_PACK, metaTitle: 'Pearl Barley (Jau) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'idli-rava', 'Idli Rava (Rice Rava)', 'Oryza sativa', ['Rice granules'],
+    'Cracked parboiled rice for quick idli batter, with an even grain and little dust, for restaurants and grocers.', { hsCode: '1103.19', packaging: GRAIN_PACK, metaTitle: 'Idli Rava (Rice Rava) Manufacturer & Exporter in India' }),
+  item('flours-milling', 'flakes-grits-starches', 'tapioca-starch', 'Tapioca Starch', 'Manihot esculenta', ['Native starch powder'],
+    'White cassava starch for gluten-free baking, sauces, noodles, snacks, paper and textiles.', { hsCode: '1108.14', packaging: POWDER }),
 
   // ── Oilseeds ──────────────────────────────────────────────────
   item('oilseeds', 'groundnuts-other-oilseeds', 'niger-seeds', 'Niger Seeds', 'Guizotia abyssinica', ['Whole seeds'],

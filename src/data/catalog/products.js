@@ -3388,13 +3388,14 @@ export const products = [
       "Whole"
     ],
     "grades": [
-      "Bold 9mm (42-44 count)",
-      "Medium 8mm (44-46 count)",
-      "Small 7mm (58-60 count)"
+      "42/44 count (about 11–12 mm)",
+      "44/46 count (about 10–11 mm)",
+      "58/60 count (about 8–9 mm)",
+      "75/80 count (about 7–8 mm)"
     ],
-    "description": "Large cream-coloured kabuli chickpeas graded by count (7–9 mm+) for canning, hummus, retail and food service.",
+    "description": "Large cream-coloured kabuli chickpeas graded by count, about 7 to 12 mm, for canning, hummus, retail and food service.",
     "specifications": {
-      "Size (Count)": "42-44 count (9mm) / 44-46 count (8mm) / 58-60 count (7mm)",
+      "Size (Count)": "42/44 (11–12 mm), 44/46 (10–11 mm), 58/60 (8–9 mm), 75/80 (7–8 mm)",
       "Moisture": "Max 12.0%",
       "Purity": "Min 99.0%",
       "Foreign Matter": "Max 0.2%",
@@ -5092,7 +5093,7 @@ export const products = [
       "Private label"
     ],
     "containerLoad": {
-      "twenty": "approx. 24–25 MT",
+      "twenty": "approx. 18–20 MT",
       "forty": "approx. 26 MT (weight-limited)"
     }
   },
@@ -5114,7 +5115,7 @@ export const products = [
       "Retail packs 500 g – 10 kg, private label available"
     ],
     "containerLoad": {
-      "twenty": "approx. 24–25 MT",
+      "twenty": "approx. 18–20 MT",
       "forty": "approx. 26 MT (weight-limited)"
     },
     "image": "/images/products/wheat-flour.webp",
@@ -5140,7 +5141,7 @@ export const products = [
       "Retail packs 500 g – 10 kg, private label available"
     ],
     "containerLoad": {
-      "twenty": "approx. 24–25 MT",
+      "twenty": "approx. 18–20 MT",
       "forty": "approx. 26 MT (weight-limited)"
     },
     "image": "/images/products/maida.webp",
