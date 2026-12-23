@@ -52,7 +52,7 @@ export const catalogueRedirects = [
   ['/products/indian-spices/kalonji-nigella-seeds', '/products/indian-spices/'],
   ['/products/indian-spices/flax-seeds', '/products/indian-spices/'],
   ['/products/indian-spices/basil-seeds', '/products/superfoods-functional-seeds/basil-seeds/'],
-  ['/products/indian-spices/curry-leaves', '/products/indian-spices/'],
+  ['/products/indian-spices/curry-leaves', '/products/herbs-botanicals/curry-leaves/'],
   ['/products/indian-spices/dried-ginger', '/products/indian-spices/dry-ginger/'],
   ['/products/indian-spices/niger-seeds', '/products/oilseeds/'],
   ['/products/indian-spices/cardamom-husk', '/products/indian-spices/green-cardamom-husk/'],

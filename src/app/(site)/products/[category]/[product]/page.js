@@ -94,6 +94,9 @@ const FIRST_STEP = {
   'blanched-peanuts': ['Blanching and sorting', 'Sorted kernels are warmed until the skin loosens, the skin is rubbed off, and an optical sorter removes dark and damaged nuts before vacuum packing.'],
   'roasted-peanuts': ['Roasting', 'Sorted kernels are roasted in hot air, hot sand or oil to the shade of your sample, cooled quickly, salted or spiced if ordered, and sealed.'],
   'roasted-sesame-seeds': ['Roasting', 'Cleaned sesame, hulled or natural, is roasted to the shade of your sample, cooled quickly, sieved and sealed in liners.'],
+  'green-tea-leaves': ['Heating, rolling and drying', 'Plucked leaf is steamed or pan-heated the same day so that it stays green, then rolled, dried and sifted into leaf grades and tea-bag cut.'],
+  'tamarind-kernel-powder': ['Roasting, hulling and milling', 'Tamarind seed is cleaned and roasted until the brown coat loosens. The coat is removed, and the white kernel is split and milled to 100, 200 or 300 mesh. De-oiled grades have most of the fat taken out.'],
+  'tamarind-pulp-powder': ['Pulp to powder', 'Tamarind is soaked and strained free of seed, shell and fibre. The pulp is mixed with the agreed carrier, usually maltodextrin, and spray- or drum-dried into a free-flowing powder.'],
   'flaxseed-powder': ['Cleaning and milling', 'Flax is cleaned and destoned, milled whole at a low temperature so that the oil does not heat, and sealed soon after milling.'],
   'cashew-kernels': ['Shelling, peeling and grading', 'Raw nuts are steamed, shelled and dried, and the thin skin is peeled off. Kernels are then graded by count, colour and breakage, and packed under vacuum or gas.'],
   'mustard-meal': OIL_STEP, 'cottonseed-meal': OIL_STEP, 'other-oilseed-meals': OIL_STEP,
@@ -116,7 +119,7 @@ function makingFor(p) {
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
-  if (['roots-root-products', 'rhizomes', 'barks-woods'].includes(p.subcategory)) return MAKING_HERBS;
+  if (['roots-root-products', 'rhizomes', 'barks-woods', 'leaves-leaf-products', 'fruits-fruit-products'].includes(p.subcategory)) return MAKING_HERBS;
   if (p.subcategory === 'groundnuts-other-oilseeds') return MAKING_GRAIN;
   if (['oilseeds', 'superfoods-functional-seeds'].includes(p.category) && !/powder|husk/.test(p.slug)) return MAKING_SEED;
   if (p.category === 'rice') return MAKING_RICE;

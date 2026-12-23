@@ -163,7 +163,7 @@ export const PRODUCT_CONTENT = {
       'Indian senna (Cassia angustifolia) is grown mainly in Tamil Nadu around Tirunelveli and in Gujarat. Leaves and pods are dried and sold whole, cut (TBC) or powdered to herbal tea makers, laxative and pharmaceutical manufacturers, and extractors.',
       'Quality is judged on colour, the share of stems and foreign matter, moisture and sennoside content. We can arrange sennoside testing by HPLC with pesticide, heavy-metal and microbiology reports.',
     ],
-    specs: { 'Botanical name': 'Cassia angustifolia (leaf)', Sennosides: 'Typically 1.5% – 3.0% (tested on request)', Moisture: 'Max 10.0%', 'Foreign Matter': 'Max 2.0%', 'Total Ash': 'Max 12.0%', Colour: 'Greenish' },
+    specs: { 'Botanical name': 'Cassia angustifolia (leaf)', Sennosides: 'Typically 1.5% – 3.0% (tested on request)', Moisture: 'Max 10.0%', 'Foreign Matter': 'Max 1.0%', 'Total Ash': 'Max 14.0%', 'Acid Insoluble Ash': 'Max 2.0%', Colour: 'Pale yellowish green', 'Reference standard': 'Ayurvedic Pharmacopoeia of India, Part I' },
     faqs: [
       q('Leaves or pods: what is the difference?', 'Both contain sennosides; pods are often higher. Leaves are used more in herbal teas.'),
       q('Can you supply tea-bag cut senna?', 'Yes, TBC and powder as well as whole leaves.'),
@@ -187,7 +187,7 @@ export const PRODUCT_CONTENT = {
       'Dried spearmint (Mentha spicata) leaves are milder and sweeter than peppermint, with a carvone aroma. Indian spearmint is used in herbal teas, Middle Eastern cooking, confectionery and oral-care products, supplied whole, rubbed or tea-bag cut.',
       'Lots are checked for green colour, aroma, moisture and stems, and tested for microbiology and pesticide residues. Spearmint packs well in a mixed container with other herbs and spices.',
     ],
-    specs: { 'Botanical name': 'Mentha spicata (leaf)', 'Essential oil': 'Min 0.8% v/w', Moisture: 'Max 10.0%', 'Stems / foreign matter': 'Max 3.0%', 'Total Ash': 'Max 12.0%', Cut: 'Whole, rubbed or TBC' },
+    specs: { 'Botanical name': 'Mentha spicata (leaf)', 'Volatile oil': 'Min 0.5 ml/100 g', Moisture: 'Max 10.0%', 'Foreign Matter': 'Max 1.0%', 'Stems and other plant parts': 'Max 3.0%', 'Total Ash': 'Max 12.0%', 'Acid Insoluble Ash': 'Max 2.5%', 'Reference standard': 'FSSAI 2.9.38 (India)', Cut: 'Whole, rubbed or TBC' },
     faqs: [
       q('Where is spearmint used?', 'Herbal teas, Middle Eastern dishes and drinks, confectionery and oral-care products.'),
       q('Can spearmint ship with other herbs?', 'Yes, in a mixed container with herbs, spices and other products.'),

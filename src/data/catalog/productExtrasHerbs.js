@@ -1,9 +1,10 @@
-// Extra write-up for roots, rhizomes and barks (full-site audit, batch 6, December 2026): how to recognise the right plant part
+// Extra write-up for roots, rhizomes, barks, leaves and fruits (full-site audit, batches 6 and 7, December 2026): how to recognise the right plant part
 // and the questions buyers type into Google. Look, taste, smell and limits: The Ayurvedic Pharmacopoeia of India, Part I. Export
 // rules: DGFT ITC(HS) Schedule 2, chapters 12 and 44. No health, price or stock claims.
 const q = (question, answer) => ({ question, answer });
 
 const WILD_RULE = 'India bans the export of this plant when it is collected from the wild. Cultivated material may be exported with a certificate of legal possession from the forest department and a CITES permit, through named ports that include Nhava Sheva and Mumbai.';
+const EU_SENNA = 'In food and food supplements, from 6 January 2027 the EU bans preparations from senna leaf or fruit that contain hydroxyanthracene derivatives, the group that sennosides belong to (Commission Regulation (EU) 2026/2761). Products lawfully on sale before that date may be sold until 3 January 2028. Medicines follow their own law. If you sell senna tea or supplements in the EU, ask your authority before you order.';
 
 export const HERB_EXTRAS = {
   // ── Roots ──
@@ -558,6 +559,656 @@ export const HERB_EXTRAS = {
       q('Can I buy the ten herbs separately?', 'Yes. Each is packed and labelled on its own, so you can test and blend at your plant.'),
       q('What is the HS code for dashmool?', 'It depends on how it is sold. Plain herb mixtures and mixtures put up as a medicine fall under different headings (1211, or 3003 and 3004), so the code is agreed with your customs broker first.'),
       q('Is dashmool a food or a medicine?', 'In India it is an Ayurvedic ingredient. Other countries may treat it as a medicine or a food supplement. Check with your authority before you import.'),
+    ],
+  },
+  // ── Leaves and whole herbs (batch 7) ──
+  'tulsi-leaves': {
+    overview: [
+      'Dried tulsi leaf is thin and slightly hairy, about 2.5–5 cm long, with a strong clove-like smell. Green Rama tulsi and purple-tinged Krishna tulsi are both Ocimum tenuiflorum. The Ayurvedic Pharmacopoeia of India allows at most 2% foreign matter, 19% total ash and 3% acid-insoluble ash, so a high total ash is normal for this leaf; the acid-insoluble figure is the one that shows sand.',
+    ],
+    faqs: [
+      q('Is tulsi the same as sweet basil?', 'No. Tulsi is holy basil (Ocimum tenuiflorum), peppery and clove-like, and mostly used in tea. Sweet basil (Ocimum basilicum) is the Italian kitchen herb. They are different plants, so write the botanical name on your order.'),
+      q('What is the difference between Rama and Krishna tulsi?', 'Rama tulsi has green leaves and a milder taste. Krishna or Shyama tulsi has purple leaves and stems and a sharper, more peppery taste. Mixed lots are common, so say which type you want.'),
+      q('Which tulsi cut is best for tea bags?', 'Tea-bag cut, sifted to an even size with little dust, because dust leaks through the paper. Whole or coarse-cut leaf suits loose tea, and powder suits capsules.'),
+      q('Is there an EU limit for alkaloids in tulsi tea?', 'Yes. The EU limits pyrrolizidine alkaloids to 200 µg/kg in most dried herbal teas. They come from weeds cut with the crop, so clean fields matter more than later sorting. Ask for this test if you sell in Europe.'),
+    ],
+  },
+  'neem-leaves': {
+    overview: [
+      'Neem leaflets are 7–8.5 cm long and narrow, with a saw-toothed edge and one side longer than the other at the base. Good dried leaf is yellowish green to green and very bitter. Brown leaf was dried slowly or stored damp. The Ayurvedic Pharmacopoeia of India allows at most 2% foreign matter, 10% total ash and 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Are neem leaves and curry leaves the same?', 'No. Neem (Azadirachta indica) is bitter and has saw-toothed leaflets. Curry leaf (Murraya koenigii) is aromatic, smooth-edged and used in cooking. The two are sometimes confused because Indian names for curry leaf mean “sweet neem”.'),
+      q('Are dried neem leaves for food use?', 'We sell them as a raw material for cosmetic, pet-care, farm and traditional herbal products. Food rules for neem differ by country, so check yours before you put it in a food or supplement.'),
+      q('Should I buy whole neem leaf or powder?', 'Whole leaf for infusing in oil, extraction and tea-style cuts. Powder for face packs, soap and capsules. Whole leaf is easier to check by eye for stems and other leaves.'),
+      q('Can I sell neem leaf as a pesticide?', 'Only with the approval your country asks for. Neem leaf sold as a raw material carries no pesticide registration, so do not put a pest-control claim on the label without it.'),
+    ],
+  },
+  'gudmar-leaves': {
+    overview: [
+      'Gurmar is a woody climber of the dry forests of central and South India. The dried leaves are 3–6 cm long, green and softly hairy, with a slightly bitter, sharp taste. Chewing the leaf dulls the taste of sugar for a short time, which gives the plant its Hindi name, “sugar destroyer”, and a quick check of identity. The Ayurvedic Pharmacopoeia of India allows at most 12% total ash and 2% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is gurmar called in English?', 'Gymnema, from its botanical name Gymnema sylvestre. Indian sellers also write gudmar, gudmar patti or madhunashini. All mean the same leaf.'),
+      q('Should I buy gymnema leaf, powder or extract?', 'Leaf for tea and for makers who extract it themselves, powder for capsules and blends, and extract when your label states a percentage of gymnemic acids, such as 25% or 75%.'),
+      q('How do I check that gurmar leaf is genuine?', 'Chew a small piece, wait a minute and taste sugar: the sweetness is dulled. For a contract, ask for a botanical identity report and a gymnemic acid test.'),
+    ],
+  },
+  brahmi: {
+    overview: [
+      'Brahmi is a small creeping herb of wet ground. The dried herb shows thin stems 1–2 mm thick and small, thick, spoon-shaped leaves 1–2 cm long, with a slightly bitter taste. Because it grows in wet land, ash and heavy metals need attention: the Ayurvedic Pharmacopoeia of India allows at most 18% total ash and 6% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Is brahmi the same as gotu kola?', 'No, though both are called brahmi in parts of India. Ours is Bacopa monnieri, with small spoon-shaped leaves. Gotu kola is Centella asiatica, with round, kidney-shaped leaves. The two have different marker compounds, so name the plant on the order.'),
+      q('Is brahmi the same as bhringraj?', 'No. Bhringraj is Eclipta prostrata, a rough, hairy herb used mostly in hair oils. Hair-care makers often buy both and blend them.'),
+      q('What is the difference between bacopa powder and bacopa extract?', 'Powder is the whole milled herb, with bacosides at their natural level, usually 2% or more. Extract is concentrated to 20% or 50%. Test methods for bacosides give different results, so agree on the method as well as the figure.'),
+      q('Why do buyers test brahmi for heavy metals?', 'It grows in marshy ground and takes up metals from water and soil. Ask for lead, arsenic, cadmium and mercury on the certificate of analysis for your lot.'),
+    ],
+  },
+  bhringraj: {
+    overview: [
+      'Bhringraj is a common weed of moist places, also grown as a crop. The dried herb has rough leaves 2–8.5 cm long covered with flat white hairs, thin reddish or green stems and small white flower heads. It turns dark when dried, so dark green to blackish green is normal. The Ayurvedic Pharmacopoeia of India allows up to 22% total ash and 11% acid-insoluble ash for the whole plant.',
+    ],
+    faqs: [
+      q('What is bhringraj called in English?', 'False daisy. Its botanical name is Eclipta prostrata, also written Eclipta alba. In South India it is karisalankanni or gunta kalagara.'),
+      q('Is bhringraj whole herb or leaf only?', 'The trade usually means the whole dried herb: leaf, stem and flower. If you need leaf only, say so and we check supply, since stems lower the value for hair packs.'),
+      q('Should I buy bhringraj herb or powder for hair oil?', 'Whole or cut herb for infusing in oil, because it strains out cleanly. Powder is for hair packs, shampoo bars and capsules.'),
+      q('Bhringraj or brahmi: which is used for hair?', 'Both. Bhringraj is the classic herb for hair oils; brahmi, amla and hibiscus are often added to it. They are different plants and are sold separately.'),
+    ],
+  },
+  'vasa-adusa': {
+    overview: [
+      'Vasa leaves are large, 10–30 cm long and 3–10 cm wide, with a pointed tip. Dried leaf is dull brown to brownish green on top and lighter below, with a bitter taste, so a brown shade does not mean poor quality here. The Ayurvedic Pharmacopoeia of India allows up to 21% total ash but only 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is adusa called in English?', 'Malabar nut. The botanical name is Justicia adhatoda, also written Adhatoda vasica or Adhatoda zeylanica. Other Indian names are vasaka, ardusi and adulsa.'),
+      q('What is vasaka powder used for?', 'Makers of Ayurvedic syrups, tablets and herbal teas use it as an ingredient. It is a traditional medicine material, so check how your country classes it before you import.'),
+      q('Can vasa leaf be tested for vasicine?', 'Yes, on request. Vasicine is the alkaloid that buyers use as the marker. Agree on the limit and the test method before the order.'),
+    ],
+  },
+  nirgundi: {
+    overview: [
+      'Nirgundi leaves have three, sometimes five, leaflets 5–10 cm long, joined at one point like fingers. The upper side is green and the underside is paler and hairy. Dried leaf is leathery and aromatic with a bitter taste. The Ayurvedic Pharmacopoeia of India allows at most 8% total ash and 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is nirgundi called in English?', 'Five-leaved chaste tree. The botanical name is Vitex negundo. It is not the European chaste tree, Vitex agnus-castus, whose berries are sold as chasteberry.'),
+      q('Do you supply nirgundi leaf or seed?', 'Leaf, whole or powdered. If your formula needs the root or seed, tell us and we check supply before quoting.'),
+      q('What is nirgundi leaf used for?', 'Makers of Ayurvedic oils boil it in sesame oil, and it also goes into herbal bath and steam blends. Farmers use the leaf in stored grain.'),
+    ],
+  },
+  kalmegh: {
+    overview: [
+      'Kalmegh is grown as a rainy-season crop and cut when it starts to flower. The dried herb has square green stems, narrow lance-shaped leaves and an intensely bitter taste, which is why it is called the king of bitters. Leaf holds more andrographolide than stem, so the leaf share decides the test result. A pale yellow lot was cut late or stored too long.',
+    ],
+    faqs: [
+      q('Is kalmegh the same as chirata?', 'No. Kalmegh is Andrographis paniculata, a farmed crop of the plains. Chirata is Swertia chirayita, a protected Himalayan herb. Kalmegh is also sold as green chiretta or bhunimba, and is often passed off as chirata, so check the botanical name.'),
+      q('What is kalmegh called in English?', 'Andrographis, green chiretta or king of bitters. In Thailand it is fah talai jone and in Chinese medicine chuan xin lian.'),
+      q('Should I buy kalmegh herb or extract?', 'Herb or powder, with at least 1% andrographolides, for teas, tablets and your own extraction. Extract at 10% or 30% when your label states an andrographolide figure.'),
+    ],
+  },
+  chirata: {
+    overview: [
+      'True chirata grows between about 1,200 and 3,000 m in the Himalaya and is collected in flower, from July to October. The dried herb has yellowish-brown to purplish stems up to 6 mm thick, four-sided near the top, with a large yellow pith inside, and it is extremely bitter. The Ayurvedic Pharmacopoeia of India allows at most 6% total ash and 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Can chirata be exported from India?', 'Only from cultivation. India bans the export of chirata collected from the wild. Cultivated material may be exported with a certificate of legal possession from the forest department, through named ports that include Nhava Sheva and Mumbai.'),
+      q('How do I tell real chirata from kalmegh?', 'Break a stem. True chirata has a wide, continuous yellow pith and a brownish-purple bark. Kalmegh stems are green and square with no yellow pith. Ask for a botanical identity report on the lot.'),
+      q('What is chirata called in English?', 'Chiretta or bitter stick. The botanical name is Swertia chirayita. Other Swertia species are sold under the same name at lower quality.'),
+    ],
+  },
+  shankhpushpi: {
+    overview: [
+      'Shankhpushpi is a low, spreading, hairy herb with narrow leaves 0.5–2 cm long and small white or pinkish flowers. The whole plant is dried, with a short root. The Ayurvedic Pharmacopoeia of India allows up to 17% total ash and 8% acid-insoluble ash, because fine soil clings to a low, hairy plant.',
+    ],
+    faqs: [
+      q('Which plant is the real shankhpushpi?', 'The Ayurvedic Pharmacopoeia of India names Convolvulus prostratus, also written Convolvulus pluricaulis. In parts of South India the name is used for Clitoria ternatea (butterfly pea), and Evolvulus alsinoides is sold under it too. Put the botanical name on your order.'),
+      q('Is shankhpushpi the same as brahmi?', 'No. Brahmi is Bacopa monnieri, a creeping herb of wet ground. Shankhpushpi is a dryland plant of the morning-glory family. Syrup makers often use both in one formula.'),
+      q('Is shankhpushpi the same as butterfly pea flower?', 'No. Butterfly pea (Clitoria ternatea) is the blue flower used in teas and natural colour. It shares the name in some states but is another plant.'),
+    ],
+  },
+  punarnava: {
+    overview: [
+      'Punarnava is a trailing herb with stems swollen at the joints and leaves in unequal pairs, one clearly larger than the other. The root is 0.2–1.5 cm thick, yellowish to brown and often twisted. The whole plant and the root are separate items in the Ayurvedic Pharmacopoeia of India: total ash may reach 15% for the plant and 10% for the root.',
+    ],
+    faqs: [
+      q('Should I order punarnava root or whole plant?', 'Follow your formula. Many Ayurvedic recipes name the root; teas and powders often use the whole plant. The two have different limits and cost, so write the part on the order.'),
+      q('What is punarnava called in English?', 'Spreading hogweed or red hogweed. The botanical name is Boerhavia diffusa. It is not related to giant hogweed.'),
+      q('What is the difference between red and white punarnava?', 'Red punarnava is Boerhavia diffusa. White punarnava usually means Trianthema portulacastrum, a different plant. We supply Boerhavia diffusa.'),
+    ],
+  },
+  giloy: {
+    overview: [
+      'Giloy is sold as the stem of a climbing vine, not the leaf. Dried pieces are 0.6–5 cm thick with a thin, papery, light-brown skin that peels off. The cut face shows a wheel of spokes, the easiest sign of true giloy, and the taste is bitter. Stems are best collected in summer. The Ayurvedic Pharmacopoeia of India allows up to 16% total ash and 3% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is giloy called in English?', 'Heart-leaved moonseed. It is also sold as guduchi, amrita or tinospora. The botanical name is Tinospora cordifolia.'),
+      q('How do I know giloy is not Tinospora crispa?', 'India’s Ministry of Ayush warned in October 2021 that this look-alike may be harmful. Its stem carries small, rounded bumps and gives a milky sap; true giloy has neither. The two are hard to tell apart once cut and dried, so ask for a botanical identity test.'),
+      q('Is giloy sold as leaf or stem?', 'Stem. Classical formulas and the Indian pharmacopoeia name the stem. It ships as cut pieces, tea-bag cut or powder.'),
+      q('What is giloy satva?', 'A white starch washed out of the crushed fresh stem and dried. It is a separate product from giloy powder, which is the whole milled stem. Ask us if you need satva.'),
+    ],
+  },
+  'moringa-leaves': {
+    overview: [
+      'Dried moringa leaflets are small, about 1–2 cm long, thin and brittle, greenish grey to pale green, with a mild taste and almost no smell. Bright green leaf was dried in shade or at a low temperature. The Ayurvedic Pharmacopoeia of India allows at most 2% foreign matter, 16% total ash and 4% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Is moringa the same as drumstick leaf?', 'Yes. Drumstick, malunggay (Philippines), murungai (Tamil) and sahjan (Hindi) are all names for Moringa oleifera. The leaf and the long green pod come from the same tree.'),
+      q('Moringa leaf or moringa leaf powder: which should I import?', 'Whole or tea-bag cut leaf for teas and for buyers who mill it themselves. Powder for smoothies, capsules and food. Powder should be milled from the same clean leaf, not from sweepings and stems.'),
+      q('Why does moringa leaf turn yellow or brown?', 'Slow drying, sun on the leaf, or damp storage. Keep it dry, dark and sealed. We can send photos and a sample of the lot before shipment.'),
+      q('Is moringa leaf steam-treated?', 'It can be, if your microbiology limits need it. Steam lowers the count and makes the colour a little darker. Tell us your limits for total plate count, E. coli and Salmonella.'),
+    ],
+  },
+  spearmint: {
+    overview: [
+      'Spearmint is the mint most people in India call pudina. Dried leaves are 2.5–3.5 cm long with toothed edges and come from a square stem. India’s food standard for dried mint (FSSAI 2.9.38) covers this species: moisture up to 13%, foreign matter up to 1%, other plant parts up to 3%, total ash up to 12% and at least 0.5 ml of volatile oil per 100 g.',
+    ],
+    faqs: [
+      q('Is spearmint the same as pudina?', 'Yes, in most of India pudina means spearmint, Mentha spicata. Peppermint is a different, stronger mint, and menthol mint (Mentha arvensis) is grown for its oil.'),
+      q('Which mint is used in Moroccan tea?', 'Spearmint, often sold as nana mint. Peppermint is too strong and cooling for it.'),
+      q('Can I use dried spearmint in place of fresh mint?', 'Yes for tea, yoghurt, soups, lamb and spice blends. Use about one part dried for three parts fresh. Fresh mint is better as a garnish.'),
+    ],
+  },
+  peppermint: {
+    overview: [
+      'Rub a dried leaf between your fingers: good peppermint gives a sharp, cool menthol smell at once. Weak aroma means old or over-dried leaf. Leaf-only lots cost more than lots with stem, and tea-bag cut needs an even size with little dust.',
+    ],
+    faqs: [
+      q('Is there an EU alkaloid limit for peppermint tea?', 'Yes. The EU allows at most 400 µg/kg of pyrrolizidine alkaloids in dried peppermint for tea. They come from weeds in the field. Ask for this test with the pesticide report if you sell in Europe.'),
+      q('Is peppermint the same as mint?', 'Mint is the family name. Peppermint (Mentha × piperita) is the strong, cooling one with menthol. Spearmint is the mild kitchen mint. Labels should name the species.'),
+      q('Is peppermint tea caffeine-free?', 'Yes. Peppermint is an herb, not true tea, so it has no caffeine. Blends with green or black tea do.'),
+    ],
+  },
+  'senna-leaves': {
+    overview: [
+      'Tinnevelly senna leaflets are 2.5–6 cm long, pale yellowish green, with an uneven base and a tiny spine at the tip. The Ayurvedic Pharmacopoeia of India allows at most 1% foreign matter, 14% total ash and 2% acid-insoluble ash. Buyers in the European Union should read the new senna rule in the questions on this page first.',
+    ],
+    faqs: [
+      q('Is senna banned in the European Union?', EU_SENNA),
+      q('What is the difference between senna leaf and sennosides?', 'Leaf is the dried plant. Sennosides are the compounds in it, usually 1.5–3.0% of the leaf. Senna extract is concentrated to a stated level, such as 20%.'),
+      q('Is senna leaf the same as sidr leaf?', 'No. Senna (sana makki in Arabic and Urdu) is Senna alexandrina. Sidr is Ziziphus spina-christi, used for hair and bathing. They are unrelated plants.'),
+      q('Does senna tea contain caffeine?', 'No. Senna has no caffeine. It is a laxative herb, and many countries set label warnings or class it as a medicine, so check your rules before you pack it as tea.'),
+    ],
+  },
+  'senna-pods': {
+    overview: [
+      'Senna pods are flat, papery and slightly curved, greenish brown with a darker centre over the seeds. Hand-picked grades are large, even and pale; machine-cleaned grades include smaller and broken pods for extraction. The US Pharmacopeia allows at most 1% foreign matter, 9% total ash and 2% acid-insoluble ash, and asks for at least 2.2% sennosides in Tinnevelly pods.',
+    ],
+    faqs: [
+      q('Does the EU senna ban cover pods?', EU_SENNA),
+      q('Are senna pods stronger than senna leaves?', 'Usually the sennoside level is higher in pods: at least 2.5% in our typical specification, against 1.5–3.0% for leaf. Test each lot, because crop and picking time change it.'),
+      q('What is the difference between Tinnevelly and Alexandrian senna?', 'Tinnevelly senna is grown in South India and is the main type in world trade. Alexandrian senna comes mainly from Sudan and Egypt. The US Pharmacopeia sets a different minimum for each: 2.2% sennosides for Tinnevelly pods and 3.4% for Alexandrian.'),
+      q('Do senna pods expire?', 'They keep well if they stay dry, dark and sealed, but colour and sennosides fall with time. Agree on a retest date and store below 25 °C.'),
+    ],
+  },
+  'senna-leaf-powder': {
+    overview: [
+      'Good senna powder is light green to yellowish green with a faint smell and a slightly bitter taste. Brownish powder points to old leaf or stem milled in. Ask for the same limits as the leaf: at most 14% total ash and 2% acid-insoluble ash, which is the figure that shows sand.',
+    ],
+    faqs: [
+      q('Can senna powder be sold in the European Union?', EU_SENNA),
+      q('Is senna powder the same as sonamukhi or sanay powder?', 'Yes. Sonamukhi, sanay, sanay patti, senai and sana makki are names for senna. The powder is milled from the leaf, not the pod, unless the label says so.'),
+      q('Senna powder or senna extract for tablets?', 'Extract, if your label states a sennoside dose, because it is standardised to a figure such as 20%. Leaf powder varies with the crop and needs a larger tablet.'),
+    ],
+  },
+  'curry-leaves': {
+    overview: [
+      'Curry leaflets are 2–5 cm long, thin and dotted with tiny oil glands you can see against the light. Low-temperature shade drying keeps them green; sun drying turns them brown and flat in taste. The Ayurvedic Pharmacopoeia of India allows at most 2% foreign matter, 12% total ash and 2% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Are dried curry leaves as good as fresh?', 'They are milder. Drying loses part of the aroma, so use more of them and add them to hot oil for a few seconds. For importers the gain is shelf life: months instead of days, with no cold chain.'),
+      q('Does the EU check Indian curry leaves?', 'Yes. Regulation (EU) 2019/1793 sets pesticide checks on half of the consignments of curry leaves from India. Ask for a residue report from an accredited laboratory on your own lot before it ships.'),
+      q('Is curry leaf the same as curry powder?', 'No. Curry leaf is one herb, from the tree Murraya koenigii. Curry powder is a blend of ground spices such as turmeric, coriander, cumin and chilli, and may have no curry leaf at all.'),
+      q('Is curry leaf the same as neem or bay leaf?', 'No. They are three different trees. Curry leaf is small and nutty-citrus in smell, neem is bitter and saw-edged, and bay leaf is large, stiff and used whole in rice.'),
+    ],
+  },
+  lemongrass: {
+    overview: [
+      'Lemongrass leaves are long and narrow, up to about 90 cm by 2–3 cm, and are cut into short pieces before or after drying. Quality shows in a green colour and a clear lemon smell when crushed. The Ayurvedic Pharmacopoeia of India allows at most 11% total ash and 6% acid-insoluble ash; much of the ash is natural silica in the grass.',
+    ],
+    faqs: [
+      q('Is dried lemongrass as good as fresh?', 'For tea, stock and spice blends, yes. Use about a third of the fresh weight and simmer it longer. For Thai pastes, where the soft white stalk is pounded, fresh or frozen is better.'),
+      q('Do you supply lemongrass leaf or stalk?', 'Dried leaf, cut or tea-bag cut, which is what tea packers buy. If you need sliced stalk for cooking, tell us, as it is a separate item.'),
+      q('Which species of lemongrass do you supply?', 'Cymbopogon citratus, the culinary lemongrass. Cymbopogon flexuosus, East Indian lemongrass, is grown mainly for oil. Citronella is a different grass and is not for food.'),
+    ],
+  },
+  'stevia-leaves': {
+    overview: [
+      'Dried stevia leaves are small, green to olive and brittle, with a clear sweetness and a slight liquorice-like aftertaste. The sweetness comes from steviol glycosides, about 8% or more of the leaf in our typical specification. Rules for the whole leaf are much stricter than for the purified sweetener, so check your market first.',
+    ],
+    faqs: [
+      q('Can stevia leaves be sold as food in the EU?', 'Only for drinks made by steeping. The EU accepts stevia leaf in tea, herbal and fruit infusions, and drinks prepared from them. Other food uses of the leaf need novel food approval. Purified steviol glycosides (E 960) are a separate, approved sweetener.'),
+      q('Can I import stevia leaves into the USA?', 'Not for use as a sweetener. Whole leaf and crude extracts are under FDA Import Alert 45-06. Highly purified steviol glycosides are accepted. Ask your customs broker about dietary supplement use before you order.'),
+      q('How much stevia leaf replaces sugar?', 'There is no fixed figure, because leaf strength varies with crop and drying. Sweetener makers buy on the tested steviol glycoside percentage. Ask for a sample and test it in your recipe.'),
+    ],
+  },
+  'gotu-kola': {
+    overview: [
+      'Gotu kola is a creeping herb of moist ground with round to kidney-shaped leaves on long stalks and stems that root at each joint. The dried herb is greyish green, with a mild, slightly bitter taste. The Ayurvedic Pharmacopoeia of India allows at most 17% total ash and 5% acid-insoluble ash, so washing at harvest matters.',
+    ],
+    faqs: [
+      q('Is gotu kola the same as brahmi?', 'In South India gotu kola is often called brahmi, but in the trade brahmi means Bacopa monnieri. Gotu kola is Centella asiatica, mandukaparni in Sanskrit. Order by botanical name to get the right plant.'),
+      q('Is gotu kola related to the kola nut?', 'No. The names only sound alike. Gotu kola is a leafy herb with no caffeine. Kola nut is the seed of a West African tree and contains caffeine.'),
+      q('Is gotu kola the same as cica in skin care?', 'Yes. Cica, or tiger grass, is the cosmetic trade’s name for Centella asiatica. Skin-care makers usually buy an extract made from the dried herb.'),
+      q('Leaf only or whole herb?', 'Leaf only is greener and suits tea and powder. Whole herb includes the runners and roots, costs less and suits extraction. Say which one you need.'),
+    ],
+  },
+  bhumyamalaki: {
+    overview: [
+      'Bhumi amla is a small annual herb, 20–60 cm tall, that comes up in fields in the rains. Its tiny leaflets, up to 1.5 cm, sit in two neat rows with small round fruits hanging below them, like a miniature amla branch. The whole plant is dried. The Ayurvedic Pharmacopoeia of India allows up to 16% total ash and 7% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Is bhumi amla the same as amla?', 'No. Amla is the fruit of a tree, Phyllanthus emblica. Bhumi amla is a small field herb of the same genus, and the whole plant is used. The names are close, so check the botanical name on the invoice.'),
+      q('What is bhumi amla called in other countries?', 'Stonebreaker in English, chanca piedra in Spanish and quebra-pedra in Portuguese. These are plant names, not a promise of any effect.'),
+      q('Phyllanthus niruri or Phyllanthus amarus: which do you supply?', 'Indian trade lots are sold as Phyllanthus niruri, and much of the plant collected in India is Phyllanthus amarus, a close relative. If your label or formula names one species, ask for an identity report on the lot.'),
+    ],
+  },
+  'aloe-vera-leaf': {
+    overview: [
+      'Dried aloe leaf is the whole leaf, skin included, cut and dehydrated, then sold as pieces or milled to a greenish-beige powder. It is not the same as inner-gel powder: the skin carries yellow latex, which contains aloin. Cosmetic makers accept it widely. For food and drinks the aloin level decides whether you can use it.',
+    ],
+    faqs: [
+      q('What is the difference between aloe vera leaf powder and 200:1 powder?', 'Leaf powder is the whole dried leaf, milled. The 200:1 powder is dried from the clear inner gel, dissolves in water and has very low aloin. Use the first for hair packs, soaps and masks, and the second for drinks and clear gels.'),
+      q('Is aloe leaf allowed in food in the European Union?', 'A 2021 EU ban on aloe leaf preparations with hydroxyanthracene derivatives was struck down by the EU General Court in November 2024. The European Commission has appealed, and we found no final judgment as of December 2026. Ask for low-aloin material and check with your authority.'),
+      q('Is aloe vera powder good for hair and face packs?', 'It is widely used in them because it thickens with water and mixes well with henna, amla and multani mitti. Do a patch test on your finished product, as you would for any herb.'),
+    ],
+  },
+  'green-tea-leaves': {
+    overview: [
+      'Indian green tea is made by heating fresh leaf soon after plucking so that it does not turn black. Good leaf is olive to dark green, evenly rolled, with a fresh, slightly grassy smell. India’s food standard for green tea asks for 9–19% total catechins, at least 32% water extract and 4–8% total ash.',
+    ],
+    faqs: [
+      q('What is the difference between green tea and black tea?', 'Both come from Camellia sinensis. Green tea is heated early to stop oxidation, so it stays green and mild. Black tea is allowed to oxidise, which turns it dark and strong.'),
+      q('Which green tea grade is best for tea bags?', 'Fannings or tea-bag cut, because small, even pieces brew fast and fill machines well. Whole leaf suits loose tea and pyramid bags.'),
+      q('Does green tea have caffeine?', 'Yes, naturally, usually less per cup than black tea or coffee. If you need decaffeinated tea, ask, as it is a separate process.'),
+      q('Is EU residue testing needed for Indian green tea?', 'EU limits for pesticide residues in tea are strict, and buyers normally ask for a multi-residue report. Name your market so that the lot is tested against the right limits.'),
+    ],
+  },
+  'eucalyptus-leaves': {
+    overview: [
+      'Leaves from grown trees are thick, sickle-shaped and up to 26 cm long, greyish green, and full of oil glands that show as dots against the light. Crushed leaf smells strongly of cineole. The trees are planted in the Nilgiri and other southern hills. The Ayurvedic Pharmacopoeia of India asks for at least 2% volatile oil and at most 9% total ash.',
+    ],
+    faqs: [
+      q('Which eucalyptus species do you supply?', 'Eucalyptus globulus, the blue gum, which is the pharmacopoeia species with a high cineole oil. Lemon-scented gum (Corymbia citriodora) is another tree with a citronella smell, so name the species on your order.'),
+      q('Are dried eucalyptus leaves used in tea?', 'They go in small amounts into some herbal tea and steam blends. Rules differ by country, and the pure oil must never be swallowed, so follow your own food or medicine law for the label.'),
+      q('Whole or cut eucalyptus leaf?', 'Whole leaf for distillation, decoration and bath bundles. Cut leaf for tea, steam and potpourri blends, where an even size mixes better.'),
+    ],
+  },
+  'basil-leaves': {
+    overview: [
+      'Good dried basil is green, not brown, with a sweet, slightly anise-like smell. India’s food standard for dried sweet basil (FSSAI 2.9.42) allows at most 12% moisture, 16% total ash, 1% foreign matter and 5% yellow or brown leaves, with at least 0.3 ml of volatile oil per 100 g.',
+    ],
+    faqs: [
+      q('Is dried basil the same as tulsi?', 'No. Sweet basil (Ocimum basilicum) is the Italian kitchen herb. Tulsi or holy basil (Ocimum tenuiflorum) is sharper and used mostly in tea. Thai basil is a variety of sweet basil with an anise taste.'),
+      q('How much dried basil replaces fresh?', 'About one part dried for three parts fresh. Add it while cooking, not at the end, so that it softens and gives its flavour.'),
+      q('What does rubbed basil mean?', 'The dried leaf is broken by rubbing through a sieve, which leaves small flakes and takes out the stems. Tell us the flake size your jar or filling machine needs.'),
+    ],
+  },
+  rosemary: {
+    overview: [
+      'Dried rosemary is a narrow, needle-like leaf, green to grey-green, with a resinous, pine-like smell. India’s food standard (FSSAI 2.9.39) allows at most 11% moisture, 8% total ash and 10% brown leaves, with at least 0.8 ml of volatile oil per 100 g. In India the plant suits cool hill areas such as Uttarakhand and the Nilgiris.',
+    ],
+    faqs: [
+      q('Whole or cut rosemary: which should I buy?', 'Whole needles for roasts, infusions and retail jars. Cut or ground rosemary for sausages, sauces, breads and seasoning blends, where whole needles feel sharp in the mouth.'),
+      q('Is rosemary leaf the same as rosemary extract?', 'No. The leaf is a herb for flavour. Rosemary extract is made from it and is used in the food industry to slow rancidity; in the EU it is additive E 392.'),
+      q('Is rosemary grown in India?', 'Yes, on a small scale in cool hill districts. Volumes are limited beside Mediterranean origins, so book early and confirm the origin you need on the offer.'),
+      q('How much dried rosemary replaces fresh?', 'About one part dried for three parts fresh. Crush it first to release the aroma.'),
+    ],
+  },
+  oregano: {
+    overview: [
+      'Dried oregano is light greyish green to olive green, sold as leaf rubbed off the stem. It is one of the most adulterated herbs, often with olive or sumac leaf, so purity testing is worth the cost. India’s food standard (FSSAI 2.9.35) allows at most 12% moisture and 0.2% foreign matter, with at least 1.8 ml of volatile oil per 100 g for whole leaf.',
+    ],
+    faqs: [
+      q('How is oregano checked for adulteration?', 'By microscope, volatile oil level and chemical fingerprint tests that show olive, myrtle or sumac leaf. EU checks in 2019–2021 found nearly half of oregano samples suspicious. Ask for a purity report on your lot.'),
+      q('What is the EU alkaloid limit for oregano?', '1,000 µg/kg of pyrrolizidine alkaloids for dried oregano. They come from weeds such as heliotrope picked with the crop. Ask for the test if you sell in Europe.'),
+      q('Is oregano the same as ajwain leaf or marjoram?', 'No. Marjoram is Origanum majorana, a sweeter relative. Indian ajwain leaf is a different plant with a similar smell. We supply Origanum vulgare.'),
+      q('What is the difference between Mediterranean and Mexican oregano?', 'Mediterranean oregano (Origanum vulgare) is of the mint family and is used on pizza. Mexican oregano (Lippia graveolens) is a different plant with a citrus note, used in chilli dishes.'),
+    ],
+  },
+  thyme: {
+    overview: [
+      'Dried thyme is a tiny leaf, green-ash to brownish grey, with a warm smell of thymol. The usual fault is stalk. India’s food standard (FSSAI 2.9.40) allows at most 5% stalk over 10 mm long, 0.5% foreign matter, 12% moisture and 12% total ash, with at least 1 ml of volatile oil per 100 g.',
+    ],
+    faqs: [
+      q('Is thyme the same as ajwain?', 'No, though both smell of thymol. Thyme is the leaf of Thymus vulgaris. Ajwain is the seed of Trachyspermum ammi and is much stronger. One does not replace the other weight for weight.'),
+      q('How much dried thyme replaces fresh?', 'About one part dried for three parts fresh. Ground thyme is stronger again, so use a little less.'),
+      q('Is thyme used in zaatar?', 'Yes. Zaatar blends use wild thyme or oregano-type herbs with sesame and sumac. For this use tell us, because buyers want a green, stalk-free rubbed leaf.'),
+    ],
+  },
+  sage: {
+    overview: [
+      'Dried sage is a soft, grey-green, velvety leaf with a strong, slightly bitter smell. India’s food standard (FSSAI 2.9.41) allows at most 12% moisture, 12% total ash, 3% broken stalk and 5% brown leaves, with at least 1.5 ml of volatile oil per 100 g.',
+    ],
+    faqs: [
+      q('What is the difference between ground sage and rubbed sage?', 'Rubbed sage is crumbled leaf: light, fluffy and mild by the spoon. Ground sage is a fine powder, about twice as strong for the same volume. Sausage makers often use rubbed sage; seasoning blends use ground.'),
+      q('Is this the same as white sage?', 'No. White sage (Salvia apiana) is a Californian plant burned as incense. Ours is Salvia officinalis, the kitchen herb.'),
+      q('Is Indian sage the same as Mediterranean sage?', 'The species is the same, Salvia officinalis. India grows it on a small scale, mostly in the Himalayan foothills, so volumes are limited. Confirm origin and quantity with us before you plan a contract.'),
+    ],
+  },
+  // ── Fruits, rinds and fruit seeds (batch 7) ──
+  amla: {
+    overview: [
+      'Dried amla is the flesh of the Indian gooseberry with the stone taken out: curled, wrinkled pieces of 1–2 cm, grey to black, with a sour and drying taste. The fruit ripens in winter. The Ayurvedic Pharmacopoeia of India allows at most 3% foreign matter, counting seed and seed coat, 7% total ash and 2% acid-insoluble ash, so ask for the stone share first.',
+    ],
+    faqs: [
+      q('Is black amla spoiled?', 'Not by itself. Amla darkens when it dries in the sun because its tannins oxidise, so grey to black is normal. Boiled or blanched amla is lighter. Reject lots with a musty smell, mould or stickiness.'),
+      q('Does dried amla keep its vitamin C?', 'Only part of it. In one published study fresh amla held about 6,600 mg per 100 g and sun-dried powder about 750 mg. It falls further in storage. If your label states vitamin C, order on a tested value.'),
+      q('What is the difference between seedless and whole dried amla?', 'Seedless pieces are pure flesh and cost more per kilogram. Whole dried fruit includes the stone, which has little value for powder. For churna, food and hair care, order seedless.'),
+      q('Is amla the same as bhumi amla?', 'No. Amla is a tree fruit, Phyllanthus emblica. Bhumi amla is a small field herb, Phyllanthus niruri, sold as the whole dried plant.'),
+      q('What is amla called in other countries?', 'Indian gooseberry in English, amlaj in Arabic, amleh in Persian and melaka in Malay. The botanical name is Phyllanthus emblica, also written Emblica officinalis.'),
+    ],
+  },
+  haritaki: {
+    overview: [
+      'Haritaki fruit is oval, 20–35 mm long, yellowish brown to brown, with five or six ribs. The rind is 3–4 mm thick and strongly astringent, and the hard stone inside has no use in most formulas. Heavy, sound fruit without insect holes is the better grade. The Ayurvedic Pharmacopoeia of India allows at most 1% foreign matter and 5% total ash.',
+    ],
+    faqs: [
+      q('What is haritaki called in English?', 'Chebulic myrobalan or black myrobalan. Hindi names are harad and harde, Gujarati himej or harde. The botanical name is Terminalia chebula.'),
+      q('What is the difference between haritaki and triphala?', 'Haritaki is one fruit. Triphala is a powder of three: haritaki, bibhitaki and amla. Buy haritaki when you blend your own formula or need tannin.'),
+      q('What is the difference between big and small harad?', 'Big harad is the full-grown fruit, sold for its rind. Small harad, or bal harad, is the dried unripe fruit without a hard stone. We list small harad separately as black himej.'),
+      q('Is haritaki used for leather tanning and dyeing?', 'Yes. Under the name myrobalan it is a classic vegetable tannin and is used to prepare cotton before natural dyeing. Tanneries buy whole or crushed fruit on tannin content rather than pharmacopoeia limits.'),
+    ],
+  },
+  bibhitaki: {
+    overview: [
+      'Bibhitaki is an almost round fruit, 2.5–4 cm across, greyish brown and velvety, with a rind 3–5 mm thick over a hard stone. It ripens towards November. Most buyers want the rind only, since the stone and kernel are left out of triphala. The Ayurvedic Pharmacopoeia of India allows at most 2% foreign matter, 7% total ash and 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is bibhitaki called in English?', 'Beleric myrobalan. In Hindi and Gujarati it is baheda or behda, in Arabic balilaj and in Persian balileh. The botanical name is Terminalia bellirica.'),
+      q('Should I buy whole baheda or baheda chilka?', 'Chilka is the rind without the stone. It costs more per kilogram but everything in the bag is used. Whole fruit keeps well and is easy to identify by eye.'),
+      q('How is bibhitaki different from haritaki?', 'Bibhitaki is round and velvety. Haritaki is oval, ribbed and smooth. Both are rich in tannins and both go into triphala, but one does not replace the other.'),
+    ],
+  },
+  bael: {
+    overview: [
+      'Bael is a large round fruit, 5–18 cm, with a woody shell and sticky orange pulp. Dried bael is sold as slices with the shell ring on, or as pulp pieces that dry hard and pale to dark red. Slices from half-ripe fruit hold their shape best. The Ayurvedic Pharmacopoeia of India allows at most 4% total ash and 1% acid-insoluble ash in the pulp.',
+    ],
+    faqs: [
+      q('What is bael called in English?', 'Bael fruit, Bengal quince, wood apple or stone apple. The botanical name is Aegle marmelos. True wood apple in South India is another fruit, Limonia acidissima.'),
+      q('How is dried bael fruit used for tea?', 'Slices are roasted or simmered in water until the drink turns amber. It is popular in Thailand as matum tea and in Sri Lanka as beli tea made from the flower or fruit.'),
+      q('Bael slices or bael powder?', 'Slices for tea, retail packs and visual appeal. Powder for drink mixes and Ayurvedic blends. The pulp absorbs damp, so powder needs a sealed inner liner.'),
+    ],
+  },
+  kokum: {
+    overview: [
+      'Kokum is the outer rind of a small fruit from the Konkan coast, sun-dried until it is dark purple to black, soft and curled. Traditional kokum, called amsul, is soaked in its own salted juice and dried several times, which gives a deep colour. Pale, brittle rind is old or over-dried. The rind gives a clean, fruity sourness and a pink-red colour in water.',
+    ],
+    faqs: [
+      q('What is kokum called in English?', 'Kokum, or sometimes Goa butter tree fruit. The dried rind is also sold as amsul in Marathi and bhirand sol in Goa. The botanical name is Garcinia indica.'),
+      q('Is kokum the same as mangosteen or garcinia cambogia?', 'No. All three are Garcinia species. Mangosteen is a sweet fresh fruit. Garcinia cambogia, or kodampuli, is a larger yellow fruit whose rind turns black when smoked. Kokum is small and purple.'),
+      q('Is dried kokum salted?', 'Often, yes. Salt helps it stay soft and keep its colour. Unsalted rind is preferred for drinks and syrup. Tell us which one, and your salt limit if you label sodium.'),
+      q('What can replace kokum in cooking?', 'Tamarind or dried mango powder gives sourness, but not the same colour or light taste. For fish curry, kodampuli is closer.'),
+    ],
+  },
+  vidanga: {
+    overview: [
+      'Vidanga is a small round berry, 2–4 mm, reddish to brownish black, with a warty surface and a tiny beak at one end. Inside is one reddish seed with pale yellow spots. It looks like small black pepper but has an astringent taste and no pepper bite. The Ayurvedic Pharmacopoeia of India asks for at least 2% embelin and at most 6% total ash.',
+    ],
+    faqs: [
+      q('What is vidanga called in English?', 'False black pepper. Indian names are vavding, vaividang and vayvidang. The botanical name is Embelia ribes.'),
+      q('What is vidanga adulterated with?', 'Most often the fruit of Myrsine africana, and other Embelia species. They look similar once dried. Ask for a botanical identity report and an embelin test, and buy whole berries, not powder, if you want to check them yourself.'),
+      q('Is vidanga a spice like black pepper?', 'No. It is a medicinal raw material and does not taste of pepper. Any mixing with black pepper is adulteration, so pepper buyers test for it too.'),
+    ],
+  },
+  gokhru: {
+    overview: [
+      'Gokhru is a woody, five-ribbed fruit about 1 cm across, yellowish to light brown, with pairs of sharp spines. It splits into five wedge-shaped pieces when dry, so a good lot is a mix of whole fruit and wedges. The Ayurvedic Pharmacopoeia of India allows at most 1% foreign matter, 15% total ash and 2% acid-insoluble ash. Spines cut thin bags, so it needs strong packing.',
+    ],
+    faqs: [
+      q('Is gokhru the same as gokshura and tribulus?', 'Yes. Gokshura is the Sanskrit name, gokhru the Hindi one and tribulus the trade name abroad. All mean Tribulus terrestris. English names are puncture vine and small caltrops.'),
+      q('What is the difference between chota gokhru and bada gokhru?', 'Chota gokhru is Tribulus terrestris, with small spiny fruit. Bada gokhru is Pedalium murex, a larger, four-cornered fruit from another plant family. We list chota gokhru here.'),
+      q('Should I buy tribulus fruit, powder or extract?', 'Fruit for extraction and decoction, powder for capsules and blends. Buyers who state a saponin percentage on the label use an extract, so ask us for one with your figure and test method.'),
+    ],
+  },
+  'black-himej': {
+    overview: [
+      'Black himej is haritaki picked very young, before the stone hardens, then dried until it is black and wrinkled. The pieces are small, oval and hard, with no large stone to throw away. Even size and a clean break are signs of a good lot; a hard stone inside means full-grown fruit was mixed in.',
+    ],
+    faqs: [
+      q('What is black himej called in English?', 'Small or unripe chebulic myrobalan. Indian names are bal harad, choti harad, kali harad and himej. In Arabic it is halilaj aswad. The botanical name is Terminalia chebula.'),
+      q('Is black himej the same as haritaki?', 'It is the same tree at a different age. Black himej is the unripe fruit, used whole. Haritaki is the full-grown fruit, used for its rind. They are priced and specified separately.'),
+      q('Is black himej roasted?', 'It is sold raw. Some makers roast it in ghee or castor oil themselves for mouth fresheners and churna. Tell us if you need it cleaned and graded for direct retail packing.'),
+    ],
+  },
+  'garcinia-cambogia': {
+    overview: [
+      'This is the thick rind of a pumpkin-shaped fruit from Kerala and coastal Karnataka, cut in pieces and dried. Kitchen-grade kodampuli is smoked and turns black, soft and leathery. Rind for HCA extraction is usually dried without heavy smoke and sold on its acid content. Food-supplement rules for this plant are changing in Europe, so read the question below before you order.',
+    ],
+    faqs: [
+      q('Is garcinia cambogia banned in Europe?', 'France has banned food supplements that contain it and renewed the ban until 18 April 2027. The EU food safety authority has been reviewing hydroxycitric acid, and we found no final EU-wide decision as of December 2026. The rind is still sold as a cooking ingredient. Check with your authority before you import for supplements.'),
+      q('Is garcinia cambogia the same as kodampuli or Malabar tamarind?', 'Yes. Kudampuli, kodampuli, Malabar tamarind, brindle berry and goraka (Sri Lanka) are names for Garcinia gummi-gutta, the current botanical name of Garcinia cambogia.'),
+      q('Do you supply garcinia fruit or rind?', 'Dried rind. The seeds are removed, and the fresh fruit does not travel well. Extract with a stated HCA level has its own page.'),
+      q('Is garcinia cambogia the same as kokum?', 'No. Kokum is Garcinia indica, a small purple fruit from the Konkan. Both are sour rinds used in fish curries.'),
+    ],
+  },
+  indrayan: {
+    overview: [
+      'Indrayan is a round desert gourd the size of an orange. The trade item is the dried fruit or the pulp: white to pale yellow, very light, pithy pieces up to 6 cm long, with an intensely bitter taste. It is not a food and is harmful if eaten, so every bag should say so. The Ayurvedic Pharmacopoeia of India allows up to 14% total ash and 7% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is indrayan called in English?', 'Bitter apple, colocynth or desert gourd. It is hanzal in Arabic and tumba in Rajasthan. The botanical name is Citrullus colocynthis.'),
+      q('Is indrayan safe to eat?', 'No. The pulp is toxic and must not be eaten or used in food. It is sold only as a raw material to makers who know how to process it, and some countries restrict it. Check your rules before you order.'),
+      q('Is colocynth seed the same product?', 'No. The seeds are separate from the bitter pulp and are pressed for oil in some countries. Tell us if you need seeds so that we can check supply.'),
+    ],
+  },
+  'juniper-berry': {
+    overview: [
+      'A juniper berry is really a small, fleshy cone: round, 0.5–1 cm, purplish black with a grey bloom, a three-rayed mark at the tip and usually three hard seeds inside. In India the shrub grows in the Himalaya between about 1,500 and 4,250 m, so quantities are small. The Ayurvedic Pharmacopoeia of India allows at most 5% total ash and 0.5% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Is juniper berry a spice?', 'Yes. It is the main flavour of gin and is used with game, sauerkraut and marinades. It is one of the few spices that come from a conifer.'),
+      q('Is juniper berry the same as allspice or blueberry?', 'No. Allspice is a brown tropical berry with a clove-like smell. Blueberries are soft, sweet fruit. Juniper is resinous and pine-like.'),
+      q('Are Indian juniper berries good for gin?', 'Distillers choose by oil content and aroma, which vary with the growing area. Test a sample in your recipe first. Himalayan supply is limited, so confirm the quantity before you plan a batch.'),
+      q('Are all juniper berries edible?', 'No. Juniperus communis is the food species. Some others, such as savin juniper (Juniperus sabina), are toxic. Keep the botanical name on every document.'),
+    ],
+  },
+  'jamun-seed': {
+    overview: [
+      'Jamun seed is the stone of a purple summer fruit. Each piece is about 1 cm long, brownish black outside, and made of two to five seeds pressed together in a thin skin. The taste is astringent. Seeds are a by-product of juice and pulp makers, so the main fault is dried pulp left on them. The Ayurvedic Pharmacopoeia of India allows at most 1% foreign matter and 5% total ash.',
+    ],
+    faqs: [
+      q('What is jamun called in English?', 'Java plum, black plum or Indian blackberry. In Brazil it is jamelão. The botanical name is Syzygium cumini, also written Eugenia jambolana.'),
+      q('When is jamun seed available?', 'The fruit is picked from about May to July, and seed is washed and dried straight after. Order early in the season for clean, new-crop seed.'),
+      q('Should I buy whole jamun seed or powder?', 'Whole seed keeps longer and is easy to check. Powder is ready for capsules and churna. If you mill it yourself, expect some loss from the thin outer skin.'),
+    ],
+  },
+  'pomegranate-peel': {
+    overview: [
+      'Pomegranate peel is the leathery rind left when the fruit is juiced or its seeds are taken out. Dried pieces are curved and brittle, reddish to yellow-brown outside and pale yellow inside. Good lots carry little white pith, no seeds and no mould. The rind is rich in tannins, which is why dyers, tanners and cosmetic makers buy it.',
+    ],
+    faqs: [
+      q('Is pomegranate peel the same as anardana?', 'No. Anardana is the dried seed with its sour pulp, a kitchen spice. The peel is bitter and astringent and is used for dyes, cosmetics and herbal products.'),
+      q('What colour does pomegranate peel dye?', 'Yellow to golden on cotton and wool with alum, and olive to grey with iron. Its tannins also help other natural dyes hold on cotton.'),
+      q('How should pomegranate peel be dried?', 'In shade or in a dryer, soon after the fruit is opened. Slow drying in the open brings mould and dark patches. Ask for a moisture and mould count on each lot.'),
+    ],
+  },
+  // ── Leaf and fruit powders, shikakai (batch 7) ──
+  'tulsi-powder': {
+    overview: [
+      'Tulsi powder is milled from dried holy basil leaf to 60–100 mesh. Good powder is green to olive green and smells of clove as soon as the bag is opened. Brown powder with little smell comes from old or sun-burnt leaf, or from stem. Total ash runs high in this plant, up to 19%, so judge sand by acid-insoluble ash, at most 3%.',
+    ],
+    faqs: [
+      q('Does tulsi powder expire?', 'Its smell and colour fade before it spoils. Published shelf life is 12–24 months in a sealed bag, kept cool, dry and dark. Buy smaller lots more often if aroma matters to you.'),
+      q('Can tulsi powder be used in tea bags?', 'Fine powder leaks through the paper and clouds the cup. Use tea-bag cut leaf for bags, and powder for capsules, drink mixes and face packs.'),
+      q('Is tulsi powder made from leaf only?', 'Leaf is standard. Some cheaper powders include stem and flower heads. Our offer states the plant part, and a stem limit can be written into the contract.'),
+      q('Is tulsi powder the same as basil powder?', 'No. Basil powder in the kitchen trade is sweet basil, Ocimum basilicum. Tulsi is holy basil, Ocimum tenuiflorum, with a peppery, clove-like taste.'),
+    ],
+  },
+  'neem-leaf-powder': {
+    overview: [
+      'Neem leaf powder is milled from dried leaf to 60–100 mesh, finer for face packs. It should be green to yellowish green and very bitter. The Ayurvedic Pharmacopoeia of India limits for the leaf apply: at most 10% total ash and 1% acid-insoluble ash. Gritty powder fails that second limit.',
+    ],
+    faqs: [
+      q('What is the difference between neem leaf powder and neem cake powder?', 'Leaf powder is milled green leaf, used in cosmetics and herbal products. Neem cake is what remains after oil is pressed from the seed, and is used as a soil input. They are different goods with different customs codes.'),
+      q('Which mesh of neem powder is best for face packs?', '100 mesh or finer, so that the paste feels smooth. For soap, 60–80 mesh gives light scrubbing. For garden or animal products, 40–60 mesh is enough.'),
+      q('Can neem leaf powder be used in food?', 'Rules differ, and several countries do not list neem leaf as a food. We sell it for cosmetic and herbal use. Check with your authority before any food or supplement use.'),
+      q('Does neem powder lose its colour?', 'Yes, slowly, and faster in light. Keep it in the sealed inner liner inside a carton or drum. Colour change alone does not mean it has spoiled.'),
+    ],
+  },
+  'bhringraj-powder': {
+    overview: [
+      'Bhringraj powder is milled from the whole dried herb, Eclipta prostrata. It is dark green to greyish green with a slightly bitter taste, and it darkens to near black when mixed with water, which is normal for this plant. The pharmacopoeia allows up to 22% total ash for the herb, so ask for acid-insoluble ash as well.',
+    ],
+    faqs: [
+      q('How is bhringraj powder used on hair?', 'Makers put it in hair packs with amla, brahmi, shikakai or henna, and in oil infusions. The user mixes it with water or yoghurt to a paste. It is a cosmetic ingredient; claims about hair growth need proof under most countries’ laws.'),
+      q('What is bhringraj powder in English?', 'False daisy powder, or Eclipta alba powder on ingredient lists. The INCI name is based on Eclipta Prostrata.'),
+      q('Does bhringraj powder colour hair?', 'It gives a dark paste but is not a lasting dye. For colour, brands blend it with henna and indigo.'),
+      q('Which mesh should I order?', '80–100 mesh or finer for hair packs, so that it rinses out easily. 40–60 mesh, or cut herb, for infusing in oil.'),
+    ],
+  },
+  'brahmi-powder': {
+    overview: [
+      'Our brahmi powder is Bacopa monnieri, the whole dried herb milled to 60–100 mesh. It is light to olive green with a mild smell and a bitter taste. Because the herb grows in wet ground, buyers check heavy metals and acid-insoluble ash (at most 6%) on every lot, along with bacosides.',
+    ],
+    faqs: [
+      q('Is this brahmi powder bacopa or gotu kola?', 'Bacopa monnieri. Gotu kola (Centella asiatica) is also called brahmi in parts of India, and it has its own page. Look for the botanical name on every offer, since prices and marker tests differ.'),
+      q('What bacoside level does brahmi powder have?', 'At least 2% in our typical specification. Results depend on the test method, so name the method. For 20% or 50% bacosides you need bacopa extract.'),
+      q('Is brahmi powder used for hair or food?', 'Both kinds of buyer order it: hair-care makers for packs and oils, and supplement makers for capsules. Tell us which, because capsule material needs tighter microbiology and heavy-metal limits.'),
+      q('Does brahmi powder clump?', 'It can, because it draws moisture. Keep moisture under 10% and the liner sealed, and store it off the floor.'),
+    ],
+  },
+  'giloy-powder': {
+    overview: [
+      'Giloy powder is milled from the dried stem of Tinospora cordifolia. It is cream to light brown, a little fibrous and clearly bitter. A green powder points to leaf rather than stem. Because look-alike species are hard to spot after milling, an identity test on the powder, or on the stem before it is milled, is the check that matters most.',
+    ],
+    faqs: [
+      q('What is the difference between giloy powder and giloy satva?', 'Powder is the whole milled stem, brown and bitter. Satva is the white starch washed out of fresh stem. They are used differently and are not interchangeable in a formula.'),
+      q('How do I know giloy powder is not Tinospora crispa?', 'You cannot tell by eye. Ask for a chromatography or DNA identity report naming Tinospora cordifolia. India’s Ministry of Ayush has warned that Tinospora crispa may be harmful.'),
+      q('What is giloy powder called in English?', 'Heart-leaved moonseed powder. Labels abroad usually say guduchi or tinospora powder.'),
+      q('Which mesh of giloy powder should I order?', '80–100 mesh for capsules and tablets. 20–40 mesh for decoction and tea, since fibre settles out more easily.'),
+    ],
+  },
+  'gotu-kola-powder': {
+    overview: [
+      'Gotu kola powder is milled from dried Centella asiatica, leaf only or whole herb. Leaf powder is brighter green; whole-herb powder is greyish green because it includes stems and runners. The smell is mild and grassy. The Ayurvedic Pharmacopoeia of India allows up to 17% total ash and 5% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What does gotu kola powder taste like?', 'Mild, green and slightly bitter, a little like parsley. It mixes well into smoothies, green blends and soups.'),
+      q('Gotu kola powder or extract for skin care?', 'Powder suits masks, scrubs and soaps. Creams and serums need an extract, because plant powder settles out and can grow microbes in water-based products.'),
+      q('Is gotu kola powder the same as brahmi powder?', 'Not in our list. Brahmi powder here is Bacopa monnieri. In South India the name brahmi is used for gotu kola, so always order by the botanical name.'),
+      q('What is asiaticoside?', 'It is one of the marker compounds of Centella asiatica. Our typical specification is at least 0.5%, tested on request. Extracts are sold at much higher figures.'),
+    ],
+  },
+  'curry-leaf-powder': {
+    overview: [
+      'Curry leaf powder is ground from low-temperature-dried curry leaves to about 60 mesh (250 micron). It is green to olive green with the nutty, citrus smell of the leaf. It gives the flavour of tadka without whole leaves in the finished food, so it suits seasonings, snack coatings and ready mixes.',
+    ],
+    faqs: [
+      q('Is curry leaf powder the same as curry powder?', 'No. Curry leaf powder is one ingredient, the leaf of Murraya koenigii. Curry powder is a spice blend coloured with turmeric. Check the ingredient list if you are not sure which one you were offered.'),
+      q('How long does curry leaf powder last?', 'Indian exporters publish 12–18 months in sealed packs. Smell goes first, so keep it cool and dark and close the liner after each use.'),
+      q('Does the EU check curry leaf powder from India?', 'Curry leaves from India are on the EU list of goods with extra pesticide checks, at half of consignments. Ask your importer or border post how your powder is classed, and have the lot tested before it ships.'),
+      q('How much curry leaf powder replaces fresh leaves?', 'There is no fixed figure, because aroma varies by lot. Start small and adjust by taste. Add it to warm oil for a few seconds, not to smoking oil, because it burns quickly.'),
+    ],
+  },
+  'gurmar-powder': {
+    overview: [
+      'Gurmar powder is milled Gymnema sylvestre leaf, light to olive green, slightly bitter, 60–100 mesh. A pinch on the tongue dulls the taste of sugar for a short time, a simple check that the leaf is genuine. Limits for the leaf apply: at most 12% total ash and 2% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is gurmar powder called in English?', 'Gymnema powder or gymnema leaf powder. It is also spelled gudmar. The botanical name is Gymnema sylvestre.'),
+      q('What is the difference between gurmar powder and gymnema extract?', 'Powder is whole leaf with gymnemic acids at the natural level, at least 1% in our typical specification. Extract is concentrated to a stated figure such as 25% or 75%, for labels that declare it.'),
+      q('Can I make health claims for gurmar powder?', 'Not without approval. Most countries ban claims about blood sugar on foods and supplements unless they are authorised. We supply the raw material with its test report and make no health claim.'),
+      q('Is gurmar powder used in tea?', 'Leaf or a coarse cut is better for tea. Fine powder clouds the cup and dulls the sweetness of whatever you eat with it.'),
+    ],
+  },
+  'amla-powder': {
+    overview: [
+      'Amla powder is milled from seedless dried Indian gooseberry to 80–100 mesh. It is light brown to greyish brown with a sour, drying taste. Very pale powder may be spray-dried juice on a carrier, and gritty powder may hold milled seed. The Ayurvedic Pharmacopoeia of India allows at most 7% total ash and 2% acid-insoluble ash for the fruit.',
+    ],
+    faqs: [
+      q('What is the difference between sun-dried and spray-dried amla powder?', 'Sun- or air-dried powder is the whole fruit flesh, milled, with its fibre. Spray-dried powder is amla juice dried on a carrier such as maltodextrin; it dissolves better but contains less fruit. Ask which one is being quoted.'),
+      q('Does amla powder contain vitamin C?', 'Some, but far less than fresh fruit. A published study found about 750 mg per 100 g after sun drying, against about 6,600 mg in fresh amla, and more is lost in storage. Order on a tested figure if your label states it.'),
+      q('Is amla powder for hair the same as food-grade amla powder?', 'It is the same fruit. Food grade has microbiology, heavy-metal and residue tests to food limits. Hair grade is usually milled finer, 100 mesh or more, so that it rinses out.'),
+      q('Does amla powder expire?', 'Published shelf life is 12–24 months in sealed packs. It darkens and forms lumps if damp gets in. Keep it dry and use opened bags first.'),
+      q('Can amla powder replace fresh amla?', 'In drinks, chutneys, sweets and hair packs, yes. It cannot replace the fruit in pickles or murabba. Start small and adjust, because the powder is concentrated.'),
+    ],
+  },
+  'haritaki-powder': {
+    overview: [
+      'Haritaki powder is milled from the rind of Terminalia chebula after the stone is taken out. It is yellowish brown and strongly astringent, first bitter and then faintly sweet. The Ayurvedic Pharmacopoeia of India allows at most 5% total ash for the fruit rind. Pale, woody powder usually means the stone was milled in.',
+    ],
+    faqs: [
+      q('What does haritaki powder taste like?', 'Astringent and bitter, with a slightly sweet aftertaste. The dry feel in the mouth comes from its tannins, at least 20% in our typical specification.'),
+      q('Is haritaki powder the same as harad or harde powder?', 'Yes. Harad, harde, himej and kadukkai are Indian names for the same fruit. In the dye and leather trade it is called myrobalan powder.'),
+      q('Does haritaki powder expire?', 'It keeps well when dry because of its tannins, but it still absorbs damp and can lump or mould. Agree on a retest date and keep the liner sealed.'),
+      q('Can I use haritaki powder to mordant fabric?', 'Yes. Myrobalan powder is a common tannin bath for cotton before alum and natural dyes. It leaves a light, buttery yellow tone. Ask for the dye grade, which does not need food tests.'),
+    ],
+  },
+  'bibhitaki-powder': {
+    overview: [
+      'Bibhitaki powder is milled from the rind of Terminalia bellirica, without the stone. It is light brown to yellowish brown, astringent and nearly without smell. It is bought mostly by companies that blend their own triphala and want to set the ratio themselves. The Ayurvedic Pharmacopoeia of India allows at most 7% total ash and 1% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('What is baheda powder?', 'Baheda, behda and bahera are Indian names for bibhitaki, so baheda powder is this product. The English name is beleric myrobalan.'),
+      q('How much bibhitaki goes into triphala?', 'The usual blend is equal parts of amla, haritaki and bibhitaki. Some makers use 1 : 2 : 4 of haritaki, bibhitaki and amla. We can blend to your ratio or supply the three powders separately.'),
+      q('Is the seed milled into bibhitaki powder?', 'It should not be. The formula uses the rind. Powder with the stone milled in is paler, coarser and less astringent. Ask for “seedless” on the contract.'),
+    ],
+  },
+  'gokhru-powder': {
+    overview: [
+      'Gokhru powder is milled from the dried fruit of Tribulus terrestris. The fruit is woody, so the powder is pale yellowish brown and slightly fibrous, and it needs a strong mill to reach 80–100 mesh. Spines and grit are removed before milling. The Ayurvedic Pharmacopoeia of India allows up to 15% total ash and 2% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Is gokhru powder the same as tribulus powder?', 'Yes. Gokhru, gokshura and tribulus all mean Tribulus terrestris. Check that the offer says fruit, since some tribulus powders are made from the whole plant.'),
+      q('What saponin level does gokhru powder have?', 'The natural level varies with the crop and the test method. If your label needs a fixed percentage, use a standardised extract, and name the method you will test with.'),
+      q('Can athletes use tribulus products?', 'That is a question for the brand and its sports authority. We supply the raw material with a test report, and buyers of sports supplements should arrange their own doping-control tests.'),
+      q('Which mesh of gokhru powder should I order?', '80–100 mesh for capsules and tablets, 20–40 mesh for decoctions.'),
+    ],
+  },
+  'reetha-powder': {
+    overview: [
+      'Reetha powder is milled from soapnut shells with the seeds taken out. It is cream to light brown and foams when shaken with warm water, a simple test you can do on any sample. Seed milled into the powder adds weight but no lather. The fine dust makes people sneeze, so packers use masks and closed filling.',
+    ],
+    faqs: [
+      q('Should I buy reetha powder or whole soapnuts?', 'Powder for hair-wash mixes, shampoo bars and sachets. Whole shells for laundry bags and for makers who boil their own liquid, since shells strain out easily.'),
+      q('Does reetha powder expire?', 'Published shelf life is 12–24 months. Damp is the main risk: wet powder sets hard and loses its lather. Keep the inner liner sealed.'),
+      q('Is reetha powder a soap?', 'It is not soap in the chemical sense. It is a plant powder with natural saponins that foam and clean. Cosmetic labels list it by the plant name, Sapindus Mukorossi fruit powder.'),
+      q('Can reetha powder be used every day on hair?', 'It cleans strongly and stings the eyes, so most brands mix it with amla and shikakai. Set the ratio with your own tests, and print an eye warning on the pack.'),
+    ],
+  },
+  'shikakai-pods': {
+    overview: [
+      'Shikakai is the dried pod of a thorny climbing shrub of the forests of central and South India. Pods are flat, wrinkled and reddish brown to dark brown, narrowed between the seeds. They hold saponins that foam gently in water. Good lots are whole, dry and free of thorns, twigs and insect holes. The seeds inside do not lather, so some buyers ask for deseeded pods.',
+    ],
+    faqs: [
+      q('What is shikakai called in English?', 'Soap pod. The botanical name is Acacia concinna, now also written Senegalia rugata. In Tamil it is seeyakkai or sigaikkai.'),
+      q('What is the difference between shikakai and reetha?', 'Shikakai is a pod and lathers mildly. Reetha is a nut shell and lathers strongly. Shikakai is chosen for a softer hair wash, and the two are often blended.'),
+      q('Should I buy shikakai pods or powder?', 'Pods for boiling, extraction and retail packs where the buyer wants to see the raw material. Powder for ready hair-wash mixes. Pods keep longer.'),
+      q('Is shikakai a food?', 'No. In our range it is a cosmetic and hair-care raw material only. Mark retail packs for external use.'),
+    ],
+  },
+  'shikakai-powder': {
+    overview: [
+      'Shikakai powder is milled from dried pods to 80 mesh or finer. It is brown with a mild, slightly sour smell, and gives a light foam in water. Seeds and fibre make a paler, coarser powder, so state whether you want deseeded pods milled. Typical moisture is at most 8%, because damp powder sets into lumps.',
+    ],
+    faqs: [
+      q('How is shikakai powder used?', 'Mixed with water to a paste for washing hair, or blended with reetha, amla and other herbs in dry shampoo powders and bars. It is for external use only.'),
+      q('Does shikakai powder expire?', 'Published shelf life is 12–24 months when it is kept sealed and dry. If it no longer foams in warm water, it is too old.'),
+      q('Is shikakai powder a dye?', 'No. It leaves a slight brown tint in the paste but does not colour hair. For colour, use henna or indigo.'),
+      q('Which mesh of shikakai powder is best?', '80–100 mesh is common. Finer powder, 150 mesh or more, rinses out more easily and suits retail hair packs.'),
+      q('Can you blend shikakai with amla and reetha?', 'Yes. We sell the three alone or blended to your ratio. See the page for amla, reetha and shikakai powders.'),
+    ],
+  },
+  'pomegranate-peel-powder': {
+    overview: [
+      'Pomegranate peel powder is milled from dried rind to 60–100 mesh. It is yellowish to light brown and very astringent, because the rind is rich in tannins. A dark brown shade can mean slow drying or mould, so look at the mould count with the colour. Dyers can use a coarse grade; cosmetic makers need a fine one.',
+    ],
+    faqs: [
+      q('Is pomegranate peel powder the same as pomegranate powder?', 'No. Pomegranate powder is dried juice, or anardana, the ground sour seed. Peel powder is bitter and drying and is used for dyes, skin care and herbal products.'),
+      q('Can pomegranate peel powder dye fabric?', 'Yes. With alum it gives yellow to gold, and with iron olive to grey. It also adds tannin to cotton, which helps other plant dyes hold.'),
+      q('Is pomegranate peel powder used on skin?', 'Cosmetic makers add it to masks, scrubs and soaps. It can stain light cloth and feels drying at high levels, so test your recipe first.'),
+      q('Can pomegranate peel powder be used in food?', 'Rules differ by country and it is not a common food ingredient. If you plan food or supplement use, check with your authority and ask us for food-grade tests before you order.'),
+    ],
+  },
+  'jamun-seed-powder': {
+    overview: [
+      'Jamun seed powder is milled from washed, dried seeds of the jamun fruit. It is pinkish to dark brown with an astringent, faintly sour taste. Seed with fruit pulp left on it gives a sticky, darker powder that lumps, so clean seed decides quality. The Ayurvedic Pharmacopoeia of India allows at most 5% total ash and 1% acid-insoluble ash for the seed.',
+    ],
+    faqs: [
+      q('What is jamun seed powder called in English?', 'Java plum seed powder or black plum seed powder. In Hindi it is jamun guthli powder. The botanical name is Syzygium cumini.'),
+      q('Is jamun seed powder the same as jamun powder?', 'Not always. Jamun powder may mean dried fruit pulp, which is purple and sweet-sour. Seed powder is brown and astringent. Check the plant part on the offer.'),
+      q('Can I make blood-sugar claims for jamun seed powder?', 'Not without approval in your country. We sell it as a plant raw material with a test report and make no health claim.'),
+      q('How should jamun seed powder be stored?', 'Sealed, cool and dry, at under 10% moisture. Milled seed goes stale sooner than whole seed, so order powder for near-term use.'),
     ],
   },
 };

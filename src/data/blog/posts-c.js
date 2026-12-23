@@ -145,6 +145,10 @@ export const postsC = [
         <li>Zedoary or cooking turmeric sold as <a href="/products/herbs-botanicals/wild-turmeric/">kasturi turmeric</a>.</li>
         <li>Shatavari sold as the costlier <a href="/products/herbs-botanicals/safed-musli/">safed musli</a>.</li>
         <li>Indian valerian (tagar) sold as <a href="/products/herbs-botanicals/jatamansi-root/">jatamansi</a>.</li>
+        <li><em>Tinospora crispa</em> sold as <a href="/products/herbs-botanicals/giloy/">giloy</a> (<em>Tinospora cordifolia</em>). India’s Ministry of Ayush has warned that it may be harmful.</li>
+        <li>Gotu kola sold as <a href="/products/herbs-botanicals/brahmi/">brahmi</a>: the name is used for both, so order by <em>Bacopa monnieri</em> or <em>Centella asiatica</em>.</li>
+        <li>Kalmegh sold as the protected and costlier <a href="/products/herbs-botanicals/chirata/">chirata</a>.</li>
+        <li><em>Myrsine africana</em> fruit sold as <a href="/products/herbs-botanicals/vidanga/">vidanga</a>.</li>
       </ul>
       <h2>Quality and safety</h2>
       <ul>

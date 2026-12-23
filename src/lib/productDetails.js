@@ -43,8 +43,8 @@ export const FARMING = [
   { key: 'ipm', label: 'IPM', note: 'Integrated Pest Management: fewer, controlled sprays for low-residue lots.' },
   { key: 'organic', label: 'Organic', note: 'Certified organic farms and processing, with certificates per shipment.' },
 ];
-// Not (only) grown as a crop in India: protected plants grown in small documented plots, wild lichen, tree barks, wild or imported roots, hing from imported resin, nuts and seeds of mixed origin.
-const NOT_FARMED = new Set(['sarpagandha-root', 'kuth-root', 'kutki-root', 'jatamansi-root', 'pilizari-root', 'chobchini-root', 'akarkara-root', 'ipecac-root', 'pakhanved-root', 'oud-salib', 'musta-nagarmotha', 'dashmool', 'cashew-kernels', 'pumpkin-seeds', 'stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
+// Not (only) grown as a crop in India: protected plants grown in small documented plots, wild lichen, tree barks, forest fruits, wild or imported roots, hing from imported resin, nuts and seeds of mixed origin.
+const NOT_FARMED = new Set(['chirata', 'haritaki', 'haritaki-powder', 'bibhitaki', 'bibhitaki-powder', 'black-himej', 'vidanga', 'gokhru', 'gokhru-powder', 'indrayan', 'juniper-berry', 'reetha-soapnut', 'reetha-powder', 'shikakai-pods', 'shikakai-powder', 'sarpagandha-root', 'kuth-root', 'kutki-root', 'jatamansi-root', 'pilizari-root', 'chobchini-root', 'akarkara-root', 'ipecac-root', 'pakhanved-root', 'oud-salib', 'musta-nagarmotha', 'dashmool', 'cashew-kernels', 'pumpkin-seeds', 'stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
 export const farmingFor = (p) => (p.type === 'fmcg' || p.subcategory === 'barks-woods' || NOT_FARMED.has(p.slug) ? [] : FARMING);
 
 // Indian 8-digit rice lines since 1 May 2025 (Finance Act 2025; DGFT Notification 44/2025-26).
@@ -65,6 +65,11 @@ const OTHER_SEED = '1207 99 90';
 const RAISIN = '0806 20 10';
 const OTHER_ROOT = '1211 90 49';
 const OTHER_BARK = '1211 90 39';
+const OTHER_LEAF = '1211 90 29';
+const OTHER_FRUIT = '1211 90 19';
+const BASIL_SAGE = '1211 90 56';
+const HERB_WHOLE = '1211 90 90 (whole herb) or 1211 90 29 (leaf)';
+const MYROBALAN = '1211 90 19 (herbal use) or 1404 90 90 (tanning and dyeing)';
 const OTHER_LINES = {
   'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
   'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
@@ -108,6 +113,18 @@ const OTHER_LINES = {
   'arjuna-bark': '1211 90 35', 'arjuna-bark-powder': '1211 90 35', 'ashoka-bark': '1211 90 34', 'lodhra-bark': OTHER_BARK, 'gambhari-bark': OTHER_BARK, 'neem-bark': OTHER_BARK,
   'daruharidra-stem': '1211 90 90', devdaru: '1211 90 90 (wood used in pharmacy or perfumery)', 'indian-horse-chestnut': '1211 90 19 (seed) or 1211 90 39 (bark)',
   'acacia-catechu': 'Indian katha 1404 90 50; cutch extract for dyeing 3203 00 10; bark 1211 90 39',
+  // Leaves, whole herbs and fruits: 1211 90 19 is "other" among seeds and fruits, 1211 90 29 "other" among leaves, flowers and pods
+  'senna-leaves': '1211 90 22', 'senna-pods': '1211 90 22', 'senna-leaf-powder': '1211 90 22', 'neem-leaves': '1211 90 23', 'neem-leaf-powder': '1211 90 23',
+  'gudmar-leaves': '1211 90 24', 'gurmar-powder': '1211 90 24', spearmint: '1211 90 53', peppermint: '1211 90 53', chirata: '1211 90 55', giloy: '1211 90 58', 'giloy-powder': '1211 90 58',
+  'basil-leaves': BASIL_SAGE, rosemary: BASIL_SAGE, sage: BASIL_SAGE, 'tulsi-leaves': '1211 90 56 (basil) or 1211 90 29', 'tulsi-powder': '1211 90 56 (basil) or 1211 90 29',
+  oregano: '1211 90 29 or 1211 90 90', thyme: '0910 99 90', 'green-tea-leaves': '0902 20 20 (bulk) or 0902 10 (packs up to 3 kg)',
+  ...Object.fromEntries(['vasa-adusa', 'nirgundi', 'moringa-leaves', 'curry-leaves', 'curry-leaf-powder', 'lemongrass', 'stevia-leaves', 'aloe-vera-leaf', 'eucalyptus-leaves'].map((s) => [s, OTHER_LEAF])),
+  ...Object.fromEntries(['brahmi', 'brahmi-powder', 'bhringraj', 'bhringraj-powder', 'kalmegh', 'shankhpushpi', 'punarnava', 'gotu-kola', 'gotu-kola-powder', 'bhumyamalaki'].map((s) => [s, HERB_WHOLE])),
+  ...Object.fromEntries(['bael', 'vidanga', 'gokhru', 'gokhru-powder', 'indrayan', 'juniper-berry', 'jamun-seed', 'jamun-seed-powder', 'black-himej'].map((s) => [s, OTHER_FRUIT])),
+  haritaki: MYROBALAN, 'haritaki-powder': MYROBALAN, bibhitaki: MYROBALAN, 'bibhitaki-powder': MYROBALAN, 'garcinia-cambogia': '1211 90 16', kokum: '0813 40 90 (dried fruit) or 1211 90 16 (garcinia)',
+  amla: '0813 40 90 (dried fruit) or 1211 90 19 (herbal use)', 'amla-powder': '1211 90 19 (herbal use) or 1106 30 90 (fruit powder)',
+  'reetha-soapnut': '1404 90 90', 'reetha-powder': '1404 90 90', 'shikakai-pods': '1211 90 29 or 1404 90 90', 'shikakai-powder': '1211 90 29 or 1404 90 90',
+  'pomegranate-peel': '1211 90 39 (herbal use) or 1404 90 90 (dyeing)', 'pomegranate-peel-powder': '1211 90 39 (herbal use) or 1404 90 90 (dyeing)', 'tamarind-kernel-powder': '1302 39 10', 'tamarind-pulp-powder': '1106 30 10',
   'green-raisins': RAISIN, 'golden-raisins': RAISIN, 'black-raisins': RAISIN, 'other-raisin-grades': RAISIN,
 };
 export function indianCode(p) {
