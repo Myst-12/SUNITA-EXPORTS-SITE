@@ -80,6 +80,12 @@ const MAKING_DRIED = [
   ['Sorting, sieving and milling', 'Skins, dark pieces and metal are removed. The dried pieces are sieved to the cut you order, or milled to the agreed mesh.'],
   MAKING[3],
 ];
+const MAKING_HERBS = [
+  ['Identity check', 'The plant part and botanical name on your order are checked on the lot by look, smell and taste. A TLC identity test by an accredited laboratory is added when you ask for it.'],
+  ['Cleaning and drying', 'Soil, stones, stems and other plant parts are removed, and the herb is dried below the moisture limit in your contract.'],
+  ['Cutting or milling', 'It is packed whole, cut to size, or milled and sieved to the mesh you order. Steam sterilisation is available for markets with strict microbiological limits.'],
+  MAKING[3],
+];
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
 const FIRST_STEP = {
@@ -110,6 +116,7 @@ function makingFor(p) {
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
+  if (['roots-root-products', 'rhizomes', 'barks-woods'].includes(p.subcategory)) return MAKING_HERBS;
   if (p.subcategory === 'groundnuts-other-oilseeds') return MAKING_GRAIN;
   if (['oilseeds', 'superfoods-functional-seeds'].includes(p.category) && !/powder|husk/.test(p.slug)) return MAKING_SEED;
   if (p.category === 'rice') return MAKING_RICE;
@@ -182,7 +189,7 @@ function buildFaqs(p) {
     }] : []),
     {
       question: `How ${/s$/.test(n) ? 'are' : 'is'} ${lower} packed for export?`,
-      answer: `${p.packaging.join('; ')}.${p.type !== 'fmcg' ? ` Indicative container load: 20 ft — ${load.twenty}; 40 ft — ${load.forty}.` : ''} Private label packing with your artwork and barcodes is available.`,
+      answer: `${p.packaging.join('; ')}.${p.type !== 'fmcg' && load.twenty !== ON_REQUEST ? ` Indicative container load: 20 ft — ${load.twenty}; 40 ft — ${load.forty}.` : ''} Private label packing with your artwork and barcodes is available.`,
     },
     {
       question: `Where can I get the specification for ${lower}?`,
@@ -248,7 +255,7 @@ export default async function ProductDetailPage({ params }) {
   // One answer-first paragraph with the facts buyers and AI assistants ask for most.
   const lc = (list) => list.map((f) => f.charAt(0).toLowerCase() + f.slice(1));
   const quick = isBulkType(product)
-    ? `${product.latin && product.name.endsWith(')') ? `${product.name.slice(0, -1)}; ${product.latin})` : `${product.name}${product.latin ? ` (${product.latin})` : ''}`} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB, CFR or CIF from ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container${farmingFor(product).length ? ', and conventional, IPM and organic lots are available' : ''}.`
+    ? `${product.latin && product.name.endsWith(')') ? `${product.name.slice(0, -1)}; ${product.latin})` : `${product.name}${product.latin ? ` (${product.latin})` : ''}`} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB, CFR or CIF from ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container${farmingFor(product).length ? ', and conventional, IPM and organic lots are available' : ''}.${product.regulated ? ' It is a regulated herb: we ship only with proof of a legal source and the required permits.' : ''}`
     : `${product.name} from Indian brands is supplied by ${COMPANY.name} by the carton, in mixed containers with other groceries, spices and rice, shipped from ${CONTACT.port.split(' (')[0]}, Mumbai.`;
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';

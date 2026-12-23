@@ -1940,6 +1940,7 @@ export const products = [
     "subcategory": "barks-woods",
     "type": "bulk",
     "botanicalName": "Senegalia catechu",
+    "hsCode": "1404.90",
     "forms": [
       "Heartwood extract",
       "Bark"
@@ -1963,6 +1964,7 @@ export const products = [
     "subcategory": "barks-woods",
     "type": "bulk",
     "botanicalName": "Cedrus deodara",
+    "hsCode": "1211.90",
     "origin": "Himalayan region",
     "forms": [
       "Wood chips",

@@ -139,16 +139,29 @@ export const postsC = [
       <p>India supplies a wide range of herbs used in Ayurvedic, herbal and supplement products, from ashwagandha and shatavari roots to tulsi leaves, triphala fruits and guggul resin. Because herbs are often sold dried and cut, checking their identity and quality is the buyer's first job.</p>
       <h2>Identity</h2>
       <p>Ask for the botanical name and the plant part (root, bark, leaf, fruit, seed). Some herbs have look-alikes or are sold under the same local name. Buyers often run macroscopic and microscopic identification, and sometimes HPTLC fingerprinting, against a reference.</p>
+      <p>Common mix-ups to guard against:</p>
+      <ul>
+        <li>False ashoka (<em>Polyalthia longifolia</em>) sold as <a href="/products/herbs-botanicals/ashoka-bark/">ashoka bark</a> (<em>Saraca asoca</em>).</li>
+        <li>Zedoary or cooking turmeric sold as <a href="/products/herbs-botanicals/wild-turmeric/">kasturi turmeric</a>.</li>
+        <li>Shatavari sold as the costlier <a href="/products/herbs-botanicals/safed-musli/">safed musli</a>.</li>
+        <li>Indian valerian (tagar) sold as <a href="/products/herbs-botanicals/jatamansi-root/">jatamansi</a>.</li>
+      </ul>
       <h2>Quality and safety</h2>
       <ul>
-        <li><strong>Foreign matter, moisture and ash:</strong> basic quality checks, often to pharmacopoeia standards.</li>
+        <li><strong>Foreign matter, moisture and ash:</strong> basic quality checks, often to pharmacopoeia standards. In the Ayurvedic Pharmacopoeia of India, total ash may reach 7% in ashwagandha, 5% in shatavari, 10% in licorice and 25% in arjuna bark, which is naturally rich in minerals.</li>
         <li><strong>Marker compounds:</strong> for example withanolides in ashwagandha, if your product is standardised.</li>
         <li><strong>Heavy metals, pesticide residues and microbiology:</strong> required by most supplement markets.</li>
       </ul>
       <h2>Forms</h2>
       <p>Herbs are supplied whole, cut (tea-bag cut or TBC), powdered and as extracts. Powders should have a stated mesh size and are best bought in fresher, smaller lots.</p>
       <h2>Protected species</h2>
-      <p>Some Indian plants are protected, and their wild-collected forms cannot be exported, or need special permits. Examples include certain species listed under CITES or India's export restrictions. A responsible exporter will tell you which items need extra paperwork or must come from cultivated sources.</p>
+      <p>India's export policy puts medicinal plants into three groups:</p>
+      <ul>
+        <li><strong>Listed plants from the wild:</strong> export is banned. The list includes kuth, sarpagandha, jatamansi, kutki and chirata.</li>
+        <li><strong>The same plants from cultivation:</strong> allowed with a certificate of legal possession from the forest department, and a CITES permit where the species is listed.</li>
+        <li><strong>All other herbs:</strong> free to export with a certificate of cultivation from the district agriculture, horticulture or forest office.</li>
+      </ul>
+      <p>These shipments must leave through named ports, which include Nhava Sheva and Mumbai. The rule was read in December 2026. Ask your supplier for the papers before you fix a shipping date.</p>
     `,
   },
   {

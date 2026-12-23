@@ -6,6 +6,13 @@ import { ITEMS, CONTAINERS } from '../containerLoad.js';
 
 const MICRO = { 'Total Plate Count': 'Max 100,000 cfu/g', 'E. coli': 'Absent in 1 g', Salmonella: 'Absent in 25 g' };
 const HERB = { Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 2.0%', 'Foreign Matter': 'Max 2.0%', Identity: 'Macroscopic, microscopic and TLC', 'Heavy metals': 'Within market limits; tested on request' };
+// Limits for roots, rhizomes and barks: The Ayurvedic Pharmacopoeia of India, Part I, read December 2026 (archive.org). In percent:
+// foreign matter, total ash, acid-insoluble ash, alcohol- and water-soluble extractive, volatile oil. Moisture is the trade limit.
+const PHARMA = (foreign, ash, acid, alcohol, water, oil) => ({
+  ...(foreign && { 'Foreign Matter': `Max ${foreign}%` }), 'Total Ash': `Max ${ash}%`, 'Acid Insoluble Ash': acid ? `Max ${acid}%` : null,
+  'Alcohol-soluble extractive': `Min ${alcohol}%`, 'Water-soluble extractive': `Min ${water}%`, ...(oil && { 'Volatile oil': `Min ${oil}%` }),
+  'Reference standard': 'Ayurvedic Pharmacopoeia of India, Part I',
+});
 const PULSE = { Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged / discoloured': 'Max 2.0%', 'Weevilled grains': 'Max 1.0%', 'Other edible grains': 'Max 1.0%', Cleaning: 'Machine-cleaned / Sortex' };
 const SEEDSPICE = { Purity: '99% / 99.5% (Sortex on request)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 9.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%' };
 const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
@@ -170,17 +177,43 @@ export const PRODUCT_SPECS = {
   'jaljeera-powder': { ...POWDER, 'Total Ash': null, 'Acid Insoluble Ash': 'Max 2.0%', Recipe: 'Standard or buyer formula', Salt: 'Contains black salt; level stated on the label' },
   'pani-puri-masala': { ...POWDER, 'Total Ash': null, 'Acid Insoluble Ash': 'Max 2.0%', Recipe: 'Standard or buyer formula', Salt: 'Contains black salt; level stated on the label' },
   // Herbs: markers
-  'shatavari-root': { Saponins: 'Min 3% (tested on request)' },
+  'ashwagandha-root-powder': { ...PHARMA('2.0', '7.0', '1.0', '15.0'), 'Water-soluble extractive': null, Mesh: '40, 60, 80 or 100', Withanolides: 'Natural level, usually 0.3% – 1.5% (tested on request)', 'Plant part': 'Root only', ...MICRO },
+  'shatavari-root-powder': { ...PHARMA('1.0', '5.0', '0.5', '10.0', '45.0'), Mesh: '60 – 100', Colour: 'Cream', Saponins: 'Min 3% (tested on request)', ...MICRO },
+  'licorice-root-powder': { ...PHARMA(null, '10.0', '2.5', '10.0', '20.0'), Mesh: '40 – 100', Colour: 'Pale to deep yellow (peeled); yellow-brown (unpeeled)', Glycyrrhizin: 'Min 2.5% (tested on request)', 'Ochratoxin A': 'Max 20 µg/kg (EU limit)', ...MICRO },
+  'manjistha-root-powder': { ...PHARMA('2.0', '12.0', '0.5', '3.0', '17.0'), Mesh: '80 – 100, or coarse for dyeing', Colour: 'Brick red to red-brown', ...MICRO },
+  'wild-turmeric-powder': { Mesh: '80 – 100 or finer', Colour: 'Cream to pale yellow', Aroma: 'Sweet, camphor-like', 'Added colour': 'None', ...MICRO },
+  'arjuna-bark-powder': { ...PHARMA('2.0', '25.0', '1.0', '20.0', '20.0'), Mesh: '20 – 100', Colour: 'Pinkish brown', Tannins: 'Min 15% (tested on request)', ...MICRO },
+  dashmool: { 'Total Ash': 'By formula; stated on the certificate', Ingredients: 'Ten, each listed by botanical name and part', Proportion: 'Equal parts, or to your formula', Mesh: 'Coarse cut, or 40 – 100 powder', ...MICRO },
+  'shatavari-root': { ...PHARMA('1.0', '5.0', '0.5', '10.0', '45.0'), Saponins: 'Min 3% (tested on request)' },
   'safed-musli': { Saponins: 'Min 3% (tested on request)', Colour: 'White, peeled' },
-  'licorice-root': { Glycyrrhizin: 'Min 2.5% (tested on request)' },
-  'sarpagandha-root': { 'Total alkaloids': 'Min 0.15% (tested on request)', Documentation: 'Cultivated source and export permit' },
-  'kuth-root': { Documentation: 'Cultivated source and CITES permit' },
-  'jatamansi-root': { Documentation: 'Cultivated source and CITES permit' },
-  'kutki-root': { Documentation: 'Cultivated source and export permit' },
-  'coleus-root': { Forskolin: 'Min 0.5% (tested on request)' },
-  'vetiver-root': { 'Root length': '15 – 30 cm', Aroma: 'Earthy, characteristic' },
-  'arjuna-bark': { Tannins: 'Min 15% (tested on request)' },
-  'daruharidra-stem': { Berberine: 'Min 2% (tested on request)' },
+  'licorice-root': { ...PHARMA(null, '10.0', '2.5', '10.0', '20.0'), Glycyrrhizin: 'Min 2.5% (tested on request)' },
+  'sarpagandha-root': { ...PHARMA('2.0', '8.0', '1.0', '4.0', '10.0'), 'Total alkaloids': 'Min 0.15% (tested on request)', Documentation: 'Cultivated source, certificate of legal possession, CITES permit' },
+  'kuth-root': { ...PHARMA('2.0', '4.0', '1.0', '12.0', '20.0'), Documentation: 'Cultivated source, certificate of legal possession, CITES permit' },
+  'jatamansi-root': { ...PHARMA('5.0', '9.0', '5.0', '2.0', '5.0', '0.1'), Documentation: 'Cultivated source, certificate of legal possession, CITES permit' },
+  'kutki-root': { ...PHARMA('2.0', '7.0', '1.0', '10.0', '20.0'), Documentation: 'Cultivated source, certificate of legal possession, CITES permit' },
+  sariva: PHARMA('2.0', '4.0', '0.5', '15.0', '13.0'),
+  'manjistha-root': PHARMA('2.0', '12.0', '0.5', '3.0', '17.0'),
+  'akarkara-root': { ...PHARMA('2.0', '10.0', '2.0', '8.0', '22.0'), 'Water-soluble extractive': null },
+  pushkarmool: PHARMA('2.0', '5.0', '0.6', '10.0', '20.0'),
+  'kutja-root': PHARMA('2.0', '7.0', '1.0', '18.0', '10.0'),
+  'nishoth-root': PHARMA('2.0', '10.0', '1.5', '10.0', '8.0'),
+  'tagar-root': PHARMA('2.0', '12.0', '10.0', '30.0', '19.0'),
+  'pakhanved-root': PHARMA('2.0', '13.0', '0.5', '9.0', '15.0'),
+  vacha: { ...PHARMA('1.0', '7.0', '1.0', '9.0', '16.0', '2.0'), 'Beta-asarone': 'Tested on request' },
+  zedoary: PHARMA('2.0', '7.0', '2.0', '4.0', '10.0', '2.0'),
+  'kapoor-kachri': PHARMA('1.0', '8.0', '2.0', '4.0', '8.0'),
+  kulanjan: { ...PHARMA('2.0', '5.0', '2.0', '6.0', '13.0', '0.4'), Starch: 'Min 22%' },
+  'musta-nagarmotha': PHARMA('2.0', '8.0', '4.0', '5.0', '11.0', '1.0'),
+  'mango-ginger': { ...PHARMA('1.0', '12.0', '2.0', '9.0', '14.0', '1.0'), Starch: 'Min 16%' },
+  'coleus-root': { ...PHARMA('2.0', '9.0', '1.5', '16.0', '23.0', '0.1'), Forskolin: 'Min 0.5% (tested on request)' },
+  'vetiver-root': { ...PHARMA('2.0', '9.0', '6.0', '4.0', '5.0', '1.0'), 'Root length': '15 – 30 cm', Aroma: 'Earthy, characteristic' },
+  'arjuna-bark': { ...PHARMA('2.0', '25.0', '1.0', '20.0', '20.0'), Tannins: 'Min 15% (tested on request)' },
+  'ashoka-bark': PHARMA('2.0', '11.0', '1.0', '15.0', '11.0'),
+  'daruharidra-stem': { ...PHARMA('2.0', '14.0', '5.0', '6.0', '8.0'), Berberine: 'Min 2% (tested on request)' },
+  'lodhra-bark': { ...PHARMA(null, '12.0', '1.0', '9.0', '15.0'), 'Foreign Matter': 'None (pharmacopoeia limit)' },
+  'gambhari-bark': PHARMA('1.0', '11.0', '0.3', '8.0', '23.0'),
+  'neem-bark': PHARMA('2.0', '7.0', '1.5', '6.0', '5.0'),
+  devdaru: PHARMA('1.0', '2.0', '1.0', '7.0', '1.5'),
   'acacia-catechu': { Catechin: 'To specification', Moisture: 'Max 12.0%' },
   'tulsi-leaves': { 'Essential oil': 'Min 0.5% v/w', Cut: 'Whole, TBC or powder' },
   'gudmar-leaves': { 'Gymnemic acids': 'Min 1% (tested on request)' },
@@ -446,6 +479,15 @@ const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
 const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
 const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  // Shelf life that Indian exporters publish for these dried roots and barks; no published container loads were found.
+  'ashwagandha-root': [null, null, '12–24 months'],
+  'shatavari-root': [null, null, '24 months'],
+  'licorice-root': [null, null, '12–24 months'],
+  'arjuna-bark': [null, null, '12–24 months'],
+  'ashwagandha-root-powder': [null, null, '12–24 months'],
+  'shatavari-root-powder': [null, null, '24 months'],
+  'licorice-root-powder': [null, null, '12–24 months'],
+  'arjuna-bark-powder': [null, null, '12–24 months'],
   ...Object.fromEntries(['dehydrated-white-onion-flakes', 'dehydrated-onion-kibbled', 'dehydrated-red-onion-flakes', 'dehydrated-pink-onion-flakes'].map((s) => [s, ONION_CUTS])),
   ...Object.fromEntries(['dehydrated-onion-granules', 'dehydrated-onion-powder', 'red-onion-powder', 'pink-onion-powder'].map((s) => [s, ONION_FINE])),
   ...Object.fromEntries(['dehydrated-garlic-minced', 'dehydrated-garlic-granules', 'dehydrated-garlic-powder'].map((s) => [s, GARLIC_FINE])),

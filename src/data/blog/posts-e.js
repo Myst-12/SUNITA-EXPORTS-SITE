@@ -19,18 +19,29 @@ export const postsE = [
       <p>Ashwagandha (Withania somnifera) is one of the best-known Ayurvedic herbs and one of India’s largest herbal exports. Supplement, tea and cosmetic makers buy it as whole or cut root, as powder, or as a standardised extract.</p>
       <h2>Where it grows</h2>
       <p>Most Indian ashwagandha root comes from Madhya Pradesh and Rajasthan, where it is grown as a dryland crop and harvested in winter. The roots are washed, dried and graded by thickness and colour: thick, pale, unbranched roots are the top grade; thinner and branched roots are cheaper and often go to powder or extraction.</p>
+      <h2>Root only, not leaf</h2>
+      <p>In April 2026 India’s Ministry of Ayush and the food authority FSSAI told makers to use ashwagandha root and not the leaf. A court has paused the order for a group of companies, and the case is not finished. Root is the traditional part and the safer choice for every market, so state “root only, no leaf or stem” on the order.</p>
+      <h2>Country limits to check</h2>
+      <ul>
+        <li><strong>Denmark:</strong> banned in food since 2023.</li>
+        <li><strong>Poland:</strong> at most 3 g of root powder and 10 mg of withanolides a day.</li>
+        <li><strong>Hungary:</strong> at most 250 mg of dried root a day.</li>
+      </ul>
+      <p>These were the rules in December 2026. They change, so ask your food authority before you print a label.</p>
       <h2>Withanolides</h2>
       <p>Withanolides are the active compounds most buyers measure. In dried root they are typically in the range of about 0.3% to 1.5%, depending on grade and crop. If your product makes a claim on withanolides, buy a standardised extract to a stated percentage, or specify a minimum for the root and test each lot.</p>
       <h2>What to test</h2>
       <ul>
         <li><strong>Identity:</strong> that it is Withania somnifera root, not leaves or another plant.</li>
-        <li><strong>Moisture, total and acid-insoluble ash, foreign matter.</strong></li>
+        <li><strong>Moisture, ash and foreign matter:</strong> the Ayurvedic Pharmacopoeia of India allows at most 7% total ash, 1% acid-insoluble ash and 2% foreign matter.</li>
         <li><strong>Heavy metals:</strong> lead, cadmium, arsenic and mercury.</li>
         <li><strong>Pesticide residues and microbiology</strong> against your market’s limits.</li>
       </ul>
       <h2>Forms and packing</h2>
       <p>Whole and cut roots ship in 20–25 kg PP or jute bags; powder ships in lined bags or cartons. Private-label retail packs are available.</p>
-      <p>See <a href="/products/herbs-botanicals/ashwagandha-root/">ashwagandha root</a> and our <a href="/herbs-exporter-in-india/">herbs exporter page</a> for the full range.</p>
+      <h2>Powder or extract?</h2>
+      <p>Powder is the whole milled root, with withanolides at their natural level. Extract is concentrated to a stated percentage. For capsules, 80–100 mesh powder flows best; for milk and drink mixes, 40–60 mesh clumps less.</p>
+      <p>See <a href="/products/herbs-botanicals/ashwagandha-root/">ashwagandha root</a>, <a href="/products/herbs-botanicals/ashwagandha-root-powder/">ashwagandha root powder</a>, <a href="/products/herbs-botanicals/ashwagandha-extract/">ashwagandha extract</a> and our <a href="/herbs-exporter-in-india/">herbs exporter page</a> for the full range.</p>
     `,
   },
   {

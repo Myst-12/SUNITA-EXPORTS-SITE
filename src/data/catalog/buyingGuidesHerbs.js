@@ -343,10 +343,10 @@ export const HERB_GUIDES = {
       ['Arjuna bark (this page)', 'Pieces or powder; at least 15% tannins.', 'Ayurvedic and supplement makers.'],
       ['Ashoka bark', 'Identity-tested bark.', 'Ayurvedic formulas.', 'ashoka-bark'],
       ['Haritaki', 'Tannin-rich fruit.', 'Triphala and tanning.', 'haritaki'],
-      ['Pomegranate peel', 'Dried rind.', 'Natural dyes and cosmetics.', 'pomegranate-peel'],
+      ['Arjuna bark powder', 'Milled bark, 40–100 mesh.', 'Capsule, tea and churna packers.', 'arjuna-bark-powder'],
     ],
     [['Collection', 'Winter, from trees about ten years old and more.']],
-    ['Tannin test.', 'Total ash, up to 10%.', 'Thickness and age of the bark.', 'Heavy metals.'],
+    ['Tannin test.', 'Acid-insoluble ash, up to 1%; total ash is naturally high, up to 25%.', 'Thickness and age of the bark.', 'Heavy metals.'],
   ),
   'ashoka-bark': g(
     [
@@ -356,7 +356,7 @@ export const HERB_GUIDES = {
       ['Shatavari', 'Root sold on saponins.', 'Ayurvedic ranges.', 'shatavari-root'],
     ],
     null,
-    ['TLC identity test: look-alike barks are common.', 'Pieces are easier to identify than powder.', 'Total ash, up to 10%.', 'Documented source.'],
+    ['TLC identity test: look-alike barks are common.', 'Pieces are easier to identify than powder.', 'Total ash, up to 11%.', 'Documented source.'],
   ),
   'daruharidra-stem': g(
     [
@@ -376,17 +376,17 @@ export const HERB_GUIDES = {
       ['Arjuna bark', 'Tannin-rich bark.', 'Supplements.', 'arjuna-bark'],
     ],
     null,
-    ['Identity test.', 'Fine mesh, for face packs.', 'Total ash, up to 10%.', 'Moisture and foreign matter.'],
+    ['Identity test.', 'Fine mesh, for face packs.', 'Total ash, up to 12%.', 'Moisture and foreign matter.'],
   ),
   'gambhari-bark': g(
     [
       ['Gambhari bark (this page)', 'Gmelina arborea; bark pieces.', 'Dashamoola and other Ayurvedic formulas.'],
       ['Bael fruit', 'Dried slices or powder.', 'Drinks and Ayurvedic products.', 'bael'],
       ['Gokhru', 'Dried fruit or powder.', 'Ayurvedic blends.', 'gokhru'],
-      ['Arjuna bark', 'Tannin-rich bark.', 'Supplements.', 'arjuna-bark'],
+      ['Dashmool', 'All ten roots and barks in one mix.', 'Kwath and oil makers.', 'dashmool'],
     ],
     null,
-    ['Stem bark or root bark: say which your formula needs.', 'Identity test.', 'Total ash, up to 10%.', 'Moisture and cleanliness.'],
+    ['Stem bark or root bark: say which your formula needs.', 'Identity test.', 'Total ash, up to 11%; acid-insoluble ash, up to 0.3%.', 'Moisture and cleanliness.'],
   ),
   'neem-bark': g(
     [
@@ -396,7 +396,7 @@ export const HERB_GUIDES = {
       ['Akarkara root', 'Tingling root.', 'Oral-care blends.', 'akarkara-root'],
     ],
     null,
-    ['Inner bark or whole bark.', 'Mesh, for tooth powders.', 'Total ash, up to 10%.', 'Moisture.'],
+    ['Inner bark or whole bark.', 'Mesh, for tooth powders.', 'Total ash, up to 7%.', 'Moisture.'],
   ),
   'acacia-catechu': g(
     [
@@ -410,13 +410,13 @@ export const HERB_GUIDES = {
   ),
   devdaru: g(
     [
-      ['Devdaru (this page)', 'Deodar cedar; wood chips or powder in permitted forms.', 'Incense, Ayurvedic oils and perfumery.'],
+      ['Devdaru (this page)', 'Deodar cedar heartwood; export depends on how customs classes the lot.', 'Incense, Ayurvedic oils and perfumery.'],
       ['Nagarmotha', 'Fragrant tubers.', 'Incense and perfumery.', 'musta-nagarmotha'],
       ['Benzoin (loban)', 'Loban resin.', 'Incense.', 'benzoin-resin'],
       ['Vetiver root', 'Earthy root.', 'Perfumery.', 'vetiver-root'],
     ],
     null,
-    ['Permits and legal source of the wood.', 'Chips or powder; mesh for incense sticks.', 'Aroma and oil in the wood.', 'Plant-health rules for wood in your country.'],
+    ['Customs classification and legal source of the wood, before any price is fixed.', 'Chips or powder; mesh for incense sticks.', 'Aroma and oil in the wood.', 'Plant-health rules for wood in your country.'],
   ),
   'indian-horse-chestnut': g(
     [
@@ -1143,5 +1143,76 @@ export const HERB_GUIDES = {
     ],
     null,
     ['Single herbs or a blend, and the ratio.', 'Mesh, 150–200.', 'Microbiology.', 'Retail pouch or bulk bag.'],
+  ),
+  // ── Powders and the ten-root mix (batch 6) ──
+  'ashwagandha-root-powder': g(
+    [
+      ['Ashwagandha root powder (this page)', 'Whole milled root, 40–100 mesh; withanolides at natural level.', 'Capsules, drink mixes and churna.'],
+      ['Ashwagandha root', 'Whole or cut; you mill it yourself.', 'Extractors and mills.', 'ashwagandha-root'],
+      ['Ashwagandha extract', 'Concentrated to 1.5%, 2.5% or 5% withanolides.', 'Labels that state a withanolide figure.', 'ashwagandha-extract'],
+      ['Shatavari root powder', 'Cream, mild and sweetish.', 'Paired in herbal ranges.', 'shatavari-root-powder'],
+    ],
+    null,
+    ['Root only: identity test for leaf and stem.', 'Mesh: 40–60 for drinks and tea, 80–100 for capsules.', 'Steam-sterilised or natural.', 'Heavy metals and pesticide limits of your market.', 'Country rules: Denmark does not allow it in food.'],
+  ),
+  'shatavari-root-powder': g(
+    [
+      ['Shatavari root powder (this page)', 'Peeled root, 60–100 mesh, cream.', 'Capsules, milk mixes and churna.'],
+      ['Shatavari root', 'Whole peeled or unpeeled root.', 'Extractors and mills.', 'shatavari-root'],
+      ['Safed musli', 'Ivory-white root of another plant.', 'Premium powders.', 'safed-musli'],
+      ['Ashwagandha root powder', 'Bitter, light brown.', 'Paired in herbal ranges.', 'ashwagandha-root-powder'],
+    ],
+    null,
+    ['Peeled root gives a lighter colour and less sand.', 'Acid-insoluble ash, up to 0.5%.', 'Moisture: the powder cakes if it gets damp.', 'Saponin test, if your label states it.'],
+  ),
+  'licorice-root-powder': g(
+    [
+      ['Licorice root powder (this page)', 'Mulethi milled to 40–100 mesh.', 'Teas, sweets, cosmetics and blends.'],
+      ['Licorice root', 'Sticks, cut and tea-bag cut.', 'Retail sticks, tea bags and extraction.', 'licorice-root'],
+      ['Fennel powder', 'Sweet, aniseed-like.', 'Mouth fresheners and tea.', 'fennel-powder'],
+      ['Shatavari root powder', 'Mild and sweetish.', 'Ayurvedic blends.', 'shatavari-root-powder'],
+    ],
+    null,
+    ['Peeled or unpeeled root: it changes colour and taste.', 'Glycyrrhizin level and method.', 'Ochratoxin A: EU limit 20 µg/kg.', 'Origin of the root, stated per lot.'],
+  ),
+  'manjistha-root-powder': g(
+    [
+      ['Manjistha powder (this page)', 'Indian madder, fine or coarse, brick red.', 'Face packs, soaps and dyeing.'],
+      ['Manjistha root', 'Whole root and stem.', 'Dyers and extractors who grind it themselves.', 'manjistha-root'],
+      ['Lodhra bark', 'Pale bark, often used with madder.', 'Face packs and dyeing.', 'lodhra-bark'],
+      ['Kasturi turmeric powder', 'Pale yellow and fragrant.', 'Face packs.', 'wild-turmeric-powder'],
+    ],
+    null,
+    ['Species: Rubia cordifolia, not Rubia tinctorum.', 'No added dye: ask for a test.', 'Mesh: fine for skin, coarse for dye baths.', 'Acid-insoluble ash, up to 0.5%.'],
+  ),
+  'wild-turmeric-powder': g(
+    [
+      ['Kasturi turmeric powder (this page)', 'Curcuma aromatica; cream to pale yellow.', 'Face packs, ubtan and soaps.'],
+      ['Turmeric powder', 'Curcuma longa; orange-yellow, stains.', 'Food.', 'turmeric-powder'],
+      ['Wild turmeric', 'The dried rhizome.', 'Mills and extractors.', 'wild-turmeric'],
+      ['Zedoary', 'Curcuma zedoaria; camphor smell.', 'Herbal and aromatic uses.', 'zedoary'],
+    ],
+    null,
+    ['Colour: bright yellow means cooking turmeric.', 'Botanical name on the certificate.', 'Mesh: 100 or finer for skin.', 'Microbiology, for cosmetic use.'],
+  ),
+  'arjuna-bark-powder': g(
+    [
+      ['Arjuna bark powder (this page)', 'Milled stem bark, 20–100 mesh.', 'Tea, capsules and churna.'],
+      ['Arjuna bark', 'Pieces, easier to identify.', 'Extractors and decoction makers.', 'arjuna-bark'],
+      ['Ashoka bark', 'Saraca asoca.', 'Ayurvedic formulas.', 'ashoka-bark'],
+      ['Dashmool', 'Ten roots in one mix.', 'Kwath makers.', 'dashmool'],
+    ],
+    null,
+    ['Coarse for tea, fine for capsules.', 'Acid-insoluble ash, up to 1%: the sand test.', 'Tannin level.', 'Heavy metals.'],
+  ),
+  dashmool: g(
+    [
+      ['Dashmool kwath (coarse cut)', 'Ten roots and barks, cut for boiling.', 'Decoction, arishta and oil makers.'],
+      ['Dashmool powder', 'The same mix, milled.', 'Churna packs and capsules.'],
+      ['Gambhari bark', 'One of the ten, sold alone.', 'Makers who blend themselves.', 'gambhari-bark'],
+      ['Bael', 'The fruit of another of the ten trees.', 'Drinks and Ayurvedic products.', 'bael'],
+    ],
+    null,
+    ['Root, root bark or stem bark for each tree: agree it in writing.', 'Botanical name of all ten on the certificate.', 'Proportion: equal parts or your formula.', 'Which rule applies in your country: herb or medicine.'],
   ),
 };

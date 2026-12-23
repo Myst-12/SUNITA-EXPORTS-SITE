@@ -532,7 +532,7 @@ export const BUYING_GUIDES = {
       ['Best time to book', 'February–May, when new-crop roots are graded.'],
     ],
     grades: [
-      ['Whole roots', 'Dried roots graded by thickness: thinner, whiter roots are usually preferred.', 'Herbal traders and extraction companies.'],
+      ['Whole roots', 'Dried roots graded by thickness, length and colour; thick, pale, unbranched roots cost the most.', 'Herbal traders and extraction companies.'],
       ['Cut roots', 'Roots cut to size (tea-bag cut or larger).', 'Herbal teas and extraction.'],
       ['Powder', 'Root ground to a set mesh.', 'Supplement makers and retail packs.'],
     ],

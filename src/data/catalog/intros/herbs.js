@@ -1,11 +1,11 @@
 // One-paragraph introductions for herbs & botanicals product pages: plant part, where it comes from, who buys it
 // and what they test. Trade uses only, no health claims.
-const PERMIT = 'It is a protected species, so export needs cultivated, documented material and the right permits; we confirm availability before quoting.';
+const PERMIT = 'It is a protected species: only cultivated material may leave India, with a certificate of legal possession from the forest department and a CITES permit. We confirm the source and the papers before quoting.';
 
 export const INTROS_HERBS = {
   // Roots and rhizomes
   'shatavari-root': 'Shatavari (Asparagus racemosus) root is cultivated mainly in Madhya Pradesh, Rajasthan and Gujarat and sold as dried peeled roots and powder. Ayurvedic and supplement makers buy it by cleanliness, moisture, ash and saponin content, often with heavy-metal and microbiology reports.',
-  'safed-musli': 'Safed musli (Chlorophytum borivilianum) is a cultivated root from Madhya Pradesh, Maharashtra and Rajasthan, sold as dried peeled roots and powder. White, well-peeled roots fetch the best price; buyers check saponin, moisture and foreign matter.',
+  'safed-musli': 'Safed musli (Chlorophytum borivilianum) is a cultivated root from Madhya Pradesh, Maharashtra and Rajasthan, sold as dried peeled roots and powder. White, whole, well-peeled roots are the top grade; buyers check saponin, moisture and foreign matter.',
   'licorice-root': 'Licorice root (mulethi, Glycyrrhiza glabra) is sold as root sticks, cut root and powder for herbal teas, confectionery, tobacco flavouring and extraction. Buyers specify glycyrrhizin content, moisture and cut size.',
   'sarpagandha-root': `Sarpagandha (Rauvolfia serpentina) root is used by pharmaceutical and Ayurvedic manufacturers for alkaloid extraction. ${PERMIT}`,
   'kuth-root': `Kuth (Saussurea costus) root is a Himalayan aromatic root used in traditional formulations and perfumery. ${PERMIT}`,
@@ -151,4 +151,12 @@ export const INTROS_HERBS = {
   'herbal-henna-hair-colour': 'Herbal henna hair colours in black, brown, burgundy and natural shades are made for retail brands, in bulk or private-label packs. Buyers specify the shade, ingredients and pack.',
   'henna-cones': 'Henna cones, natural and instant, are filled for mehndi artists and retail. Buyers specify paste type, cone size and packing; natural cones need cool storage.',
   'hair-care-herb-powders': 'Amla, reetha and shikakai powders are sold alone or blended for natural hair-wash and hair-care brands. Buyers specify mesh, blend ratio and microbiology.',
+  // Powders and the ten-root mix (batch 6)
+  'ashwagandha-root-powder': 'Ashwagandha root powder is the dried root of Withania somnifera milled to a set mesh, with nothing removed or added. Supplement and wellness brands put it into capsules, sachets, drink mixes and churna. Buyers fix the mesh, the withanolide test, heavy metals and microbiology, and ask for proof that no leaf or stem is present.',
+  'shatavari-root-powder': 'Shatavari root powder is milled from the peeled, dried tubers of Asparagus racemosus. It is cream-coloured, mild and slightly sweet, and goes into capsules, milk mixes and Ayurvedic blends. Buyers check colour, mesh, moisture, saponins and microbiology.',
+  'licorice-root-powder': 'Licorice root powder, sold in India as mulethi powder, is the milled root of Glycyrrhiza glabra. Peeled root gives a bright yellow powder for food and cosmetics; unpeeled root gives a browner, stronger one for blends and extraction. Buyers check glycyrrhizin, ochratoxin A, mesh and moisture.',
+  'manjistha-root-powder': 'Manjistha powder is ground from the dried root and stem of Indian madder, Rubia cordifolia. Cosmetic brands use the fine red powder in face packs and soaps, and natural dyers use a coarser grind for reds, corals and pinks.',
+  'wild-turmeric-powder': 'Kasturi turmeric powder, or kasturi manjal, is milled from the dried rhizome of Curcuma aromatica. It is paler and more fragrant than cooking turmeric and is made for face packs, ubtan and soaps, not for food.',
+  'arjuna-bark-powder': 'Arjuna bark powder, or arjun chhal powder, is milled from the cleaned stem bark of Terminalia arjuna. Coarse grades are for tea and decoction, fine grades for capsules and churna. Buyers check acid-insoluble ash for sand, tannins, mesh and heavy metals.',
+  dashmool: 'Dashmool, also written dashamoola or dashamula, means ten roots: a classical Ayurvedic mix of five tree roots and five small herbs. We blend it as a coarse cut for decoction or as powder, or pack the ten herbs separately so that you can mix to your own formula.',
 };
