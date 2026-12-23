@@ -45,13 +45,95 @@ export const CATEGORY_PAGES = [
     table: { title: 'Popular herbs and specifications', groups: [{ title: 'Herbs', slugs: ['ashwagandha-root', 'senna-leaves', 'senna-pods', 'moringa-leaves', 'tulsi-leaves', 'shatavari-root', 'licorice-root', 'triphala', 'amla', 'neem-leaves', 'henna-powder', 'guar-gum'] }] },
     featured: ['ashwagandha-root', 'senna-leaves', 'moringa-leaves', 'henna-powder'],
     guides: ['ashwagandha-root-export-guide', 'senna-leaves-and-pods-guide', 'sourcing-ayurvedic-herbs-from-india'],
-    related: [...CORE, 'psyllium-husk-exporter-in-india'],
+    related: [...CORE, 'psyllium-husk-exporter-in-india', 'guar-gum-exporter-in-india'],
     faqs: [
       q('What monthly quantity of herbs can you handle?', 'Our combined capacity for herbs, dehydrated onion and garlic, desiccated coconut and animal feed is over 1,000 metric tons a month. Tell us your quantity of herbs and we confirm availability for your shipment month.'),
       q('Can you supply herbs as powder or extract?', 'Yes. Most herbs are available whole, cut, powdered or as standardised extracts to a stated marker level.'),
       q('Do you test herbs for heavy metals?', 'Yes, along with moisture, ash, pesticide residues, microbiology and, on request, identity and marker compounds.'),
       q('Can every Indian herb be exported?', 'No. A few are restricted under CITES or Indian rules. We confirm the status of each herb before quoting.'),
       ...commonFaqs('herbs'),
+    ],
+  },
+
+  // Crop, trade and destination figures: APEDA (apeda.gov.in/GuarGum) and SHEFEXIL (shefexil.org/guar-gum.php), read Dec 2026.
+  // They disagree on the share of guar gum that is exported, so that figure is left out. EU limits: Regulation 2019/1793, amended by
+  // 2026/1206; US: 21 CFR 184.1339. The EU list is revised about twice a year: recheck that line when it changes.
+  {
+    slug: 'guar-gum-exporter-in-india',
+    category: 'herbs-botanicals',
+    crumb: 'Guar gum exporter',
+    metaTitle: 'Guar Gum Powder Exporter in India: Food & Industrial Grades',
+    description: 'Guar gum exporter in India: food (E412) and industrial grade powder and splits, 3,500–5,500 cps, 200 mesh. Certificate per lot, samples, FOB/CIF Mumbai.',
+    keywords: ['guar gum exporter in India', 'guar gum export from India', 'guar gum powder exporters', 'guar gum producers in India', 'guar gum powder manufacturers in India', 'food grade guar gum supplier', 'industrial guar gum exporter', 'guar splits exporter'],
+    eyebrow: 'Guar gum · powder · splits',
+    h1: 'Guar gum exporter in India',
+    lead: 'Guar gum powder and splits in food (E412) and industrial grades, for sauces, dairy, bakery, textile printing, paper, mining and oil drilling.',
+    image: '/images/catalog/guar-gum.webp',
+    imageAlt: 'Indian guar gum powder',
+    quote: 'Guar gum',
+    facts: [{ label: 'Forms', value: 'Powder, splits' }, { label: 'Grades', value: 'Food (E412), pharma, industrial' }, { label: 'Typical powder', value: '3,500–5,500 cps, 200 mesh' }, { label: 'HS code', value: '1302.32' }, FACTS.moq(), FACTS.terms],
+    sections: [
+      {
+        title: 'Guar gum export from India',
+        paras: [
+          'India grows about 80% of the world’s guar, and more than two-thirds of the Indian crop comes from Rajasthan, with most of the rest from Haryana, Gujarat and Punjab. Guar is a rain-fed crop, sown in July and August and harvested in October and November.',
+          'India exported about 474,500 tonnes of guar gum in 2024–25, according to APEDA, the government’s farm export authority. The main destinations are Germany, the USA, Russia, Norway and China.',
+        ],
+      },
+      {
+        title: 'Guar gum powder and guar splits',
+        paras: ['Guar gum is the milled endosperm of the guar bean (Cyamopsis tetragonoloba). The seed is dehusked and split, the germ is removed, and the refined splits are hydrated, flaked and ground into powder.'],
+        list: [
+          'Guar gum powder: ready to use, for food makers and industrial users.',
+          'Guar splits: the refined endosperm halves, for processors who mill their own powder.',
+          'Guar korma and churi: the protein meals left after the gum is taken out, sold as animal feed.',
+        ],
+      },
+      {
+        title: 'Food grade and industrial grade',
+        list: [
+          'Food grade (E412): thickens and stabilises sauces, soups, dairy, ice cream, bakery, noodles, processed cheese, drinks and pet food. Bought by viscosity, mesh, protein and microbiology.',
+          'Pharmaceutical grade: tighter limits on heavy metals and microbes.',
+          'Industrial grade: textile printing, paper, mining, explosives, construction, and oil-well drilling and fracturing. Bought by viscosity and hydration speed.',
+        ],
+      },
+      {
+        title: 'What to ask guar gum powder manufacturers in India',
+        paras: ['Two guar gum powders can look the same and thicken very differently. Put these points in your enquiry, so that every producer quotes for the same product:'],
+        list: [
+          'Viscosity of a 1% solution at 2 and 24 hours, with the test method named. Food grades are commonly 3,500–5,500 cps at 24 hours.',
+          'Mesh: 200 mesh is typical. Tell us if your process needs another size.',
+          'Protein: typically 5% at most.',
+          'Your application, and how fast the powder must hydrate.',
+          'For food: the microbiology and residue limits of your market.',
+        ],
+      },
+      {
+        title: 'Packing, documents and import rules',
+        list: [
+          'Packing: 25 kg paper bags or fibre drums with a double poly liner. Retail and private-label packs on request.',
+          'Documents: commercial invoice, packing list, bill of lading, certificate of origin and a certificate of analysis for the lot, plus the certificates your market asks for.',
+          'European Union: the limits are 0.01 mg/kg for pentachlorophenol (PCP) in guar gum and 0.1 mg/kg for ethylene oxide in food additives. The EU control list in force since 30 June 2026 also sets ethylene oxide checks on 20% of consignments of food-additive mixtures containing guar gum from India. The list is revised about twice a year, so check the current one with your importer before you order.',
+          'USA: guar gum is recognised as safe for food (21 CFR 184.1339), with a maximum level for each type of food, for example 0.35% in baked goods and 1.2% in gravies and sauces.',
+        ],
+        link: { href: '/products/herbs-botanicals/guar-gum/', text: 'See the guar gum specification sheet' },
+      },
+      whyUs('guar gum'),
+    ],
+    table: { title: 'Guar gum and guar meals: forms, packing and HS codes', groups: [{ title: 'Guar products', slugs: ['guar-gum', 'roasted-guar-korma-meal', 'toasted-guar-korma-meal', 'guar-churi-meal'] }] },
+    featured: ['guar-gum', 'roasted-guar-korma-meal', 'toasted-guar-korma-meal', 'guar-churi-meal'],
+    featuredTitle: 'Guar gum and guar meals',
+    guides: ['guar-meal-korma-churi-for-feed', 'export-documents-for-indian-food-imports', 'container-loading-weights-20ft-40ft'],
+    related: ['herbs-exporter-in-india', 'psyllium-husk-exporter-in-india', 'tamarind-exporter-in-india', 'animal-feed-exporter-in-india'],
+    faqs: [
+      q('Which country produces the most guar gum?', 'India. It grows about 80% of the world’s guar, mostly in Rajasthan, with smaller areas in Haryana, Gujarat and Punjab.'),
+      q('What is the difference between food grade and industrial grade guar gum?', 'Food grade (E412) is bought by viscosity, mesh, protein and microbiology. Industrial grade is bought by viscosity and hydration speed, for textile printing, paper, mining and oil-well work. Tell us the use and we quote the matching grade.'),
+      q('Do you supply guar splits as well as powder?', 'Yes. Splits go to processors who mill their own powder; powder goes to food makers and industrial users.'),
+      q('Which viscosity and mesh do you supply?', 'Typical powder is 3,500–5,500 cps (1% solution, 24 hours) at 200 mesh. Send your target viscosity, test method and mesh, and we quote to that specification.'),
+      q('What is the HS code for guar gum?', '1302.32, which covers thickeners made from guar seeds and locust beans. The full 8-digit code depends on the form and is stated on the invoice for each order.'),
+      q('What should I check before importing guar gum into the EU?', 'Ask for pentachlorophenol (PCP) and ethylene oxide results from an accredited laboratory, and check with your importer whether the current EU control list asks for extra checks or certificates for your product.'),
+      q('When is guar harvested in India?', 'In October and November, after sowing in July and August.'),
+      ...commonFaqs('guar gum', { steam: false }),
     ],
   },
 

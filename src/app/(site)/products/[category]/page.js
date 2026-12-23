@@ -89,7 +89,7 @@ export default async function CategoryPage({ params }) {
                 ? <>{cat.productCount} product categories{cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} listed from other ranges` : ''} · <Link href="/fmcg/catalogue/">{FMCG_TOTAL.toLocaleString('en-IN')} products to order online</Link></>
                 : `${cat.productCount} products${cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} also listed in other ranges` : ''} · specification sheet and quote on every product`}</p>
               {specialist && (
-                <p className={styles.catCount}>Buying in bulk or under your own brand? See our <Link href={specialist.href}>{labelInSentence(specialist.label)} page</Link>: grades, packing, certificates and terms.</p>
+                <p className={styles.catCount}>Buying in bulk or under your own brand? See our <Link href={specialist.href}>{labelInSentence(specialist.label)} page</Link>: grades, packing, certificates and terms.{cat.slug === 'herbs-botanicals' && <> For guar gum powder and splits, see our <Link href="/guar-gum-exporter-in-india/">guar gum exporter page</Link>.</>}</p>
               )}
               {!isFmcg && (
                 <div className="chip-row mt-2" aria-label="Cultivation">
