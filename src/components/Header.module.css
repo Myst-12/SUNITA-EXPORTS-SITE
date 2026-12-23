@@ -33,7 +33,7 @@
 .clear .link { color: rgba(255, 255, 255, 0.92); }
 .clear .link:hover, .clear .item:hover > .link, .clear .item:focus-within > .link { color: #fff; background: rgba(255, 255, 255, 0.12); }
 .link svg { opacity: 0.7; transition: transform 0.25s var(--ease); }
-.item:hover > .link svg, .item:focus-within > .link svg { transform: rotate(180deg); }
+.item:not(.shut):hover > .link svg, .item:not(.shut):focus-within > .link svg { transform: rotate(180deg); }
 
 /* Dropdowns */
 .dropdown {
@@ -42,11 +42,13 @@
   background: #fff; border-radius: var(--radius);
   box-shadow: var(--shadow-float);
   opacity: 0; visibility: hidden; transform: translateY(4px) scale(0.98); transform-origin: top left;
-  /* Exit is quicker than entry: the system responds fast, the user isn't waiting on a fade-out. */
-  transition: opacity 0.15s var(--ease), transform 0.15s var(--ease), visibility 0.15s;
+  /* Exit is quicker than entry: the system responds fast, the user isn't waiting on a fade-out.
+     It waits 0.12s first, so the menu doesn't flicker when the mouse cuts a corner on its way in. */
+  transition: opacity 0.15s var(--ease) 0.12s, transform 0.15s var(--ease) 0.12s, visibility 0.15s 0.12s;
 }
 .dropdown::before { content: ''; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
-.item:hover > .dropdown, .item:focus-within > .dropdown { opacity: 1; visibility: visible; transform: none; transition-duration: 0.2s; }
+.item:not(.shut):hover > .dropdown, .item:not(.shut):focus-within > .dropdown { opacity: 1; visibility: visible; transform: none; transition-duration: 0.2s; transition-delay: 0s; }
+.shut > .dropdown { transition-delay: 0s; }
 .dropWide { width: 520px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
 .dropLink { display: flex; align-items: center; gap: 0.35rem; padding: 0.55rem 0.75rem; border-radius: 8px; font-size: 0.9rem; font-weight: 500; color: var(--ink-2); transition: background 0.2s, color 0.2s; }
 .dropLink:hover { background: var(--bg-mist); color: var(--green-700); }
