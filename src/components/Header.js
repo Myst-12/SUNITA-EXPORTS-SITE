@@ -31,6 +31,7 @@ export default function Header({ categories = [], langPaths = {} }) {
   const listCount = useBasket().items.length; // products collected for one quote request
   const [open, setOpen] = useState(false);
   const [mobileSub, setMobileSub] = useState(null);
+  const [shut, setShut] = useState(false);
   const onHero = pathname === '/';
 
   // Home page always opens at the top, so a reload shows the clear header over the hero photo
@@ -62,6 +63,17 @@ export default function Header({ categories = [], langPaths = {} }) {
     return () => { document.body.style.overflow = ''; };
   }, [open]);
 
+  // Hover and focus open the desktop menus. A click leaves both on the menu, so it would stay open over the new page.
+  const menuProps = {
+    className: `${styles.item} ${shut ? styles.shut : ''}`,
+    onClick: (e) => { if (e.target.closest('a')) setShut(true); },
+    onFocus: () => setShut(false),
+    onMouseLeave: (e) => {
+      if (e.currentTarget.contains(document.activeElement)) document.activeElement.blur();
+      setShut(false);
+    },
+  };
+
   const isActive = (href) => (href === '/' ? pathname === '/' : pathname.startsWith(href.replace(/\/$/, '')));
   const products = categories.filter((c) => !c.service);
   const clear = onHero && !scrolled && !open;
@@ -80,7 +92,7 @@ export default function Header({ categories = [], langPaths = {} }) {
           </HomeLink>
 
           <nav className={styles.nav} aria-label="Main">
-            <div className={styles.item}>
+            <div {...menuProps}>
               <Link href="/products/" className={`${styles.link} ${isActive('/products') ? styles.active : ''}`}>
                 Products <Icon name="chevron-down" size={14} />
               </Link>
@@ -100,7 +112,7 @@ export default function Header({ categories = [], langPaths = {} }) {
               </div>
             ))}
 
-            <div className={styles.item}>
+            <div {...menuProps}>
               <button type="button" className={`${styles.link} ${ABOUT_LINKS.some((l) => isActive(l.href)) ? styles.active : ''}`}>
                 Company <Icon name="chevron-down" size={14} />
               </button>
