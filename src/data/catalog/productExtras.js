@@ -2,9 +2,12 @@
 // Sep–Dec 2026), and short answers to the questions people search about a product ("what does BPT mean in BPT
 // rice", "is byadgi chilli spicy"). `overview` paragraphs are added after the product's introduction; `faqs`
 // come first in its FAQ list. Trade facts and typical values only: no capacity, price or health claims.
+import { RICE_EXTRAS } from './productExtrasRice.js';
+
 const q = (question, answer) => ({ question, answer });
 
 export const PRODUCT_EXTRAS = {
+  ...RICE_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
@@ -87,40 +90,6 @@ export const PRODUCT_EXTRAS = {
     ],
   },
 
-  // ── Rice: answers to "what does BPT / RNR / MTU / HMT / IR mean" searches ──
-  'bpt-rice': {
-    faqs: [q('What is the full form of BPT in BPT rice?', 'BPT stands for Bapatla, the Agricultural Research Station in Andhra Pradesh where BPT 5204 was bred and released in 1986. The rice is also sold as Samba Mahsuri.')],
-  },
-  'rnr-rice': {
-    faqs: [q('What is the full form of RNR in RNR rice?', 'RNR stands for Rajendranagar in Hyderabad, home of the rice research centre of Professor Jayashankar Telangana State Agricultural University, which released RNR 15048 in 2015. It is also called Telangana Sona.')],
-  },
-  'mtu-1010-rice': {
-    faqs: [q('What is the full form of MTU in MTU 1010 rice?', 'MTU stands for Maruteru, the Andhra Pradesh Rice Research Institute in West Godavari district where the variety was bred. Farmers also call MTU 1010 Cotton Dora Sannalu.')],
-  },
-  'swarna-rice': {
-    faqs: [q('Is Swarna rice the same as MTU 7029?', 'Yes. Swarna is the popular name of MTU 7029, bred at the Andhra Pradesh Rice Research Institute, Maruteru.')],
-  },
-  'hmt-rice': {
-    faqs: [q('What is the full form of HMT in HMT rice?', 'HMT stands for Hindustan Machine Tools, the maker of a popular wristwatch. Dadaji Ramaji Khobragade, a farmer in Nagbhid, Maharashtra, selected the variety in the 1980s and named it after the watch.')],
-  },
-  'ir64-rice': {
-    faqs: [q('What does IR mean in IR64 rice?', 'IR refers to the International Rice Research Institute (IRRI) in the Philippines, which released IR64 in 1985. It became one of the most widely grown rice varieties in Asia.')],
-  },
-  'ir36-rice': {
-    faqs: [q('What does IR mean in IR36 rice?', 'IR refers to the International Rice Research Institute (IRRI) in the Philippines, which released IR36 in 1976.')],
-  },
-  'tibar-basmati': {
-    faqs: [q('What is tibar basmati rice?', 'Tibar is the largest broken grade of basmati, about three-quarters of a full grain. It keeps the basmati aroma at a lower price than whole grain.')],
-  },
-  'dubar-basmati': {
-    faqs: [q('What is dubar basmati rice?', 'Dubar is a broken grade of basmati of about half a grain, smaller than tibar and larger than mogra.')],
-  },
-  'mogra-basmati': {
-    faqs: [q('What is mogra rice?', 'Mogra is a small broken grade of basmati, smaller than tibar and dubar and larger than mini mogra. It costs less than whole basmati and keeps the aroma.')],
-  },
-  'mini-mogra-basmati': {
-    faqs: [q('What is mini mogra rice?', 'Mini mogra is the smallest broken grade of basmati. It keeps the basmati aroma and suits rice flour, kheer and food manufacturing.')],
-  },
   'bajra-flour': {
     overview: ["Bajra is pearl millet, grown mainly in Rajasthan, Gujarat, Haryana and Maharashtra. The flour has a high natural oil content and turns rancid sooner than wheat flour, so buyers order close to the shipment date and specify moisture-barrier packing."],
     faqs: [q("Is bajra flour gluten-free?", "Pearl millet contains no gluten. If your label claims gluten-free, ask for testing, because milling on shared equipment can introduce traces."), q("How should bajra flour be shipped?", "In lined bags, kept cool and dry. Order freshly milled lots, as the flour has a shorter shelf life than wheat flour.")],
@@ -165,10 +134,6 @@ export const PRODUCT_EXTRAS = {
     overview: ["Soapnut shells contain saponins that lather in water, which is why they are used in shampoos and laundry products."],
     faqs: [q("Is reetha the same as soapnut?", "Yes. Reetha or aritha is the Indian name for soapnut (Sapindus)."), q("Should I buy whole, deseeded or powder?", "Processors usually prefer deseeded shells or powder, as the saponins are in the shell; whole fruit suits retail packing.")],
   },
-  'ponni-rice': {
-    overview: ["Ponni is a South Indian medium-grain rice named after the Kaveri river. It is sold raw or boiled, and aged lots cook less sticky."],
-    faqs: [q("Is Ponni rice basmati?", "No. Ponni is a non-basmati medium-grain rice without the basmati aroma."), q("Should I order raw or boiled Ponni?", "Boiled Ponni keeps separate grains and is popular for daily meals; raw Ponni cooks softer. State which you want.")],
-  },
   'psyllium-husk': {
     overview: ["Psyllium husk, or isabgol, is the outer coat of Plantago ovata seed. India is the leading supplier, with processing centred in north Gujarat."],
     faqs: [q("Is psyllium husk the same as isabgol?", "Yes. Isabgol is the Indian name for psyllium husk."), q("How do I choose a purity grade?", "Higher purity has more swell and less extraneous matter and is used in pharmaceuticals and supplements; 85% grades are common in food and feed. Ask for swell volume with the quote."), q("Is ispaghula husk the same as psyllium husk?", "Yes. Ispaghula, isabgol and psyllium husk are names for the husk of Plantago ovata seed."), q("Do you export psyllium seeds as well as husk?", "Yes. Whole psyllium seeds are listed separately, for processors who mill their own husk.")],
@@ -187,14 +152,6 @@ export const PRODUCT_EXTRAS = {
   'ashwagandha-root': {
     overview: ["Ashwagandha is a dryland crop, with Madhya Pradesh and Rajasthan the main trading belt. Roots are sorted by thickness and texture, and extractors pay attention to withanolide content."],
     faqs: [q("Which part of ashwagandha do you supply?", "The dried root, whole, cut or powdered."), q("Can withanolide content be tested?", "Yes, ask for a laboratory test on the lot. State the method your buyer uses.")],
-  },
-  'parboiled-rice': {
-    overview: ["Parboiling moves some nutrients from the bran into the grain and hardens it, so it breaks less in milling and stays separate when cooked."],
-    faqs: [q("Is parboiled rice the same as sella rice?", "Sella is the Indian trade name for parboiled rice, used especially for basmati."), q("What is the difference from white raw rice?", "Raw rice is milled without soaking and steaming; it is whiter and cooks softer.")],
-  },
-  '1509-basmati-rice': {
-    overview: ["1509 is a Pusa basmati variety that matures earlier than 1121, so new crop reaches the market sooner."],
-    faqs: [q("What is the difference between 1509 and 1121 basmati?", "Both are long-grain basmati. 1121 is known for longer cooked grain; 1509 is usually the lower-cost choice."), q("Is 1509 available as sella?", "Ask us for steam, sella or raw processing and we confirm what is available for your shipment.")],
   },
   'date-palm-jaggery': {
     overview: ["Date-palm jaggery, called nolen gur or khejur gur in Bengali, is made from date-palm sap tapped in the winter months."],

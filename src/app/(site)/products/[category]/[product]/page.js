@@ -12,7 +12,7 @@ import NameCard from '@/components/NameCard';
 import Icon from '@/components/Icon';
 import { SITE_URL, COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import { getLocalNames } from '@/data/catalog/localNames';
-import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor } from '@/lib/productDetails';
+import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor, indianRiceCode, RICE_EXPORT_RULES } from '@/lib/productDetails';
 import Image from 'next/image';
 import InquiryForm from '@/components/InquiryForm';
 import AddToEnquiry from '@/components/AddToEnquiry';
@@ -43,6 +43,13 @@ const MAKING = [
 ];
 // Hing is blended from imported resin, so the seed-cleaning steps do not apply.
 const MAKING_HING = [['Blending in India', 'Imported asafoetida resin is blended with gum arabic and wheat or rice flour, to the strength and base you order.'], MAKING[3]];
+const MAKING_RICE = [
+  ['Milling', 'Paddy is cleaned, destoned and husked, then whitened and polished to the finish you order. For steam rice the paddy is steamed first; for parboiled and sella rice it is soaked, steamed and dried.'],
+  ['Grading by length', 'Broken grains are separated by size, so the lot meets the broken percentage in your contract.'],
+  ['Sortex colour sorting', 'Optical sorting removes discoloured, damaged and foreign grains.'],
+  MAKING[3],
+];
+const makingFor = (p) => (p.slug.startsWith('asafoetida') ? MAKING_HING : p.category === 'rice' ? MAKING_RICE : MAKING);
 const bagIcon = (p) => (/carton|box|pack|pouch|jar|bottle/i.test(p) ? 'box' : 'bag');
 
 export const dynamicParams = false;
@@ -86,9 +93,12 @@ function buildFaqs(p) {
   if (p.hsCode && p.type !== 'fmcg') {
     faqs.push({
       question: `What is the HS code (HSN) for ${lower}?`,
-      answer: `The usual HS code for ${lower} is ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
+      answer: p.category === 'rice'
+        ? `The usual HS code for ${lower} is ${p.hsCode}. Indian 8-digit code since May 2025: ${indianRiceCode(p)}. The code for your lot is stated on the invoice and shipping bill.`
+        : `The usual HS code for ${lower} is ${p.hsCode}. The full 8-digit Indian ITC-HS code depends on the exact form and processing, and is stated on the commercial invoice and shipping bill for each order.`,
     });
   }
+  if (p.category === 'rice') faqs.push({ question: `Is there a ban on exporting ${lower} from India?`, answer: `No, not as of December 2026. ${RICE_EXPORT_RULES}` });
   faqs.push(
     {
       question: `What is the minimum order quantity for ${lower}?`,
@@ -449,7 +459,7 @@ export default async function ProductDetailPage({ params }) {
               <div className={`${styles.block} ${x.anchor}`} id="quality">
                 <h2 className={styles.blockTitle}>How we make and check {labelInSentence(n)}</h2>
                 <ul className={`${x.uses} ${x.making}`} role="list">
-                  {(product.slug.startsWith('asafoetida') ? MAKING_HING : MAKING).map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
+                  {makingFor(product).map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
                 </ul>
               </div>
             )}

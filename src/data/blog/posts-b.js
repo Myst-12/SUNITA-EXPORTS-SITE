@@ -126,6 +126,10 @@ export const postsB = [
         <li><strong>IR64 and IR36:</strong> long-grain varieties traded in volume, raw and parboiled, to Africa, the Middle East and Asia.</li>
         <li><strong>Swarna:</strong> a medium-grain parboiled rice, widely used in West Africa and Bangladesh.</li>
         <li><strong>Kolam and HMT:</strong> small-grain aromatic rice from Maharashtra and Madhya Pradesh.</li>
+        <li><strong>PR11, PR14 and Parmal:</strong> long grains of about 6.4 to 6.9 mm from Punjab and Haryana, for catering and daily rice.</li>
+        <li><strong><a href="/products/rice/sharbati-rice/">Sharbati</a> and <a href="/products/rice/sugandha-rice/">Sugandha</a>:</strong> longer north Indian grains, about 7 mm and 7.8 mm, that look close to basmati but are sold as non-basmati.</li>
+        <li><strong><a href="/products/rice/gobindobhog-rice/">Gobindobhog</a>, Jeera Samba and Kalanamak:</strong> small aromatic rices for kheer, southern biryani and premium packs.</li>
+        <li><strong><a href="/products/rice/red-rice/">Red rice</a> and <a href="/products/rice/black-rice/">black rice</a>:</strong> whole-grain rices with coloured bran, for health-food shelves.</li>
         <li><strong>Broken rice:</strong> for rice flour, pet food, brewing and feed.</li>
       </ul>
       <h2>Raw or parboiled</h2>
@@ -133,7 +137,7 @@ export const postsB = [
       <h2>Specifying non-basmati rice</h2>
       <p>State the variety, form, broken percentage (for example 5%, 15% or 25%), moisture, Sortex cleaning, crop year, and bag type and size. Retail buyers often want 5 kg, 10 kg or 20 kg bags with their own brand.</p>
       <h2>Export rules</h2>
-      <p>India's government sometimes changes export rules for non-basmati rice, such as duties or minimum prices. A good exporter will tell you the current position before you confirm an order.</p>
+      <p>As of December 2026, non-basmati and broken rice can be exported from India without a ban or quota. Each contract is registered with APEDA before shipment, and rice for the EU, the UK, Switzerland, Norway, Iceland and Liechtenstein needs a certificate of inspection. India has changed duties, minimum prices and bans several times, so ask for the current position before you confirm an order.</p>
     `,
   },
   {

@@ -22,12 +22,23 @@ export const STAPLE_GUIDES = {
   ),
   'other-basmati-varieties': g(
     [
-      ['1401, 1885, 1886, PB-1 (this page)', 'Basmati varieties outside the main three; at least 7.0 mm.', 'Markets that already prefer one of these names.'],
+      ['PB-1, 1692, 1847, 1885, 1886 (this page)', 'Basmati varieties outside the main names; about 7.4–8.5 mm.', 'Markets that already prefer one of these names.'],
+      ['1401', 'Pusa Basmati 6; about 7.7 mm.', 'Everyday basmati packs.', '1401-basmati-rice'],
       ['1121', '8.35–8.40 mm before cooking.', 'Length.', '1121-basmati-rice'],
-      ['Traditional basmati', 'At least 6.8 mm, with a stronger aroma.', 'Aroma.', 'traditional-basmati-rice'],
+      ['Traditional basmati', 'About 7.3 mm, with a stronger aroma.', 'Aroma.', 'traditional-basmati-rice'],
     ],
     BASMATI,
     ['The variety you name; some are offered in smaller lots.', 'Raw, steam or sella finish.', 'Ageing and broken share.'],
+  ),
+  '1401-basmati-rice': g(
+    [
+      ['1401 (this page)', 'Pusa Basmati 6; about 7.7 mm before cooking.', 'Everyday basmati packs, pulao and table rice.'],
+      ['Traditional basmati', 'About 7.3 mm; the strongest aroma.', 'Buyers who sell on aroma.', 'traditional-basmati-rice'],
+      ['1509', 'About 8.4 mm; early crop.', 'Longer grain at a value price.', '1509-basmati-rice'],
+      ['1121', '8.35–8.40 mm, and the longest cooked grain.', 'Biryani sold on length.', '1121-basmati-rice'],
+    ],
+    BASMATI,
+    ['Raw, steam or sella finish.', 'Average grain length and broken share.', 'Months of ageing.', 'Whether the lot is 1401 or the newer 1886.'],
   ),
   'tibar-basmati': g(
     [
@@ -207,7 +218,8 @@ export const STAPLE_GUIDES = {
   ),
   'pr11-rice': g(
     [
-      ['PR11 (this page)', 'Punjab long grain; cooks long and separate.', 'Caterers and Gulf buyers.'],
+      ['PR11 (this page)', 'Punjab long grain, 6.8–6.9 mm; cooks separate.', 'Caterers and Gulf buyers.'],
+      ['Sharbati', 'Slightly longer, 7.0–7.1 mm.', 'A closer look to basmati.', 'sharbati-rice'],
       ['PR14', 'Slightly longer grain.', 'Biryani on a budget.', 'pr14-rice'],
       ['Parmal', 'Common North Indian long grain.', 'Value long grain.', 'parmal-rice'],
       ['1509 basmati', 'True basmati with aroma.', 'Labels that must say basmati.', '1509-basmati-rice'],
@@ -217,7 +229,8 @@ export const STAPLE_GUIDES = {
   ),
   'pr14-rice': g(
     [
-      ['PR14 (this page)', 'Punjab long grain, slightly longer than PR11.', 'Economical biryani rice.'],
+      ['PR14 (this page)', 'Punjab long grain, about 6.9 mm.', 'Economical biryani rice.'],
+      ['Sugandha', 'Much longer, 7.8–7.9 mm.', 'Length without a basmati label.', 'sugandha-rice'],
       ['PR11', 'Shorter by a little.', 'Everyday catering.', 'pr11-rice'],
       ['1509 basmati', 'At least 8.0 mm, with aroma.', 'Basmati labels.', '1509-basmati-rice'],
     ],
@@ -255,7 +268,7 @@ export const STAPLE_GUIDES = {
   ),
   'rnr-rice': g(
     [
-      ['RNR 15048 (this page)', 'Telangana Sona: fine, medium grain.', 'Buyers who ask for it by name.'],
+      ['RNR 15048 (this page)', 'Telangana Sona: fine, short slender grain.', 'Buyers who ask for it by name.'],
       ['BPT 5204', 'Fine grain, widely known in the south.', 'Restaurants.', 'bpt-rice'],
       ['Sona Masuri', 'Light, medium grain.', 'Broad retail demand.', 'sona-masuri-rice'],
     ],
@@ -285,6 +298,7 @@ export const STAPLE_GUIDES = {
   'matta-rice': g(
     [
       ['Matta (this page)', 'Bold, parboiled red rice from Kerala, bran kept on.', 'Kerala meals.'],
+      ['Red rice', 'Raw red rice from other regions.', 'Health-food packs.', 'red-rice'],
       ['Brown rice', 'Husked only, not parboiled.', 'Health-food ranges.', 'brown-rice'],
       ['Idli rice', 'White, short, bold.', 'Batter.', 'idli-rice'],
     ],
@@ -299,6 +313,56 @@ export const STAPLE_GUIDES = {
     ],
     [['Sowing', 'June–July.'], ['Harvest', 'November–December in and around Siddharthnagar, Uttar Pradesh.']],
     ['Proof of GI origin.', 'Aroma: cook a sample before you book.', 'Small lots and retail packing.'],
+  ),
+  'sharbati-rice': g(
+    [
+      ['Sharbati (this page)', 'Slender non-basmati, 7.0–7.1 mm.', 'Catering and long-grain packs.'],
+      ['PR11', 'A little shorter, 6.8–6.9 mm.', 'Everyday catering.', 'pr11-rice'],
+      ['Sugandha', 'Longer, 7.8–7.9 mm, lightly aromatic.', 'Extra length on the plate.', 'sugandha-rice'],
+      ['1401 basmati', 'About 7.7 mm, true basmati.', 'Labels that must say basmati.', '1401-basmati-rice'],
+    ],
+    null,
+    ['Raw, steam or sella finish.', 'Measured average length.', 'Broken share: 2% or 5%.', 'Other varieties mixed into the lot.', 'It is not basmati and must not be labelled so.'],
+  ),
+  'sugandha-rice': g(
+    [
+      ['Sugandha (this page)', 'Extra-long non-basmati, 7.8–7.9 mm.', 'Restaurants and caterers.'],
+      ['1509 basmati', 'About 8.4 mm, true basmati.', 'Basmati labels.', '1509-basmati-rice'],
+      ['Sharbati', 'Shorter, 7.0–7.1 mm.', 'A lower price point.', 'sharbati-rice'],
+      ['PR14', 'About 6.9 mm.', 'Budget catering.', 'pr14-rice'],
+    ],
+    null,
+    ['The variety behind the name.', 'Measured average length.', 'Raw, steam or sella finish.', 'Broken share.'],
+  ),
+  'gobindobhog-rice': g(
+    [
+      ['Gobindobhog (this page)', 'Short, bold, buttery aroma; West Bengal GI.', 'Kheer, khichuri and festival packs.'],
+      ['Jeera samba', 'Tiny aromatic southern rice, 3.5–4.5 mm.', 'Tamil and Kerala biryani.', 'jeera-samba-rice'],
+      ['Kalanamak', 'Aromatic rice from eastern Uttar Pradesh.', 'Heritage retail packs.', 'kalanamak-rice'],
+      ['Mogra basmati', 'Small basmati pieces.', 'Low-cost aromatic kheer.', 'mogra-basmati'],
+    ],
+    null,
+    ['Origin papers for the GI name.', 'Aroma and age of the lot.', 'Broken grains and stones.', 'Small packs or bulk bags.'],
+  ),
+  'black-rice': g(
+    [
+      ['Black rice (this page)', 'Black bran kept on; cooks purple, slightly sticky.', 'Health-food and restaurant packs.'],
+      ['Red rice', 'Red bran; firmer and nuttier.', 'Whole-grain ranges.', 'red-rice'],
+      ['Brown rice', 'Tan bran, mild taste.', 'Everyday whole grain.', 'brown-rice'],
+      ['Kalanamak', 'Black husk, white grain.', 'Aromatic white rice.', 'kalanamak-rice'],
+    ],
+    null,
+    ['Origin: Chakhao from Manipur or another black rice.', 'Evenness of colour.', 'Small harvests.', 'Vacuum packing for long storage.'],
+  ),
+  'red-rice': g(
+    [
+      ['Red rice (this page)', 'Raw rice with red bran, whole or lightly milled.', 'Health-food and regional packs.'],
+      ['Matta', 'Kerala’s bold red rice, parboiled.', 'Kerala meals.', 'matta-rice'],
+      ['Black rice', 'Dark bran; cooks purple.', 'Specialty packs.', 'black-rice'],
+      ['Brown rice', 'Tan bran.', 'Mainstream whole grain.', 'brown-rice'],
+    ],
+    null,
+    ['The variety and its region.', 'Bran on or lightly milled.', 'Share of white grains.', 'Vacuum packing for long storage.'],
   ),
   // ── Chickpeas ──
   'desi-chickpeas': g(

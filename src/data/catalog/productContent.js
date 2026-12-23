@@ -254,12 +254,11 @@ export const PRODUCT_CONTENT = {
   'ir64-rice': {
     overview: [
       'IR64 is a long-grain non-basmati rice grown across India and traded in volume, raw and parboiled, to Africa, the Middle East and Asia. It is chosen for value and consistency, with broken grades from 5% to 100% for different markets.',
-      'Specify the form, broken percentage, moisture, Sortex cleaning and bag size. India’s export rules for non-basmati rice change from time to time, so we confirm the current position with each quote.',
+      'Specify the form, broken percentage, moisture, Sortex cleaning and bag size. India has changed its rules on non-basmati exports several times, so we confirm the current position with each quote.',
     ],
     faqs: [
       q('What broken percentages are available?', 'Commonly 5%, 15% and 25% broken, and 100% broken for flour and feed.'),
       q('Raw or parboiled IR64?', 'Both. Parboiled is firmer and popular in West Africa; raw cooks softer.'),
-      q('Are there export restrictions on IR64?', 'India sometimes changes rules for non-basmati rice. We confirm the current rules before you order.'),
     ],
   },
   'sona-masuri-rice': {

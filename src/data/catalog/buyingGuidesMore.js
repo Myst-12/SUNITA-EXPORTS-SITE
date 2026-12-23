@@ -492,6 +492,7 @@ export const MORE_GUIDES = {
     [
       ['Jeera samba (this page)', 'Tiny aromatic grain, 3.5–4.5 mm.', 'Tamil and Kerala biryani, ghee rice.'],
       ['1121 basmati', 'Extra-long grain.', 'North Indian and Gulf biryani.', '1121-basmati-rice'],
+      ['Gobindobhog', 'Short, bold, buttery aroma.', 'Kheer and Bengali cooking.', 'gobindobhog-rice'],
       ['Ponni rice', 'Medium grain, not aromatic.', 'Daily meals in Tamil homes.', 'ponni-rice'],
     ],
     [['Season', 'Sown from about August for the samba season in Tamil Nadu. The crop takes 125–130 days, so it is ready from about December.']],

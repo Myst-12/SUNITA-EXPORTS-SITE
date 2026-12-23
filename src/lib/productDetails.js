@@ -10,6 +10,9 @@ export const REGULATED_NOTE =
   'Export of this item is regulated (Indian export policy / CITES). It is supplied only from legal, documented sources with the required permits, and only where export is allowed.';
 export const FMCG_NOTE =
   'Product family. Exact brands, pack sizes, units per carton and destination eligibility are confirmed with each order.';
+// Position checked on 23 Dec 2026: DGFT Notifications 33/2025-26 and 47/2026-27; APEDA country requirements.
+export const RICE_EXPORT_RULES =
+  'Export contracts are registered with APEDA first, and shipments to the EU, the UK, Switzerland, Norway, Iceland and Liechtenstein also need an official certificate of inspection. India has changed its rice rules several times, so we confirm the position for your port in every quote.';
 export const SPEC_DISCLAIMER = 'Values are typical. Final specifications are confirmed per contract and lot, with a certificate of analysis.';
 
 // Every bulk (non-FMCG) product is offered in these three cultivation types.
@@ -21,6 +24,23 @@ export const FARMING = [
 // Not grown as a crop in India: wild lichen, and hing blended from imported resin.
 const NOT_FARMED = new Set(['stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder']);
 export const farmingFor = (p) => (p.type === 'fmcg' || NOT_FARMED.has(p.slug) ? [] : FARMING);
+
+// Indian 8-digit rice lines since 1 May 2025 (Finance Act 2025; DGFT Notification 44/2025-26).
+const GI_RICE = '1006 30 91 for GI-recognised lots, otherwise 1006 30 99';
+const PARBOILED = 'Basmati 1006 30 12; other rice 1006 30 19';
+const RICE_LINES = {
+  'matta-rice': '1006 30 11 for GI Palakkadan Matta, otherwise 1006 30 19', 'idli-rice': '1006 30 19',
+  'kalanamak-rice': GI_RICE, 'gobindobhog-rice': GI_RICE,
+  'parboiled-rice': PARBOILED, 'white-sella-rice': PARBOILED, 'cream-sella-rice': PARBOILED, 'golden-sella-rice': PARBOILED,
+};
+export function indianRiceCode(p) {
+  if (p.category !== 'rice') return null;
+  if (p.hsCode !== '1006.30') return `${p.hsCode.replace('.', ' ')} 00`;
+  if (RICE_LINES[p.slug]) return RICE_LINES[p.slug];
+  if (p.subcategory === 'basmati-rice') return '1006 30 92; parboiled (sella) 1006 30 12';
+  if (p.subcategory === 'processing-forms') return 'Basmati 1006 30 92; other rice 1006 30 99';
+  return /parboiled|sella|boiled/i.test(p.forms.join()) ? '1006 30 99; parboiled 1006 30 19' : '1006 30 99';
+}
 
 export function containerLoadText(p) {
   const c = p.containerLoad;
@@ -45,9 +65,10 @@ export function detailRows(p) {
     farmingFor(p).length > 0 && ['Cultivation', 'Conventional, IPM and Organic'],
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
+    p.category === 'rice' && ['Indian ITC-HS code (8-digit)', indianRiceCode(p)],
     bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
     bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
-    bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^count/i) || PER_CONTRACT],
+    bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^grain type|^count/i) || PER_CONTRACT],
     ['Packing', `${p.packaging.join('; ')}${bulk ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],

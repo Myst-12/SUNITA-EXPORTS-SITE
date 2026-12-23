@@ -2,6 +2,7 @@
 // Products not listed keep their original image (or a name card).
 export const productImages = {
   '1121-basmati-rice': '/images/catalog/1121-basmati-rice.webp', // generated
+  '1401-basmati-rice': '/images/catalog/1401-basmati-rice.webp', // client (own photo filed as "Pusa Raw Basmati Rice")
   '1509-basmati-rice': '/images/catalog/1509-basmati-rice.webp', // generated
   '1718-basmati-rice': '/images/catalog/1718-basmati-rice.webp', // generated
   'acacia-catechu': '/images/catalog/acacia-catechu.webp', // generated
