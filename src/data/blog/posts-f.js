@@ -296,9 +296,9 @@ export const postsF = [
       <h2>Colour</h2>
       <p>Uniform colour within the type — green, golden or black — matters for retail packs. Agree a reference sample.</p>
       <h2>Moisture</h2>
-      <p>Usually around 13–15%. Too dry and raisins are hard; too moist and they can ferment or grow mould.</p>
+      <p>Usually around 13–15%; Indian food rules allow 15% at most. Too dry and raisins are hard; too moist and they can ferment or grow mould.</p>
       <h2>Sulphur dioxide</h2>
-      <p>Golden raisins and some green raisins are treated with sulphur dioxide to hold colour. Many markets limit SO2, and some buyers want low-SO2 raisins. State the limit you need.</p>
+      <p>Golden raisins and some green raisins are treated with sulphur dioxide to hold colour. Many markets limit SO2 (the EU allows 2,000 mg/kg in dried grapes, and sulphites above 10 mg/kg must be on the label), and some buyers want low-SO2 raisins. State the limit you need.</p>
       <h2>Defects</h2>
       <p>Damaged, mouldy and sugared berries, capstems and foreign matter, each with its own limit.</p>
       <h2>Packing and shipping</h2>

@@ -17,11 +17,11 @@ export const categorySummaries = {
   'flours-milling':
     'Sunita Agri Exports supplies {count} Indian flours, millets and staples: chakki atta, maida, sooji, besan, sattu, rice, ragi, jowar and bajra flour; whole ragi, jowar, bajra, foxtail, little, kodo, barnyard and proso millet; poha, sabudana, dalia, pearl barley and starches; and wheat and rice bran. Goods are packed in 25 or 50 kg bags or 500 g–10 kg retail packs, including private label, and ship from Mumbai in full or mixed containers.',
   oilseeds:
-    'Sunita Agri Exports exports {count} oilseed products: hulled and natural white sesame, black sesame, raw groundnuts, mustard, soybeans, niger and flax seeds, plus oilseed meals and de-oiled cakes for feed manufacturers. They are packed in 25 or 50 kg PP or paper bags, or jumbo bags on request, and shipped from Nhava Sheva, Mumbai.',
+    'Sunita Agri Exports exports {count} oilseed products: hulled, natural, black and roasted sesame; Java, Bold, blanched and roasted peanuts; soybeans; flax, niger, sunflower and safflower seeds; and oilseed meals and de-oiled cakes for feed manufacturers. Groundnut kernels hold no more than 7% moisture, the Indian food-law limit. Goods are packed in 25 or 50 kg PP or paper bags, vacuum bags or jumbo bags, and shipped from Nhava Sheva, Mumbai.',
   'indian-coffee':
     'Sunita Agri Exports exports shade-grown Indian Arabica and Robusta coffee from Karnataka, Kerala and Tamil Nadu: green beans in Coffee Board grades, and roasted or ground coffee. Green coffee ships in 60 kg jute bags, with hermetic liners on request, from Mumbai alone or in a mixed container.',
   'superfoods-functional-seeds':
-    'Sunita Agri Exports supplies psyllium seeds, husk and husk powder, moringa seeds and leaf powder, basil seeds, garden cress seeds, wheatgrass powder, white and red quinoa and amaranth (rajgira) seeds to health-food, supplement and beverage brands. They are packed in lined 25 kg bags or private-label packs and ship from Mumbai alone or in a mixed container.',
+    'Sunita Agri Exports supplies psyllium seeds, husk and husk powder, moringa seeds and leaf powder, chia, basil, garden cress, pumpkin and watermelon seeds, makhana, wheatgrass powder, white and red quinoa and amaranth (rajgira) seeds to health-food, supplement and beverage brands. They are packed in lined 25 kg bags or private-label packs and ship from Mumbai alone or in a mixed container.',
   'animal-bird-feed':
     'Sunita Agri Exports exports {count} feed ingredients: feed maize, sorghum and millet, barley, oilseed meals, brans and bird-feed seeds such as canary seed and millet mixes. All are sold for animal feed use only and labelled that way, packed in 50 kg PP bags or in bulk containers for large orders, and shipped from Nhava Sheva, Mumbai.',
   'foodstuff-fmcg':
@@ -29,5 +29,5 @@ export const categorySummaries = {
   'jaggery-natural-sweeteners':
     'Sunita Agri Exports exports unrefined Indian jaggery: cane jaggery blocks, cubes, powder and liquid, organic jaggery, palm, date-palm and coconut jaggery, flavoured jaggery and jaggery chikki. It is supplied in bulk, retail or private-label packs and ships from Mumbai alone or in a mixed container.',
   raisins:
-    'Sunita Agri Exports exports green, golden and black raisins from Sangli, Nashik and Vijayapura, graded by size, colour and moisture for retail, bakery and confectionery buyers. Raisins are packed in 10 or 15 kg lined cartons or 250 g–1 kg private-label packs and shipped from Nhava Sheva, Mumbai.',
+    'Sunita Agri Exports exports green, golden and black raisins from Sangli, Nashik and Vijayapura, and cashew kernels in grades W180 to W500, splits and pieces, for retail, bakery and confectionery buyers. Raisins hold no more than 15% moisture and cashew kernels no more than 5%, the Indian food-law limits. Raisins are packed in 10 or 15 kg lined cartons, cashews in 22.68 kg tins or vacuum cartons, and both in private-label packs. They ship from Nhava Sheva, Mumbai.',
 };

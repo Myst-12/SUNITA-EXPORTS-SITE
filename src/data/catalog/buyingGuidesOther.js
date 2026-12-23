@@ -204,6 +204,9 @@ export const OTHER_GUIDES = {
       ['Groundnuts (this page)', 'Bold or Java kernels by count, or in shell.', 'Snacks, peanut butter and confectionery.'],
       ['Groundnut cake', 'What is left after oil pressing.', 'Feed mills.', 'groundnut-cake'],
       ['Hulled sesame', 'A seed, also a listed allergen.', 'Bakery and bars.', 'hulled-white-sesame'],
+      ['Java peanuts', 'Small, round, pink kernels.', 'Coated nuts, sweets and peanut butter.', 'java-peanuts'],
+      ['Bold peanuts', 'Large, long, reddish kernels.', 'Salted whole nuts.', 'bold-peanuts'],
+      ['Blanched peanuts', 'Red skin removed, whole or split.', 'Peanut butter, sauces and coated nuts.', 'blanched-peanuts'],
     ],
     [['Harvest', 'September–November for the monsoon crop.']],
     ['Bold or Java type, and count per ounce.', 'Aflatoxin limit: the EU is strict.', 'Moisture.', 'Blanched or with skin.'],
@@ -247,11 +250,13 @@ export const OTHER_GUIDES = {
   'flax-seeds': g(
     [
       ['Flax seeds (this page)', 'Alsi: whole, roasted or milled; at least 38% oil.', 'Bakery, cereals and oil.'],
+      ['Chia seeds', 'Smaller; used whole, no milling needed.', 'Puddings, bars and drinks.', 'chia-seeds'],
       ['Garden cress seeds', 'Small, red; swell in water.', 'Drinks and sweets.', 'garden-cress-seeds'],
       ['Basil seeds', 'Swell in water.', 'Falooda and drinks.', 'basil-seeds'],
+      ['Flaxseed powder', 'Whole seed, milled.', 'Baking mixes and smoothies.', 'flaxseed-powder'],
     ],
-    null,
-    ['Whole, roasted or milled: milled flax has a shorter shelf life.', 'Purity.', 'Oil content, for pressers.'],
+    [['Sowing', 'October–November.'], ['Harvest', 'February–March.']],
+    ['Whole, roasted or milled: milled flax has a shorter shelf life.', 'Purity.', 'Oil content, for pressers.', 'Hydrogen cyanide test, for the EU.'],
   ),
   'cottonseed-meal': g(
     [
@@ -259,8 +264,8 @@ export const OTHER_GUIDES = {
       ['Mustard meal', 'De-oiled meal or cake.', 'Cattle feed and fertiliser.', 'mustard-meal'],
       ['Soybean meal', '46–48% protein.', 'Poultry too.', 'soybean-meal'],
     ],
-    null,
-    ['Protein and fibre: hulls lower the protein.', 'Free gossypol limit, for non-cattle feed.', 'Oil left in the cake.'],
+    [['Crushing season', 'About November–April, after the cotton harvest.']],
+    ['Protein and fibre: hulls lower the protein.', 'Free gossypol limit, for non-cattle feed.', 'Oil left in the cake.', 'Aflatoxin limit of your market.'],
   ),
   'mustard-meal': g(
     [
@@ -268,8 +273,8 @@ export const OTHER_GUIDES = {
       ['Cottonseed meal', 'At least 38% protein.', 'Dairy cattle.', 'cottonseed-meal'],
       ['Mustard powder', 'Food grade.', 'Sauces and pickles.', 'mustard-powder'],
     ],
-    null,
-    ['De-oiled meal or expeller cake.', 'Protein.', 'Feed or fertiliser use.'],
+    [['Seed harvest', 'February–March; crushing is busiest from March.']],
+    ['De-oiled meal or expeller cake.', 'Protein.', 'Feed or fertiliser use.', 'Oil (about 1%) and sand and silica (2.5% or less).', 'Glucosinolates, which limit the share in poultry and pig feed.'],
   ),
   'other-oilseed-meals': g(
     [
@@ -277,8 +282,112 @@ export const OTHER_GUIDES = {
       ['Soybean meal', 'The benchmark protein meal.', 'Fixed poultry rations.', 'soybean-meal'],
       ['Groundnut cake', 'At least 45% protein.', 'Cattle and poultry.', 'groundnut-cake'],
     ],
+    [['After the monsoon crop', 'Groundnut, sesame and niger are crushed from about November.'], ['After the winter crop', 'Safflower and linseed are crushed from about March.']],
+    ['Protein of the meal you name.', 'Oil and fibre.', 'Lot size: some meals come in part loads.', 'Aflatoxin, above all in groundnut meal.'],
+  ),
+  // ── Seeds and nuts added in the batch 5 audit ──
+  'java-peanuts': g(
+    [
+      ['Java peanuts (this page)', 'Small, round, light-pink kernels.', 'Coated nuts, sweets and peanut butter.'],
+      ['Bold peanuts', 'Larger, longer, reddish.', 'Whole salted nuts.', 'bold-peanuts'],
+      ['Blanched peanuts', 'Skin removed.', 'Peanut butter and sauces.', 'blanched-peanuts'],
+      ['Roasted peanuts', 'Ready to eat.', 'Snack packs.', 'roasted-peanuts'],
+    ],
+    [['Main crop', 'Dug September–November, about three-quarters of the year’s supply.'], ['Summer crop', 'April–June.'], ['Best time to book', 'November–January, when new-crop kernels are dry and plentiful.']],
+    ['Count per ounce, on the lot and not only on the offer.', 'Aflatoxin limit of your market.', 'Moisture of 7% or less.', 'Splits, shrivelled and sprouted kernels.'],
+  ),
+  'bold-peanuts': g(
+    [
+      ['Bold peanuts (this page)', 'Large, long, red-skinned kernels.', 'Salted whole nuts, mixes and chocolate.'],
+      ['Java peanuts', 'Small, round, pink.', 'Coated nuts and sweets.', 'java-peanuts'],
+      ['Blanched peanuts', 'Skin removed.', 'Peanut butter and sauces.', 'blanched-peanuts'],
+      ['Raw groundnuts', 'Both types, and in shell.', 'Buyers comparing types.', 'raw-groundnuts'],
+    ],
+    [['Main crop', 'Dug September–November, about three-quarters of the year’s supply.'], ['Summer crop', 'April–June.'], ['Best time to book', 'November–January, when new-crop kernels are dry and plentiful.']],
+    ['Count per ounce: a lower number is a larger nut.', 'Aflatoxin limit of your market.', 'Share of splits and broken kernels.', 'Taste: roast a sample before a large order.'],
+  ),
+  'blanched-peanuts': g(
+    [
+      ['Blanched peanuts (this page)', 'Raw, skinless, whole or split.', 'Peanut butter, coated nuts and sauces.'],
+      ['Java peanuts', 'Raw, with skin.', 'Buyers who blanch themselves.', 'java-peanuts'],
+      ['Roasted peanuts', 'Cooked, ready to eat.', 'Snacks.', 'roasted-peanuts'],
+      ['Cashew kernels', 'A tree nut; creamy.', 'Premium mixes and pastes.', 'cashew-kernels'],
+    ],
+    [['Main crop', 'Dug September–November, about three-quarters of the year’s supply.'], ['Summer crop', 'April–June.'], ['Best time to book', 'November–January, when new-crop kernels are dry and plentiful.']],
+    ['Whole or split.', 'Skins and hearts left in the lot.', 'Aflatoxin limit of your market.', 'Vacuum packing, because the bare kernel turns stale faster.'],
+  ),
+  'roasted-peanuts': g(
+    [
+      ['Roasted peanuts (this page)', 'Dry- or oil-roasted, plain or flavoured.', 'Retail snacks and catering.'],
+      ['Blanched peanuts', 'Raw, skinless.', 'Factories that roast.', 'blanched-peanuts'],
+      ['Roasted chana', 'A pulse; lower in fat.', 'Nut-free style snacks.', 'roasted-chana'],
+      ['Makhana', 'Light, popped seeds.', 'Low-weight snack packs.', 'makhana'],
+    ],
+    [['Raw nuts', 'New crop from October; roasting runs all year.'], ['Best time to order', 'Close to your sales date: roasted nuts lose freshness first.']],
+    ['Roast shade, against a sealed sample.', 'Dry-roasted or fried, and the oil used.', 'Salt and flavour, with allergen wording.', 'Vacuum or nitrogen packing.', 'Shelf life left on arrival.'],
+  ),
+  'flaxseed-powder': g(
+    [
+      ['Flaxseed powder (this page)', 'Whole seed, milled with its oil.', 'Baking mixes, smoothies and cereals.'],
+      ['Flax seeds', 'Whole; keep longer.', 'Seeded bread, pressing and own milling.', 'flax-seeds'],
+      ['Psyllium husk powder', 'Thickens far more.', 'Gluten-free dough and fibre mixes.', 'psyllium-husk-powder'],
+      ['Chia seeds', 'Used whole; no milling needed.', 'Puddings and drinks.', 'chia-seeds'],
+    ],
+    [['Seed harvest', 'February–March. Powder is milled to order, close to shipment.']],
+    ['Milling date.', 'Smell and taste: fresh flax is nutty, not bitter or fishy.', 'Fineness.', 'Sealed, dark packing.', 'Hydrogen cyanide test, for the EU.'],
+  ),
+  'roasted-sesame-seeds': g(
+    [
+      ['Roasted hulled white', 'Light, golden and even.', 'Buns, sushi and salads.'],
+      ['Roasted natural', 'Skin on; stronger taste.', 'Seasoning blends and snacks.'],
+      ['Roasted black', 'Dark and nutty.', 'Japanese and Korean seasoning.'],
+      ['Hulled white sesame', 'Raw.', 'Baking and tahini.', 'hulled-white-sesame'],
+      ['Black sesame', 'Raw, unhulled.', 'Pastes and own roasting.', 'black-sesame'],
+    ],
+    [['Raw seed', 'New crop from October and again from May; roasting runs all year.']],
+    ['Roast shade, against a sealed sample.', 'Moisture of 5% or less.', 'Salmonella test after roasting.', 'Sesame allergen statement on the label.'],
+  ),
+  'chia-seeds': g(
+    [
+      ['Chia seeds (this page)', 'Grey-black mix, or white.', 'Cereal, bars, puddings and bakery.'],
+      ['Basil seeds (sabja)', 'Jet black; swell in minutes; always soaked.', 'Falooda and drinks.', 'basil-seeds'],
+      ['Flax seeds', 'Larger, flat; best milled.', 'Bread and cereals.', 'flax-seeds'],
+      ['Garden cress seeds', 'Small, reddish, peppery.', 'Laddoo and drinks.', 'garden-cress-seeds'],
+    ],
+    [['Sowing', 'October.'], ['Harvest', 'February–March.'], ['Best time to book', 'March–May, straight after arrivals.']],
+    ['Purity, and brown unripe seed.', 'Swelling: soak a sample for 20 minutes.', 'Moisture of 11.5% or less, the Indian limit.', 'Country of origin, in writing.', 'Novel-food labelling, for the EU.'],
+  ),
+  'pumpkin-seeds': g(
+    [
+      ['Pumpkin seeds (this page)', 'Green kernels or in shell.', 'Bakery, granola and snacks.'],
+      ['Sunflower seeds', 'Smaller, pale kernels; lower cost.', 'Bread and bird food.', 'sunflower-seeds'],
+      ['Watermelon seeds', 'White kernels.', 'Gravies and Indian sweets.', 'watermelon-seeds'],
+      ['Cashew kernels', 'A tree nut.', 'Premium mixes.', 'cashew-kernels'],
+    ],
     null,
-    ['Protein of the meal you name.', 'Oil and fibre.', 'Lot size: some meals come in part loads.'],
+    ['Country of origin, in writing.', 'Shine-skin or GWS (grown without shell).', 'Share of broken kernels.', 'Fresh smell; oily or bitter kernels are old.', 'Aflatoxin and pesticide tests for your market.'],
+  ),
+  'watermelon-seeds': g(
+    [
+      ['Shelled kernels (magaz)', 'White and flat, 99% purity.', 'Gravies, sweets and thandai.'],
+      ['Seeds in shell', 'Black or brown.', 'Roasted and salted snack.'],
+      ['Pumpkin seeds', 'Green kernels.', 'Bakery and granola.', 'pumpkin-seeds'],
+      ['Cashew kernels', 'Richer and dearer.', 'Premium gravies.', 'cashew-kernels'],
+    ],
+    null,
+    ['Kernel or in shell.', 'White colour, with few brown or broken kernels.', 'Bitter taste, which shows old stock.', 'Moisture of 7% or less.'],
+  ),
+  'cashew-kernels': g(
+    [
+      ['W180 and W210', '170–180 and 200–210 kernels a pound.', 'Gift boxes and premium snacks.'],
+      ['W240', '220–240 a pound.', 'Premium retail packs.'],
+      ['W320', '300–320 a pound; the most traded grade.', 'Everyday retail and roasting.'],
+      ['W450 and W500', '400–500 a pound.', 'Value packs, cooking and mixes.'],
+      ['Splits, LWP, SWP and BB', 'Halves and pieces.', 'Sweets, gravies, bakery and ice cream.'],
+      ['Blanched peanuts', 'A legume; much lower cost.', 'Pastes and coated nuts.', 'blanched-peanuts'],
+    ],
+    [['Indian raw-nut harvest', 'February–May. Shelling runs all year, also on imported raw nuts.']],
+    ['Grade by count, with the share of broken kernels.', 'Country where the nut was grown.', 'Moisture of 5% or less.', 'Scorched, spotted or insect-damaged kernels.', 'Tin or vacuum pouch, and gas flushing.'],
   ),
   // ── Seeds and superfoods ──
   'basil-seeds': g(
@@ -287,9 +396,10 @@ export const OTHER_GUIDES = {
       ['Garden cress seeds', 'Reddish-brown; also form a gel.', 'Gulf and Indian traditional food.', 'garden-cress-seeds'],
       ['Psyllium husk', 'Swells far more, no crunch.', 'Fibre products and baking.', 'psyllium-husk'],
       ['Flax seeds', 'Larger; need milling.', 'Bakery.', 'flax-seeds'],
+      ['Chia seeds', 'Grey, white and brown; also eaten dry.', 'Cereal, bars and puddings.', 'chia-seeds'],
     ],
-    null,
-    ['Swelling: soak a sample in water.', 'Black colour and purity.', 'Microbiology, for ready-to-drink makers.'],
+    [['Harvest', 'About October–January.']],
+    ['Swelling: soak a sample in water.', 'Black colour and purity.', 'Microbiology, for ready-to-drink makers.', 'Novel-food rules, for the EU.'],
   ),
   'garden-cress-seeds': g(
     [
@@ -297,17 +407,18 @@ export const OTHER_GUIDES = {
       ['Basil seeds', 'Black; milder taste.', 'Falooda.', 'basil-seeds'],
       ['Flax seeds', 'Brown, larger.', 'Bakery.', 'flax-seeds'],
     ],
-    null,
-    ['Purity.', 'Moisture.', 'Even colour.'],
+    [['Harvest', 'February–March, from the winter crop.']],
+    ['Purity.', 'Moisture.', 'Even colour.', 'Sand and dust.', 'Germination, for sprouting.'],
   ),
   'amaranth-seeds': g(
     [
       ['Amaranth (this page)', 'Rajgira: tiny, pale, gluten-free.', 'Popped grain, flour and fasting food.'],
       ['White quinoa', 'Larger; cooks like rice.', 'Salads and bowls.', 'white-quinoa'],
       ['Buckwheat', 'Three-sided grain.', 'Flour and noodles.', 'buckwheat'],
+      ['Amaranth flour', 'Milled rajgira.', 'Fasting food and gluten-free baking.', 'rajgira-flour'],
     ],
-    null,
-    ['Purity: sand is hard to remove from tiny seed.', 'Popping quality.', 'Colour.'],
+    [['Winter crop', 'Sown October–November and harvested March–April in Gujarat and Rajasthan.'], ['Hill crop', 'Harvested in autumn in the Himalayan states.']],
+    ['Purity: sand is hard to remove from tiny seed.', 'Popping quality.', 'Colour.', 'Moisture of 12% or less, the Indian limit.'],
   ),
   'white-quinoa': g(
     [
@@ -315,8 +426,8 @@ export const OTHER_GUIDES = {
       ['Red quinoa', 'Firmer and nuttier.', 'Salads.', 'red-quinoa'],
       ['Amaranth', 'Much smaller.', 'Popping and porridge.', 'amaranth-seeds'],
     ],
-    null,
-    ['Saponin left after washing.', 'Purity and stones.', 'Organic or conventional.'],
+    [['Sowing', 'October–November.'], ['Harvest', 'February–March.'], ['Best time to book', 'March–May, straight after arrivals.']],
+    ['Saponin left after washing.', 'Purity and stones.', 'Organic or conventional.', 'Moisture of 12% or less, the Indian limit.'],
   ),
   'red-quinoa': g(
     [
@@ -324,8 +435,8 @@ export const OTHER_GUIDES = {
       ['White quinoa', 'Softer and milder.', 'Everyday use.', 'white-quinoa'],
       ['Brown rice', 'Lower-cost whole grain.', 'Bowls.', 'brown-rice'],
     ],
-    null,
-    ['Colour purity.', 'Saponin left after washing.', 'Smaller supply than white.'],
+    [['Sowing', 'October–November.'], ['Harvest', 'February–March.'], ['Best time to book', 'March–May, straight after arrivals.']],
+    ['Colour purity.', 'Saponin left after washing.', 'Smaller supply than white.', 'Gluten test, if your label says gluten-free.'],
   ),
   makhana: g(
     [
@@ -333,8 +444,8 @@ export const OTHER_GUIDES = {
       ['Snacks and namkeen', 'Flavoured, ready-packed snacks.', 'Retail shelves.', 'snacks-namkeen'],
       ['Roasted chana', 'Denser and lower cost.', 'Protein snacks.', 'roasted-chana'],
     ],
-    null,
-    ['Suta size.', 'White colour and few hard shells.', 'Raw or roasted.', 'Freight: puffs are light and fill the container first.'],
+    [['Harvest', 'About August–October, from the ponds of north Bihar.'], ['Best time to book', 'October–January, when fresh puffs are plentiful.']],
+    ['Suta size.', 'White colour and few hard shells.', 'Raw or roasted.', 'Freight: puffs are light and fill the container first.', 'Moisture: soft puffs have taken up damp.'],
   ),
   'moringa-seeds': g(
     [
@@ -342,8 +453,8 @@ export const OTHER_GUIDES = {
       ['Moringa leaf powder', 'Milled dried leaf.', 'Food and supplements.', 'moringa-leaf-powder'],
       ['Mucuna seeds', 'A different medicinal seed.', 'Extraction.', 'mucuna-seeds'],
     ],
-    null,
-    ['In shell or kernel.', 'Germination, for planting.', 'Oil content, for pressing.'],
+    [['Main pod season', 'About March–August in South India.']],
+    ['In shell or kernel.', 'Germination, for planting.', 'Oil content, for pressing.', 'Age of the seed: germination falls within a year.'],
   ),
   'wheatgrass-powder': g(
     [
@@ -351,7 +462,7 @@ export const OTHER_GUIDES = {
       ['Moringa leaf powder', 'From tree leaves; 20–28% protein.', 'Smoothies and food.', 'moringa-leaf-powder'],
       ['Spirulina', 'A blue-green alga, not a grass.', 'Tablets.'],
     ],
-    null,
+    [['Field crop', 'Cut in winter, about December–February. Indoor trays are cut all year.']],
     ['Green colour, which shows gentle drying.', 'Mesh.', 'Organic certificate, if your label claims it.', 'Microbiology and heavy-metal tests.'],
   ),
   // ── Coconut ──
@@ -436,8 +547,8 @@ export const OTHER_GUIDES = {
       ['Green raisins', 'Green; 250–450 count per 100 g.', 'Snack and gift packs.', 'green-raisins'],
       ['Black raisins', 'Sun-dried; seedless or seeded.', 'Sweets and retail.', 'black-raisins'],
     ],
-    null,
-    ['Colour and size.', 'Sulphur dioxide limit and label rule in your country.', 'Moisture and stems.', 'Carton size.'],
+    [['Grape harvest and drying', 'January–April in Maharashtra and Karnataka.'], ['Best time to book', 'March–June, when colour is freshest. Later lots come from cold storage.']],
+    ['Colour and size.', 'Sulphur dioxide limit and label rule in your country.', 'Moisture and stems.', 'Carton size.', 'Moisture of 15% or less, the Indian limit.'],
   ),
   'green-raisins': g(
     [
@@ -445,26 +556,28 @@ export const OTHER_GUIDES = {
       ['Golden raisins', 'Bright golden.', 'Bakery.', 'golden-raisins'],
       ['Other raisin grades', 'Mixed and value grades.', 'Manufacturing.', 'other-raisin-grades'],
     ],
-    null,
-    ['Count per 100 g: 250–320 or 320–450.', 'Even green colour.', 'Moisture and stems.'],
+    [['Grape harvest and drying', 'January–April in Maharashtra and Karnataka.'], ['Best time to book', 'March–June, when colour is freshest. Later lots come from cold storage.']],
+    ['Count per 100 g: 250–320 or 320–450.', 'Even green colour.', 'Moisture and stems.', 'Sulphur dioxide figure, if your market sets a limit.'],
   ),
   'black-raisins': g(
     [
       ['Black raisins (this page)', 'Sun-dried dark grapes.', 'Retail, sweets and bakery.'],
       ['Golden raisins', 'Treated to stay golden.', 'Light-coloured baking.', 'golden-raisins'],
       ['Green raisins', 'Green and sweet.', 'Snack packs.', 'green-raisins'],
+      ['Munakka', 'Large dried grape with seeds.', 'Indian sweets and Ayurvedic products.'],
     ],
-    null,
-    ['Seedless or with seeds.', 'Size and moisture.', 'Stems and sand.'],
+    [['Grape harvest and drying', 'January–April in Maharashtra and Karnataka.'], ['Best time to book', 'March–June, when colour is freshest. Later lots come from cold storage.']],
+    ['Seedless or with seeds.', 'Size and moisture.', 'Stems and sand.', 'Moisture of 15% or less, the Indian limit.'],
   ),
   'other-raisin-grades': g(
     [
       ['Other raisin grades (this page)', 'Mixed colours, small sizes and value grades.', 'Bakeries and food factories.'],
       ['Green raisins', 'Graded by count.', 'Retail.', 'green-raisins'],
       ['Golden raisins', 'Graded by colour.', 'Visible fruit in baking.', 'golden-raisins'],
+      ['Black raisins', 'Dark, no sulphur added.', 'Fruit cake and clean labels.', 'black-raisins'],
     ],
-    null,
-    ['Colour mix and size range you accept.', 'Moisture.', 'Cleaning: hand-sorted or machine.'],
+    [['Grape harvest and drying', 'January–April in Maharashtra and Karnataka.'], ['Best time to book', 'March–June, when colour is freshest. Later lots come from cold storage.']],
+    ['Colour mix and size range you accept.', 'Moisture.', 'Cleaning: hand-sorted or machine.', 'Sulphur dioxide and ochratoxin A tests.'],
   ),
   // ── Jaggery ──
   'jaggery-blocks': g(

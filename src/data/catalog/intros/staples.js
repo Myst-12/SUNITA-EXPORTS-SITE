@@ -168,6 +168,17 @@ export const INTROS_STAPLES = {
   'dehydrated-coriander-leaves': 'Dehydrated coriander leaves, also called dried cilantro, are the washed and dried green leaf of coriander, sold as flakes or powder for soups, noodles, rice mixes and dips.',
   'dehydrated-okra': 'Dehydrated okra is young bhindi cut into rings and air-dried, for stews, curries, soup mixes and ready meals. Okra powder is used to thicken.',
   'bitter-gourd-powder': 'Bitter gourd (karela) powder is dried green bitter melon milled to 60–100 mesh, for supplement, herbal tea and Ayurvedic product makers.',
+  // Seeds and nuts
+  'java-peanuts': 'Java peanuts are India’s small, round, pink-skinned groundnut kernels, a Spanish type grown mainly in Gujarat. Coated-nut, sweet, chikki and peanut-butter makers buy them by count per ounce, moisture and aflatoxin limit.',
+  'bold-peanuts': 'Bold peanuts are India’s large, long groundnut kernels with a red skin, close to the runner and Virginia types. Snack brands, nut packers and chocolate makers buy them by count per ounce, moisture and aflatoxin limit.',
+  'blanched-peanuts': 'Blanched peanuts are raw groundnut kernels with the red skin removed, supplied whole, split or chopped. Peanut-butter, snack, sauce and bakery makers specify count or split, leftover skin, moisture and aflatoxin.',
+  'roasted-peanuts': 'Roasted peanuts are supplied with or without skin, in shell or as splits, plain, salted or spiced. Snack brands, caterers and food factories specify roast shade, salt, moisture, aflatoxin and pack.',
+  'flaxseed-powder': 'Flaxseed powder is whole flax (alsi, linseed) milled with its oil, raw or lightly roasted. Bakery, cereal and health-food brands specify fineness, moisture, freshness and sealed packing.',
+  'roasted-sesame-seeds': 'Roasted sesame seeds are hulled white, natural or black sesame roasted until nutty and dry. Bakeries, sushi and salad makers, and seasoning brands specify roast shade, purity, moisture and microbiology.',
+  'chia-seeds': 'Chia seeds are the small seeds of Salvia hispanica, a mint-family plant. They hold many times their weight in water and form a gel. Health-food, cereal, bakery and drink brands specify purity, colour, moisture and microbiology.',
+  'pumpkin-seeds': 'Pumpkin seeds are supplied as green kernels (pepitas) and in shell, raw or roasted. Bakery, granola, bar and snack makers specify kernel grade, share of broken pieces, moisture and country of origin.',
+  'watermelon-seeds': 'Watermelon seeds are supplied as white shelled kernels, called magaz in India, and as black seeds in shell. Indian sweet and gravy makers, namkeen brands and seed roasters specify purity, colour, moisture and broken pieces.',
+  'cashew-kernels': 'Cashew kernels (kaju) are shelled, peeled and graded in India by colour, count per pound and breakage. Snack brands, sweet makers, bakeries and retailers specify grade, origin, moisture and vacuum or tin packing.',
   // Coconut
   'desiccated-coconut': 'Desiccated coconut is dried, shredded coconut meat from Kerala, Tamil Nadu and Karnataka, sold in fine and medium grades, high or low fat. Bakeries and confectioners specify whiteness, moisture, free fatty acid and microbiology.',
   'dry-copra': 'Dry copra is dried coconut kernel, sold as edible ball copra for cooking and sweets, and as milling copra for coconut oil. Buyers specify moisture, oil content and colour.',

@@ -130,10 +130,10 @@ export const categoryList = [
     shortName: 'Oilseeds',
     image: '/images/catalog/categories/oilseeds.webp',
     description:
-      'Hulled and natural white sesame, black sesame, groundnuts, mustard seeds and soybeans, plus oilseed meals and de-oiled cakes for feed manufacturers.',
+      'Hulled, natural, black and roasted sesame; Java, Bold, blanched and roasted peanuts; soybeans, flax, niger, sunflower and safflower seeds; and oilseed meals and de-oiled cakes for feed manufacturers.',
     metaTitle: 'Sesame, Groundnut & Oilseeds Range',
     metaDescription:
-      'Hulled white sesame, natural sesame, black sesame, raw groundnuts, soybeans, cottonseed meal and mustard meal exported from India.',
+      'Hulled, natural, black and roasted sesame, Java and Bold peanuts, blanched peanuts, soybeans, flax, niger and safflower seeds, and oilseed meals from India.',
     subcategories: [
       { slug: 'sesame-seeds', name: 'Sesame Seeds' },
       { slug: 'groundnuts-other-oilseeds', name: 'Groundnuts & Other Oilseeds' },
@@ -158,10 +158,10 @@ export const categoryList = [
     shortName: 'Superfoods',
     image: '/images/catalog/categories/superfoods-functional-seeds.webp',
     description:
-      'Psyllium seeds, husk and husk powder, moringa seeds and leaf powder, basil seeds, white and red quinoa and amaranth — ingredients for health-food, supplement and beverage brands.',
+      'Psyllium seeds, husk and husk powder, moringa seeds and leaf powder, chia, basil, garden cress, pumpkin and watermelon seeds, makhana, quinoa and amaranth for health-food, supplement and beverage brands.',
     metaTitle: 'Psyllium, Moringa & Superfood Seeds Range',
     metaDescription:
-      'Psyllium husk (85–99% purity) and powder, moringa leaf powder and seeds, basil seeds, quinoa and amaranth exported from India in bulk.',
+      'Psyllium husk (85–99% purity) and powder, moringa powder, chia, basil and pumpkin seeds, makhana, quinoa and amaranth exported from India in bulk.',
     subcategories: [
       { slug: 'psyllium-products', name: 'Psyllium Products' },
       { slug: 'moringa-functional-seeds', name: 'Moringa & Functional Seeds' },
@@ -238,15 +238,18 @@ export const categoryList = [
   },
   {
     slug: 'raisins',
-    name: 'Raisins',
-    shortName: 'Raisins',
+    name: 'Raisins & Cashew Nuts',
+    shortName: 'Raisins & Cashews',
     image: '/images/catalog/categories/raisins.webp',
     description:
-      'Green, golden and black raisins from Sangli, Nashik and Vijayapura, graded by size, colour and moisture for retail, bakery and confectionery buyers.',
-    metaTitle: 'Indian Raisins: Green, Golden & Black',
+      'Green, golden and black raisins from Sangli, Nashik and Vijayapura, and cashew kernels from W180 to pieces, graded by size and colour for retail, bakery and confectionery buyers.',
+    metaTitle: 'Indian Raisins & Cashew Nuts: Grades & Specs',
     metaDescription:
-      'Exporter of Indian green raisins, golden raisins and black raisins from Sangli and Nashik, graded and packed in 10–15 kg cartons or retail packs.',
-    subcategories: [{ slug: 'raisin-products', name: 'Raisin Products' }],
+      'Indian green, golden and black raisins and cashew kernels (W180, W240, W320, splits and pieces), graded and packed in cartons, tins or retail packs.',
+    subcategories: [
+      { slug: 'raisin-products', name: 'Raisin Products' },
+      { slug: 'cashew-kernels', name: 'Cashew Nuts' },
+    ],
   },
   {
     slug: 'private-label-oem',
