@@ -1,6 +1,7 @@
 // "How it compares" guides for feed, seeds, coconut, coffee, raisins, jaggery, gums and herbs. Facts repeat the product pages.
 // Harvest months for soybean, groundnut, niger, safflower, sunflower and bajra: Agriculture Ministry crop calendar. No `season`
 // means no source was found: do not add months from memory.
+// Mustard oil: FDA Import Alert 26-04.
 import { g } from './buyingGuidesMore';
 
 export const OTHER_GUIDES = {
@@ -1045,5 +1046,217 @@ export const OTHER_GUIDES = {
     ],
     null,
     ['Food-contact and pressure-cooker safety rules in your country.', 'Steel grade and thickness.', 'Induction base or not.', 'Weight and carton size.'],
+  ),
+  'packaged-atta-flours': g(
+    [
+      ['Packaged flours (this page)', 'Atta, besan, maida, sooji and millet flours in 1–20 kg packs.', 'Indian grocers and supermarkets.'],
+      ['Chakki atta', 'Stone-ground whole wheat in bulk.', 'Repackers and bakeries.', 'chakki-atta'],
+      ['Besan', 'Gram flour in bulk.', 'Snack makers.', 'besan'],
+      ['Packaged rice and staples', 'Rice, poha and sabudana.', 'The same grocery order.', 'packaged-rice-staples'],
+    ],
+    null,
+    ['Milling date and shelf life left on arrival.', 'Gluten and allergen wording on the label.', 'Pack size: 1 kg for shelves, 10–20 kg for families and restaurants.', 'Indian brand or your own label.', 'Insect-proof, moisture-proof packing.'],
+  ),
+  'packaged-rice-staples': g(
+    [
+      ['Packaged rice and staples (this page)', 'Basmati, non-basmati, poha and sabudana in retail bags.', 'Indian grocers and supermarkets.'],
+      ['1121 basmati', 'Extra-long grain in bulk.', 'Basmati importers and repackers.', '1121-basmati-rice'],
+      ['Sona masuri', 'Everyday rice in bulk.', 'Importers with their own brand.', 'sona-masuri-rice'],
+      ['Packaged pulses and dals', 'Dal in 500 g–5 kg packs.', 'The same shelf.', 'packaged-pulses-dals'],
+    ],
+    null,
+    ['Rice variety printed on the bag.', 'Pesticide residue limits for rice in your market.', 'Bag type and pack size.', 'Weight: rice is dense, so plan the load by weight.', 'Export rules on rice at the time of order.'],
+  ),
+  'packaged-pulses-dals': g(
+    [
+      ['Packaged dals (this page)', 'Toor, moong, urad, chana and masoor in 500 g–5 kg packs.', 'Grocery shelves.'],
+      ['Toor dal', 'Split pigeon peas in bulk.', 'Repackers.', 'split-toor-dal'],
+      ['Chana dal', 'Split chickpeas in bulk.', 'Repackers and snack makers.', 'chana-dal'],
+      ['Packaged flours', 'Atta and besan.', 'The same grocery order.', 'packaged-atta-flours'],
+    ],
+    null,
+    ['Which dals, and how many cartons of each.', 'Polished or unpolished.', 'Label language.', 'Clean, insect-free packs and the packing date.'],
+  ),
+  'packaged-spices-masalas': g(
+    [
+      ['Packaged spices and masalas (this page)', 'Ground spices, whole spices and ready masalas in retail packs.', 'Indian and ethnic grocery stores.'],
+      ['Garam masala', 'Bulk blend.', 'Food makers and own-label packers.', 'garam-masala'],
+      ['Turmeric powder', 'Bulk ground spice.', 'Own-label packers.', 'turmeric-powder'],
+      ['Ready-to-eat and instant food', 'Pouches and mixes.', 'Quick meals.', 'ready-to-eat-instant-food'],
+    ],
+    null,
+    ['Residue and ethylene oxide rules in your market: ask for the test report.', 'Label language and allergen wording, such as mustard.', 'Shelf life left on arrival.', 'Brand and pack-size mix.'],
+  ),
+  'biscuits-bakery': g(
+    [
+      ['Biscuits and bakery (this page)', 'Biscuits, cookies, rusk and toast in master cartons.', 'Everyday grocery sale.'],
+      ['Sweets and confectionery', 'Mithai in tins, candies and toffees.', 'Festivals and gifts.', 'sweets-confectionery'],
+      ['Snacks and namkeen', 'Bhujia, sev and chips.', 'Savoury shelf.', 'snacks-namkeen'],
+      ['Tea and instant drinks', 'Leaf, CTC and tea bags.', 'Hot-drinks shelf.', 'tea-instant-beverages'],
+    ],
+    null,
+    ['Production date on every carton.', 'Breakage: carton strength and stacking height.', 'Wheat, milk and nut allergen wording.', 'Carton volume, because biscuits are light.', 'Melting, for cream and chocolate lines.'],
+  ),
+  'sweets-confectionery': g(
+    [
+      ['Sweets and confectionery (this page)', 'Mithai in tins, candies and toffees.', 'Indian stores and festivals.'],
+      ['Mukhwas and candies', 'Saunf, goli and mouth fresheners.', 'Counter sale.', 'mukhwas-confectionery'],
+      ['Biscuits and bakery', 'Cookies and rusk.', 'Everyday sale.', 'biscuits-bakery'],
+      ['Jaggery chikki', 'Nut and jaggery bar.', 'Snack shelf.', 'jaggery-chikki'],
+    ],
+    null,
+    ['Shelf life in days: short-life sweets are ordered close to dispatch.', 'Milk content: dairy import rules may apply.', 'Festival date, counted back from arrival.', 'Food colours allowed in your country.'],
+  ),
+  'pickles-chutneys': g(
+    [
+      ['Pickles and chutneys (this page)', 'Mango, lime, mixed and regional; jars and pouches.', 'Indian meals.'],
+      ['Sauces and condiments', 'Ketchup, pastes and Indian-Chinese sauces.', 'Retail and food service.', 'sauces-condiments'],
+      ['Papad and traditional foods', 'Papad, fryums and khakhra.', 'The same meal and shelf.', 'papad-traditional-foods'],
+      ['Mango ginger', 'Dried rhizome with a raw-mango aroma.', 'Pickle makers.', 'mango-ginger'],
+    ],
+    null,
+    ['Glass jar or pouch: breakage against shelf look.', 'Oil leakage: ask for sealed caps and lined cartons.', 'Type of oil on the label, as some countries have rules on mustard oil.', 'Salt, acidity and preservative rules.', 'Shelf life on arrival.'],
+  ),
+  'papad-traditional-foods': g(
+    [
+      ['Papad and traditional foods (this page)', 'Papad, appalam, fryums and khakhra.', 'Indian grocers and restaurants.'],
+      ['Snacks and namkeen', 'Ready to eat.', 'Impulse sale.', 'snacks-namkeen'],
+      ['Pickles and chutneys', 'Jars and pouches.', 'The same meal.', 'pickles-chutneys'],
+      ['Makhana and healthy snacks', 'Roasted and flavoured.', 'Lighter snack shelf.', 'makhana-healthy-snacks'],
+    ],
+    null,
+    ['Ready to cook or ready to eat.', 'Breakage in thin papad.', 'Size and count per pack.', 'Moisture-proof packing.'],
+  ),
+  'tea-instant-beverages': g(
+    [
+      ['Loose leaf and CTC tea', 'Popular Indian brands in retail packs.', 'Homes and Indian grocers.'],
+      ['Tea bags and instant mixes', 'Single cups.', 'Offices, hotels and supermarkets.'],
+      ['Green tea leaves', 'Loose leaf or tea-bag cut in bulk.', 'Tea brands.', 'green-tea-leaves'],
+      ['Tea masala', 'Spice mix for chai.', 'Sold with tea.', 'tea-masala'],
+      ['Packaged coffee', 'Filter and instant.', 'The same shelf.', 'packaged-coffee'],
+    ],
+    null,
+    ['Pesticide residue limits for tea in your market.', 'Milk or sugar in instant mixes: check the import rules.', 'Packing date and airtight inner bags.', 'Brand and pack-size mix.'],
+  ),
+  'packaged-coffee': g(
+    [
+      ['Filter coffee powder', 'Ground coffee, pure or blended with chicory.', 'Homes and restaurants.'],
+      ['Instant coffee', 'Jars and pouches.', 'Grocers, offices and hotels.'],
+      ['Ground coffee', 'Bulk ground coffee.', 'Own-label packers.', 'ground-coffee'],
+      ['Roasted coffee beans', 'Bulk beans.', 'Cafés and roasters.', 'roasted-coffee-beans'],
+    ],
+    null,
+    ['Chicory percentage on the label.', 'Roast and packing date.', 'Jar or pouch: weight and breakage.', 'Barrier packing that keeps the aroma.'],
+  ),
+  beverages: g(
+    [
+      ['Beverages (this page)', 'Soft drinks, juices, syrups and sharbats.', 'Indian grocers and restaurants.'],
+      ['Tea and instant drinks', 'Dry packs, much lighter to ship.', 'Hot drinks shelf.', 'tea-instant-beverages'],
+      ['Basil seeds (sabja)', 'Swell in water.', 'Falooda and sharbat.', 'basil-seeds'],
+      ['Ready-to-eat food', 'Pouches and mixes.', 'The same order.', 'ready-to-eat-instant-food'],
+    ],
+    null,
+    ['Weight: liquids are heavy, so plan the load by weight.', 'Ready drink or concentrate.', 'Colours, sweeteners and caffeine rules in your country.', 'Deposit or recycling marks on cans and bottles.', 'Frost and heat on the route.'],
+  ),
+  'dairy-products': g(
+    [
+      ['Shelf-stable dairy (this page)', 'Ghee, milk powder and condensed milk.', 'Countries that allow Indian dairy.'],
+      ['Cooking oils and ghee', 'Vegetable oils, plus ghee.', 'Buyers who cannot import dairy can take the oils.', 'cooking-oils-ghee'],
+      ['Sweets and confectionery', 'Mithai in tins; may contain milk.', 'Festival sale.', 'sweets-confectionery'],
+      ['Tea and instant drinks', 'Leaf, CTC and tea bags.', 'Sold with milk powder.', 'tea-instant-beverages'],
+    ],
+    null,
+    ['Import permission for Indian dairy: check this first.', 'Veterinary health certificate, where your country asks for one.', 'Cow or buffalo ghee on the label.', 'Shelf life on arrival, and tin or jar.'],
+  ),
+  jaggery: g(
+    [
+      ['Jaggery balls and powder (this page)', 'Unrefined cane jaggery in retail packs or bulk.', 'Grocery stores and sweet makers.'],
+      ['Jaggery blocks', 'Solid blocks in bulk.', 'Sweet makers and repackers.', 'jaggery-blocks'],
+      ['Jaggery powder', 'Free-flowing, easy to dose.', 'Bakery, tea and food makers.', 'jaggery-powder'],
+      ['Jaggery cubes', 'Portion pieces.', 'Tea and table use.', 'jaggery-cubes'],
+      ['Palm jaggery', 'Made from palm sap, not cane.', 'South Indian sweets.', 'palm-jaggery'],
+    ],
+    null,
+    ['Balls, blocks or powder: powder is easier to weigh and mix.', 'Colour, and any clarifying agents used.', 'Moisture, and airtight packing.', 'Retail label or bulk carton.'],
+  ),
+  'makhana-healthy-snacks': g(
+    [
+      ['Packaged makhana and snacks (this page)', 'Raw or roasted and flavoured, in retail packs.', 'Grocers and health-food shelves.'],
+      ['Bulk makhana', 'Fox nuts by size grade.', 'Snack makers and repackers.', 'makhana'],
+      ['Snacks and namkeen', 'Bhujia, sev and chips.', 'Classic savoury shelf.', 'snacks-namkeen'],
+      ['Roasted chana', 'Roasted chickpeas in bulk.', 'Snack packers.', 'roasted-chana'],
+    ],
+    null,
+    ['Raw, or roasted and flavoured.', 'Volume: makhana is light, so it fills the space before the weight.', 'Crispness, and moisture-proof packs.', 'Oil and seasoning on the ingredient list.'],
+  ),
+  'personal-care': g(
+    [
+      ['Personal care (this page)', 'Hair oils, soaps and herbal cosmetics.', 'Indian stores and beauty shelves.'],
+      ['Herbal hair colour', 'Henna-based shades.', 'Retail and own label.', 'herbal-henna-hair-colour'],
+      ['Hair-care herb powders', 'Amla, reetha and shikakai.', 'Natural hair-wash buyers.', 'hair-care-herb-powders'],
+      ['Household and home care', 'Detergents and cleaners.', 'The non-food aisle.', 'household-home-care'],
+    ],
+    null,
+    ['Cosmetic registration or notification in your country, before you order.', 'Full ingredient list on the pack.', 'No medicine-type claims on the label.', 'Leak-proof caps on oils.', 'Stowage away from food, because of the scent.'],
+  ),
+  'household-home-care': g(
+    [
+      ['Household and home care (this page)', 'Detergents, dishwash, floor cleaners, fresheners and repellents.', 'Indian stores and distributors.'],
+      ['Personal care', 'Hair oils and soaps.', 'The next shelf.', 'personal-care'],
+      ['Pooja items', 'Agarbatti, dhoop and camphor.', 'Home and temple use.', 'pooja-items-agarbatti'],
+      ['Kitchenware', 'Steel ware and tools.', 'Home shelves.', 'kitchenware-utensils'],
+    ],
+    null,
+    ['Safety data sheets: aerosols and some liquids may ship as dangerous goods.', 'Pesticide registration for mosquito repellents in your country.', 'Hazard symbols and label language.', 'Leakage: keep liquids apart from food.'],
+  ),
+  'cooking-oils-ghee': g(
+    [
+      ['Groundnut and sunflower oil', 'Bottles, jars and tins.', 'Homes and restaurants.'],
+      ['Mustard oil', 'Check the food rules of your country first.', 'Indian home cooking.'],
+      ['Sesame and coconut oil', 'Bottles, jars and tins.', 'Regional Indian cooking.'],
+      ['Ghee', 'Cow or buffalo; a dairy product.', 'Countries that allow Indian dairy.', 'dairy-products'],
+    ],
+    null,
+    ['USA: expressed mustard oil can be held at the border because of its erucic acid (FDA Import Alert 26-04).', 'Dairy import permission, for ghee.', 'Bottle, jar or tin: weight and leakage.', 'Allergen wording for groundnut, sesame and mustard.', 'Refined, filtered or cold-pressed: name it on the order.'],
+  ),
+  'dry-fruits-nuts-seeds': g(
+    [
+      ['Dry fruits, nuts and seeds (this page)', 'Cashews, almonds, raisins, dates, figs and seeds.', 'Grocers, festivals and gift packs.'],
+      ['Golden raisins', 'Bulk raisins.', 'Bakeries and repackers.', 'golden-raisins'],
+      ['Chironji', 'Charoli kernels.', 'Indian sweets.', 'chironji-seeds'],
+      ['Makhana', 'Fox nuts in bulk.', 'Snack makers.', 'makhana'],
+    ],
+    null,
+    ['Country of origin of each item, printed on the pack.', 'Aflatoxin limits for nuts and figs in your market.', 'Grade and size, such as the cashew count.', 'Crop year, and rancidity in a sample.', 'Retail pack or bulk carton.'],
+  ),
+  'mukhwas-confectionery': g(
+    [
+      ['Mukhwas and candies (this page)', 'Sweet saunf, goli, candies and toffees.', 'Indian grocers and restaurants.'],
+      ['Fennel seeds', 'Plain saunf in bulk.', 'Mukhwas makers.', 'fennel-seeds'],
+      ['Sweets and confectionery', 'Mithai in tins.', 'Festival sale.', 'sweets-confectionery'],
+      ['Green cardamom', 'Aromatic pods.', 'Mouth-freshener blends.', 'green-cardamom'],
+    ],
+    null,
+    ['Full ingredient list, including any betel nut (supari).', 'Colours and silver leaf allowed in your country.', 'Safety rules for small candies in your country.', 'Jar, tin or sachet.'],
+  ),
+  'dehydrated-vegetables': g(
+    [
+      ['Packaged dehydrated vegetables (this page)', 'Onion, garlic, fenugreek leaves and mixes for retail.', 'Grocery shelves and kitchens.'],
+      ['White onion flakes', 'Bulk flakes.', 'Food makers.', 'dehydrated-white-onion-flakes'],
+      ['Garlic powder', 'Bulk powder.', 'Seasoning makers.', 'dehydrated-garlic-powder'],
+      ['Curry leaves', 'Dried whole leaf or powder.', 'South Indian cooking.', 'curry-leaves'],
+    ],
+    null,
+    ['Flakes or powder.', 'Airtight, moisture-proof pouch.', 'Colour and rehydration of a sample.', 'Sulphite and allergen wording.', 'Microbiology report.'],
+  ),
+  'ayurveda-health-products': g(
+    [
+      ['Packaged Ayurvedic products (this page)', 'Tonics, churnas, chyawanprash and herbal juices.', 'Indian stores, where the rules allow.'],
+      ['Triphala', 'Bulk three-fruit powder.', 'Makers with their own label.', 'triphala'],
+      ['Botanical extracts', 'Standardised or ratio extracts.', 'Supplement brands.', 'botanical-extracts'],
+      ['Personal care', 'Hair oils and herbal soaps.', 'Beauty and hair shelves.', 'personal-care'],
+    ],
+    null,
+    ['Class in your country: food, supplement or medicine.', 'Heavy-metal test report for each lot.', 'Label claims: health wording is restricted in most markets.', 'Honey, ghee or other animal ingredients.', 'Shelf life left on arrival.'],
   ),
 };
