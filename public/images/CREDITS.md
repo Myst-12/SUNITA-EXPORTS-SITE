@@ -2,7 +2,7 @@
 
 Placeholder stock imagery until real company photos are available.
 
-Product photos in images/catalog/ are supplied by Sunita Agri Exports, AI-generated, or freely licensed photos from Wikimedia Commons (src/data/catalog/images.js says which; Commons ones are credited below). Rows below remain for images still used elsewhere on the site.
+Product photos in images/catalog/ are supplied by Sunita Agri Exports, AI-generated, or freely licensed photos from Wikimedia Commons or Pexels (src/data/catalog/images.js says which; Commons ones are credited below). Rows below remain for images still used elsewhere on the site.
 Unsplash images: Unsplash License (free commercial use, no attribution required).
 
 | File | Source |
@@ -250,3 +250,10 @@ Unsplash images: Unsplash License (free commercial use, no attribution required)
 | catalog/spray-dried-onion-powder.webp | John Phelan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Onion_Powder,_Penzeys_Spices,_Arlington_Heights_MA.jpg |
 | catalog/spray-dried-garlic-powder.webp | John Phelan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Garlic_Powder,_Penzeys_Spices,_Arlington_Heights_MA.jpg |
 | catalog/menthol-crystals.webp | Miansari66 | Public domain | https://commons.wikimedia.org/wiki/File:Menthol_Crystals.JPG |
+| catalog/red-chilli-powder.webp | Bonaventure Fernandez | Pexels License | https://www.pexels.com/photo/33440709/ |
+| catalog/kashmiri-chilli-powder.webp | Bonaventure Fernandez | Pexels License | https://www.pexels.com/photo/33440710/ |
+| catalog/byadgi-chilli-powder.webp | Bonaventure Fernandez | Pexels License | https://www.pexels.com/photo/33440712/ |
+| catalog/guntur-chilli-powder.webp | Bonaventure Fernandez | Pexels License | https://www.pexels.com/photo/33440713/ |
+| catalog/teja-chilli-powder.webp | Towfiqu barbhuiya | Pexels License | https://www.pexels.com/photo/8693381/ |
+| catalog/wonder-hot-chilli.webp | Mobile Photography | Pexels License | https://www.pexels.com/photo/6902055/ |
+| catalog/s10-chilli.webp | Kamakshi | Pexels License | https://www.pexels.com/photo/32994324/ |
