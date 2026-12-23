@@ -4,6 +4,11 @@
 // Mustard oil: FDA Import Alert 26-04.
 import { g } from './buyingGuidesMore';
 
+// Harvest and drying months of onion and garlic, shared by every cut.
+const ONION_SEASON = [['Drying season', 'February–June around Mahuva, Gujarat; the rest of the year from stored flakes.'], ['Best time to book', 'March–June, when the new season has its lightest colour.']];
+const RED_SEASON = [['Raw onion', 'Comes in most of the year; the largest harvest is March–May.'], ['Best time to book', 'April–June, for fresh colour and the widest choice.']];
+const GARLIC_SEASON = [['Drying season', 'March–July, after the February–April garlic harvest; the rest of the year from stored flakes.'], ['Best time to book', 'April–July for new-season colour and smell.']];
+
 export const OTHER_GUIDES = {
   // ── Guar meals and protein feeds ──
   'roasted-guar-korma-meal': g(
@@ -918,8 +923,8 @@ export const OTHER_GUIDES = {
       ['Garlic powder', 'Fine.', 'Coatings and sauces.', 'dehydrated-garlic-powder'],
       ['Minced garlic', 'Larger pieces.', 'Visible garlic.', 'dehydrated-garlic-minced'],
     ],
-    null,
-    ['Particle size range.', 'Moisture.', 'Microbiology.', 'Colour.'],
+    GARLIC_SEASON,
+    ['Particle size range.', 'Moisture.', 'Microbiology.', 'Colour.', 'Dust that falls through the bottom sieve.'],
   ),
   'dehydrated-garlic-minced': g(
     [
@@ -927,8 +932,8 @@ export const OTHER_GUIDES = {
       ['Garlic flakes', 'Whole slices.', 'Grinding and visible garlic.', 'dehydrated-garlic-flakes'],
       ['Garlic granules', 'Finer.', 'Dry rubs.', 'dehydrated-garlic-granules'],
     ],
-    null,
-    ['Particle size.', 'Colour.', 'Moisture and microbiology.'],
+    GARLIC_SEASON,
+    ['Particle size.', 'Colour.', 'Moisture and microbiology.', 'Root ends and green shoots.'],
   ),
   'dehydrated-onion-granules': g(
     [
@@ -936,26 +941,175 @@ export const OTHER_GUIDES = {
       ['Onion powder', 'Finer; cakes sooner.', 'Coatings and soups.', 'dehydrated-onion-powder'],
       ['Minced onion', 'About 1–3 mm.', 'Toppings.', 'dehydrated-onion-minced'],
     ],
-    null,
-    ['Particle size range.', 'Moisture, which causes lumps.', 'Microbiology.'],
+    ONION_SEASON,
+    ['Particle size range.', 'Moisture, which causes lumps.', 'Microbiology.', 'Anti-caking agent: added or not.', 'Sieve report for the lot.'],
   ),
   'dehydrated-onion-kibbled': g(
     [
       ['Kibbled onion (this page)', 'The large cut, from around Mahuva in Gujarat.', 'Soups, ready meals and re-milling.'],
       ['White onion flakes', 'Slices.', 'Frying and visible onion.', 'dehydrated-white-onion-flakes'],
       ['Minced onion', 'About 1–3 mm.', 'Seasonings.', 'dehydrated-onion-minced'],
+      ['Chopped onion', '3–5 mm.', 'Soups, pickles and toppings.', 'dehydrated-onion-chopped'],
     ],
-    null,
-    ['Cut size.', 'White colour.', 'Burnt pieces and skin.', 'Moisture.'],
+    ONION_SEASON,
+    ['Cut size.', 'White colour.', 'Burnt pieces and skin.', 'Moisture.', 'Acid-insoluble ash (sand): 0.5% or less.'],
   ),
   'dehydrated-onion-minced': g(
     [
       ['Minced onion (this page)', 'About 1–3 mm.', 'Burgers, dips and bagel toppings.'],
       ['Onion granules', 'About 0.2–1 mm.', 'Dry rubs.', 'dehydrated-onion-granules'],
       ['Kibbled onion', 'Larger pieces.', 'Soups.', 'dehydrated-onion-kibbled'],
+      ['Chopped onion', '3–5 mm.', 'Soups, pickles and toppings.', 'dehydrated-onion-chopped'],
     ],
-    null,
-    ['Particle size.', 'Toasted or plain.', 'Moisture and colour.'],
+    ONION_SEASON,
+    ['Particle size.', 'Toasted or plain.', 'Moisture and colour.', 'Dust below 1 mm.'],
+  ),
+  // Dehydrated vegetables, chopped and fried onion
+  'dehydrated-onion-chopped': g(
+    [
+      ['Chopped onion (this page)', '3–5 mm.', 'Soups, pickles and toppings.'],
+      ['Kibbled onion', '8–20 mm.', 'Slow-cooked food and re-milling.', 'dehydrated-onion-kibbled'],
+      ['Minced onion', '1–3 mm.', 'Dips, burgers and bread.', 'dehydrated-onion-minced'],
+      ['Onion granules', '0.2–1 mm.', 'Dry rubs.', 'dehydrated-onion-granules'],
+    ],
+    ONION_SEASON,
+    ['Sieve range, with a limit for dust.', 'White colour; skins and burnt pieces.', 'Moisture of 6% or less.', 'Plain or steam-sterilised.'],
+  ),
+  'fried-onion': g(
+    [
+      ['Plain birista (this page)', 'Onion and oil only; deep golden.', 'Biryani, korma and Indian ready meals.'],
+      ['Flour-coated crispy onion', 'Wheat or rice flour coat; stays crisp longer.', 'Burgers, hot dogs and salads.'],
+      ['Toasted onion flakes', 'Dried flakes, browned without frying oil.', 'Seasoning and rubs.'],
+      ['Red onion flakes', 'Dried, not fried.', 'Gravy bases.', 'dehydrated-red-onion-flakes'],
+    ],
+    [['Raw onion', 'All year; the largest harvest is March–May.'], ['Best time to book', 'April–June, when onion is plentiful.']],
+    ['Oil: palm, sunflower or other, and its share.', 'Moisture of 5% or less and peroxide value.', 'Burnt pieces and broken bits at the bottom of the pack.', 'Wheat in the coating: an allergen that must be labelled.', 'Barrier packing, with nitrogen for long routes.'],
+  ),
+  'tomato-powder': g(
+    [
+      ['Milled tomato powder (this page)', 'Whole dried tomato, ground; has fibre.', 'Sauces, rubs and bakery.'],
+      ['Spray-dried tomato powder', 'From paste; fine and soluble; may contain a carrier.', 'Instant soup and snack dusting.'],
+      ['Tomato flakes', 'Dried pieces before grinding.', 'Noodle cups and pasta mixes.'],
+      ['Beetroot powder', 'Red colour without acidity.', 'Colouring.', 'beetroot-powder'],
+    ],
+    [['Raw material', 'Tomato is picked nearly all year; the main winter crop comes in December–March.'], ['Best time to book', 'January–April, after the main crop.']],
+    ['Carrier and its percentage.', 'Colour of the powder and of a 1:4 mix in water.', 'Moisture of 5% or less: it cakes fast.', 'Salt, starch or colour: added or not.', 'Sealed foil or double liner.'],
+  ),
+  'beetroot-powder': g(
+    [
+      ['Beetroot powder (this page)', 'Whole dried root, ground.', 'Natural colour and health mixes.'],
+      ['Dried beetroot flakes', 'Before grinding.', 'Tea, soup and pet food.'],
+      ['Beet juice powder', 'Dried juice on a carrier; soluble and sweeter.', 'Drinks.'],
+      ['Carrot powder', 'Orange, milder.', 'Soups and baby food.', 'carrot-powder'],
+    ],
+    [['Raw material', 'Winter crop, mostly November–March.'], ['Best time to book', 'January–April.']],
+    ['Colour of a solution next to your present powder.', 'Mesh and dark specks from peel.', 'Moisture of 5% or less.', 'Sand: acid-insoluble ash of 0.5% or less.', 'Plate count, because it is a root crop.'],
+  ),
+  'spinach-powder': g(
+    [
+      ['Spinach powder (this page)', '60–100 mesh, green.', 'Pasta, snacks and colour.'],
+      ['Spinach flakes', 'Dried leaf pieces.', 'Soup and seasoning.'],
+      ['Moringa powder', 'Different leaf, stronger taste.', 'Supplements and tea.', 'moringa-leaf-powder'],
+      ['Coriander leaves', 'Herb flakes.', 'Garnish and dips.', 'dehydrated-coriander-leaves'],
+    ],
+    [['Raw material', 'Winter leaf, mostly November–March.'], ['Best time to book', 'January–April for the greenest colour.']],
+    ['Green colour, not olive or brown.', 'Sand and stems.', 'Pesticide residues for your market.', 'Microbiology; steam-treated if eaten without cooking.', 'Botanical name on the certificate.'],
+  ),
+  'dehydrated-carrot': g(
+    [
+      ['Carrot flakes and cubes (this page)', '3–10 mm pieces.', 'Noodles, soup and ready rice.'],
+      ['Carrot powder', '60–100 mesh.', 'Colour and baby food.', 'carrot-powder'],
+      ['Dried cabbage', '5–10 mm flakes.', 'Soup mixes.', 'dehydrated-cabbage'],
+    ],
+    [['Raw material', 'Winter crop, mostly December–March.'], ['Best time to book', 'January–April.']],
+    ['Cut size in millimetres.', 'Orange or red carrot.', 'Rehydration: weight and texture after 10 minutes in hot water.', 'Sulphite-free or declared.', 'Peroxidase test negative, which proves the blanching.'],
+  ),
+  'carrot-powder': g(
+    [
+      ['Carrot powder (this page)', '60–100 mesh; has fibre.', 'Soups, bakery and baby food.'],
+      ['Dehydrated carrot', 'Pieces.', 'Visible vegetable.', 'dehydrated-carrot'],
+      ['Beetroot powder', 'Red.', 'Red shades.', 'beetroot-powder'],
+      ['Tomato powder', 'Red and sour.', 'Sauces.', 'tomato-powder'],
+    ],
+    [['Raw material', 'Winter crop, mostly December–March.'], ['Best time to book', 'January–April.']],
+    ['Colour: pale or brown powder is old or overheated.', 'Mesh.', 'Moisture of 5% or less.', 'Residues, if it is for baby food.'],
+  ),
+  'dehydrated-cabbage': g(
+    [
+      ['Cabbage flakes 5 × 5 mm (this page)', 'Soften in minutes.', 'Cup noodles and sachets.'],
+      ['Flakes 10 × 10 mm', 'Larger leaf pieces.', 'Soups and fillings.'],
+      ['Dehydrated carrot', 'Orange pieces.', 'The usual partner in a mix.', 'dehydrated-carrot'],
+      ['Chopped onion', '3–5 mm.', 'Soup base.', 'dehydrated-onion-chopped'],
+    ],
+    [['Raw material', 'Winter crop, mostly November–March.'], ['Best time to book', 'January–April.']],
+    ['Green leaf against white stem pieces.', 'Brown edges.', 'Cut size and dust.', 'Sulphite-free or declared.', 'Moisture of 6% or less.'],
+  ),
+  'potato-flakes': g(
+    [
+      ['Potato flakes (this page)', 'Drum-dried cooked mash.', 'Mash, snacks and bakery.'],
+      ['Potato granules', 'Finer and denser; less sticky.', 'Catering mash and moulded snacks.'],
+      ['Potato powder', 'Ground fine.', 'Soups, batters and doughs.', 'potato-powder'],
+      ['Potato starch', 'Only the starch; not a potato ingredient by taste.', 'Thickening.'],
+    ],
+    [['Raw material', 'Harvest January–March; processing runs from cold-stored potato for the rest of the year.'], ['Best time to book', 'February–May.']],
+    ['Reducing sugar, for fried snacks.', 'Bulk density and particle size.', 'Black specks per 100 g.', 'Emulsifier and antioxidant: added or not.', 'Free starch, which makes a sticky dough.'],
+  ),
+  'potato-powder': g(
+    [
+      ['Potato powder (this page)', '60–100 mesh.', 'Snack doughs, soups and batters.'],
+      ['Potato flakes', '0.5–4 mm.', 'Mash and pellets.', 'potato-flakes'],
+      ['Corn starch', 'Pure starch, no taste.', 'Clear thickening.', 'corn-starch'],
+      ['Gram flour', 'Pulse flour, higher protein.', 'Bhujia and pakora.', 'besan'],
+    ],
+    [['Raw material', 'Harvest January–March, then cold-stored potato.'], ['Best time to book', 'February–May.']],
+    ['Cooked or raw potato base.', 'Mesh and dark specks.', 'Colour after frying.', 'Moisture and microbiology.'],
+  ),
+  'green-chilli-powder': g(
+    [
+      ['Green chilli powder (this page)', 'Unripe chilli; fresh, sharp heat.', 'Namkeen, dips and green masala.'],
+      ['Green chilli flakes', '2–5 mm.', 'Toppings.', 'green-chilli-flakes'],
+      ['Red chilli powder', 'Ripe chilli; red colour.', 'Curry and general use.', 'red-chilli-powder'],
+    ],
+    [['Raw material', 'Green chilli is picked most of the year, with most in the cooler months.'], ['Best time to book', 'November–March.']],
+    ['Colour under daylight; vivid green suggests a dye.', 'Heat in SHU, tested on the lot.', 'Pesticide residues for your market.', 'Seed and stalk share.', 'Mesh and moisture.'],
+  ),
+  'green-chilli-flakes': g(
+    [
+      ['Green chilli flakes (this page)', '2–5 mm, with seeds.', 'Pizza, noodles and dips.'],
+      ['Green chilli powder', '40–60 mesh.', 'Seasoning and sauces.', 'green-chilli-powder'],
+      ['Red chilli flakes', 'Ripe and red.', 'Pizza sachets.', 'red-chilli-flakes'],
+    ],
+    [['Raw material', 'Green chilli is picked most of the year, with most in the cooler months.'], ['Best time to book', 'November–March.']],
+    ['Even green colour.', 'Loose seeds and stalks.', 'Cut size.', 'Heat in SHU.', 'Residue and microbiology reports.'],
+  ),
+  'dehydrated-coriander-leaves': g(
+    [
+      ['Coriander leaf flakes (this page)', '2–5 mm, green.', 'Soups, noodles and rice mixes.'],
+      ['Coriander seeds', 'The spice, not the leaf.', 'Curry powder.', 'coriander-seeds'],
+      ['Kasuri methi', 'Dried fenugreek leaf; stronger smell.', 'Curries and breads.', 'kasuri-methi'],
+      ['Curry leaves', 'Whole dried leaf.', 'South Indian tempering.', 'curry-leaves'],
+    ],
+    [['Raw material', 'Winter leaf, mostly November–March.'], ['Best time to book', 'December–March.']],
+    ['Leaf against stem.', 'Green colour in daylight.', 'Sand: acid-insoluble ash of 0.5% or less.', 'Pesticide residues.', 'Steam-treated or not.'],
+  ),
+  'dehydrated-okra': g(
+    [
+      ['Okra rings (this page)', '7–10 mm, air-dried.', 'Stews, curries and mixes.'],
+      ['Whole dried okra', 'Small tender pods.', 'Middle Eastern stews.'],
+      ['Okra powder', 'Ground.', 'Thickening.'],
+      ['Dehydrated cabbage', '5–10 mm flakes.', 'Vegetable mixes.', 'dehydrated-cabbage'],
+    ],
+    [['Raw material', 'Summer and monsoon crop, mostly April–October.'], ['Best time to book', 'May–September.']],
+    ['Tender pods: no woody fibre after soaking.', 'Green colour.', 'Ring size.', 'Air-dried, not fried.', 'Pesticide residues for your market.'],
+  ),
+  'bitter-gourd-powder': g(
+    [
+      ['Bitter gourd powder (this page)', 'Whole dried fruit, 60–100 mesh.', 'Capsules, teas and blends.'],
+      ['Dried karela slices', 'Before grinding.', 'Herbal tea.'],
+      ['Moringa powder', 'Leaf powder.', 'Green blends.', 'moringa-leaf-powder'],
+    ],
+    [['Raw material', 'Mostly April–October.'], ['Best time to book', 'May–September.']],
+    ['Bitterness and greenish-brown colour.', 'Seed share.', 'Heavy metals and pesticide residues.', 'Microbiology for direct use.', 'Organic certificate, if you claim it.'],
   ),
   'dehydrated-pink-onion-flakes': g(
     [
@@ -963,8 +1117,8 @@ export const OTHER_GUIDES = {
       ['Red onion flakes', 'Stronger, red-purple.', 'Colour and bite.', 'dehydrated-red-onion-flakes'],
       ['White onion flakes', 'The standard export type.', 'Pale sauces and soups.', 'dehydrated-white-onion-flakes'],
     ],
-    null,
-    ['Colour.', 'Cut: flakes to granules.', 'Moisture.'],
+    RED_SEASON,
+    ['Colour.', 'Cut: flakes to granules.', 'Moisture.', 'Month of shipment: volumes are smaller than white.', 'No added colour.'],
   ),
   'dehydrated-red-onion-flakes': g(
     [
@@ -972,8 +1126,8 @@ export const OTHER_GUIDES = {
       ['Pink onion flakes', 'Milder.', 'Light seasoning.', 'dehydrated-pink-onion-flakes'],
       ['White onion flakes', 'Pale.', 'Products that must stay white.', 'dehydrated-white-onion-flakes'],
     ],
-    null,
-    ['Colour.', 'Cut size.', 'Pungency.', 'Moisture.'],
+    RED_SEASON,
+    ['Colour.', 'Cut size.', 'Pungency.', 'Moisture.', 'No added colour.', 'Burnt pieces and skins.'],
   ),
   'pink-onion-powder': g(
     [
@@ -981,8 +1135,8 @@ export const OTHER_GUIDES = {
       ['Red onion powder', 'Stronger, pink-brown.', 'Gravy mixes.', 'red-onion-powder'],
       ['White onion powder', 'Pale; the standard type.', 'General use.', 'dehydrated-onion-powder'],
     ],
-    null,
-    ['Mesh.', 'Moisture and caking.', 'Microbiology.'],
+    RED_SEASON,
+    ['Mesh.', 'Moisture and caking.', 'Microbiology.', 'Moisture of 5% or less, the Indian limit for powder.'],
   ),
   'red-onion-powder': g(
     [
@@ -990,8 +1144,8 @@ export const OTHER_GUIDES = {
       ['Pink onion powder', 'Milder.', 'Light seasoning.', 'pink-onion-powder'],
       ['White onion powder', 'Pale.', 'White sauces.', 'dehydrated-onion-powder'],
     ],
-    null,
-    ['Colour tolerance.', 'Mesh.', 'Moisture and microbiology.'],
+    RED_SEASON,
+    ['Colour tolerance.', 'Mesh.', 'Moisture and microbiology.', 'Moisture of 5% or less, the Indian limit for powder.'],
   ),
   'spray-dried-garlic-powder': g(
     [
@@ -999,8 +1153,8 @@ export const OTHER_GUIDES = {
       ['Garlic powder', 'Milled from dried garlic.', 'General seasoning.', 'dehydrated-garlic-powder'],
       ['Garlic granules', 'Coarser.', 'Rubs.', 'dehydrated-garlic-granules'],
     ],
-    null,
-    ['Carrier, such as maltodextrin, and its share.', 'Solubility.', 'Barrier packing: it draws moisture.'],
+    GARLIC_SEASON,
+    ['Carrier, such as maltodextrin, and its share.', 'Solubility.', 'Barrier packing: it draws moisture.', 'Moisture of 5% or less.'],
   ),
   'spray-dried-onion-powder': g(
     [
@@ -1008,8 +1162,8 @@ export const OTHER_GUIDES = {
       ['White onion powder', 'Milled from dried onion.', 'General seasoning.', 'dehydrated-onion-powder'],
       ['Red onion powder', 'Coloured and stronger.', 'Gravy mixes.', 'red-onion-powder'],
     ],
-    null,
-    ['Carrier, such as maltodextrin, and its share.', 'Solubility.', 'Barrier packing: it draws moisture.'],
+    ONION_SEASON,
+    ['Carrier, such as maltodextrin, and its share.', 'Solubility.', 'Barrier packing: it draws moisture.', 'Moisture of 5% or less.'],
   ),
   'snacks-namkeen': g(
     [
@@ -1255,6 +1409,8 @@ export const OTHER_GUIDES = {
       ['Packaged dehydrated vegetables (this page)', 'Onion, garlic, fenugreek leaves and mixes for retail.', 'Grocery shelves and kitchens.'],
       ['White onion flakes', 'Bulk flakes.', 'Food makers.', 'dehydrated-white-onion-flakes'],
       ['Garlic powder', 'Bulk powder.', 'Seasoning makers.', 'dehydrated-garlic-powder'],
+      ['Fried onion (birista)', 'Crisp slices, catering and bulk packs.', 'Biryani and toppings.', 'fried-onion'],
+      ['Tomato powder', 'Bulk powder.', 'Soups and seasoning.', 'tomato-powder'],
       ['Curry leaves', 'Dried whole leaf or powder.', 'South Indian cooking.', 'curry-leaves'],
     ],
     null,

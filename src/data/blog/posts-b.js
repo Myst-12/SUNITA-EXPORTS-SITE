@@ -16,13 +16,13 @@ export const postsB = [
       <h2>The standard cuts</h2>
       <ul>
         <li><strong>Flakes (kibbled large):</strong> pieces of about 8–20 mm. Used in soups, sauces and noodles, where visible onion pieces are wanted.</li>
-        <li><strong>Chopped and minced:</strong> roughly 3–5 mm and 1–3 mm. Used in seasonings, ready meals and toppings.</li>
+        <li><strong><a href="/products/dehydrated-onion-garlic/dehydrated-onion-chopped/">Chopped</a> and minced:</strong> roughly 3–5 mm and 1–3 mm. Used in seasonings, ready meals and toppings.</li>
         <li><strong>Granules:</strong> about 0.2–1 mm. Flow freely in seasoning blends and rubs.</li>
         <li><strong>Powder:</strong> fine, usually 80–100 mesh. Dissolves into snack seasonings, gravies and dressings.</li>
-        <li><strong>Toasted or fried onion:</strong> for colour and roasted flavour.</li>
+        <li><strong>Toasted or fried onion:</strong> for colour and roasted flavour. See <a href="/products/dehydrated-onion-garlic/fried-onion/">fried onion (birista)</a>.</li>
       </ul>
       <h2>Quality points</h2>
-      <p>Buyers usually specify moisture (often max 6%), colour (white to creamy), absence of dark specks and skins, particle size range, and microbiology. Good producers use optical sorters and metal detectors and can steam-treat for low microbial counts.</p>
+      <p>Buyers usually specify moisture (often max 6% for pieces and 5% for powder; Indian food rules allow up to 8% and 5%), colour (white to creamy), absence of dark specks and skins, particle size range, and microbiology. Good producers use optical sorters and metal detectors and can steam-treat for low microbial counts.</p>
       <h2>Storage</h2>
       <p>Dehydrated onion picks up moisture from the air and can cake. It is usually packed in double polythene liners inside cartons, and should be stored cool and dry. Shelf life is typically 12–24 months in good conditions.</p>
       <h2>Ordering tip</h2>

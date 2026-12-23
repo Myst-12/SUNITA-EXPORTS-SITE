@@ -45,17 +45,18 @@ export const categoryList = [
   },
   {
     slug: 'dehydrated-onion-garlic',
-    name: 'Dehydrated Onion & Garlic',
+    name: 'Dehydrated Onion, Garlic & Vegetables',
     shortName: 'Dehydrated',
     image: '/images/catalog/categories/dehydrated-onion-garlic.webp',
     description:
-      'Dehydrated white onion and garlic from Gujarat in every standard cut — flakes, kibbled, minced, granules and powder — for seasoning and food manufacturers.',
-    metaTitle: 'Dehydrated Onion & Garlic Range & Specs',
+      'Dried onion and garlic from Gujarat in every standard cut, crisp fried onion, and dehydrated vegetables: tomato, beetroot, spinach, carrot, cabbage, potato, green chilli, okra and bitter gourd.',
+    metaTitle: 'Dehydrated Onion, Garlic & Vegetables: Range & Specs',
     metaDescription:
-      'Dehydrated white onion flakes, kibbled, minced, granules and powder, and dehydrated garlic flakes, minced, granules and powder from Mahuva, Gujarat.',
+      'Dehydrated onion and garlic flakes, granules and powder, fried onion, and tomato, beetroot, carrot, cabbage, potato and spinach powder or flakes from India.',
     subcategories: [
       { slug: 'dehydrated-onion', name: 'Dehydrated Onion' },
       { slug: 'dehydrated-garlic', name: 'Dehydrated Garlic' },
+      { slug: 'dehydrated-vegetables', name: 'Dehydrated Vegetables' },
     ],
   },
   {
