@@ -257,3 +257,5 @@ Unsplash images: Unsplash License (free commercial use, no attribution required)
 | catalog/teja-chilli-powder.webp | Towfiqu barbhuiya | Pexels License | https://www.pexels.com/photo/8693381/ |
 | catalog/wonder-hot-chilli.webp | Mobile Photography | Pexels License | https://www.pexels.com/photo/6902055/ |
 | catalog/s10-chilli.webp | Kamakshi | Pexels License | https://www.pexels.com/photo/32994324/ |
+| catalog/green-cardamom-powder.webp | Silar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:02017_0119_Kardamom,_Winter_in_den_Beskiden.jpg |
+| catalog/lakadong-turmeric-powder.webp | Karl Solano | Pexels License | https://www.pexels.com/photo/6220710/ |
