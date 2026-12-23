@@ -37,6 +37,7 @@ const OWN = {
   'nutmeg-exporter-in-india': ['nutmeg', 'nutmeg-powder', 'mace', 'mace-powder'],
   'tamarind-exporter-in-india': ['tamarind', 'tamarind-pulp-powder', 'tamarind-seed', 'tamarind-kernel-powder'],
   'dry-ginger-exporter-in-india': ['dry-ginger', 'dry-ginger-powder'],
+  'guar-gum-exporter-in-india': ['guar-gum'],
   '1121-basmati-rice-exporter': ['1121-basmati-rice'],
   'basmati-rice-exporter-in-india': ['traditional-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'other-basmati-varieties', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'],
   'parboiled-rice-exporter-in-india': ['parboiled-rice', 'golden-sella-rice', 'cream-sella-rice', 'white-sella-rice'],

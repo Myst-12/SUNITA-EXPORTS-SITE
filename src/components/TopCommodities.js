@@ -10,7 +10,7 @@ const TOP = [
   'cardamom-exporter-in-india', 'black-pepper-exporter-in-india', 'fennel-seeds-exporter-in-india', 'indian-masala-exporter',
   'basmati-rice-exporter-in-india', '1121-basmati-rice-exporter', 'non-basmati-rice-exporter-in-india', 'sesame-seeds-exporter-in-india',
   'pulses-exporter-in-india', 'psyllium-husk-exporter-in-india', 'dehydrated-onion-exporter-in-india', 'jaggery-exporter-in-india',
-  'nutmeg-exporter-in-india', 'tamarind-exporter-in-india', 'dry-ginger-exporter-in-india',
+  'nutmeg-exporter-in-india', 'tamarind-exporter-in-india', 'dry-ginger-exporter-in-india', 'guar-gum-exporter-in-india',
 ];
 
 export default function TopCommodities() {
