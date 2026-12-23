@@ -403,4 +403,12 @@ export const productImages = {
   'wonder-hot-chilli': '/images/catalog/wonder-hot-chilli.webp', // stock (pexels, Pexels License)
   'green-cardamom-husk': '/images/catalog/green-cardamom-husk.webp', // generated (Antigravity)
   'mace-powder': '/images/catalog/mace-powder.webp', // generated (Antigravity)
+  'white-pepper': '/images/catalog/white-pepper.webp', // stock (commons, CC0 1.0)
+  'long-pepper': '/images/catalog/long-pepper.webp', // stock (commons, CC BY-SA 3.0)
+  'anardana': '/images/catalog/anardana.webp', // stock (commons, Public domain)
+  'dried-raw-mango-slices': '/images/catalog/dried-raw-mango-slices.webp', // stock (commons, Public domain)
+  'panch-phoron': '/images/catalog/panch-phoron.webp', // stock (commons, CC BY-SA 3.0)
+  'clove-powder': '/images/catalog/clove-powder.webp', // stock (commons, CC BY-SA 4.0)
+  'cinnamon-powder': '/images/catalog/cinnamon-powder.webp', // stock (commons, CC BY 2.0)
+  'sambar-masala': '/images/catalog/sambar-masala.webp', // stock (commons, CC BY-SA 4.0)
 };

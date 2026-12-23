@@ -259,3 +259,11 @@ Unsplash images: Unsplash License (free commercial use, no attribution required)
 | catalog/s10-chilli.webp | Kamakshi | Pexels License | https://www.pexels.com/photo/32994324/ |
 | catalog/green-cardamom-powder.webp | Silar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:02017_0119_Kardamom,_Winter_in_den_Beskiden.jpg |
 | catalog/lakadong-turmeric-powder.webp | Karl Solano | Pexels License | https://www.pexels.com/photo/6220710/ |
+| catalog/white-pepper.webp | Misterneedlemouse | CC0 1.0 | https://commons.wikimedia.org/wiki/File:White_Peppercorns.jpg |
+| catalog/long-pepper.webp | Lemmikkipuu (adjusted by Soerfm) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Piper_longum.jpg |
+| catalog/anardana.webp | Miansari66 | Public domain | https://commons.wikimedia.org/wiki/File:Anardana.JPG |
+| catalog/dried-raw-mango-slices.webp | Miansari66 | Public domain | https://commons.wikimedia.org/wiki/File:Dried_Mango_Slices.JPG |
+| catalog/panch-phoron.webp | Wiki-uk | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Panch-phoron.jpg |
+| catalog/clove-powder.webp | Kitchenshaman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Groundcloves.jpg |
+| catalog/cinnamon-powder.webp | formulatehealth | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg |
+| catalog/sambar-masala.webp | Keerthinellikkalaya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sambar_powder.jpg |
