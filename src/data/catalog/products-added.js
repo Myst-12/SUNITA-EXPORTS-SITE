@@ -12,6 +12,9 @@ const OIL = ['HDPE or aluminium containers (1–25 kg)', '180–200 kg drums for
 const EXTRACT = ['25 kg fibre drums with double poly liner', 'Smaller packs for samples and trial orders'];
 const FEED = ['50 kg PP bags', 'Bulk in containers for large orders'];
 
+const RICE_PACK = ['5 / 10 / 20 / 25 kg BOPP or non-woven bags', '50 kg PP bags', 'Private-label retail packs'];
+const RICE_LOAD = { twenty: 'approx. 24–25 MT', forty: 'approx. 26 MT (weight-limited)' };
+
 const item = (category, subcategory, slug, name, botanicalName, forms, description, extra = {}) => ({
   slug, name, category, subcategory, type: 'bulk',
   ...(botanicalName ? { botanicalName } : {}),
@@ -334,6 +337,20 @@ export const addedProducts = [
     'Red quinoa with a firmer bite and nuttier flavour than white — cleaned and graded for salads, ready meals, health-food brands and retail packs.', { hsCode: '1008.50' }),
   item('superfoods-functional-seeds', 'quinoa-amaranth', 'amaranth-seeds', 'Amaranth Seeds (Rajgira)', 'Amaranthus hypochondriacus', ['Whole seeds'],
     'Rajgira (amaranth) seeds from Gujarat and Rajasthan — a gluten-free pseudo-grain, cleaned for health-food, bakery, popped-snack and fasting-food buyers.', { hsCode: '1008.90' }),
+
+  // Added 23 Dec 2026 (full-site audit, batch 2): rice buyers search for that the list lacked.
+  item('rice', 'basmati-rice', '1401-basmati-rice', '1401 Basmati Rice (Pusa Basmati 6)', 'Oryza sativa (Pusa Basmati 6, Pusa 1401)', ['Raw', 'Steam', 'Sella'],
+    'Long, slender 1401 basmati with a soft, even cooked grain, for retail packs, pulao and restaurants.', { hsCode: '1006.30', packaging: RICE_PACK, containerLoad: RICE_LOAD }),
+  item('rice', 'non-basmati-rice', 'sharbati-rice', 'Sharbati Rice', 'Oryza sativa (Sharbati)', ['Raw', 'Steam', 'Sella'],
+    'Slender long-grain non-basmati rice of about 7 mm from north India, for catering, wholesale and private-label packs.', { hsCode: '1006.30', packaging: RICE_PACK, containerLoad: RICE_LOAD }),
+  item('rice', 'non-basmati-rice', 'sugandha-rice', 'Sugandha Rice', 'Oryza sativa (Sugandha)', ['Raw', 'Steam', 'Sella'],
+    'Extra-long, lightly aromatic non-basmati rice of about 7.8 mm, for restaurants and caterers who want length.', { hsCode: '1006.30', packaging: RICE_PACK, containerLoad: RICE_LOAD }),
+  item('rice', 'non-basmati-rice', 'gobindobhog-rice', 'Gobindobhog Rice', 'Oryza sativa (Gobindobhog)', ['Raw'],
+    'Small, fragrant GI-tagged rice from West Bengal with a buttery aroma, for kheer, khichuri and festival cooking.', { hsCode: '1006.30', packaging: RICE_PACK, containerLoad: RICE_LOAD }),
+  item('rice', 'non-basmati-rice', 'black-rice', 'Black Rice (Chakhao)', 'Oryza sativa (Chakhao and other black rice)', ['Whole grain, bran on'],
+    'Whole-grain black rice from India, including aromatic Chakhao from Manipur, for health-food and specialty packs.', { hsCode: '1006.20', packaging: ['25 kg bags with inner liner', 'Vacuum packs and private label on request'], containerLoad: RICE_LOAD }),
+  item('rice', 'non-basmati-rice', 'red-rice', 'Red Rice', 'Oryza sativa (red rice)', ['Whole grain, bran on', 'Lightly milled'],
+    'Raw Indian red rice with its red bran, whole grain or lightly milled, for health-food brands and South Asian grocers.', { hsCode: '1006.20', packaging: ['25 kg bags with inner liner', 'Vacuum packs and private label on request'], containerLoad: RICE_LOAD }),
 
   // ── Coconut (31 Oct 2026, client photos): the range is desiccated coconut, dry copra and cocopeat ──
   item('coconut-products', 'dried-coconut-derivatives', 'dry-copra', 'Dry Copra', 'Cocos nucifera', ['Edible (ball) copra', 'Milling copra'],

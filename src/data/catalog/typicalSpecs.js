@@ -18,7 +18,8 @@ const CHILLI_POWDER = (asta, shu) => ({ 'Colour (ASTA)': `Set per order; whole p
 const TURMERIC = { Purity: null, Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' };
 const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', ...MICRO };
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
-const BASMATI = { 'Average grain length': 'Min 7.0 mm', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 90% basmati', 'Damaged / discoloured': 'Max 1.0%', Ageing: '6 – 12 months on request' };
+// Basmati shape, elongation, amylose, foreign matter: India's basmati export rules (S.O. 67(E) 2016, APEDA eligibility sheet).
+const BASMATI = { 'Average grain length': 'Min 7.0 mm', 'Length-to-breadth ratio': 'Min 3.5', 'Elongation on cooking': 'Min 1.7 times (raw), 1.5 times (sella)', Amylose: '20% – 25%', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 95% basmati', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0% (raw)', 'Foreign Matter': 'Max 0.1%', Ageing: '6 – 12 months on request' };
 const FLOUR = { Moisture: 'Max 13.0%', 'Total Ash': 'Max 1.5%', 'Acid Insoluble Ash': 'Max 0.1%', Mesh: 'To specification', ...MICRO };
 const OILSEED = { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Oil content': 'To specification', 'Foreign Matter': 'Max 1.0%', 'Damaged seeds': 'Max 2.0%' };
 const MEAL = { Protein: 'To specification', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 12.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', Aflatoxin: 'Max 50 ppb' };
@@ -72,6 +73,7 @@ export const GROUP_SPECS = {
 };
 
 // Values that differ from the group for a particular product.
+const SELLA = { 'Grain length': 'By variety; 1121 about 8.35 mm', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2% basmati, 5% non-basmati', 'Chalky grains': 'Max 1.0%' };
 export const PRODUCT_SPECS = {
   // Spices: chilli, mace, nutmeg, coriander, black cardamom and ginger follow FSSAI chapter 2.9 (01.08.2025)
   // Purity: null where the group's Sortex seed purity does not fit (pods, bark, blades, slices)
@@ -249,20 +251,45 @@ export const PRODUCT_SPECS = {
   'red-kidney-beans': { Size: 'By type (Chitra, Jammu, dark red)' },
   'broad-beans': { Size: 'By grade' },
   // Rice
-  'traditional-basmati-rice': { 'Average grain length': 'Min 6.8 mm', Aroma: 'Strong' },
-  '1509-basmati-rice': { 'Average grain length': 'Min 8.0 mm' },
-  '1718-basmati-rice': { 'Average grain length': 'Min 8.2 mm' },
+  // Lengths: averages published by Indian exporters (Dec 2026). Grain class only where no reliable figure was found.
+  'traditional-basmati-rice': { 'Average grain length': 'About 7.3 mm (min 6.8 mm)', Aroma: 'Strong' },
+  '1509-basmati-rice': { 'Average grain length': 'About 8.4 mm (min 8.0 mm)' },
+  '1718-basmati-rice': { 'Average grain length': 'About 8.4 mm (min 8.2 mm)' },
+  '1401-basmati-rice': { 'Average grain length': 'About 7.7 mm' },
+  'other-basmati-varieties': { 'Average grain length': 'By variety, about 7.4 – 8.5 mm' },
   'ponni-rice': { 'Grain length': '5.0 – 5.5 mm' },
-  'idli-rice': { Type: 'Parboiled, short bold' },
-  'matta-rice': { Type: 'Parboiled red rice' },
+  'ir36-rice': { 'Grain length': 'About 6.0 mm' },
+  'swarna-rice': { 'Grain length': '5.2 – 5.5 mm, medium slender' },
+  'pr11-rice': { 'Grain length': '6.8 – 6.9 mm' },
+  'pr14-rice': { 'Grain length': 'About 6.9 mm' },
+  'parmal-rice': { 'Grain length': '6.4 – 6.5 mm' },
+  'sharbati-rice': { 'Grain length': '7.0 – 7.1 mm', Moisture: 'Max 13.0%', Broken: 'Max 2% (other grades on request)' },
+  'sugandha-rice': { 'Grain length': '7.8 – 7.9 mm', Moisture: 'Max 13.0%', Broken: 'Max 2% (other grades on request)' },
+  'mtu-1010-rice': { 'Grain type': 'Long slender' },
+  'bpt-rice': { 'Grain type': 'Medium slender' },
+  'rnr-rice': { 'Grain type': 'Short slender' },
+  'hmt-rice': { 'Grain type': 'Short, very slender' },
+  'kolam-rice': { 'Grain type': 'Short, fine' },
+  'idli-rice': { 'Grain length': 'About 4.5 mm, short bold', Type: 'Parboiled' },
+  'matta-rice': { 'Grain length': 'About 5 mm, bold', Type: 'Parboiled red rice', 'Chalky grains': null },
+  'kalanamak-rice': { Aroma: 'Strong', Husk: 'Black; milled grain white' },
+  'gobindobhog-rice': { 'Grain type': 'Short, bold', Aroma: 'Strong, buttery', Amylose: 'About 18%' },
+  'black-rice': { 'Grain type': 'Short to medium', Colour: 'Black to deep purple, bran on', 'Chalky grains': null },
+  'red-rice': { 'Grain type': 'By variety', Colour: 'Red bran, kept on or lightly milled', 'Chalky grains': null },
+  'raw-white-rice': { 'Grain length': 'By variety', 'Whiteness (Kett)': 'About 31 or more' },
+  'steam-rice': { 'Grain length': 'By variety', 'Whiteness (Kett)': 'About 33 – 36' },
+  'parboiled-rice': { 'Grain length': 'By variety; IR64 6.0 – 6.2 mm', 'Chalky grains': 'Max 1.0%' },
+  'white-sella-rice': { ...SELLA, Colour: 'Near white' },
+  'cream-sella-rice': { ...SELLA, Colour: 'Light cream' },
+  'golden-sella-rice': { ...SELLA, Colour: 'Golden, natural', 'Whiteness (Kett)': 'About 20 – 22' },
   'jeera-samba-rice': { 'Grain length': '3.5 – 4.5 mm', Aroma: 'Characteristic' },
   'broken-rice': { Broken: 'By grade (25% – 100%)' },
   '100-broken-rice': { Broken: '100%' },
-  'tibar-basmati': { Broken: 'About 3/4 grain' },
-  'dubar-basmati': { Broken: 'About 1/2 grain' },
+  'tibar-basmati': { Broken: 'About 3/4 grain', 'Piece size': 'About 6 mm (from 1121)' },
+  'dubar-basmati': { Broken: 'About 1/2 grain', 'Piece size': 'About 4 mm (from 1121)' },
   'mogra-basmati': { Broken: 'Small pieces' },
   'mini-mogra-basmati': { Broken: 'Smallest pieces' },
-  'brown-rice': { Milling: 'Husked, bran on' },
+  'brown-rice': { 'Grain length': 'Basmati min 7.0 mm; others by variety', Milling: 'Husked, bran on', 'Chalky grains': null },
   // Flours
   maida: { 'Total Ash': 'Max 0.6%', Protein: '9% – 11%' },
   'chakki-atta': { 'Total Ash': 'Max 2.0%', 'Gluten (wet)': 'Min 25%' },
@@ -391,7 +418,15 @@ const SUPPLY = {
   'curcumin-extract': [null, null, '24 months'],
   'ginger-extract': [null, null, '36 months'],
 };
+// Rice keeps two years unopened; bran-on rice about six months, because the bran holds oil (Healthline, Singapore HealthHub).
+const BRAN_ON = '6 months; longer in vacuum packs';
+const RICE_LIFE = {
+  'brown-rice': BRAN_ON, 'unpolished-rice': BRAN_ON, 'black-rice': BRAN_ON, 'red-rice': BRAN_ON,
+  ...Object.fromEntries(['matta-rice', 'jeera-samba-rice', 'kalanamak-rice', 'gobindobhog-rice', 'broken-rice', '100-broken-rice', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'].map((s) => [s, '12 months'])),
+  ...Object.fromEntries(['white-sella-rice', 'cream-sella-rice', 'golden-sella-rice'].map((s) => [s, '24 months'])),
+};
 export function typicalSupply(p) {
+  if (p.category === 'rice') return { shelfLife: p.shelfLife || RICE_LIFE[p.slug] || (p.subcategory === 'basmati-rice' ? '24 months' : '18 months') };
   if (SUPPLY[p.slug]) {
     const [twenty, forty, life] = SUPPLY[p.slug];
     return { ...(twenty && { containerLoad: p.containerLoad || { twenty, forty } }), shelfLife: p.shelfLife || life };

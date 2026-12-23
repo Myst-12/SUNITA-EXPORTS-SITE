@@ -1,6 +1,7 @@
 // "Exporter in India" pages for rice: the main rice page and one page per top-searched variety or form.
 // Specifications are typical trade values, confirmed per contract and lot (see each product page's sheet).
 import { COMPANY } from '@/config/site';
+import { RICE_EXPORT_RULES } from '@/lib/productDetails';
 import { FACTS, q, commonFaqs, whyUs } from './common.js';
 
 const RICE_RELATED = ['indian-rice-exporter', 'basmati-rice-exporter-in-india', '1121-basmati-rice-exporter', 'non-basmati-rice-exporter-in-india', 'parboiled-rice-exporter-in-india', 'sona-masoori-rice-exporter', 'rice-export-from-india-to-usa'];
@@ -9,7 +10,8 @@ const others = (slug) => [...RICE_RELATED.filter((s) => s !== slug), 'indian-spi
 const riceFaqs = (what) => [
   q(`How much ${what} fits in a container?`, 'Roughly 24–25 MT in a 20 ft container and about 26 MT in a 40 ft container, where the load is limited by weight rather than space. The exact figure depends on bag size and the shipping line.'),
   q(`Which packing do you offer for ${what}?`, '5, 10, 20 and 25 kg BOPP or non-woven bags for retail and wholesale, 50 kg PP bags for bulk, and private-label packs with your artwork. Jute bags on request.'),
-  q('Are there export restrictions on Indian rice?', 'Indian rice export rules have changed several times in recent years. We confirm the current rules for your variety and destination when we quote, and arrange the registration and certificates they require.'),
+  q('Is rice export banned in India?', `No. As of December 2026, basmati, non-basmati and broken rice can all be exported. ${RICE_EXPORT_RULES}`),
+  q('What is the HS code for Indian rice?', '1006.30 for milled rice, 1006.20 for brown rice and 1006.40 for broken rice. The Indian 8-digit codes since May 2025 are 1006 30 92 for raw basmati, 1006 30 12 for parboiled basmati, 1006 30 99 for other raw rice and 1006 30 19 for other parboiled rice. Rices with a geographical indication have their own lines, 1006 30 91 and 1006 30 11.'),
   ...commonFaqs(what, { steam: false }),
 ];
 
@@ -28,7 +30,7 @@ export const RICE_PAGES = [
     image: '/images/scenes/rice-farmer.webp',
     imageAlt: 'Rice paddy field in India',
     quote: 'Indian rice',
-    facts: [{ label: 'Varieties', value: '35+ basmati and non-basmati' }, { label: 'Forms', value: 'Raw, steam, parboiled, sella, brown' }, { label: 'Container', value: 'About 24–26 MT per load' }, FACTS.terms, FACTS.port, FACTS.since],
+    facts: [{ label: 'Varieties', value: '40+ basmati and non-basmati' }, { label: 'Forms', value: 'Raw, steam, parboiled, sella, brown' }, { label: 'Container', value: 'About 24–26 MT per load' }, FACTS.terms, FACTS.port, FACTS.since],
     sections: [
       {
         title: 'Rice exporter in India for importers, wholesalers and brands',
@@ -41,8 +43,9 @@ export const RICE_PAGES = [
         title: 'Basmati and non-basmati, explained',
         link: { href: '/parboiled-rice-exporter-in-india/', text: 'See our parboiled and sella rice range →' },
         list: [
-          'Basmati: long, aromatic grains that grow longer when cooked. 1121 is the longest and most traded; 1509 and 1718 are lower-cost long grains; traditional basmati has the strongest aroma.',
-          'Non-basmati: everyday medium and long grains such as Sona Masoori, IR64, Ponni, Kolam, Swarna and Matta, sold by price, grain type and broken percentage.',
+          'Basmati: long, aromatic grains that grow longer when cooked. 1121 is the longest and most traded; 1509 and 1718 are lower-cost long grains; 1401 is softer and mid-length; traditional basmati has the strongest aroma.',
+          'Non-basmati: everyday medium and long grains such as Sona Masoori, IR64, Ponni, Kolam, Swarna, Sharbati and PR11, sold by price, grain type and broken percentage.',
+          'Regional and whole-grain rice: Matta, Jeera Samba, Gobindobhog, Kalanamak, black rice and red rice, usually in smaller lots or mixed containers.',
           'Forms: raw (white), steam (lightly steamed for firmer grains), parboiled and sella (soaked, steamed and dried — harder grains that stay separate), and brown or unpolished rice.',
         ],
       },
@@ -51,6 +54,28 @@ export const RICE_PAGES = [
         paras: [
           'Rice is bought on average grain length, broken percentage, moisture, purity (the share of other varieties), chalky and damaged grains and, for basmati, ageing and cooking elongation. Every lot is Sortex-cleaned and checked against your specification, and we send a sample of the actual lot before you confirm.',
           'For the EU, the UK and the USA, pesticide residues matter as much as the grain itself. We arrange residue testing against your market’s limits, so you know before the container sails.',
+        ],
+      },
+      {
+        title: 'What to send us for a rice quote',
+        list: [
+          'Variety and form: for example 1121 golden sella, or IR64 parboiled.',
+          'Average grain length, broken percentage and moisture limit. If you have a specification sheet, send that.',
+          'Crop year or months of ageing.',
+          'Bag size and material, plain or in your brand.',
+          'Quantity, destination port, and FOB, CFR or CIF.',
+          'Tests or certificates your authority or customer asks for.',
+        ],
+      },
+      {
+        title: 'Country rules to settle before you order',
+        paras: ['These are the main extra requirements that India’s export authority, APEDA, lists for rice. They change, so we check your port again when we quote.'],
+        list: [
+          'EU, UK, Switzerland, Norway, Iceland and Liechtenstein: certificate of inspection from the Export Inspection Council or its agencies.',
+          'USA and China: rice from mills registered with India’s plant quarantine service.',
+          'Saudi Arabia: a certificate linked to an establishment accredited by the Saudi Food and Drug Authority.',
+          'Indonesia: a pre-shipment test from an approved laboratory, and the buyer’s import quota.',
+          'Russia: a certificate from an APEDA-authorised laboratory. Iran: pre-shipment inspection.',
         ],
       },
       {
@@ -79,7 +104,7 @@ export const RICE_PAGES = [
       q('Which basmati forms do you supply?', 'Basmati 1121, 1509, 1718, 1401, Pusa and traditional varieties, in golden sella, white sella, creamy sella, lemon sella, steam, raw and brown forms. Tell us the variety and form and we confirm availability.'),
       q('How much rice can you supply in a month?', '500 to 2,000 metric tons a month across basmati and non-basmati rice, depending on variety and season.'),
       q('Which markets do you ship rice to most?', 'The Middle East, Africa, the UK and Europe, and the USA and Canada. Non-basmati includes IR64, Swarna, Sona Masoori, Ponni, Parmal, PR11, PR14 and broken rice.'),
-      q('Which rice varieties do you export?', '1121, 1509, 1718, traditional and other basmati varieties; Sona Masoori, IR64, IR36, Ponni, Kolam, Swarna, HMT, Matta, Jeera Samba, idli rice and more; in raw, steam, parboiled, sella, brown and broken forms.'),
+      q('Which rice varieties do you export?', '1121, 1509, 1718, 1401, traditional and other basmati varieties; Sona Masoori, IR64, IR36, Ponni, Kolam, Swarna, HMT, Sharbati, Sugandha, PR11, PR14, Parmal, Matta, Jeera Samba, Gobindobhog, Kalanamak, idli, black and red rice; in raw, steam, parboiled, sella, brown and broken forms.'),
       q('Can you pack rice under my brand?', 'Yes, in 1 kg to 25 kg bags with your artwork, or 50 kg bulk bags, with labelling for your market.'),
       q('Can rice ship with spices and groceries in one container?', 'Yes. Rice is often the base of a mixed container, with spices, pulses, atta and packaged foods on top, under one invoice and bill of lading.'),
       ...riceFaqs('rice'),
@@ -99,7 +124,7 @@ export const RICE_PAGES = [
     image: '/images/catalog/1121-basmati-rice.webp',
     imageAlt: 'Long-grain Indian basmati rice',
     quote: 'Basmati rice',
-    facts: [{ label: 'Varieties', value: '1121, 1509, 1718, traditional' }, { label: 'Forms', value: 'Raw, steam, golden & creamy sella' }, { label: 'HS code', value: '1006.30' }, { label: 'Shelf life', value: 'Up to 24 months (aged)' }, FACTS.terms, FACTS.port],
+    facts: [{ label: 'Varieties', value: '1121, 1509, 1718, 1401, traditional' }, { label: 'Forms', value: 'Raw, steam, golden & creamy sella' }, { label: 'HS code', value: '1006.30' }, { label: 'Shelf life', value: 'Up to 24 months (aged)' }, FACTS.terms, FACTS.port],
     sections: [
       {
         title: 'What makes basmati basmati',
@@ -111,10 +136,11 @@ export const RICE_PAGES = [
       {
         title: 'The main basmati varieties',
         list: [
-          '1121: the longest grain (about 8.3 mm raw on average) and the most exported basmati, especially as golden sella for the Gulf.',
+          '1121: the longest cooked grain (8.35–8.40 mm raw on average) and the most exported basmati, especially as golden sella for the Gulf.',
           '1509: a long grain with good aroma at a lower price than 1121; popular in raw and steam form.',
           '1718: a newer variety close to 1121 in length, used where buyers want long grain at a sharper price.',
-          'Traditional basmati: shorter grains with the strongest aroma, preferred by many buyers in the UK and Europe.',
+          '1401 (Pusa Basmati 6): about 7.7 mm, soft and even, for everyday basmati packs.',
+          'Traditional basmati: shorter grains, about 7.3 mm, with the strongest aroma, preferred by many buyers in the UK and Europe.',
         ],
       },
       {
@@ -128,6 +154,7 @@ export const RICE_PAGES = [
         title: 'Specifications we confirm',
         paras: [
           'Average grain length, broken grains (often max 1–2% for premium packs), moisture, purity (the share of non-basmati or other varieties), chalky and damaged grains, ageing and cooking elongation. For the EU and the UK we also test pesticide residues against their limits.',
+          'India’s export rules set a floor for all basmati: at least 6.61 mm long, 3.5 times as long as it is wide, and 1.7 times its raw length after cooking (1.5 for sella). The European millers’ code allows no more than 7% of other rice in a basmati pack, and 3% when the pack names one variety.',
         ],
       },
       whyUs('basmati rice'),
@@ -149,7 +176,7 @@ export const RICE_PAGES = [
     category: 'rice',
     crumb: '1121 basmati rice exporter',
     metaTitle: '1121 Basmati Rice Exporter & Manufacturer in India',
-    description: '1121 basmati rice exporter in India: raw, steam, golden sella and creamy sella, about 8.3 mm average grain length, aged and Sortex-cleaned. Private label, FOB/CIF.',
+    description: '1121 basmati rice exporter in India: raw, steam, golden sella and creamy sella, about 8.35 mm average grain length, aged and Sortex-cleaned. Private label, FOB/CIF.',
     keywords: ['1121 basmati rice exporter', '1121 basmati rice supplier India', '1121 golden sella rice', '1121 sella basmati exporter', '1121 steam basmati', '1121 creamy sella', 'extra long grain basmati India', '1121 rice price'],
     eyebrow: '1121 basmati',
     h1: '1121 basmati rice exporter in India',
@@ -162,7 +189,7 @@ export const RICE_PAGES = [
       {
         title: 'Why 1121 is the most exported basmati',
         paras: [
-          '1121 (Pusa Basmati 1121) changed the basmati trade when it was released: its raw grains average about 8.3 mm and they grow to roughly twice that length when cooked, while staying slender and separate. That makes it the first choice for biryani, kabsa and pilau in the Middle East, and for restaurants and caterers everywhere.',
+          '1121 (Pusa Basmati 1121) changed the basmati trade when it was released: its raw grains average 8.35–8.40 mm and they grow to roughly twice that length when cooked, while staying slender and separate. That makes it the first choice for biryani, kabsa and pilau in the Middle East, and for restaurants and caterers everywhere.',
         ],
       },
       {
@@ -200,7 +227,7 @@ export const RICE_PAGES = [
     category: 'rice',
     crumb: 'Non-basmati rice exporter',
     metaTitle: 'Non-Basmati Rice Exporter & Manufacturer in India',
-    description: 'Non-basmati rice exporter in India: IR64, IR36, Sona Masoori, Ponni, Swarna, Kolam and Matta, raw and parboiled, 5% to 100% broken. Bulk or private label, FOB/CIF.',
+    description: 'Non-basmati rice exporter in India: IR64, Sona Masoori, Ponni, Swarna, Sharbati, PR11 and Matta, raw and parboiled, 5% to 100% broken. Bulk or private label, FOB/CIF.',
     keywords: ['non basmati rice exporter in India', 'non basmati rice supplier India', 'IR64 rice exporter', 'IR64 parboiled rice', 'Ponni rice exporter', 'Swarna rice supplier', '5% broken rice India', 'long grain white rice India'],
     eyebrow: 'Non-basmati rice',
     h1: 'Non-basmati rice exporter in India',
@@ -219,8 +246,10 @@ export const RICE_PAGES = [
         list: [
           'IR64 and IR36: long-grain staples, raw or parboiled, the most traded Indian non-basmati.',
           'Sona Masoori: a light, medium grain from Andhra Pradesh, Telangana and Karnataka, loved in South Indian cooking.',
-          'Ponni: a Tamil Nadu medium grain for everyday meals and idli.',
+          'PR11, PR14, Sharbati and Sugandha: north Indian long grains of about 6.8 to 7.9 mm, raw, steam or sella, for catering and value packs.',
+          'Ponni: a Tamil Nadu medium grain for everyday meals.',
           'Swarna, Kolam, HMT, Jeera Samba and Matta: regional favourites for specific communities and dishes.',
+          'Gobindobhog, Kalanamak, black rice and red rice: specialty rices for festival cooking and health-food shelves.',
         ],
       },
       {
@@ -279,7 +308,7 @@ export const RICE_PAGES = [
         ],
         list: [
           'Non-basmati parboiled (IR64 and similar): moisture max 14.0%, broken max 5% (other grades on request), purity min 95%, damaged or discoloured grains max 1.0%, chalky grains max 3.0%, Sortex cleaned.',
-          'Sella basmati (golden, creamy, white): average grain length min 7.0 mm (varies by variety), moisture max 13.0%, broken max 1% or 2%, purity min 90% basmati, damaged or discoloured grains max 1.0%, Sortex cleaned.',
+          'Sella basmati (golden, creamy, white): average grain length min 7.0 mm (varies by variety), moisture max 13.0%, broken max 1% or 2%, purity min 95% basmati, damaged or discoloured grains max 1.0%, Sortex cleaned.',
         ],
       },
       {

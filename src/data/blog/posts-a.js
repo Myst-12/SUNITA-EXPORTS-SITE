@@ -44,7 +44,7 @@ export const postsA = [
     content: `
       <p>Most Indian basmati sold abroad today is one of three Pusa varieties: 1121, 1509 and 1718. They look similar in the bag but differ in length after cooking, aroma, price and which markets prefer them.</p>
       <h2>1121 basmati</h2>
-      <p>The longest grain of the three, with raw grains often around 8.3 mm and cooked grains that can stretch past 20 mm. It is the benchmark in the Gulf, especially Saudi Arabia, the UAE and Kuwait, and in many restaurants worldwide. It is sold as raw (white), steam and golden sella (parboiled).</p>
+      <p>The longest grain of the three, with raw grains often around 8.35 mm and cooked grains that can stretch past 20 mm. It is the benchmark in the Gulf, especially Saudi Arabia, the UAE and Kuwait, and in many restaurants worldwide. It is sold as raw (white), steam and golden sella (parboiled).</p>
       <h2>1509 basmati</h2>
       <p>A shorter-duration crop with grains close to 1121 in length and a good aroma, usually at a lower price. Buyers choose it as a value long-grain basmati. Because it grows in a hotter part of the season, pesticide management matters for EU-bound lots, so test reports are essential.</p>
       <h2>1718 basmati</h2>

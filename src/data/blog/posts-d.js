@@ -200,7 +200,7 @@ export const postsD = [
     content: `
       <p>A basmati specification turns “good rice” into numbers you can check. These are the lines that appear in most contracts, with typical values for premium export basmati. Exact figures are agreed per contract and lot.</p>
       <h2>Average grain length</h2>
-      <p>Measured on raw (uncooked) grains. 1121 averages about 8.3 mm; 1509 and 1718 are also long grains; traditional basmati is shorter. Ask for the average length, not the length of the longest grains.</p>
+      <p>Measured on raw (uncooked) grains. 1121, 1509 and 1718 average about 8.35 to 8.4 mm, 1401 about 7.7 mm and traditional basmati about 7.3 mm. Ask for the average length, not the length of the longest grains.</p>
       <h2>Broken grains</h2>
       <p>The share of grains that are less than three-quarters of a full grain. Premium retail packs often ask for max 1–2%; catering grades allow more. Broken basmati is also sold on its own as Tibar, Dubar and Mogra.</p>
       <h2>Purity</h2>

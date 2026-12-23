@@ -15,7 +15,7 @@ export const BLOG_PRODUCTS = {
   'psyllium-husk-purity-grades': ['psyllium-husk', 'psyllium-husk-powder', 'psyllium-seeds', 'basil-seeds'],
   'coriander-seed-grades-eagle-scooter-parrot': ['coriander-seeds', 'coriander-powder', 'cumin-seeds', 'fennel-seeds'],
   'hulled-vs-natural-sesame-seeds': ['hulled-white-sesame', 'natural-white-sesame', 'black-sesame', 'flax-seeds'],
-  'non-basmati-rice-varieties-from-india': ['sona-masuri-rice', 'ponni-rice', 'ir64-rice', 'swarna-rice'],
+  'non-basmati-rice-varieties-from-india': ['sona-masuri-rice', 'ir64-rice', 'sharbati-rice', 'gobindobhog-rice'],
   'indian-pulses-guide-for-importers': ['kabuli-chickpeas', 'split-toor-dal', 'yellow-moong-dal', 'split-red-lentils'],
   'green-cardamom-sizes-and-colour': ['green-cardamom', 'green-cardamom-powder', 'green-cardamom-husk', 'black-cardamom', 'tea-masala'],
   'black-pepper-density-garbled-ungarbled': ['black-pepper', 'black-pepper-powder', 'white-pepper', 'long-pepper'],

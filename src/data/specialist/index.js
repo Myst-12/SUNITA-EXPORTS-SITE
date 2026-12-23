@@ -39,10 +39,10 @@ const OWN = {
   'dry-ginger-exporter-in-india': ['dry-ginger', 'dry-ginger-powder'],
   'guar-gum-exporter-in-india': ['guar-gum'],
   '1121-basmati-rice-exporter': ['1121-basmati-rice'],
-  'basmati-rice-exporter-in-india': ['traditional-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'other-basmati-varieties', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'],
+  'basmati-rice-exporter-in-india': ['traditional-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', '1401-basmati-rice', 'other-basmati-varieties', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'],
   'parboiled-rice-exporter-in-india': ['parboiled-rice', 'golden-sella-rice', 'cream-sella-rice', 'white-sella-rice'],
   'sona-masoori-rice-exporter': ['sona-masuri-rice'],
-  'non-basmati-rice-exporter-in-india': ['ir64-rice', 'ir36-rice', 'swarna-rice', 'ponni-rice', 'hmt-rice', 'kolam-rice', 'pr11-rice', 'pr14-rice', 'parmal-rice', 'mtu-1010-rice', 'rnr-rice', 'bpt-rice', 'jeera-samba-rice', 'idli-rice', 'matta-rice', 'kalanamak-rice', 'broken-rice', '100-broken-rice'],
+  'non-basmati-rice-exporter-in-india': ['ir64-rice', 'ir36-rice', 'swarna-rice', 'ponni-rice', 'hmt-rice', 'kolam-rice', 'pr11-rice', 'pr14-rice', 'parmal-rice', 'mtu-1010-rice', 'rnr-rice', 'bpt-rice', 'jeera-samba-rice', 'idli-rice', 'matta-rice', 'kalanamak-rice', 'sharbati-rice', 'sugandha-rice', 'gobindobhog-rice', 'black-rice', 'red-rice', 'broken-rice', '100-broken-rice'],
 };
 const productMap = {};
 for (const [page, slugs] of Object.entries(OWN)) for (const s of slugs) productMap[s] = page;

@@ -4217,7 +4217,9 @@ export const products = [
       "Purity": "Min 95.0%",
       "Admixture": "Max 5.0%",
       "Broken Grain": "Max 1.0% (premium sorting)",
-      "Chalky Grains": "Max 2.0% (Raw) / Nil (Sella)"
+      "Chalky Grains": "Max 2.0% (Raw) / Nil (Sella)",
+      "Length-to-breadth Ratio": "Min 3.5",
+      "Elongation on Cooking": "Min 1.7 times (raw), 1.5 times (sella)"
     },
     "shelfLife": "24 months (Aged Basmati)",
     "packaging": [
@@ -4693,7 +4695,7 @@ export const products = [
     "category": "rice",
     "subcategory": "non-basmati-rice",
     "type": "bulk",
-    "botanicalName": "Oryza sativa (Palakkad Matta)",
+    "botanicalName": "Oryza sativa (Palakkadan Matta, Rosematta)",
     "hsCode": "1006.30",
     "origin": "Kerala (Palakkad)",
     "forms": [
@@ -4778,7 +4780,7 @@ export const products = [
     "forms": [
       "Steamed and milled"
     ],
-    "description": "Paddy steamed before milling for firmer, non-sticky cooked grains, offered across basmati and non-basmati varieties.",
+    "description": "Rice milled from lightly steamed paddy, white in colour, with firm, separate cooked grains, in basmati and non-basmati varieties.",
     "packaging": [
       "5 / 10 / 20 / 25 kg BOPP or non-woven bags",
       "50 kg PP bags",
@@ -4968,7 +4970,7 @@ export const products = [
     "forms": [
       "100% broken"
     ],
-    "description": "Fully broken rice for brewing, rice flour, snacks and feed — supplied subject to India's current export rules.",
+    "description": "Fully broken rice, raw or parboiled, food or feed grade, for rice flour, noodles, brewing, starch, pet food and feed.",
     "packaging": [
       "5 / 10 / 20 / 25 kg BOPP or non-woven bags",
       "50 kg PP bags",
@@ -4977,8 +4979,7 @@ export const products = [
     "containerLoad": {
       "twenty": "approx. 24–25 MT",
       "forty": "approx. 26 MT (weight-limited)"
-    },
-    "regulated": true
+    }
   },
   {
     "slug": "tibar-basmati",
