@@ -7,6 +7,7 @@ import { PULSE_EXTRAS } from './productExtrasPulses.js';
 import { FLOUR_EXTRAS } from './productExtrasFlours.js';
 import { VEGETABLE_EXTRAS } from './productExtrasVegetables.js';
 import { SEED_EXTRAS } from './productExtrasSeeds.js';
+import { HERB_EXTRAS } from './productExtrasHerbs.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -16,6 +17,7 @@ export const PRODUCT_EXTRAS = {
   ...FLOUR_EXTRAS,
   ...VEGETABLE_EXTRAS,
   ...SEED_EXTRAS,
+  ...HERB_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
@@ -111,10 +113,6 @@ export const PRODUCT_EXTRAS = {
   'jaggery-powder': {
     overview: ["Jaggery powder is made from sugarcane juice boiled down without separating the molasses, then granulated and sieved."],
     faqs: [q("How is jaggery powder different from brown sugar?", "Jaggery is unrefined cane juice solids; most brown sugar is refined sugar with molasses added back."), q("How should it be packed for export?", "In moisture-proof liners, because jaggery absorbs moisture and can cake in humid conditions.")],
-  },
-  'ashwagandha-root': {
-    overview: ["Ashwagandha is a dryland crop, with Madhya Pradesh and Rajasthan the main trading belt. Roots are sorted by thickness and texture, and extractors pay attention to withanolide content."],
-    faqs: [q("Which part of ashwagandha do you supply?", "The dried root, whole, cut or powdered."), q("Can withanolide content be tested?", "Yes, ask for a laboratory test on the lot. State the method your buyer uses.")],
   },
   'date-palm-jaggery': {
     overview: ["Date-palm jaggery, called nolen gur or khejur gur in Bengali, is made from date-palm sap tapped in the winter months."],
@@ -385,24 +383,6 @@ export const PRODUCT_EXTRAS = {
     faqs: [
       q('Is turmeric extract the same as turmeric powder?', 'No. Turmeric powder is the whole ground rhizome, with about 2–5% curcumin. The extract is concentrated to at least 95% curcuminoids, measured by HPLC.'),
       q('What should I specify for 95% curcumin?', 'Curcuminoid content by HPLC, solvent residues, heavy metals, mesh and microbiology, with the limits for your market.'),
-    ],
-  },
-  'black-turmeric': {
-    faqs: [
-      q('Is black turmeric the same as ordinary turmeric?', 'No. Black turmeric (Curcuma caesia) is a different plant with bluish-black flesh. It is sold for herbal and cosmetic use, not as a cooking spice.'),
-      q('Can I buy black turmeric by the tonne?', 'Supply is seasonal and limited, so large quantities are checked before we quote. Send the quantity, form (dried rhizome or powder) and destination.'),
-    ],
-  },
-  'wild-turmeric': {
-    faqs: [
-      q('Is wild turmeric used in food?', 'Not usually. Kasturi haldi (Curcuma aromatica) is used in face packs, soaps and other cosmetics. For cooking, choose turmeric fingers or powder.'),
-      q('How is kasturi haldi different from regular turmeric?', 'It is more fragrant and is known for not staining the skin the way cooking turmeric does.'),
-    ],
-  },
-  'mango-ginger': {
-    faqs: [
-      q('Is mango ginger a ginger or a turmeric?', 'It looks like ginger and smells of raw mango, but it is Curcuma amada, a relative of turmeric.'),
-      q('Is amba haldi the same as mango ginger?', 'Yes. Amba haldi is the Hindi name for mango ginger.'),
     ],
   },
   // ── Seed spices, whole spices, ground pepper and mustard, masalas (batch 1 of the full audit, 23 Dec 2026).

@@ -43,9 +43,9 @@ export const FARMING = [
   { key: 'ipm', label: 'IPM', note: 'Integrated Pest Management: fewer, controlled sprays for low-residue lots.' },
   { key: 'organic', label: 'Organic', note: 'Certified organic farms and processing, with certificates per shipment.' },
 ];
-// Not (only) grown as a crop in India: wild lichen, hing from imported resin, and nuts and seeds of mixed origin.
-const NOT_FARMED = new Set(['cashew-kernels', 'pumpkin-seeds', 'stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
-export const farmingFor = (p) => (p.type === 'fmcg' || NOT_FARMED.has(p.slug) ? [] : FARMING);
+// Not (only) grown as a crop in India: protected plants grown in small documented plots, wild lichen, tree barks, wild or imported roots, hing from imported resin, nuts and seeds of mixed origin.
+const NOT_FARMED = new Set(['sarpagandha-root', 'kuth-root', 'kutki-root', 'jatamansi-root', 'pilizari-root', 'chobchini-root', 'akarkara-root', 'ipecac-root', 'pakhanved-root', 'oud-salib', 'musta-nagarmotha', 'dashmool', 'cashew-kernels', 'pumpkin-seeds', 'stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
+export const farmingFor = (p) => (p.type === 'fmcg' || p.subcategory === 'barks-woods' || NOT_FARMED.has(p.slug) ? [] : FARMING);
 
 // Indian 8-digit rice lines since 1 May 2025 (Finance Act 2025; DGFT Notification 44/2025-26).
 const GI_RICE = '1006 30 91 for GI-recognised lots, otherwise 1006 30 99';
@@ -63,6 +63,8 @@ const DRY_ONION = '0712 20 00';
 const SESAME = '1207 40 90';
 const OTHER_SEED = '1207 99 90';
 const RAISIN = '0806 20 10';
+const OTHER_ROOT = '1211 90 49';
+const OTHER_BARK = '1211 90 39';
 const OTHER_LINES = {
   'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
   'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
@@ -98,6 +100,14 @@ const OTHER_LINES = {
   'moringa-leaf-powder': '1211 90 29 or 1211 90 90', 'wheatgrass-powder': '1211 90 29 or 1211 90 90',
   'basil-seeds': OTHER_SEED, 'garden-cress-seeds': OTHER_SEED, 'moringa-seeds': `${OTHER_SEED}; for sowing 1209 99 90`,
   makhana: '2008 19 21 (popped) or 2008 19 22 (powder)', 'white-quinoa': '1008 50 00', 'red-quinoa': '1008 50 00', 'amaranth-seeds': '1008 29 91',
+  // Roots, rhizomes and barks
+  'ashwagandha-root': '1211 90 57', 'ashwagandha-root-powder': '1211 90 57', 'sarpagandha-root': '1211 90 44', 'kuth-root': '1211 90 46', 'ipecac-root': '1211 90 43',
+  sariva: '1211 90 47 or 1211 90 49', 'chobchini-root': '1211 90 47 or 1211 90 49', 'kutja-root': '1211 90 39 (bark) or 1211 90 49 (root)',
+  vacha: '1211 90 48', zedoary: '1211 90 45', kulanjan: '1211 90 42',
+  ...Object.fromEntries(['shatavari-root', 'shatavari-root-powder', 'safed-musli', 'licorice-root', 'licorice-root-powder', 'manjistha-root', 'manjistha-root-powder', 'akarkara-root', 'pushkarmool', 'chitrak-root', 'nishoth-root', 'kutki-root', 'tagar-root', 'jatamansi-root', 'pilizari-root', 'pakhanved-root', 'bala-root', 'vetiver-root', 'coleus-root', 'oud-salib', 'kapoor-kachri', 'musta-nagarmotha'].map((s) => [s, OTHER_ROOT])),
+  'arjuna-bark': '1211 90 35', 'arjuna-bark-powder': '1211 90 35', 'ashoka-bark': '1211 90 34', 'lodhra-bark': OTHER_BARK, 'gambhari-bark': OTHER_BARK, 'neem-bark': OTHER_BARK,
+  'daruharidra-stem': '1211 90 90', devdaru: '1211 90 90 (wood used in pharmacy or perfumery)', 'indian-horse-chestnut': '1211 90 19 (seed) or 1211 90 39 (bark)',
+  'acacia-catechu': 'Indian katha 1404 90 50; cutch extract for dyeing 3203 00 10; bark 1211 90 39',
   'green-raisins': RAISIN, 'golden-raisins': RAISIN, 'black-raisins': RAISIN, 'other-raisin-grades': RAISIN,
 };
 export function indianCode(p) {
@@ -142,7 +152,7 @@ export function detailRows(p) {
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || ON_REQUEST],
     ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
-    bulk && ['Delivery time', 'Ready stock 7–10 working days; private label 2–4 weeks'],
+    bulk && ['Delivery time', p.regulated ? 'After the source and export permits are confirmed; dates come with your quote' : 'Ready stock 7–10 working days; private label 2–4 weeks'],
     bulk && ['Payment terms', 'T/T with an advance and the balance against documents, or irrevocable L/C at sight'],
     ['Port & terms', `${CONTACT.port} · FOB, CFR, CIF`],
   ].filter(Boolean);

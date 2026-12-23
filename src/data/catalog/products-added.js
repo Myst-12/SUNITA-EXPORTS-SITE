@@ -312,13 +312,13 @@ export const addedProducts = [
 
   // ── Herbs: roots, rhizomes, barks ─────────────────────────────
   herb('roots-root-products', 'bala-root', 'Bala Root', 'Sida cordifolia', ['Root', 'Cut', 'Powder'],
-    'Bala (country mallow) root used in Ayurvedic oils and formulations, supplied whole, cut or powdered.'),
+    'Bala (country mallow) root used in Ayurvedic oils and formulations, supplied whole, cut or powdered.', { hsCode: '1211.90' }),
   herb('roots-root-products', 'vetiver-root', 'Vetiver Root (Khus)', 'Chrysopogon zizanioides', ['Dried roots', 'Cut'],
-    'Fragrant khus roots for cooling sherbets, perfumery, mats and essential-oil distillation.'),
+    'Fragrant khus roots for cooling sherbets, perfumery, mats and essential-oil distillation.', { hsCode: '1211.90' }),
   herb('roots-root-products', 'coleus-root', 'Coleus Forskohlii Root', 'Plectranthus barbatus', ['Dried root', 'Cut', 'Powder'],
-    'Coleus forskohlii roots — the source of forskolin — dried and cut for extraction and herbal manufacturers.'),
+    'Coleus forskohlii roots — the source of forskolin — dried and cut for extraction and herbal manufacturers.', { hsCode: '1211.90' }),
   herb('roots-root-products', 'oud-salib', 'Oud Salib (Peony Root)', 'Paeonia emodi', ['Dried root', 'Powder'],
-    'Ood saleeb — the dried root of the Himalayan peony — a classic ingredient in Unani and traditional Arabic remedies.'),
+    'Ood saleeb — the dried root of the Himalayan peony — a classic ingredient in Unani and traditional Arabic remedies.', { hsCode: '1211.90' }),
   herb('rhizomes', 'mango-ginger', 'Mango Ginger (Amba Haldi)', 'Curcuma amada', ['Dried rhizome', 'Slices', 'Powder'],
     'Mango ginger with its fresh raw-mango aroma, dried for pickles, herbal formulations and extraction.'),
   herb('rhizomes', 'black-turmeric', 'Black Turmeric (Kali Haldi)', 'Curcuma caesia', ['Dried rhizome', 'Powder'],
@@ -326,7 +326,7 @@ export const addedProducts = [
   herb('rhizomes', 'wild-turmeric', 'Wild Turmeric (Kasturi Haldi)', 'Curcuma aromatica', ['Dried rhizome', 'Powder'],
     'Kasturi haldi — a fragrant, non-staining turmeric used in skin-care, cosmetics and herbal baths.'),
   herb('barks-woods', 'indian-horse-chestnut', 'Indian Horse Chestnut', 'Aesculus indica', ['Seeds', 'Bark'],
-    'Himalayan horse chestnut seeds and bark for herbal and cosmetic extraction.'),
+    'Himalayan horse chestnut seeds and bark for herbal and cosmetic extraction.', { hsCode: '1211.90' }),
 
   // ── Herbs: leaves ─────────────────────────────────────────────
   herb('leaves-leaf-products', 'senna-leaves', 'Senna Leaves', 'Senna alexandrina', ['Whole leaves', 'Cut / TBC', 'Powder'],
@@ -457,6 +457,22 @@ export const addedProducts = [
     'White watermelon kernels (magaz) for gravies, sweets, thandai and namkeen, and black in-shell seeds for roasting and salting.', { hsCode: '1207.70', packaging: SEALED, metaTitle: 'Watermelon Seeds (Magaz) Supplier & Exporter in India' }),
   item('raisins', 'cashew-kernels', 'cashew-kernels', 'Cashew Kernels (Kaju)', 'Anacardium occidentale', ['Whole kernels', 'Splits and butts', 'Large and small pieces', 'Roasted (on request)'],
     'Cashew kernels in whole grades W180 to W500 and as splits, butts and pieces, vacuum-packed for snack, sweet and food makers.', { hsCode: '0801.32', packaging: TIN, metaTitle: 'Cashew Kernels Manufacturer & Exporter in India' }),
+
+  // Added 24 Dec 2026 (full-site audit, batch 6): root and bark powders and the ten-root mix.
+  herb('roots-root-products', 'ashwagandha-root-powder', 'Ashwagandha Root Powder', 'Withania somnifera', ['40 mesh', '60 mesh', '80–100 mesh', 'Steam-sterilised'],
+    'Pure ashwagandha root milled to 40–100 mesh, root only with no leaf or stem, for capsules, drink mixes, churna and retail packs.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Ashwagandha Powder Manufacturer & Exporter in India' }),
+  herb('roots-root-products', 'shatavari-root-powder', 'Shatavari Root Powder', 'Asparagus racemosus', ['60 mesh', '80–100 mesh', 'Steam-sterilised'],
+    'Cream-coloured powder of peeled shatavari root, milled to 60–100 mesh for supplement, Ayurvedic and food-supplement brands.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Shatavari Powder Manufacturer & Exporter in India' }),
+  herb('roots-root-products', 'licorice-root-powder', 'Licorice Root Powder (Mulethi)', 'Glycyrrhiza glabra', ['40–60 mesh', '80–100 mesh', 'Peeled or unpeeled root'],
+    'Mulethi powder milled from peeled or unpeeled licorice root for teas, confectionery, face packs, tobacco and herbal blends.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Mulethi (Licorice) Powder Manufacturer & Exporter in India' }),
+  herb('roots-root-products', 'manjistha-root-powder', 'Manjistha Powder (Indian Madder)', 'Rubia cordifolia', ['Fine (80–100 mesh)', 'Coarse, for dye baths'],
+    'Brick-red Indian madder powder, fine for face packs and soaps or coarse for natural dyeing of wool, silk and cotton.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Manjistha Powder Manufacturer & Exporter in India' }),
+  herb('roots-root-products', 'dashmool', 'Dashmool (Ten Roots Mix)', 'Ten species, incl. Aegle marmelos, Gmelina arborea and Tribulus terrestris', ['Coarse cut (kwath)', 'Powder', 'Ten herbs packed separately'],
+    'The classical mix of ten Ayurvedic roots and barks, coarse-cut for decoction or powdered, blended to your formula.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Dashmool (Dashamoola) Manufacturer & Exporter in India' }),
+  herb('rhizomes', 'wild-turmeric-powder', 'Kasturi Turmeric Powder', 'Curcuma aromatica', ['80–100 mesh', 'Finer, for cosmetics'],
+    'Pale, fragrant kasturi manjal powder from Curcuma aromatica rhizome for face packs, ubtan, soaps and skincare brands.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Kasturi Turmeric Powder Manufacturer & Exporter in India' }),
+  herb('barks-woods', 'arjuna-bark-powder', 'Arjuna Bark Powder', 'Terminalia arjuna', ['20–40 mesh (tea and kwath)', '60 mesh', '80–100 mesh'],
+    'Pinkish-brown arjuna chhal powder milled from cleaned stem bark, coarse for tea and decoction or fine for capsules.', { hsCode: '1211.90', packaging: POWDER, metaTitle: 'Arjuna Bark Powder Manufacturer & Exporter in India' }),
 
   // ── Coconut (31 Oct 2026, client photos): the range is desiccated coconut, dry copra and cocopeat ──
   item('coconut-products', 'dried-coconut-derivatives', 'dry-copra', 'Dry Copra', 'Cocos nucifera', ['Edible (ball) copra', 'Milling copra'],
