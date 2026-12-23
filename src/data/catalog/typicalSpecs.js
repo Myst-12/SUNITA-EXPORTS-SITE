@@ -81,6 +81,7 @@ export const PRODUCT_SPECS = {
   'nutmeg-powder': { Moisture: 'Max 8.0%', 'Total Ash': 'Max 3.0%', 'Acid Insoluble Ash': 'Max 0.5%' },
   'mace-powder': { 'Volatile Oil': 'Min 5.0% v/w', 'Total Ash': 'Max 3.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Crude fibre': 'Max 10.0%' },
   'green-cardamom-powder': { 'Volatile Oil': 'Min 3.0% v/w', Moisture: 'Max 11.0%', 'Acid Insoluble Ash': 'Max 3.0%' },
+  'green-cardamom-husk': { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, Colour: 'Green to pale green', Moisture: 'Max 8.0%', 'Volatile Oil': 'Tested per lot' },
   'kashmiri-chilli-powder': CHILLI_POWDER('120 – 180', '1,000 – 2,000'),
   'byadgi-chilli-powder': CHILLI_POWDER('150 – 200', '8,000 – 15,000'),
   'guntur-chilli-powder': CHILLI_POWDER('60 – 100', '25,000 – 40,000'),

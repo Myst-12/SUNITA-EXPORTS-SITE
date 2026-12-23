@@ -30,7 +30,7 @@ const OWN = {
   'turmeric-exporter-in-india': ['turmeric-fingers', 'turmeric-powder', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'lakadong-turmeric-powder', 'cut-turmeric'],
   'red-chilli-exporter-in-india': ['guntur-chilli', 's10-chilli', '334-chilli', 'teja-chilli', 'byadgi-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'resham-patti-chilli', 'endo-5-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli', 'red-chilli-powder', 'kashmiri-chilli-powder', 'byadgi-chilli-powder', 'guntur-chilli-powder', 'teja-chilli-powder', 'red-chilli-flakes', 'chilli-seeds'],
   'coriander-seeds-exporter-in-india': ['coriander-seeds', 'coriander-powder'],
-  'cardamom-exporter-in-india': ['green-cardamom', 'green-cardamom-powder', 'black-cardamom'],
+  'cardamom-exporter-in-india': ['green-cardamom', 'green-cardamom-powder', 'green-cardamom-husk', 'black-cardamom'],
   'black-pepper-exporter-in-india': ['black-pepper', 'black-pepper-powder'],
   'fennel-seeds-exporter-in-india': ['fennel-seeds', 'fennel-powder'],
   'indian-masala-exporter': ['garam-masala', 'kitchen-king-masala', 'biryani-masala', 'chaat-masala', 'tea-masala', 'curry-powder', 'pav-bhaji-masala', 'chole-masala'],

@@ -40,7 +40,7 @@ export const INTROS_HERBS = {
   // Leaves and herbs
   'tulsi-leaves': 'Tulsi (holy basil, Ocimum tenuiflorum) is cultivated in Uttar Pradesh, Madhya Pradesh and Gujarat and sold dried, tea-bag cut and powdered. Herbal-tea brands buy it by aroma, colour, stem content, essential oil and microbiology.',
   'neem-leaves': 'Dried neem leaves and powder are used in herbal, cosmetic, pet-care and agricultural products. Buyers check green colour, moisture and foreign matter.',
-  'gudmar-leaves': 'Gudmar (Gymnema sylvestre) leaves come from central and South India and are sold dried and powdered for herbal teas, supplements and extraction. Buyers check gymnemic acid content and moisture.',
+  'gudmar-leaves': 'Gudmar, also spelled gurmar (Gymnema sylvestre), leaves come from central and South India and are sold dried and powdered for herbal teas, supplements and extraction. Buyers check gymnemic acid content and moisture.',
   brahmi: 'Brahmi (Bacopa monnieri) is a cultivated wetland herb sold dried and powdered for supplements and Ayurvedic products. Buyers test bacosides, heavy metals and microbiology.',
   bhringraj: 'Bhringraj (Eclipta prostrata) is dried whole herb and powder used mostly in hair oils and herbal hair-care products. Buyers check colour, moisture and cleanliness.',
   'vasa-adusa': 'Vasa (adusa, Justicia adhatoda) leaves are used in Ayurvedic syrups and herbal formulations. Buyers check leaf colour, moisture and vasicine content on request.',

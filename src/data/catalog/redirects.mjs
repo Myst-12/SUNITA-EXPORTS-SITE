@@ -57,7 +57,7 @@ export const catalogueRedirects = [
   ['/products/indian-spices/curry-leaves', '/products/indian-spices/'],
   ['/products/indian-spices/dried-ginger', '/products/indian-spices/dry-ginger/'],
   ['/products/indian-spices/niger-seeds', '/products/oilseeds/'],
-  ['/products/indian-spices/cardamom-husk', '/products/indian-spices/green-cardamom/'],
+  ['/products/indian-spices/cardamom-husk', '/products/indian-spices/green-cardamom-husk/'],
   ['/products/blended-spices/garam-masala', '/products/indian-spices/garam-masala/'],
   ['/products/blended-spices/curry-powder', '/products/indian-spices/curry-powder/'],
   ['/products/blended-spices/whole-garam-masala', '/products/indian-spices/garam-masala/'],
