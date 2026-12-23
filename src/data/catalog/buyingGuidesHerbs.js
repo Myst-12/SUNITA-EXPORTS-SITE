@@ -54,7 +54,7 @@ export const HERB_GUIDES = {
     [
       ['Whole reetha', 'Dried soapnut fruit with the seed inside.', 'Retail packs.'],
       ['Deseeded shells', 'The part that holds the saponins; at least 10%.', 'Shampoo, soap and laundry makers.'],
-      ['Reetha powder', 'Ready to blend.', 'Hair-wash powders.'],
+      ['Reetha powder', 'Milled deseeded shells, ready to blend.', 'Hair-wash powders.', 'reetha-powder'],
       ['Amla, reetha and shikakai powders', 'Sold alone or blended; 150–200 mesh.', 'Hair-care brands.', 'hair-care-herb-powders'],
     ],
     null,
@@ -93,7 +93,7 @@ export const HERB_GUIDES = {
   peppermint: g(
     [
       ['Peppermint (this page)', 'Strong and cool, with menthol; at least 1.0% v/w oil.', 'Herbal tea, flavouring and cosmetics.'],
-      ['Spearmint', 'Sweeter and milder, with carvone; at least 0.8% v/w oil.', 'Middle Eastern food and drinks.', 'spearmint'],
+      ['Spearmint', 'Sweeter and milder, with carvone; at least 0.5% v/w oil.', 'Middle Eastern food and drinks.', 'spearmint'],
       ['Tulsi leaves', 'Holy basil; at least 0.5% v/w oil.', 'Tea blends.', 'tulsi-leaves'],
       ['Lemongrass', 'Citrus aroma.', 'Tea blends and soups.', 'lemongrass'],
     ],
@@ -103,12 +103,13 @@ export const HERB_GUIDES = {
   gokhru: g(
     [
       ['Gokhru (this page)', 'Dried Tribulus terrestris fruit, whole or powder.', 'Supplement and Ayurvedic makers.'],
+      ['Gokhru powder', 'Milled fruit, 20–100 mesh.', 'Capsules, tablets and decoctions.', 'gokhru-powder'],
       ['Safed musli', 'Peeled white root; at least 3% saponins.', 'Supplement blends.', 'safed-musli'],
       ['Mucuna seeds', 'Kaunch; sold on L-DOPA content.', 'Extraction and blends.', 'mucuna-seeds'],
       ['Ashwagandha root', 'Sold on withanolides.', 'Supplement ranges.', 'ashwagandha-root'],
     ],
     [['Harvest', 'October, when the fruit is ripe and the crop is pulled up.']],
-    ['Saponin content and the test method.', 'Fruit only, or whole plant.', 'Soil and stalks in the lot.', 'Total ash, up to 7%.'],
+    ['Saponin content and the test method.', 'Fruit only, or whole plant.', 'Soil and stalks in the lot.', 'Total ash, up to 15%; acid-insoluble ash, up to 2%.'],
   ),
   // ── Roots ──
   'shatavari-root': g(
@@ -431,6 +432,7 @@ export const HERB_GUIDES = {
   'tulsi-leaves': g(
     [
       ['Tulsi (this page)', 'Holy basil; whole, tea-bag cut or powder; at least 0.5% v/w oil.', 'Herbal tea brands.'],
+      ['Tulsi powder', 'Milled leaf, 60–100 mesh.', 'Capsules, drink mixes and face packs.', 'tulsi-powder'],
       ['Sweet basil', 'The Italian kitchen herb.', 'Seasonings.', 'basil-leaves'],
       ['Peppermint', 'Menthol; at least 1.0% v/w oil.', 'Tea blends.', 'peppermint'],
       ['Lemongrass', 'Citrus aroma.', 'Tea blends.', 'lemongrass'],
@@ -441,6 +443,7 @@ export const HERB_GUIDES = {
   'neem-leaves': g(
     [
       ['Neem leaves (this page)', 'Shade-dried leaf or powder.', 'Cosmetics, pet care and farm products.'],
+      ['Neem leaf powder', 'Milled leaf, 60–100 mesh.', 'Face packs, soap and capsules.', 'neem-leaf-powder'],
       ['Neem bark', 'Pieces or powder.', 'Oral care.', 'neem-bark'],
       ['Neem seeds', 'Kernels hold 35–45% oil.', 'Oil and farm inputs.', 'neem-seeds'],
       ['Tulsi leaves', 'Aromatic leaf.', 'Tea.', 'tulsi-leaves'],
@@ -451,6 +454,7 @@ export const HERB_GUIDES = {
   brahmi: g(
     [
       ['Brahmi (this page)', 'Bacopa monnieri herb or powder; at least 2% bacosides.', 'Supplements and Ayurvedic products.'],
+      ['Brahmi powder', 'Milled bacopa herb, 60–100 mesh.', 'Capsules and hair packs.', 'brahmi-powder'],
       ['Bacopa extract', '20% or 50% bacosides.', 'Capsules.', 'bacopa-extract'],
       ['Gotu kola', 'Centella asiatica; a different plant.', 'Teas and cosmetics.', 'gotu-kola'],
       ['Shankhpushpi', 'Whole dried herb.', 'Syrups.', 'shankhpushpi'],
@@ -461,12 +465,13 @@ export const HERB_GUIDES = {
   bhringraj: g(
     [
       ['Bhringraj (this page)', 'Eclipta prostrata; whole herb or powder.', 'Hair oils and hair-care products.'],
+      ['Bhringraj powder', 'Milled herb, 60–100 mesh.', 'Hair packs and shampoo bars.', 'bhringraj-powder'],
       ['Amla', 'Indian gooseberry.', 'Hair oils and food.', 'amla'],
       ['Hair-care herb powders', 'Amla, reetha and shikakai; 150–200 mesh.', 'Hair-wash powders.', 'hair-care-herb-powders'],
       ['Henna powder', 'Leaf dye.', 'Hair colour.', 'henna-powder'],
     ],
     null,
-    ['Dark green colour.', 'Stems, up to 3%.', 'Whole herb for oil, fine powder for packs.', 'Moisture and cleanliness.'],
+    ['Dark green colour.', 'Acid-insoluble ash, up to 11%: it shows soil.', 'Whole herb for oil, fine powder for packs.', 'Moisture and cleanliness.'],
   ),
   'vasa-adusa': g(
     [
@@ -525,17 +530,18 @@ export const HERB_GUIDES = {
       ['Pakhanved', 'Himalayan rhizome.', 'Ayurvedic formulas.', 'pakhanved-root'],
     ],
     null,
-    ['Root or whole herb: say which.', 'Identity test.', 'Soil and ash, up to 12%.', 'Moisture.'],
+    ['Root or whole herb: say which.', 'Identity test.', 'Total ash, up to 15% for the plant and 10% for the root.', 'Moisture.'],
   ),
   giloy: g(
     [
       ['Giloy (this page)', 'Guduchi, Tinospora cordifolia; dried stem or powder.', 'Ayurvedic and supplement makers.'],
+      ['Giloy powder', 'Milled stem, 20–100 mesh.', 'Capsules, tablets and decoctions.', 'giloy-powder'],
       ['Tulsi leaves', 'Aromatic leaf.', 'Tea blends with giloy.', 'tulsi-leaves'],
       ['Kalmegh', 'At least 1% andrographolides.', 'Extraction.', 'kalmegh'],
       ['Ashwagandha root', 'Sold on withanolides.', 'Supplement ranges.', 'ashwagandha-root'],
     ],
     [['Harvest', 'Autumn, when the stem is more than 2.5 cm thick.']],
-    ['Identity test: Tinospora cordifolia.', 'Stem thickness.', 'Total ash, up to 12%.', 'Microbiology.'],
+    ['Identity test: Tinospora cordifolia.', 'Stem thickness.', 'Total ash, up to 16%; acid-insoluble ash, up to 3%.', 'Microbiology.'],
   ),
   'moringa-leaves': g(
     [
@@ -549,17 +555,18 @@ export const HERB_GUIDES = {
   ),
   spearmint: g(
     [
-      ['Spearmint (this page)', 'Sweet and mild, with carvone; at least 0.8% v/w oil.', 'Middle Eastern cooking, tea and confectionery.'],
+      ['Spearmint (this page)', 'Sweet and mild, with carvone; at least 0.5% v/w oil.', 'Middle Eastern cooking, tea and confectionery.'],
       ['Peppermint', 'Stronger and cooler; at least 1.0% v/w oil.', 'Tea and flavouring.', 'peppermint'],
       ['Sweet basil', 'Rubbed or whole.', 'Herb seasonings.', 'basil-leaves'],
       ['Green tea leaves', 'Loose leaf or tea-bag cut.', 'Mint tea blends.', 'green-tea-leaves'],
     ],
     null,
-    ['Species on the label: spearmint or peppermint.', 'Whole, rubbed or tea-bag cut.', 'Green colour.', 'Stems and foreign matter, up to 3%.'],
+    ['Species on the label: spearmint or peppermint.', 'Whole, rubbed or tea-bag cut.', 'Green colour.', 'Stems, up to 3%; foreign matter, up to 1%.'],
   ),
   'gotu-kola': g(
     [
       ['Gotu kola (this page)', 'Centella asiatica; herb, cut or powder; at least 0.5% asiaticoside.', 'Teas, supplements and cosmetics.'],
+      ['Gotu kola powder', 'Milled leaf or whole herb.', 'Smoothies, capsules and masks.', 'gotu-kola-powder'],
       ['Brahmi', 'Bacopa monnieri; a different plant.', 'Supplements.', 'brahmi'],
       ['Aloe vera', 'Dried leaf or powder.', 'Cosmetics.', 'aloe-vera-leaf'],
       ['Shankhpushpi', 'Whole herb.', 'Ayurvedic syrups.', 'shankhpushpi'],
@@ -595,7 +602,7 @@ export const HERB_GUIDES = {
       ['Senna extract', '20% sennosides.', 'Pharma makers.', 'senna-extract'],
     ],
     [['First cut', 'About two to three months after sowing.'], ['Later cuts', 'About every 30 days.']],
-    ['Sennoside test by HPLC.', 'Leaf size and green colour.', 'Stems and pods left in the leaf.', 'Medicine or food: check how your country classes senna.'],
+    ['Sennoside test by HPLC.', 'Leaf size and green colour.', 'Stems and pods left in the leaf.', 'EU: not allowed in food or supplements from 6 January 2027 (Regulation 2026/2761). Elsewhere, check whether senna is a medicine or a food.'],
   ),
   'senna-pods': g(
     [
@@ -604,7 +611,7 @@ export const HERB_GUIDES = {
       ['Senna extract', '20% sennosides.', 'Tablets.', 'senna-extract'],
     ],
     [['First picking', 'About two to three months after sowing.'], ['Later pickings', 'About every 30 days.']],
-    ['Hand-picked, machine-cleaned pods.', 'Sennoside test.', 'Pod colour and size.', 'Broken pods and seed.'],
+    ['Hand-picked, machine-cleaned pods.', 'Sennoside test.', 'Pod colour and size.', 'Broken pods and seed.', 'EU: not allowed in food or supplements from 6 January 2027 (Regulation 2026/2761).'],
   ),
   'senna-leaf-powder': g(
     [
@@ -614,11 +621,12 @@ export const HERB_GUIDES = {
       ['Psyllium husk powder', 'Fibre powder.', 'Fibre blends.', 'psyllium-husk-powder'],
     ],
     [['Leaf harvest', 'First cut about two to three months after sowing, then about every 30 days.']],
-    ['Sennoside test on the powder, not only on the leaf.', 'Mesh.', 'Microbiology; ask about steam treatment.', 'Import class: medicine, supplement or food.'],
+    ['Sennoside test on the powder, not only on the leaf.', 'Mesh.', 'Microbiology; ask about steam treatment.', 'EU: not allowed in food or supplements from 6 January 2027 (Regulation 2026/2761). Elsewhere, check whether senna is a medicine or a food.'],
   ),
   'curry-leaves': g(
     [
       ['Dried curry leaves (this page)', 'Green, aromatic leaf or powder.', 'South Indian cooking, blends and hair oils.'],
+      ['Curry leaf powder', 'Ground leaf, about 60 mesh.', 'Seasonings, snacks and ready mixes.', 'curry-leaf-powder'],
       ['Bay leaves', 'Whole leaf for rice and stocks.', 'Biryani and soups.', 'bay-leaves'],
       ['Mustard seeds', 'Everyday tadka seed.', 'Tempering.', 'mustard-seeds'],
       ['Bhringraj', 'Dried herb.', 'Hair oils.', 'bhringraj'],
@@ -650,7 +658,7 @@ export const HERB_GUIDES = {
       ['Eucalyptus leaves (this page)', 'Whole or cut dried leaf.', 'Steam blends, teas and distillation.'],
       ['Peppermint', 'Menthol leaf.', 'Teas.', 'peppermint'],
       ['Nirgundi', 'Vitex leaf.', 'Herbal oils.', 'nirgundi'],
-      ['Rosemary', 'At least 1.0% v/w oil.', 'Seasonings and extraction.', 'rosemary'],
+      ['Rosemary', 'At least 0.8% v/w oil.', 'Seasonings and extraction.', 'rosemary'],
     ],
     null,
     ['Cineole aroma.', 'Species on the order: Eucalyptus globulus.', 'Cut size.', 'Twigs and moisture.'],
@@ -658,26 +666,26 @@ export const HERB_GUIDES = {
   'basil-leaves': g(
     [
       ['Sweet basil (this page)', 'Rubbed or whole green leaf.', 'Italian seasonings and sauces.'],
-      ['Oregano', 'Sharper; at least 1.5% v/w oil.', 'Pizza seasoning.', 'oregano'],
+      ['Oregano', 'Sharper; at least 1.8% v/w oil.', 'Pizza seasoning.', 'oregano'],
       ['Tulsi', 'Holy basil; a different plant.', 'Herbal tea.', 'tulsi-leaves'],
       ['Basil seeds', 'Sabja; swells in water.', 'Drinks.', 'basil-seeds'],
     ],
     null,
-    ['Green colour.', 'Rubbed size.', 'Stems, up to 3%.', 'Steam treatment and microbiology.'],
+    ['Green colour.', 'Rubbed size.', 'Yellow or brown leaves, up to 5%.', 'Steam treatment and microbiology.'],
   ),
   rosemary: g(
     [
-      ['Rosemary (this page)', 'Whole or cut needles; at least 1.0% v/w oil.', 'Meat seasoning, teas and extraction.'],
+      ['Rosemary (this page)', 'Whole or cut needles; at least 0.8% v/w oil.', 'Meat seasoning, teas and extraction.'],
       ['Thyme', 'Rubbed or cut leaf; at least 1.0% v/w oil.', 'Stuffing and herb blends.', 'thyme'],
-      ['Sage', 'Rubbed or cut leaf; at least 1.0% v/w oil.', 'Sausage seasoning.', 'sage'],
-      ['Oregano', 'At least 1.5% v/w oil.', 'Pizza seasoning.', 'oregano'],
+      ['Sage', 'Rubbed or cut leaf; at least 1.5% v/w oil.', 'Sausage seasoning.', 'sage'],
+      ['Oregano', 'At least 1.8% v/w oil.', 'Pizza seasoning.', 'oregano'],
     ],
     null,
-    ['Whole needles or cut size.', 'Woody stems, up to 3%.', 'Oil content.', 'Microbiology for meat makers.'],
+    ['Whole needles or cut size.', 'Brown leaves, up to 10%, and woody stems.', 'Oil content.', 'Microbiology for meat makers.'],
   ),
   oregano: g(
     [
-      ['Oregano (this page)', 'Rubbed or cut; at least 1.5% v/w oil.', 'Pizza, pasta and Mediterranean blends.'],
+      ['Oregano (this page)', 'Rubbed or cut; at least 1.8% v/w oil in whole leaf.', 'Pizza, pasta and Mediterranean blends.'],
       ['Sweet basil', 'Milder and sweeter.', 'Tomato sauces.', 'basil-leaves'],
       ['Thyme', 'At least 1.0% v/w oil.', 'Herb blends.', 'thyme'],
       ['Red chilli flakes', 'Crushed chilli for pizza.', 'Food service.', 'red-chilli-flakes'],
@@ -689,21 +697,21 @@ export const HERB_GUIDES = {
     [
       ['Thyme (this page)', 'Rubbed or cut; at least 1.0% v/w oil.', 'Stuffing, seasonings and herbal tea.'],
       ['Ajwain seeds', 'A source of thymol.', 'Indian breads and snacks.', 'ajwain-seeds'],
-      ['Oregano', 'At least 1.5% v/w oil.', 'Pizza seasoning.', 'oregano'],
+      ['Oregano', 'At least 1.8% v/w oil.', 'Pizza seasoning.', 'oregano'],
       ['Rosemary', 'Needle-shaped leaf.', 'Meat rubs.', 'rosemary'],
     ],
     null,
-    ['Stems, up to 3%.', 'Aroma and oil content.', 'Sand and foreign matter.', 'Microbiology.'],
+    ['Stalk over 10 mm, up to 5%.', 'Aroma and oil content.', 'Sand and foreign matter.', 'Microbiology.'],
   ),
   sage: g(
     [
-      ['Sage (this page)', 'Rubbed or cut; at least 1.0% v/w oil.', 'Stuffing, sausages and herbal tea.'],
-      ['Rosemary', 'At least 1.0% v/w oil.', 'Meat rubs.', 'rosemary'],
+      ['Sage (this page)', 'Rubbed or cut; at least 1.5% v/w oil.', 'Stuffing, sausages and herbal tea.'],
+      ['Rosemary', 'At least 0.8% v/w oil.', 'Meat rubs.', 'rosemary'],
       ['Thyme', 'At least 1.0% v/w oil.', 'Stuffing mixes.', 'thyme'],
       ['Bay leaves', 'Whole leaf.', 'Stocks.', 'bay-leaves'],
     ],
     null,
-    ['Rubbed or cut size.', 'Colour and aroma.', 'Stems, up to 3%.', 'Microbiology.'],
+    ['Rubbed or cut size.', 'Colour and aroma.', 'Broken stalk, up to 3%; brown leaves, up to 5%.', 'Microbiology.'],
   ),
   // ── Fruits ──
   bael: g(
@@ -758,16 +766,18 @@ export const HERB_GUIDES = {
   'jamun-seed': g(
     [
       ['Jamun seed (this page)', 'Syzygium cumini; whole seed or powder.', 'Ayurvedic and herbal products.'],
+      ['Jamun seed powder', 'Milled seed, 60–100 mesh.', 'Capsules and churna.', 'jamun-seed-powder'],
       ['Gurmar leaves', 'Gymnema sylvestre leaf.', 'Herbal powders.', 'gudmar-leaves'],
       ['Fenugreek seeds', 'Bitter food seed.', 'Cooking and blends.', 'fenugreek-seeds'],
       ['Bael', 'Dried slices.', 'Drinks.', 'bael'],
     ],
     null,
-    ['Clean seed, free of dried pulp.', 'Moisture and insect damage.', 'Whole or powder, and the mesh.', 'Total ash, up to 7%.'],
+    ['Clean seed, free of dried pulp.', 'Moisture and insect damage.', 'Whole or powder, and the mesh.', 'Total ash, up to 5%.'],
   ),
   'pomegranate-peel': g(
     [
       ['Pomegranate peel (this page)', 'Sun-dried rind or powder.', 'Natural dyes, cosmetics and herbal products.'],
+      ['Pomegranate peel powder', 'Milled rind, 60–100 mesh.', 'Dye baths, masks and soaps.', 'pomegranate-peel-powder'],
       ['Haritaki', 'Tannin-rich fruit.', 'Tanning and triphala.', 'haritaki'],
       ['Kattha', 'Heartwood extract.', 'Dyeing.', 'acacia-catechu'],
       ['Manjistha', 'Red dye root.', 'Dyeing.', 'manjistha-root'],
@@ -1135,9 +1145,9 @@ export const HERB_GUIDES = {
   ),
   'hair-care-herb-powders': g(
     [
-      ['Amla powder', 'Gooseberry fruit.', 'Hair packs with henna.'],
-      ['Reetha powder', 'Soapnut; lathers in water.', 'Hair wash.'],
-      ['Shikakai powder', 'Acacia concinna.', 'Hair wash.'],
+      ['Amla powder', 'Gooseberry fruit.', 'Hair packs with henna.', 'amla-powder'],
+      ['Reetha powder', 'Soapnut; lathers in water.', 'Hair wash.', 'reetha-powder'],
+      ['Shikakai powder', 'Acacia concinna.', 'Hair wash.', 'shikakai-powder'],
       ['Whole reetha', 'Fruit, shells or powder in bulk.', 'Makers of liquid shampoo.', 'reetha-soapnut'],
       ['Henna powder', 'Leaf dye.', 'Hair colour.', 'henna-powder'],
     ],
@@ -1214,5 +1224,179 @@ export const HERB_GUIDES = {
     ],
     null,
     ['Root, root bark or stem bark for each tree: agree it in writing.', 'Botanical name of all ten on the certificate.', 'Proportion: equal parts or your formula.', 'Which rule applies in your country: herb or medicine.'],
+  ),
+  // ── Leaf and fruit powders, shikakai (batch 7) ──
+  'tulsi-powder': g(
+    [
+      ['Tulsi powder (this page)', 'Milled holy basil leaf, 60–100 mesh.', 'Capsules, drink mixes and face packs.'],
+      ['Tulsi leaves', 'Whole or tea-bag cut leaf.', 'Herbal tea.', 'tulsi-leaves'],
+      ['Moringa leaf powder', 'Mild, protein-rich green powder.', 'Smoothies and capsules.', 'moringa-leaf-powder'],
+      ['Neem leaf powder', 'Very bitter.', 'Skin care.', 'neem-leaf-powder'],
+    ],
+    null,
+    ['Clove-like smell when the bag is opened.', 'Leaf only, with a stem limit.', 'Acid-insoluble ash, up to 3%.', 'Steam-sterilised or natural.'],
+  ),
+  'neem-leaf-powder': g(
+    [
+      ['Neem leaf powder (this page)', 'Milled leaf, 60–100 mesh or finer.', 'Face packs, soaps and pet care.'],
+      ['Neem leaves', 'Dried whole leaf.', 'Infusion and extraction.', 'neem-leaves'],
+      ['Neem bark', 'Pieces or powder.', 'Tooth powders.', 'neem-bark'],
+      ['Neem seeds', 'Oil-bearing seed.', 'Oil and farm inputs.', 'neem-seeds'],
+    ],
+    null,
+    ['Mesh: 100 or finer for skin.', 'Green, not brown, colour.', 'Acid-insoluble ash, up to 1%.', 'Label use: cosmetic, animal or farm rules differ.'],
+  ),
+  'bhringraj-powder': g(
+    [
+      ['Bhringraj powder (this page)', 'Milled false daisy herb.', 'Hair packs and shampoo bars.'],
+      ['Bhringraj herb', 'Whole or cut.', 'Infusing in oil.', 'bhringraj'],
+      ['Amla powder', 'Sour fruit powder.', 'Hair packs with bhringraj.', 'amla-powder'],
+      ['Brahmi powder', 'Bacopa herb.', 'Hair packs and capsules.', 'brahmi-powder'],
+      ['Henna powder', 'A leaf dye.', 'Hair colour.', 'henna-powder'],
+    ],
+    null,
+    ['Mesh: 80–100 or finer for packs.', 'Acid-insoluble ash, up to 11%.', 'Whole herb or leaf only.', 'Microbiology for cosmetic use.'],
+  ),
+  'brahmi-powder': g(
+    [
+      ['Brahmi powder (this page)', 'Bacopa monnieri, at least 2% bacosides.', 'Capsules, churna and hair packs.'],
+      ['Brahmi herb', 'Whole dried herb.', 'Oil makers and extractors.', 'brahmi'],
+      ['Bacopa extract', '20% or 50% bacosides.', 'Labels that state a figure.', 'bacopa-extract'],
+      ['Gotu kola powder', 'Centella asiatica, another plant.', 'Green blends and skin care.', 'gotu-kola-powder'],
+    ],
+    null,
+    ['Botanical name on the invoice: Bacopa monnieri.', 'Bacoside method and figure.', 'Lead, arsenic, cadmium and mercury.', 'Acid-insoluble ash, up to 6%.'],
+  ),
+  'giloy-powder': g(
+    [
+      ['Giloy powder (this page)', 'Milled Tinospora cordifolia stem.', 'Capsules, tablets and decoctions.'],
+      ['Giloy stem', 'Cut pieces.', 'Tea, kwath and extraction.', 'giloy'],
+      ['Tulsi powder', 'Aromatic leaf powder.', 'Blends with giloy.', 'tulsi-powder'],
+      ['Ashwagandha root powder', 'Bitter root powder.', 'Herbal ranges.', 'ashwagandha-root-powder'],
+    ],
+    null,
+    ['Identity test naming Tinospora cordifolia.', 'Stem, not leaf.', 'Total ash, up to 16%.', 'Mesh: 20–40 for kwath, 80–100 for capsules.'],
+  ),
+  'gotu-kola-powder': g(
+    [
+      ['Gotu kola powder (this page)', 'Centella asiatica leaf or whole herb.', 'Green blends, masks and capsules.'],
+      ['Gotu kola herb', 'Whole or cut.', 'Tea and extraction.', 'gotu-kola'],
+      ['Brahmi powder', 'Bacopa monnieri, another plant.', 'Capsules and hair packs.', 'brahmi-powder'],
+      ['Moringa leaf powder', 'Mild green powder.', 'Smoothies.', 'moringa-leaf-powder'],
+    ],
+    null,
+    ['Leaf only or whole herb.', 'Green colour.', 'Acid-insoluble ash, up to 5%.', 'Asiaticoside, if your label states it.'],
+  ),
+  'curry-leaf-powder': g(
+    [
+      ['Curry leaf powder (this page)', 'Ground Murraya koenigii leaf.', 'Seasonings, snacks and ready mixes.'],
+      ['Curry leaves', 'Whole dried leaf.', 'Tadka and retail packs.', 'curry-leaves'],
+      ['Curry powder', 'A spice blend with turmeric.', 'Curries.', 'curry-powder'],
+      ['Kasuri methi', 'Dried fenugreek leaf.', 'Gravies and breads.', 'kasuri-methi'],
+    ],
+    null,
+    ['Green colour and smell.', 'Mesh: 60, or coarser for chutney powders.', 'EU: half of Indian curry-leaf lots are checked for pesticide residues.', 'Steam-sterilised or natural.'],
+  ),
+  'gurmar-powder': g(
+    [
+      ['Gurmar powder (this page)', 'Milled gymnema leaf, at least 1% gymnemic acids.', 'Capsules, tablets and blends.'],
+      ['Gurmar leaves', 'Whole dried leaf.', 'Tea and extraction.', 'gudmar-leaves'],
+      ['Gymnema extract', '25% or 75% gymnemic acids.', 'Labels that state a figure.', 'gymnema-extract'],
+      ['Jamun seed powder', 'Astringent seed powder.', 'Blended with gurmar.', 'jamun-seed-powder'],
+    ],
+    null,
+    ['Taste test: it dulls sugar for a short time.', 'Gymnemic acid method.', 'Total ash, up to 12%.', 'Health-claim rules in your market.'],
+  ),
+  'amla-powder': g(
+    [
+      ['Amla powder (this page)', 'Seedless dried fruit, 80–100 mesh.', 'Churna, drinks, food and hair packs.'],
+      ['Dried amla', 'Seedless pieces.', 'Candy, tea, oil and your own milling.', 'amla'],
+      ['Amla, reetha and shikakai powders', 'Alone or blended.', 'Hair-wash brands.', 'hair-care-herb-powders'],
+      ['Triphala', 'Amla with haritaki and bibhitaki.', 'Ready blend.', 'triphala'],
+    ],
+    null,
+    ['Sun-dried or spray-dried on a carrier.', 'Seedless raw material.', 'Food grade or hair grade, and the mesh.', 'Vitamin C and tannin figures, if you label them.'],
+  ),
+  'haritaki-powder': g(
+    [
+      ['Haritaki powder (this page)', 'Rind only, at least 20% tannins.', 'Triphala, capsules and dye baths.'],
+      ['Haritaki fruit', 'Whole dried fruit.', 'Tanning and your own milling.', 'haritaki'],
+      ['Bibhitaki powder', 'Rind of the round baheda fruit.', 'Triphala.', 'bibhitaki-powder'],
+      ['Pomegranate peel powder', 'Another tannin powder.', 'Dyeing.', 'pomegranate-peel-powder'],
+    ],
+    null,
+    ['Stone removed before milling.', 'Herbal grade or dye grade.', 'Total ash, up to 5%.', 'Tannin test and method.'],
+  ),
+  'bibhitaki-powder': g(
+    [
+      ['Bibhitaki powder (this page)', 'Baheda rind, stone removed.', 'Triphala blenders.'],
+      ['Bibhitaki fruit', 'Whole dried fruit or rind.', 'Your own milling.', 'bibhitaki'],
+      ['Haritaki powder', 'Harad rind.', 'Triphala.', 'haritaki-powder'],
+      ['Amla powder', 'Sour fruit powder.', 'Triphala and hair care.', 'amla-powder'],
+      ['Triphala', 'All three, blended.', 'Ready product.', 'triphala'],
+    ],
+    null,
+    ['“Seedless” written on the contract.', 'Total ash, up to 7%.', 'Mesh that matches your other two powders.', 'Microbiology.'],
+  ),
+  'gokhru-powder': g(
+    [
+      ['Gokhru powder (this page)', 'Milled Tribulus terrestris fruit.', 'Capsules, tablets and decoctions.'],
+      ['Gokhru fruit', 'Whole dried fruit.', 'Extraction and kwath.', 'gokhru'],
+      ['Safed musli', 'White root.', 'Supplement blends.', 'safed-musli'],
+      ['Ashwagandha root powder', 'Bitter root powder.', 'Supplement blends.', 'ashwagandha-root-powder'],
+    ],
+    null,
+    ['Fruit, not whole plant.', 'Spines and grit removed.', 'Acid-insoluble ash, up to 2%.', 'Saponin figure and method, if you label it.'],
+  ),
+  'reetha-powder': g(
+    [
+      ['Reetha powder (this page)', 'Milled soapnut shell; strong lather.', 'Hair wash, bars and cleaning powders.'],
+      ['Whole reetha', 'Fruit or deseeded shells.', 'Laundry bags and liquid soap makers.', 'reetha-soapnut'],
+      ['Shikakai powder', 'Milder lather.', 'Soft hair wash.', 'shikakai-powder'],
+      ['Amla, reetha and shikakai powders', 'Ready blend.', 'Private-label hair wash.', 'hair-care-herb-powders'],
+    ],
+    null,
+    ['Shell only, no seed.', 'Lather test in warm water.', 'Moisture, up to 10%.', 'Eye and external-use warning on the pack.'],
+  ),
+  'shikakai-pods': g(
+    [
+      ['Shikakai pods (this page)', 'Whole, broken or deseeded.', 'Boiling, extraction and milling.'],
+      ['Shikakai powder', 'Milled pods.', 'Ready hair-wash mixes.', 'shikakai-powder'],
+      ['Whole reetha', 'Nut shell; stronger lather.', 'Liquid soap and laundry.', 'reetha-soapnut'],
+      ['Dried amla', 'Sour fruit.', 'Boiled with shikakai for hair.', 'amla'],
+    ],
+    null,
+    ['With or without seeds.', 'Thorns, twigs and insect holes.', 'Moisture, up to 10%.', 'New-crop or stored pods.'],
+  ),
+  'shikakai-powder': g(
+    [
+      ['Shikakai powder (this page)', 'Milled pods; mild lather.', 'Hair-wash powders and bars.'],
+      ['Shikakai pods', 'Whole or deseeded.', 'Boiling and extraction.', 'shikakai-pods'],
+      ['Reetha powder', 'Stronger lather.', 'Cleaning and hair wash.', 'reetha-powder'],
+      ['Amla powder', 'No lather; sour fruit.', 'Hair packs.', 'amla-powder'],
+      ['Amla, reetha and shikakai powders', 'Ready blend.', 'Private label.', 'hair-care-herb-powders'],
+    ],
+    null,
+    ['Deseeded pods or whole pods milled.', 'Mesh: 80–150.', 'Moisture, up to 8%.', 'Lather test and microbiology.'],
+  ),
+  'pomegranate-peel-powder': g(
+    [
+      ['Pomegranate peel powder (this page)', 'Milled rind, rich in tannins.', 'Masks, soaps and dyeing.'],
+      ['Pomegranate peel', 'Dried pieces.', 'Dyers and extractors.', 'pomegranate-peel'],
+      ['Haritaki powder', 'Myrobalan tannin.', 'Cotton dyeing.', 'haritaki-powder'],
+      ['Manjistha powder', 'Red dye root.', 'Face packs and dyeing.', 'manjistha-root-powder'],
+    ],
+    null,
+    ['Mesh: fine for skin, coarse for dye.', 'Colour: dark brown can mean mould.', 'Tannin test.', 'Pesticide residues, since it is a fruit skin.'],
+  ),
+  'jamun-seed-powder': g(
+    [
+      ['Jamun seed powder (this page)', 'Milled seed of the Java plum.', 'Capsules and churna.'],
+      ['Jamun seed', 'Whole dried seed.', 'Your own milling and extraction.', 'jamun-seed'],
+      ['Gurmar powder', 'Gymnema leaf.', 'Blended with jamun seed.', 'gurmar-powder'],
+      ['Fenugreek powder', 'Bitter food seed.', 'Food and blends.', 'fenugreek-powder'],
+    ],
+    null,
+    ['Seed washed free of pulp.', 'Seed powder, not fruit powder.', 'Total ash, up to 5%.', 'Moisture and microbiology.'],
   ),
 };

@@ -59,13 +59,15 @@ export const postsE = [
       <ul>
         <li><strong>Leaves:</strong> whole or cut (tea-bag cut), graded by colour, leaf size and the share of stems.</li>
         <li><strong>Pods:</strong> hand-picked or machine-cleaned, graded by size and colour.</li>
-        <li><strong>Powder and extract:</strong> for pharmaceutical and supplement use.</li>
+        <li><strong>Powder and extract:</strong> for pharmaceutical use, and for supplements where the law allows them.</li>
       </ul>
+      <h2>New rule in the European Union from January 2027</h2>
+      <p>Commission Regulation (EU) 2026/2761 bans preparations from the leaf or fruit of senna that contain hydroxyanthracene derivatives, the group sennosides belong to, in food and food supplements. It applies from 6 January 2027. Products that were lawfully on sale before that date may be sold until 3 January 2028. Medicines follow their own law. If you sell senna tea or supplements in the EU, ask your authority before you order. Buyers elsewhere should check whether senna is treated as a food, a supplement or a medicine.</p>
       <h2>Sennosides</h2>
-      <p>Sennosides are the active compounds. Pharmaceutical buyers specify a minimum sennoside content and test each lot; tea buyers focus more on colour, cut and cleanliness.</p>
+      <p>Sennosides are the active compounds. Pharmaceutical buyers specify a minimum sennoside content and test each lot; tea buyers focus more on colour, cut and cleanliness. Indian leaf usually holds 1.5–3.0%. The US Pharmacopeia asks for at least 2.2% in Tinnevelly pods and 3.4% in Alexandrian pods.</p>
       <h2>What buyers check</h2>
-      <p>Colour (green leaves sell higher than yellow or brown), foreign matter and stems, moisture, ash, microbiology, pesticide residues and, for pharma, sennosides. Leaves are usually shipped in pressed bales or bags.</p>
-      <p>See <a href="/products/herbs-botanicals/senna-leaves/">senna leaves</a>, <a href="/products/herbs-botanicals/senna-pods/">senna pods</a> and our <a href="/herbs-exporter-in-india/">herbs exporter page</a>.</p>
+      <p>Colour (green leaves sell higher than yellow or brown), foreign matter and stems, moisture, ash, microbiology, pesticide residues and, for pharma, sennosides. The Ayurvedic Pharmacopoeia of India allows at most 1% foreign matter, 14% total ash and 2% acid-insoluble ash in the leaf. Leaves are usually shipped in pressed bales or bags.</p>
+      <p>See <a href="/products/herbs-botanicals/senna-leaves/">senna leaves</a>, <a href="/products/herbs-botanicals/senna-pods/">senna pods</a>, <a href="/products/herbs-botanicals/senna-leaf-powder/">senna leaf powder</a> and our <a href="/herbs-exporter-in-india/">herbs exporter page</a>.</p>
     `,
   },
   {

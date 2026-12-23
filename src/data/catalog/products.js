@@ -2023,7 +2023,7 @@ export const products = [
   },
   {
     "slug": "gudmar-leaves",
-    "name": "Gudmar Leaves",
+    "name": "Gurmar Leaves (Gymnema)",
     "category": "herbs-botanicals",
     "subcategory": "leaves-leaf-products",
     "type": "bulk",
@@ -2033,7 +2033,7 @@ export const products = [
       "Dried leaves",
       "Powder"
     ],
-    "description": "Dried gymnema (gudmar or gurmar) leaves and powder for herbal supplement and tea manufacturers.",
+    "description": "Dried gurmar (gudmar, Gymnema sylvestre) leaves, whole, cut or powdered, for herbal supplement and tea manufacturers.",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -2294,6 +2294,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Phyllanthus emblica",
+    "hsCode": "0813.40",
     "origin": "Uttar Pradesh (Pratapgarh), Rajasthan",
     "forms": [
       "Dried pieces",
@@ -2318,6 +2319,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Terminalia chebula",
+    "hsCode": "1211.90",
     "origin": "Madhya Pradesh, Maharashtra",
     "forms": [
       "Whole dried fruit",
@@ -2342,6 +2344,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Terminalia bellirica",
+    "hsCode": "1211.90",
     "forms": [
       "Whole dried fruit",
       "Powder"
@@ -2365,6 +2368,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Aegle marmelos",
+    "hsCode": "1211.90",
     "origin": "Uttar Pradesh, Madhya Pradesh",
     "forms": [
       "Dried slices",
@@ -2389,6 +2393,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Garcinia indica",
+    "hsCode": "0813.40",
     "origin": "Konkan coast (Maharashtra, Goa)",
     "forms": [
       "Dried rind"
@@ -2477,6 +2482,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Terminalia chebula (immature fruit)",
+    "hsCode": "1211.90",
     "forms": [
       "Whole dried fruit"
     ],
@@ -2499,6 +2505,7 @@ export const products = [
     "subcategory": "fruits-fruit-products",
     "type": "bulk",
     "botanicalName": "Garcinia gummi-gutta",
+    "hsCode": "1211.90",
     "origin": "Kerala, Karnataka",
     "forms": [
       "Dried rind"

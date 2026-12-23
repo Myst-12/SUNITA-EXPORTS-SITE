@@ -736,11 +736,12 @@ export const OTHER_GUIDES = {
       ['Kokum', 'Purple rind.', 'Konkani cooking.', 'kokum'],
     ],
     null,
-    ['HCA content, for extractors.', 'Moisture and smoke-drying.', 'Cleanliness.'],
+    ['HCA content, for extractors.', 'Moisture and smoke-drying.', 'Cleanliness.', 'France bans it in food supplements until 18 April 2027.'],
   ),
   amla: g(
     [
       ['Amla (this page)', 'Indian gooseberry; dried pieces or powder.', 'Ayurvedic, hair-care and food products.'],
+      ['Amla powder', 'Milled seedless fruit, 80–100 mesh.', 'Drink mixes, churna and hair packs.', 'amla-powder'],
       ['Haritaki', 'Another triphala fruit.', 'Tannin-rich blends.', 'haritaki'],
       ['Triphala', 'Amla, haritaki and bibhitaki in equal parts.', 'Ready blend.', 'triphala'],
     ],
@@ -750,6 +751,7 @@ export const OTHER_GUIDES = {
   haritaki: g(
     [
       ['Haritaki (this page)', 'Himej: whole dried fruit or powder.', 'Triphala, tanning and herbal products.'],
+      ['Haritaki powder', 'Milled rind without the stone.', 'Capsules, triphala and dye baths.', 'haritaki-powder'],
       ['Amla', 'Milder, sour fruit.', 'Food and hair care.', 'amla'],
       ['Bibhitaki', 'Round brown fruit.', 'Triphala.', 'bibhitaki'],
     ],
@@ -759,6 +761,7 @@ export const OTHER_GUIDES = {
   bibhitaki: g(
     [
       ['Bibhitaki (this page)', 'Baheda: whole dried fruit or powder.', 'Triphala and Ayurvedic makers.'],
+      ['Bibhitaki powder', 'Milled rind without the stone.', 'Your own triphala blend.', 'bibhitaki-powder'],
       ['Haritaki', 'Longer, ribbed fruit.', 'Triphala.', 'haritaki'],
       ['Triphala', 'The finished blend.', 'Buyers without a mill.', 'triphala'],
     ],
@@ -777,6 +780,7 @@ export const OTHER_GUIDES = {
   'gudmar-leaves': g(
     [
       ['Gurmar leaves (this page)', 'Gymnema sylvestre, also spelled gudmar; whole leaf or powder.', 'Herbal tea, supplements and extraction.'],
+      ['Gurmar powder', 'Milled gymnema leaf, 60–100 mesh.', 'Capsules and blends.', 'gurmar-powder'],
       ['Moringa leaf powder', 'A food leaf.', 'Green blends.', 'moringa-leaf-powder'],
       ['Mucuna seeds', 'Another standardised herb.', 'Extraction.', 'mucuna-seeds'],
     ],

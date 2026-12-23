@@ -101,7 +101,7 @@ export const PRODUCT_EXTRAS = {
   },
   'reetha-soapnut': {
     overview: ["Soapnut shells contain saponins that lather in water, which is why they are used in shampoos and laundry products."],
-    faqs: [q("Is reetha the same as soapnut?", "Yes. Reetha or aritha is the Indian name for soapnut (Sapindus)."), q("Should I buy whole, deseeded or powder?", "Processors usually prefer deseeded shells or powder, as the saponins are in the shell; whole fruit suits retail packing.")],
+    faqs: [q("Is reetha the same as soapnut?", "Yes. Reetha or aritha is the Indian name for soapnut (Sapindus)."), q("Should I buy whole, deseeded or powder?", "Processors usually prefer deseeded shells or powder, as the saponins are in the shell; whole fruit suits retail packing."), q("Why does reetha stop lathering?", "Old or damp shells lose strength, and seeds in the lot add weight but no lather. Shake a few pieces in warm water: good shells foam within a minute."), q("What is the difference between reetha and shikakai?", "Reetha is a fruit shell and lathers strongly. Shikakai is a pod, lathers less and is milder. Hair-wash makers often blend both with amla."), q("Which soapnut species do you supply?", "Sapindus mukorossi, the larger North Indian fruit. South Indian soapnut is Sapindus trifoliatus, with smaller fruit in groups of three. Tell us if you need that one."), q("Is reetha safe to eat?", "No. It is for washing and cosmetic use only. Mark retail packs as not for food and keep the powder out of eyes.")],
   },
   'red-chilli-flakes': {
     faqs: [q("Is crushed red pepper the same as red chilli flakes?", "Yes. Crushed red pepper is the name used mainly in the USA for dried red chillies crushed into flakes. Tell us the heat (SHU), colour and particle size you need, and whether you want seeds in or out.")],
@@ -350,21 +350,34 @@ export const PRODUCT_EXTRAS = {
     ],
   },
   'tamarind-pulp-powder': {
+    overview: ["Tamarind pulp powder is a light brown to brown, free-flowing powder with a fruity, sour taste. It saves soaking and straining, mixes evenly into dry blends and has no seed or fibre. Pure pulp is too sticky to dry alone, so most powders contain a carrier."],
     faqs: [
       q('Is tamarind pulp powder the same as tamarind kernel powder?', 'No. Pulp powder is dried from the fruit and tastes sour, so it is used for flavour. Kernel powder (TKP) is ground from the seed kernel and is used as a thickener.'),
       q('Does tamarind pulp powder contain a carrier?', 'Dried fruit powders often do, because the pulp is sticky; maltodextrin is a common one. Ask for the carrier and its percentage, as it affects sourness and your ingredient label.'),
+      q("Is tamarind powder as sour as tamarind paste?", "Gram for gram it can be sourer, because the water is gone, but the carrier dilutes it. Compare on acidity: ours is typically at least 10% as tartaric acid."),
+      q("Why does tamarind powder turn into lumps?", "It pulls water from the air. Keep it in a sealed inner liner, use each bag quickly once opened, and ask for an anti-caking agent if your line runs slowly."),
+      q("Is tamarind powder gluten-free and vegan?", "Tamarind and maltodextrin from maize or tapioca contain no gluten or animal product. Ask us to confirm the source of the carrier for your label."),
     ],
   },
   'tamarind-kernel-powder': {
+    overview: ["Tamarind kernel powder is cream to light brown. Fine, pale grades come from well-roasted seed with all of the brown coat taken off; dark specks are left-over coat. It is sold at 100, 200 or 300 mesh, natural or de-oiled, and its viscosity depends on the test method, so state the concentration, temperature and spindle."],
     faqs: [
       q('What is TKP?', 'TKP is tamarind kernel powder, ground from the inner kernel of the tamarind seed. It is a natural thickener used in textile printing, paper and jute, with food grade on request.'),
       q('What should a TKP purchase specification include?', 'Food or industrial grade, viscosity with the test method, protein (typically 15% or more), moisture (typically 8% or less), mesh and packing.'),
+      q("What is the difference between TKP and tamarind gum?", "TKP is the whole milled kernel, with its protein, fat and fibre. Tamarind gum, or tamarind seed polysaccharide, is the purified thickener taken from it, which gives a clearer solution. Tell us which one your recipe calls for."),
+      q("What is the difference between natural and de-oiled TKP?", "Natural TKP keeps up to about 6% fat. De-oiled TKP has had most of it removed, to about 1.5% or less, so it is paler, stores better and disperses more evenly."),
+      q("Is there an Indian standard for TKP?", "Yes. IS 189 covers tamarind kernel powder for the cotton and jute textile industries. Buyers in textiles often quote it, together with their own viscosity figure."),
+      q("Can tamarind kernel powder replace guar gum?", "In some textile, paper and mosquito-coil recipes, partly or fully. It needs hot water to thicken, while guar works in cold water. Run a trial before you change over."),
     ],
   },
   'tamarind-seed': {
+    overview: ["Tamarind seed is glossy, dark brown and flat, about 1–1.5 cm across, and is a by-product of tamarind pulp making. Processors look for whole, heavy seed with little pulp stuck to it, few insect holes and low moisture."],
     faqs: [
       q('Should I buy whole tamarind seed or decorticated kernel?', 'Whole seed still has its brown coat and suits processors who remove it themselves. Decorticated kernel has the coat removed and is ready to mill into kernel powder.'),
       q('Who buys tamarind seed?', 'Mainly makers of tamarind kernel powder, gum and feed.'),
+      q("What is tamarind seed called in India?", "Chinchoka or imli beej in Hindi, kachuka in Gujarati and puliyankottai in Tamil. The kernel inside is white and hard; the coat is brown and full of tannin."),
+      q("Can tamarind seeds be eaten?", "Roasted seeds are eaten in parts of India after the brown coat is removed. We sell seed as an industrial raw material, so tell us if you need food-grade cleaning and tests."),
+      q("How much kernel powder does tamarind seed give?", "The kernel is about 70–75% of the seed by weight and the brown coat is the rest. Milling and sieving lose a little more, so the final figure depends on the mill and the mesh."),
     ],
   },
   'dry-ginger': {

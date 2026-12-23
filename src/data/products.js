@@ -142,8 +142,9 @@ all.forEach((p) => {
   const sameCat = all.filter((q) => q !== p && q.category === p.category && q.subcategory !== p.subcategory);
   const i = sameSub.findIndex((q) => all.indexOf(q) > all.indexOf(p));
   const ordered = i > 0 ? [...sameSub.slice(i), ...sameSub.slice(0, i)] : sameSub;
-  // The whole spice and its own powder always link to each other.
-  const pair = all.filter((q) => q.slug === `${p.slug}-powder` || p.slug === `${q.slug}-powder`);
+  // The whole spice, leaf or pod and its own powder always link to each other.
+  const powders = (s) => [`${s}-powder`, ...['', '-leaf'].map((x) => `${s.replace(/-(leaves|pods|soapnut)$/, x)}-powder`)];
+  const pair = all.filter((q) => powders(p.slug).includes(q.slug) || powders(q.slug).includes(p.slug));
   p.relatedProducts = [...new Set([...pair, ...sameCrop.slice(0, 2), ...ordered, ...sameCat])].slice(0, 4).map((q) => q.slug);
 });
 
