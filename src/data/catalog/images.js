@@ -383,4 +383,20 @@ export const productImages = {
   'desiccated-coconut': '/images/catalog/desiccated-coconut.webp', // client
   'dry-copra': '/images/catalog/dry-copra.webp', // client
   'cocopeat': '/images/catalog/cocopeat.webp', // client
+  's10-chilli': '/images/catalog/s10-chilli.webp', // generated
+  '334-chilli': '/images/catalog/334-chilli.webp', // client
+  'dd-chilli': '/images/catalog/dd-chilli.webp', // generated
+  'alleppey-turmeric': '/images/catalog/alleppey-turmeric.webp', // generated (Antigravity)
+  'birds-eye-chilli': '/images/catalog/birds-eye-chilli.webp', // generated (Antigravity)
+  'byadgi-chilli-powder': '/images/catalog/byadgi-chilli-powder.webp', // generated (Antigravity)
+  'erode-turmeric': '/images/catalog/erode-turmeric.webp', // generated (Antigravity)
+  'guntur-chilli-powder': '/images/catalog/guntur-chilli-powder.webp', // generated (Antigravity)
+  'kashmiri-chilli-powder': '/images/catalog/kashmiri-chilli-powder.webp', // generated (Antigravity)
+  'lakadong-turmeric': '/images/catalog/lakadong-turmeric.webp', // generated (Antigravity)
+  'mundu-chilli': '/images/catalog/mundu-chilli.webp', // generated (Antigravity)
+  'nizamabad-turmeric': '/images/catalog/nizamabad-turmeric.webp', // generated (Antigravity)
+  'rajapuri-turmeric': '/images/catalog/rajapuri-turmeric.webp', // generated (Antigravity)
+  'salem-turmeric': '/images/catalog/salem-turmeric.webp', // generated (Antigravity)
+  'teja-chilli-powder': '/images/catalog/teja-chilli-powder.webp', // generated (Antigravity)
+  'wonder-hot-chilli': '/images/catalog/wonder-hot-chilli.webp', // generated (Antigravity)
 };
