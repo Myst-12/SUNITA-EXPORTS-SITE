@@ -32,6 +32,7 @@ const MILLET = { Purity: '99% (99.5% Sortex on request)', Moisture: 'Max 12.0%',
 const HULLED = { Form: 'Hulled, ready to cook, or in the husk' };
 const STAPLE = { Moisture: 'Max 13.0%', 'Foreign Matter': 'Max 0.5%', ...MICRO };
 const OILSEED = { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Oil content': 'To specification', 'Foreign Matter': 'Max 1.0%', 'Damaged seeds': 'Max 2.0%' };
+const PEANUT = { Moisture: 'Max 7.0%', 'Oil content': '44% – 48%', Aflatoxin: 'Max 4 ppb (EU) / 20 ppb' };
 const MEAL = { Protein: 'To specification', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 12.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', Aflatoxin: 'Max 50 ppb' };
 const FEEDGRAIN = { Moisture: 'Max 14.0%', 'Foreign Matter': 'Max 2.0%', 'Damaged grains': 'Max 3.0%', 'Broken grains': 'Max 3.0%', Aflatoxin: 'Max 20 ppb' };
 const BIRD = { Purity: 'Min 99%', Moisture: 'Max 12.0%', Dust: 'Max 0.5%', 'Foreign Matter': 'Max 1.0%', Germination: 'Treated / non-germinating on request' };
@@ -55,7 +56,8 @@ export const GROUP_SPECS = {
   'herbs-botanicals/henna-natural-dyes': { Mesh: '150 – 200 mesh', Moisture: 'Max 8.0%', 'Sand / silica': 'Max 1.0%', Additives: 'None (pure plant powder)' },
   'superfoods-functional-seeds/psyllium-products': { Purity: '85% – 99% (by grade)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 4.0%', ...MICRO },
   'superfoods-functional-seeds/moringa-functional-seeds': { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Foreign Matter': 'Max 1.0%', ...MICRO },
-  'superfoods-functional-seeds/quinoa-amaranth': { Purity: 'Min 99.5%', Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', Saponin: 'Washed; negative foam test', ...MICRO },
+  // Quinoa and amaranth: inside the FSSAI chapter 2.4 limits
+  'superfoods-functional-seeds/quinoa-amaranth': { Purity: 'Min 99.5%', Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged grains': 'Max 3.0%', Saponin: 'Max 0.1% (washed)', ...MICRO },
   'dehydrated-onion-garlic/dehydrated-onion': ONION,
   'dehydrated-onion-garlic/dehydrated-garlic': GARLIC,
   'dehydrated-onion-garlic/dehydrated-vegetables': VEGETABLE,
@@ -81,7 +83,10 @@ export const GROUP_SPECS = {
   'animal-bird-feed/feed-grains': FEEDGRAIN,
   'animal-bird-feed/bird-feed-ingredients': BIRD,
   'animal-bird-feed/meals-milling-by-products': MEAL,
-  'raisins/raisin-products': { Moisture: 'Max 16.0%', 'Size': 'By grade', 'Foreign Matter': 'Max 0.1%', 'Damaged / sugared': 'Max 2%', Cleaning: 'Washed, cleaned, oiled on request' },
+  // Raisins: FSSAI chapter 2.3 allows 15% moisture and 2% damaged berries
+  'raisins/raisin-products': { Moisture: 'Max 15.0%', 'Size': 'By grade', 'Foreign Matter': 'Max 0.1%', 'Damaged berries': 'Max 2.0%', 'Sulphur dioxide': 'Within market limits; tested per lot', Cleaning: 'Washed, cleaned, oiled on request' },
+  // Cashew: AGMARK grade counts, FSSAI chapter 2.3 limits for kernels
+  'raisins/cashew-kernels': { Grade: 'W180, W210, W240, W320, W450, W500; splits, butts, LWP, SWP, BB', 'Kernels per pound': 'W180 170–180, W210 200–210, W240 220–240, W320 300–320, W450 400–450, W500 450–500', Moisture: 'Max 5.0%', 'Broken kernels': 'Max 5% (whole grades, at packing)', 'Free fatty acid (in the oil)': 'Max 1.25% whole, 2.0% pieces', 'Peroxide value': 'Max 10 meq/kg', Aflatoxin: 'Within market limits; tested per lot' },
   'jaggery-natural-sweeteners/jaggery-products': JAGGERY,
 };
 
@@ -242,6 +247,12 @@ export const PRODUCT_SPECS = {
   'psyllium-husk-powder': { Mesh: '40 / 60 / 100 mesh', 'Swell volume': 'Min 40 ml/g' },
   'moringa-leaf-powder': { Colour: 'Green', Protein: '20% – 28%', Mesh: '80 mesh' },
   'basil-seeds': { 'Swell ratio': 'Min 1 : 30' },
+  'garden-cress-seeds': { Purity: '99% / 99.5%', Moisture: 'Max 10.0%' },
+  'chia-seeds': { Purity: '99% – 99.95%', Moisture: 'Max 10.0%', 'Damaged seeds': 'Max 3.0%', Colour: 'Black mix, or white' },
+  'pumpkin-seeds': { Grade: 'Kernels AAA / AA / A by size and broken share', 'Aflatoxin': 'Within market limits; tested per lot' },
+  'watermelon-seeds': { Moisture: 'Max 7.0%', Colour: 'White kernels; black or brown in shell' },
+  'moringa-seeds': { Germination: 'Min 80% for sowing lots, on request', 'Oil content': '35% – 40% (kernel)' },
+  'amaranth-seeds': { Purity: 'Min 99%', Saponin: null, 'Damaged grains': 'Max 2.0%', 'Immature seed': 'Max 3.0%' },
   // Dehydrated onion and garlic: particle sizes
   'dehydrated-white-onion-flakes': { 'Particle size': '8 – 20 mm', 'Sulphur dioxide': 'Max 50 ppm; sulphite-free on request' },
   'dehydrated-onion-kibbled': { 'Particle size': '8 – 20 mm' },
@@ -359,14 +370,21 @@ export const PRODUCT_SPECS = {
   'rice-bran': { 'Oil content': '14% – 18% (raw)', Protein: '12% – 14%' },
   // Oilseeds and meals
   'black-sesame': { Purity: '99% / 99.5%', Moisture: 'Max 6.0%', 'Oil content': 'Min 46%', 'Brown seeds': 'Max 3%' },
-  'raw-groundnuts': { Count: '38/42 … 80/90 per oz (Bold / Java)', Moisture: 'Max 7.0%', Aflatoxin: 'Max 4 ppb (EU) / 20 ppb' },
+  'java-peanuts': { Count: '50/60, 60/70, 70/80, 80/90 per oz', ...PEANUT },
+  'bold-peanuts': { Count: '38/42, 40/50, 50/60, 60/70 per oz', ...PEANUT },
+  'blanched-peanuts': { Count: 'By count (whole) or as splits', ...PEANUT, Moisture: 'Max 6.0%' },
+  'roasted-peanuts': { Count: 'By count, or as splits', ...PEANUT, Moisture: 'Max 4.0%', 'Oil content': null, Roast: 'Light, medium or dark, to your sample', ...MICRO },
+  'flaxseed-powder': { Purity: null, 'Damaged seeds': null, 'Oil content': 'Full-fat (oil not removed)', Mesh: 'Fine or coarse, to your sample', 'Hydrogen cyanide': 'Max 150 mg/kg (EU retail) / 250 mg/kg', ...MICRO },
+  'roasted-sesame-seeds': { Purity: '99.9% / 99.95% (hulled)', Moisture: 'Max 5.0%', 'Oil content': null, 'Damaged seeds': null, Roast: 'Light, medium or dark, to your sample', ...MICRO },
+  'natural-white-sesame': { 'Oil content': '48% – 52%', Moisture: 'Max 6.0%' },
+  'raw-groundnuts': { Count: '38/42 … 80/90 per oz (Bold / Java)', 'Oil content': '44% – 48%', Moisture: 'Max 7.0%', Aflatoxin: 'Max 4 ppb (EU) / 20 ppb' },
   soybeans: { 'Oil content': 'Min 18%', Protein: 'Min 35%', Moisture: 'Max 12.0%', GMO: 'Non-GM' },
-  'niger-seeds': { Purity: 'Min 99%', Germination: 'Heat-treated for bird food on request' },
-  'flax-seeds': { 'Oil content': 'Min 38%', Purity: '99% / 99.5%' },
-  'sunflower-seeds': { 'Oil content': 'Confectionery / oil grades' },
+  'niger-seeds': { Purity: 'Min 99%', 'Oil content': null, Germination: 'Heat-treated for bird food on request' },
+  'flax-seeds': { 'Oil content': 'Min 38%', Purity: '99% / 99.5%', 'Hydrogen cyanide': 'Max 150 mg/kg (EU retail) / 250 mg/kg' },
+  'sunflower-seeds': { 'Oil content': null, Type: 'Striped (snack) / black (oil, bird food) / kernels', 'Broken kernels': 'Max 5%' },
   'safflower-seeds': { 'Oil content': 'Min 30%' },
-  'cottonseed-meal': { Protein: 'Min 38%' },
-  'other-oilseed-meals': { Protein: 'By meal type' },
+  'cottonseed-meal': { Protein: 'Min 38%', 'Free gossypol': 'Tested per lot', Aflatoxin: 'Max 20 ppb B1 (EU) / 50 ppb' },
+  'other-oilseed-meals': { Protein: 'By meal: under 30% (undecorticated sunflower) to about 45% (groundnut)', Aflatoxin: 'Max 20 ppb B1 (EU) / 50 ppb' },
   // Feed meals
   'soybean-meal': { Protein: 'Min 46% – 48%', 'Urease activity': 'Max 0.3 pH rise' },
   'de-oiled-rice-bran': { Protein: 'Min 14%', 'Sand / silica': 'Max 3.0%' },
@@ -385,8 +403,9 @@ export const PRODUCT_SPECS = {
   'roasted-coffee-beans': { Roast: 'Light to dark', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
   'ground-coffee': { Roast: 'Light to dark', Grind: 'Filter / espresso', Chicory: 'To blend', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
   // Raisins
-  'golden-raisins': { Colour: 'Golden yellow' },
-  'black-raisins': { Colour: 'Black', Seeds: 'Seedless or with seeds' },
+  'golden-raisins': { Colour: 'Golden yellow', Size: '250 – 350 berries per 100 g (by grade)' },
+  'black-raisins': { Colour: 'Black', Seeds: 'Seedless or with seeds', 'Sulphur dioxide': 'Not added; tested on request' },
+  'other-raisin-grades': { Colour: 'Mixed, brown or to your sample' },
   // Jaggery
   'liquid-jaggery': { Brix: '75 – 80 °Bx', Moisture: 'Max 25.0%' },
   'organic-jaggery': { Certification: 'Organic certificate per shipment' },
@@ -492,6 +511,32 @@ const SUPPLY = {
   'psyllium-husk': ['approx. 9 MT', 'approx. 20 MT', '18 months'],
   'psyllium-husk-powder': ['approx. 16–18 MT', 'approx. 25–26 MT', '18 months'],
   'psyllium-seeds': ['approx. 18–20 MT', 'approx. 26 MT', '24 months'],
+  // Oilseeds, superfoods and raisins: loads and shelf life published by Indian exporters
+  'raw-groundnuts': [null, 'approx. 26 MT', '6–12 months'],
+  ...Object.fromEntries(['java-peanuts', 'bold-peanuts', 'blanched-peanuts'].map((s) => [s, ['approx. 19 MT', 'approx. 26 MT', '6–12 months']])),
+  'roasted-peanuts': [null, null, '6 months'],
+  'flaxseed-powder': [null, null, '4–12 months, by packing'],
+  'roasted-sesame-seeds': [null, null, '12 months'],
+  'chia-seeds': ['approx. 18 MT', 'approx. 26 MT', '12–24 months'],
+  'pumpkin-seeds': [null, null, '18 months'],
+  'watermelon-seeds': [null, null, '12 months'],
+  'cashew-kernels': ['approx. 15.9 MT (700 cartons)', null, '12–18 months vacuum-packed'],
+  soybeans: ['approx. 24–26 MT', 'approx. 26 MT (weight-limited)', '12 months'],
+  'flax-seeds': ['approx. 20 MT', 'approx. 26 MT', '12 months'],
+  'sunflower-seeds': [null, null, '9–12 months'],
+  'safflower-seeds': ['approx. 18 MT', null],
+  'niger-seeds': ['approx. 20 MT', null],
+  'mustard-meal': ['approx. 20 MT', 'approx. 25 MT'],
+  'white-quinoa': ['approx. 18 MT', 'approx. 25 MT', '12–24 months'],
+  'red-quinoa': ['approx. 18 MT', 'approx. 25 MT', '12–24 months'],
+  'amaranth-seeds': [null, null, '12 months'],
+  'basil-seeds': [null, null, '12–24 months'],
+  'moringa-leaf-powder': ['approx. 9–10 MT', null, '18–24 months'],
+  'moringa-seeds': [null, null, '12–24 months'],
+  'wheatgrass-powder': [null, null, '12–24 months'],
+  makhana: [null, 'approx. 4–6 MT'],
+  'green-raisins': ['approx. 18–20 MT', null],
+  ...Object.fromEntries(['golden-raisins', 'black-raisins', 'other-raisin-grades'].map((s) => [s, ['approx. 18–20 MT', null, '12 months (refrigerated storage recommended)']])),
   'roasted-chana': [null, null, '6 months'],
   'chakki-atta': [null, null, '3 months'],
   ...Object.fromEntries(['maida', 'wheat-flour', 'sooji-rava', 'broken-wheat-dalia', 'idli-rava', 'poha-flattened-rice', 'puffed-rice-murmura'].map((s) => [s, [null, null, '6 months']])),
@@ -518,7 +563,7 @@ export function typicalSupply(p) {
   if (p.category === 'rice') return { shelfLife: p.shelfLife || RICE_LIFE[p.slug] || (p.subcategory === 'basmati-rice' ? '24 months' : '18 months') };
   if (SUPPLY[p.slug]) {
     const [twenty, forty, life] = SUPPLY[p.slug];
-    return { ...(twenty && { containerLoad: p.containerLoad || { twenty, forty } }), shelfLife: p.shelfLife || life };
+    return { ...((twenty || forty) && { containerLoad: { twenty: p.containerLoad?.twenty || twenty, forty: p.containerLoad?.forty || forty } }), shelfLife: p.shelfLife || life };
   }
   if (p.category === 'pulses-legumes') return { shelfLife: p.shelfLife || '12 months' }; // WDRA storage life for pulses
   const goods = p.category === 'herbs-botanicals' ? null : WHOLE_GOODS.find(([re]) => re.test(p.slug));

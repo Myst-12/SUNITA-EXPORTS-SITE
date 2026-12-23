@@ -43,8 +43,8 @@ export const FARMING = [
   { key: 'ipm', label: 'IPM', note: 'Integrated Pest Management: fewer, controlled sprays for low-residue lots.' },
   { key: 'organic', label: 'Organic', note: 'Certified organic farms and processing, with certificates per shipment.' },
 ];
-// Not grown as a crop in India: wild lichen, and hing blended from imported resin.
-const NOT_FARMED = new Set(['stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
+// Not (only) grown as a crop in India: wild lichen, hing from imported resin, and nuts and seeds of mixed origin.
+const NOT_FARMED = new Set(['cashew-kernels', 'pumpkin-seeds', 'stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
 export const farmingFor = (p) => (p.type === 'fmcg' || NOT_FARMED.has(p.slug) ? [] : FARMING);
 
 // Indian 8-digit rice lines since 1 May 2025 (Finance Act 2025; DGFT Notification 44/2025-26).
@@ -60,6 +60,9 @@ const MUNG = '0713 31 90';
 const URAD = '0713 31 10';
 const millet = (line) => `In the husk ${line}; hulled 1104 29 00`;
 const DRY_ONION = '0712 20 00';
+const SESAME = '1207 40 90';
+const OTHER_SEED = '1207 99 90';
+const RAISIN = '0806 20 10';
 const OTHER_LINES = {
   'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
   'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
@@ -82,6 +85,20 @@ const OTHER_LINES = {
   'dehydrated-garlic-flakes': '0712 90 30', 'dehydrated-garlic-minced': '0712 90 40', 'dehydrated-garlic-granules': '0712 90 40', 'dehydrated-garlic-powder': '0712 90 20', 'spray-dried-garlic-powder': '0712 90 20',
   'dehydrated-onion-chopped': DRY_ONION, 'fried-onion': '2005 99 00', 'potato-flakes': '1105 20 00', 'potato-powder': '1105 10 00', 'green-chilli-powder': '0904 22 11', 'tomato-powder': '0712 90 90; from tomato paste 2002 90 00',
   ...Object.fromEntries(['beetroot-powder', 'spinach-powder', 'dehydrated-carrot', 'carrot-powder', 'dehydrated-cabbage', 'dehydrated-coriander-leaves', 'dehydrated-okra', 'bitter-gourd-powder'].map((s) => [s, '0712 90 90'])),
+  // Oilseeds, superfoods, raisins (roasted seeds and makhana: new lines since 1 May 2025)
+  'hulled-white-sesame': SESAME, 'natural-white-sesame': SESAME, 'black-sesame': SESAME,
+  'raw-groundnuts': '1202 42 10 (HPS kernels) or 1202 42 20 (other kernels); in shell 1202 41 10', soybeans: '1201 90 00',
+  'java-peanuts': '1202 42 10 (HPS kernels) or 1202 42 20 (other kernels)', 'bold-peanuts': '1202 42 10 (HPS kernels) or 1202 42 20 (other kernels); in shell 1202 41 10', 'blanched-peanuts': '1202 42 10 or 1202 42 20',
+  'roasted-peanuts': '2008 11 00', 'roasted-sesame-seeds': '2008 19 91', 'flaxseed-powder': '1208 90 00', 'chia-seeds': OTHER_SEED, 'pumpkin-seeds': OTHER_SEED, 'watermelon-seeds': '1207 70 90',
+  'cashew-kernels': '0801 32 20 (whole) or 0801 32 10 (broken)',
+  'flax-seeds': '1204 00 90', 'sunflower-seeds': '1206 00 90', 'safflower-seeds': '1207 60 90', 'niger-seeds': '1207 99 30',
+  'cottonseed-meal': '2306 10 10 or 2306 10 20 (decorticated); 2306 10 30 or 2306 10 40 (undecorticated)',
+  'mustard-meal': 'Rapeseed meal 2306 49 00; mustard cake 2306 90 12 (expeller) or 2306 90 21 (solvent-extracted)',
+  'psyllium-seeds': '1211 90 13', 'psyllium-husk': '1211 90 32', 'psyllium-husk-powder': '1211 90 32',
+  'moringa-leaf-powder': '1211 90 29 or 1211 90 90', 'wheatgrass-powder': '1211 90 29 or 1211 90 90',
+  'basil-seeds': OTHER_SEED, 'garden-cress-seeds': OTHER_SEED, 'moringa-seeds': `${OTHER_SEED}; for sowing 1209 99 90`,
+  makhana: '2008 19 21 (popped) or 2008 19 22 (powder)', 'white-quinoa': '1008 50 00', 'red-quinoa': '1008 50 00', 'amaranth-seeds': '1008 29 91',
+  'green-raisins': RAISIN, 'golden-raisins': RAISIN, 'black-raisins': RAISIN, 'other-raisin-grades': RAISIN,
 };
 export function indianCode(p) {
   if (OTHER_LINES[p.slug]) return OTHER_LINES[p.slug];
@@ -120,7 +137,7 @@ export function detailRows(p) {
     bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
     bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
     bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^grain type|^count/i) || PER_CONTRACT],
-    ['Packing', `${p.packaging.join('; ')}${bulk ? '; retail packs and private label on request' : ''}`],
+    ['Packing', `${p.packaging.join('; ')}${bulk && !/private.label/i.test(p.packaging.join()) ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || ON_REQUEST],

@@ -275,16 +275,16 @@ export const postsE = [
       <p>India is one of the world’s largest groundnut (peanut) producers, with Gujarat the biggest growing state. Indian peanuts go to snack makers, confectioners, oil mills and bird-food packers.</p>
       <h2>Java and Bold</h2>
       <ul>
-        <li><strong>Java (Spanish type):</strong> small, round kernels with a pink-red skin and higher oil; popular for snacks and confectionery.</li>
-        <li><strong>Bold (runner type):</strong> larger, longer kernels for roasting and salted snacks.</li>
+        <li><strong><a href="/products/oilseeds/java-peanuts/">Java</a> (Spanish type):</strong> small, round kernels with a pink-red skin and higher oil; popular for snacks and confectionery.</li>
+        <li><strong><a href="/products/oilseeds/bold-peanuts/">Bold</a> (runner type):</strong> larger, longer kernels for roasting and salted snacks.</li>
       </ul>
       <h2>Counts</h2>
       <p>Kernels are graded by count — the number of kernels per ounce — such as 38/42, 40/50, 50/60, 60/70 and 70/80. Lower counts mean bigger kernels and higher prices.</p>
       <h2>Aflatoxin</h2>
-      <p>Aflatoxin is the deciding test for peanuts. The EU sets some of the strictest limits for peanuts for direct human consumption, and other markets have their own. Lots are sorted to remove damaged kernels and tested before shipment against your market’s limits.</p>
+      <p>Aflatoxin is the deciding test for peanuts. The EU allows 2 µg/kg of aflatoxin B1 and 4 µg/kg in total in ready-to-eat peanuts, and 8 and 15 µg/kg in peanuts that will still be sorted or treated. The USA allows 20 ppb in total. Lots are sorted to remove damaged kernels and tested before shipment against your market’s limits.</p>
       <h2>Other specifications</h2>
-      <p>Moisture, admixture, damaged and broken kernels, and for blanched peanuts, the share of skin left. Peanuts ship in PP or jute bags, and in hot seasons ventilated or controlled containers help keep quality.</p>
-      <p>See <a href="/products/oilseeds/raw-groundnuts/">raw groundnuts</a> and our <a href="/sesame-seeds-exporter-in-india/">sesame and oilseeds exporter page</a>.</p>
+      <p>Moisture (7% or less, the Indian limit), admixture, damaged and broken kernels, and for <a href="/products/oilseeds/blanched-peanuts/">blanched peanuts</a>, the share of skin left. <a href="/products/oilseeds/roasted-peanuts/">Roasted peanuts</a> are drier, usually 4% or less. Peanuts ship in PP or jute bags, and in hot seasons ventilated or controlled containers help keep quality.</p>
+      <p>See <a href="/products/oilseeds/raw-groundnuts/">raw groundnuts</a> and our <a href="/groundnut-exporter-in-india/">groundnut exporter page</a>.</p>
     `,
   },
   {

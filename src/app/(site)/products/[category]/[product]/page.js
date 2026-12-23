@@ -61,6 +61,19 @@ const MAKING_FLOUR = [
   MAKING[3],
 ];
 const MAKING_GRAIN = [MAKING[0], MAKING[1], MAKING[3]];
+const MAKING_SEED = [
+  ...MAKING_GRAIN.slice(0, 2),
+  ['Steam sterilisation on request', 'Steam treatment lowers the bacteria count for markets with strict microbiological limits.'],
+  MAKING[3],
+];
+const MAKING_RAISINS = [
+  ['Drying', 'Ripe grapes are dipped, or left untreated for black raisins, and dried on racks in the shade or in the sun until moisture is within the contract limit.'],
+  ['Cleaning and stem removal', 'Stems, cap-stems, dust and stones are removed, and the berries are washed and dried again if the order asks for it.'],
+  ['Grading by size and colour', 'Raisins are sieved by size and sorted by colour, by machine and by hand, to the count in your contract.'],
+  MAKING[3],
+];
+const SHELL_STEP = ['Shelling, sizing and sorting', 'Dried pods are shelled, stones and dust are removed, and kernels are sieved to the count you order. Optical and hand sorting take out dark, shrivelled and split nuts.'];
+const OIL_STEP = ['Pressing and oil extraction', 'The cleaned seed is pressed. Cake keeps some of the oil; for meal, the rest is taken out with a solvent, which is then removed by steam.'];
 const MAKING_DRIED = [
   ['Washing, peeling and cutting', 'Fresh onion, garlic or vegetables are washed and trimmed, then sliced or diced to an even size so that every piece dries at the same rate.'],
   ['Hot-air drying', 'The cut pieces are dried in hot air until they are below the moisture limit in your contract.'],
@@ -70,6 +83,14 @@ const MAKING_DRIED = [
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
 const FIRST_STEP = {
+  makhana: ['Popping and grading', 'The dried seeds are roasted and struck open while hot, so that they pop. The puffs are then sieved by suta size and sorted by hand.'],
+  'java-peanuts': SHELL_STEP, 'bold-peanuts': SHELL_STEP,
+  'blanched-peanuts': ['Blanching and sorting', 'Sorted kernels are warmed until the skin loosens, the skin is rubbed off, and an optical sorter removes dark and damaged nuts before vacuum packing.'],
+  'roasted-peanuts': ['Roasting', 'Sorted kernels are roasted in hot air, hot sand or oil to the shade of your sample, cooled quickly, salted or spiced if ordered, and sealed.'],
+  'roasted-sesame-seeds': ['Roasting', 'Cleaned sesame, hulled or natural, is roasted to the shade of your sample, cooled quickly, sieved and sealed in liners.'],
+  'flaxseed-powder': ['Cleaning and milling', 'Flax is cleaned and destoned, milled whole at a low temperature so that the oil does not heat, and sealed soon after milling.'],
+  'cashew-kernels': ['Shelling, peeling and grading', 'Raw nuts are steamed, shelled and dried, and the thin skin is peeled off. Kernels are then graded by count, colour and breakage, and packed under vacuum or gas.'],
+  'mustard-meal': OIL_STEP, 'cottonseed-meal': OIL_STEP, 'other-oilseed-meals': OIL_STEP,
   'fried-onion': ['Slicing and frying', 'Fresh onion is peeled, sliced thin and fried in vegetable oil until golden, then drained, cooled and packed the same day. The coated type is dusted with flour before frying.'],
   'potato-flakes': ['Cooking and drum drying', 'Washed, peeled potato is cooked and mashed, dried in a thin sheet on a hot drum, and broken into flakes of the size you order.'],
   'spray-dried-onion-powder': SPRAY_STEP, 'spray-dried-garlic-powder': SPRAY_STEP,
@@ -88,6 +109,9 @@ function makingFor(p) {
   if (FIRST_STEP[p.slug]) return [FIRST_STEP[p.slug], MAKING[3]];
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
+  if (p.category === 'raisins') return MAKING_RAISINS;
+  if (p.subcategory === 'groundnuts-other-oilseeds') return MAKING_GRAIN;
+  if (['oilseeds', 'superfoods-functional-seeds'].includes(p.category) && !/powder|husk/.test(p.slug)) return MAKING_SEED;
   if (p.category === 'rice') return MAKING_RICE;
   if (p.category === 'pulses-legumes') return MAKING_PULSES;
   if (p.category === 'flours-milling') return p.subcategory === 'whole-millets' || p.slug === 'indian-wheat' ? MAKING_GRAIN : MAKING_FLOUR;
@@ -157,7 +181,7 @@ function buildFaqs(p) {
       answer: `Yes. ${p.shortName} is available as conventional, IPM (Integrated Pest Management) and certified organic. Organic lots ship with their organic certificates, and every lot is tested against your market's pesticide limits.`,
     }] : []),
     {
-      question: `How is ${lower} packed for export?`,
+      question: `How ${/s$/.test(n) ? 'are' : 'is'} ${lower} packed for export?`,
       answer: `${p.packaging.join('; ')}.${p.type !== 'fmcg' ? ` Indicative container load: 20 ft — ${load.twenty}; 40 ft — ${load.forty}.` : ''} Private label packing with your artwork and barcodes is available.`,
     },
     {
@@ -186,7 +210,8 @@ function buildFaqs(p) {
   if (line) faqs.unshift({ question: `Which ${p.shortName.toLowerCase()} brands can you supply?`, answer: `Brands in our product list include ${line.brands.join(', ')}. We source them for export and do not claim to be their authorised distributor. Availability depends on the brand and destination.` });
   // The product's own HS code answer replaces the general one.
   const ownCode = own.some((f) => f.question.includes('HS code'));
-  return [...own, ...faqs.filter((f) => !(ownCode && f.question.includes('(HSN)')))];
+  const asked = new Set(own.map((f) => f.question));
+  return [...own, ...faqs.filter((f) => !asked.has(f.question) && !(ownCode && f.question.includes('(HSN)')))];
 }
 
 export default async function ProductDetailPage({ params }) {

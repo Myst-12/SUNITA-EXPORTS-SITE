@@ -14,6 +14,10 @@ const FEED = ['50 kg PP bags', 'Bulk in containers for large orders'];
 
 const DRY_PACK = ['12–20 kg multi-wall paper bags or cartons with sealed inner liner', 'Retail and private-label packs on request'];
 const FRIED_PACK = ['10 kg cartons with sealed inner liner', '1 kg and 5 kg catering packs', 'Retail and private-label packs on request'];
+const NUT = ['25 kg / 50 kg jute or PP bags', '25 kg vacuum bags for long voyages', 'Retail and private-label packs on request'];
+const VACUUM = ['25 kg vacuum bags, or 2 × 12.5 kg vacuum bags in a carton', 'Retail and private-label packs on request'];
+const SEALED = ['20–25 kg bags or cartons with sealed inner liner', 'Vacuum packs on request', 'Retail and private-label packs on request'];
+const TIN = ['22.68 kg (50 lb) cartons: 2 × 25 lb tins or vacuum pouches, gas-flushed', '10 kg cartons', 'Retail and private-label packs on request'];
 const RICE_PACK = ['5 / 10 / 20 / 25 kg BOPP or non-woven bags', '50 kg PP bags', 'Private-label retail packs'];
 const GRAIN_PACK = ['25 kg / 50 kg PP bags', 'Retail packs 500 g – 5 kg, private label available'];
 const FLOUR_PACK = ['25 kg PP or paper bags with inner liner', 'Retail packs 200 g – 5 kg, private label available'];
@@ -431,6 +435,28 @@ export const addedProducts = [
     'Whole-grain black rice from India, including aromatic Chakhao from Manipur, for health-food and specialty packs.', { hsCode: '1006.20', packaging: ['25 kg bags with inner liner', 'Vacuum packs and private label on request'], containerLoad: RICE_LOAD }),
   item('rice', 'non-basmati-rice', 'red-rice', 'Red Rice', 'Oryza sativa (red rice)', ['Whole grain, bran on', 'Lightly milled'],
     'Raw Indian red rice with its red bran, whole grain or lightly milled, for health-food brands and South Asian grocers.', { hsCode: '1006.20', packaging: ['25 kg bags with inner liner', 'Vacuum packs and private label on request'], containerLoad: RICE_LOAD }),
+
+  // Added 24 Dec 2026 (full-site audit, batch 5): seeds and nuts buyers search for that the list lacked.
+  item('oilseeds', 'groundnuts-other-oilseeds', 'java-peanuts', 'Java Peanuts (Spanish Groundnuts)', 'Arachis hypogaea (Spanish bunch type)', ['Kernels with skin', 'Splits (on request)'],
+    'Small, round, pink-skinned Indian peanut kernels graded 50/60 to 80/90 per ounce, for coated nuts, sweets, chikki and peanut butter.', { hsCode: '1202.42', packaging: NUT, metaTitle: 'Java Peanuts Manufacturer & Exporter in India' }),
+  item('oilseeds', 'groundnuts-other-oilseeds', 'bold-peanuts', 'Bold Peanuts (Runner Groundnuts)', 'Arachis hypogaea (Virginia / runner type)', ['Kernels with skin', 'In shell', 'Splits (on request)'],
+    'Large, long, red-skinned Indian peanut kernels graded 38/42 to 60/70 per ounce, for salted nuts, nut mixes and chocolate.', { hsCode: '1202.42', packaging: NUT, metaTitle: 'Bold Peanuts Manufacturer & Exporter in India' }),
+  item('oilseeds', 'groundnuts-other-oilseeds', 'blanched-peanuts', 'Blanched Peanuts (Skinless Groundnuts)', 'Arachis hypogaea', ['Whole blanched kernels', 'Blanched splits', 'Chopped'],
+    'Raw peanut kernels with the red skin removed, whole or split, for peanut butter, coated nuts, sauces, bakery and confectionery.', { hsCode: '1202.42', packaging: VACUUM, metaTitle: 'Blanched Peanuts Manufacturer & Exporter in India' }),
+  item('oilseeds', 'groundnuts-other-oilseeds', 'roasted-peanuts', 'Roasted Peanuts (Groundnuts)', 'Arachis hypogaea', ['With skin', 'Without skin', 'Salted or spiced', 'In shell', 'Splits'],
+    'Dry-roasted or oil-roasted peanuts, plain, salted or spiced, in bulk vacuum bags, catering packs and private-label pouches.', { hsCode: '2008.11', packaging: VACUUM, metaTitle: 'Roasted Peanuts Manufacturer & Exporter in India' }),
+  item('oilseeds', 'groundnuts-other-oilseeds', 'flaxseed-powder', 'Flaxseed Powder (Ground Flax)', 'Linum usitatissimum', ['Fine powder', 'Coarse meal', 'Roasted powder'],
+    'Whole flax seed (alsi) milled with its oil, raw or lightly roasted, for bakery, cereals, smoothies and egg-free baking mixes.', { hsCode: '1208.90', packaging: SEALED, metaTitle: 'Flaxseed Powder Manufacturer & Exporter in India' }),
+  item('oilseeds', 'sesame-seeds', 'roasted-sesame-seeds', 'Roasted Sesame Seeds', 'Sesamum indicum', ['Roasted hulled white', 'Roasted natural', 'Roasted black'],
+    'Sesame roasted to a light, medium or dark shade, ready to use on buns, sushi and salads and in seasoning and snack mixes.', { hsCode: '2008.19', packaging: SEALED, metaTitle: 'Roasted Sesame Seeds Manufacturer & Exporter in India' }),
+  item('superfoods-functional-seeds', 'moringa-functional-seeds', 'chia-seeds', 'Chia Seeds', 'Salvia hispanica', ['Black chia (whole)', 'White chia (whole)'],
+    'Indian black and white chia seeds, cleaned to 99–99.95% purity, for cereals, bars, puddings, drinks, bakery and retail packs.', { hsCode: '1207.99', packaging: BAG, metaTitle: 'Chia Seeds Manufacturer & Exporter in India' }),
+  item('superfoods-functional-seeds', 'moringa-functional-seeds', 'pumpkin-seeds', 'Pumpkin Seeds (Kernels & In Shell)', 'Cucurbita pepo and C. maxima', ['Shine-skin kernels', 'Kernels grown without shell (GWS)', 'In shell', 'Roasted'],
+    'Green pumpkin kernels and in-shell seeds for bakery, granola, bars and snack mixes, with the country of origin stated per lot.', { hsCode: '1207.99', packaging: SEALED, metaTitle: 'Pumpkin Seeds & Kernels Supplier & Exporter in India' }),
+  item('superfoods-functional-seeds', 'moringa-functional-seeds', 'watermelon-seeds', 'Watermelon Seeds (Magaz)', 'Citrullus lanatus', ['Shelled kernels (magaz)', 'In shell', 'Kernel powder'],
+    'White watermelon kernels (magaz) for gravies, sweets, thandai and namkeen, and black in-shell seeds for roasting and salting.', { hsCode: '1207.70', packaging: SEALED, metaTitle: 'Watermelon Seeds (Magaz) Supplier & Exporter in India' }),
+  item('raisins', 'cashew-kernels', 'cashew-kernels', 'Cashew Kernels (Kaju)', 'Anacardium occidentale', ['Whole kernels', 'Splits and butts', 'Large and small pieces', 'Roasted (on request)'],
+    'Cashew kernels in whole grades W180 to W500 and as splits, butts and pieces, vacuum-packed for snack, sweet and food makers.', { hsCode: '0801.32', packaging: TIN, metaTitle: 'Cashew Kernels Manufacturer & Exporter in India' }),
 
   // ── Coconut (31 Oct 2026, client photos): the range is desiccated coconut, dry copra and cocopeat ──
   item('coconut-products', 'dried-coconut-derivatives', 'dry-copra', 'Dry Copra', 'Cocos nucifera', ['Edible (ball) copra', 'Milling copra'],

@@ -5506,7 +5506,7 @@ export const products = [
   },
   {
     "slug": "mustard-meal",
-    "name": "Mustard (Rapeseed) Meal",
+    "name": "Mustard Meal (Rapeseed Meal)",
     "category": "oilseeds",
     "subcategory": "oilseed-meals-de-oiled-cakes",
     "also": [
@@ -5517,7 +5517,7 @@ export const products = [
     ],
     "type": "bulk",
     "botanicalName": "Brassica juncea (oilseed meal)",
-    "hsCode": "2306.41",
+    "hsCode": "2306.49",
     "origin": "Rajasthan, Gujarat",
     "forms": [
       "De-oiled meal",

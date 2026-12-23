@@ -6,6 +6,7 @@ import { RICE_EXTRAS } from './productExtrasRice.js';
 import { PULSE_EXTRAS } from './productExtrasPulses.js';
 import { FLOUR_EXTRAS } from './productExtrasFlours.js';
 import { VEGETABLE_EXTRAS } from './productExtrasVegetables.js';
+import { SEED_EXTRAS } from './productExtrasSeeds.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -14,6 +15,7 @@ export const PRODUCT_EXTRAS = {
   ...PULSE_EXTRAS,
   ...FLOUR_EXTRAS,
   ...VEGETABLE_EXTRAS,
+  ...SEED_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
@@ -45,15 +47,6 @@ export const PRODUCT_EXTRAS = {
       q('Is fenugreek powder the same as methi powder?', 'Yes. Methi is the Hindi name for fenugreek, and methi powder is ground fenugreek seed. Kasuri methi is different: it is the dried leaf, not the seed.'),
       q('What mesh fenugreek powder do you supply?', 'Usually 40–80 mesh for curry powder and seasoning makers, and finer or coarser grinds to your specification.'),
       q('When is new-crop fenugreek available?', 'The Indian crop is harvested from February to April, so new-crop seed and powder are usually available from March.'),
-    ],
-  },
-  'wheatgrass-powder': {
-    overview: [
-      'The shoots are cut before the stem forms, dried at low temperature to keep the colour, and milled to a fine green powder. Supplement, smoothie and health-food brands buy it for capsules, tablets, drink mixes and green blends. Buyers judge it by colour, moisture, mesh and microbiology, and many ask for pesticide-residue and heavy-metal reports for their market. If your label says gluten-free, ask for a gluten test with the lot.',
-    ],
-    faqs: [
-      q('What is the difference between wheatgrass powder and wheatgrass juice powder?', 'Wheatgrass powder is the whole dried leaf, milled, so it keeps the fibre. Juice powder is made by drying the pressed juice, so it is more concentrated and has little fibre.'),
-      q('Can wheatgrass powder be packed under my brand?', 'Yes, in pouches or jars, alongside bulk packs in lined bags or fibre drums.'),
     ],
   },
   'green-coffee-beans': {
@@ -104,17 +97,9 @@ export const PRODUCT_EXTRAS = {
     overview: ["Indian black pepper is grown mainly in Kerala and Karnataka. Bulk lots are traded by density in grams per litre, and by berry size for Tellicherry grades."],
     faqs: [q("What is the difference between Malabar and Tellicherry pepper?", "Malabar is the general grade of pepper from the Malabar coast; Tellicherry is the selection of larger berries."), q("What does 550 g/l mean?", "It is the bulk density: one litre of the pepper weighs 550 grams. Higher density generally means fuller, heavier berries.")],
   },
-  'garden-cress-seeds': {
-    overview: ["Garden cress seeds are small reddish-brown seeds, called halim or aliv in India. They swell and form a gel in water."],
-    faqs: [q("Are garden cress seeds the same as halim or aliv?", "Yes. Halim, aliv and asaliya are Indian names for garden cress (Lepidium sativum) seed."), q("What should the specification cover?", "Purity, moisture, foreign matter and microbiology.")],
-  },
   'reetha-soapnut': {
     overview: ["Soapnut shells contain saponins that lather in water, which is why they are used in shampoos and laundry products."],
     faqs: [q("Is reetha the same as soapnut?", "Yes. Reetha or aritha is the Indian name for soapnut (Sapindus)."), q("Should I buy whole, deseeded or powder?", "Processors usually prefer deseeded shells or powder, as the saponins are in the shell; whole fruit suits retail packing.")],
-  },
-  'psyllium-husk': {
-    overview: ["Psyllium husk, or isabgol, is the outer coat of Plantago ovata seed. India is the leading supplier, with processing centred in north Gujarat."],
-    faqs: [q("Is psyllium husk the same as isabgol?", "Yes. Isabgol is the Indian name for psyllium husk."), q("How do I choose a purity grade?", "Higher purity has more swell and less extraneous matter and is used in pharmaceuticals and supplements; 85% grades are common in food and feed. Ask for swell volume with the quote."), q("Is ispaghula husk the same as psyllium husk?", "Yes. Ispaghula, isabgol and psyllium husk are names for the husk of Plantago ovata seed."), q("Do you export psyllium seeds as well as husk?", "Yes. Whole psyllium seeds are listed separately, for processors who mill their own husk.")],
   },
   'red-chilli-flakes': {
     faqs: [q("Is crushed red pepper the same as red chilli flakes?", "Yes. Crushed red pepper is the name used mainly in the USA for dried red chillies crushed into flakes. Tell us the heat (SHU), colour and particle size you need, and whether you want seeds in or out.")],
@@ -340,24 +325,6 @@ export const PRODUCT_EXTRAS = {
       q('Do you supply shahi jeera powder?', 'Yes, whole or ground. The aroma fades faster after grinding, so order powder in smaller, fresher lots.'),
       q('Is shahi jeera the same as kalonji?', 'No. Shahi jeera (Bunium persicum) is a slender, cumin-like seed. Kalonji is nigella (Nigella sativa), a small, black, angular seed. Both are sometimes sold as black cumin, so put the botanical name on your order.'),
       q('How is shahi jeera different from regular cumin?', 'It is thinner, darker and sweeter-smelling than regular cumin (Cuminum cyminum), and is used in biryani, korma and other Mughlai dishes.'),
-    ],
-  },
-  'black-sesame': {
-    faqs: [
-      q('What is black sesame called in Hindi?', 'Kala til. Til is the Hindi name for sesame.'),
-      q('Is black sesame hulled?', 'No, it is normally sold unhulled. The black colour is in the seed coat, so hulling would remove it.'),
-    ],
-  },
-  'psyllium-husk-powder': {
-    faqs: [
-      q('Should I buy psyllium husk or husk powder?', 'Whole husk is used as it is or milled by the buyer. Powder is ready to mix, so it suits fibre supplements, drink mixes and baking.'),
-      q('What mesh is psyllium husk powder?', 'Commonly 40, 60 or 100 mesh. State the mesh with the purity and swell volume you need, because finer powder thickens faster.'),
-    ],
-  },
-  'psyllium-seeds': {
-    faqs: [
-      q('Are psyllium seeds the same as isabgol?', 'Isabgol is the Indian name for Plantago ovata and is used for both the seed and its husk. Write whole seed or husk on your order to avoid a mix-up.'),
-      q('Should I buy psyllium seed or husk?', 'Buy whole seed if you mill the husk yourself. Buy husk or husk powder if you need a product that is ready to pack or blend.'),
     ],
   },
   'nutmeg': {

@@ -470,6 +470,17 @@ export const PRODUCT_USES = {
   'meat-masala': u(['Home cooking', 'Mutton, lamb and beef curries.'], ['Restaurants', 'Rogan josh style gravies and bhuna.'], ['Meat processors', 'Kebabs, patties and marinades.'], ['Retail boxes', '50–200 g packs.']),
   'jaljeera-powder': u(['Drinks', 'Mixed with cold water and lemon.'], ['Cafés & stalls', 'Soda, mocktails and lemonade.'], ['Retail', 'Jars and single-drink sachets.'], ['Snack seasoning', 'Fruit, salads and roasted nuts.']),
   'pani-puri-masala': u(['Street-food stalls', 'Spiced water for golgappa.'], ['Caterers', 'Weddings and events.'], ['Meal kits', 'Pani puri kits with ready puris.'], ['Retail boxes', '50–100 g home packs.']),
+  // Seeds and nuts added in the batch 5 audit
+  'java-peanuts': u(['Coated & masala nuts', 'Round kernels take an even coating.'], ['Sweets & chikki', 'Small nuts for brittle and laddoo.'], ['Peanut butter', '70/80 and 80/90 counts.'], ['Boiled & fried snacks', 'Food service and namkeen.']),
+  'bold-peanuts': u(['Salted nuts', '38/42 and 40/50 counts.'], ['Nut mixes', 'A large kernel that is easy to see.'], ['Chocolate & bars', 'Whole or chopped.'], ['In-shell retail', 'Bags for roasting at home.']),
+  'blanched-peanuts': u(['Peanut butter', 'Whole or splits, ready to roast.'], ['Coated nuts', 'A clean surface for batter or sugar.'], ['Sauces', 'Satay and curry pastes.'], ['Bakery & confectionery', 'Fillings, toppings and marzipan-style pastes.']),
+  'roasted-peanuts': u(['Retail snacks', 'Salted, spiced or plain pouches.'], ['Bars & hotels', 'Catering bags.'], ['Toppings', 'Chopped on ice cream, noodles and salads.'], ['Food factories', 'Ready to grind or mix.']),
+  'flaxseed-powder': u(['Bakery', 'Bread, crackers and muffins.'], ['Egg-free baking', 'Forms a binding gel in water.'], ['Smoothies & cereals', 'A spoonable fibre source.'], ['Indian foods', 'Chutney powder, laddoo and roti mixes.']),
+  'roasted-sesame-seeds': u(['Bakery & burgers', 'Toppings with no further baking.'], ['Sushi & noodles', 'Finishing seed for Asian food.'], ['Seasoning blends', 'Furikake, dukkah and za’atar.'], ['Salads & snacks', 'Dressings, bars and mixes.']),
+  'chia-seeds': u(['Cereal & granola', 'Mixed in dry.'], ['Puddings & drinks', 'Soaked to a gel.'], ['Bakery', 'Breads and crackers.'], ['Retail pouches', 'Private-label packs.']),
+  'pumpkin-seeds': u(['Bakery', 'Bread and roll toppings.'], ['Granola & bars', 'Green kernels for colour.'], ['Snack packs', 'Roasted and salted.'], ['Salads & soups', 'A garnish for food service.']),
+  'watermelon-seeds': u(['Gravies', 'A white, creamy base for korma.'], ['Sweets & thandai', 'Magaz in laddoo and festive drinks.'], ['Namkeen & mukhwas', 'Fried or roasted kernels.'], ['Roasted snack', 'Black seed in shell.']),
+  'cashew-kernels': u(['Snack packs', 'W240 and W320, roasted at destination.'], ['Indian sweets', 'Kaju katli, from splits and pieces.'], ['Gravies & sauces', 'Pieces ground to a paste.'], ['Bakery & ice cream', 'Baby bits as a topping.']),
 };
 
 export const CATEGORY_USES = {

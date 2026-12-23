@@ -45,6 +45,7 @@ const OWN = {
   'non-basmati-rice-exporter-in-india': ['ir64-rice', 'ir36-rice', 'swarna-rice', 'ponni-rice', 'hmt-rice', 'kolam-rice', 'pr11-rice', 'pr14-rice', 'parmal-rice', 'mtu-1010-rice', 'rnr-rice', 'bpt-rice', 'jeera-samba-rice', 'idli-rice', 'matta-rice', 'kalanamak-rice', 'sharbati-rice', 'sugandha-rice', 'gobindobhog-rice', 'black-rice', 'red-rice', 'broken-rice', '100-broken-rice'],
   'millets-exporter-in-india': ['finger-millet', 'sorghum-jowar', 'pearl-millet-bajra', 'foxtail-millet', 'little-millet', 'kodo-millet', 'barnyard-millet', 'proso-millet', 'ragi-flour', 'jowar-flour', 'bajra-flour'],
   'dehydrated-vegetables-exporter-in-india': ['tomato-powder', 'beetroot-powder', 'spinach-powder', 'dehydrated-carrot', 'carrot-powder', 'dehydrated-cabbage', 'potato-flakes', 'potato-powder', 'green-chilli-powder', 'green-chilli-flakes', 'dehydrated-coriander-leaves', 'dehydrated-okra', 'bitter-gourd-powder'],
+  'groundnut-exporter-in-india': ['raw-groundnuts', 'java-peanuts', 'bold-peanuts', 'blanched-peanuts', 'roasted-peanuts', 'groundnut-cake'],
 };
 const productMap = {};
 for (const [page, slugs] of Object.entries(OWN)) for (const s of slugs) productMap[s] = page;
