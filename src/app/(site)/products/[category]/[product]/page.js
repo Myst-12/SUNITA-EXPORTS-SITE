@@ -61,8 +61,18 @@ const MAKING_FLOUR = [
   MAKING[3],
 ];
 const MAKING_GRAIN = [MAKING[0], MAKING[1], MAKING[3]];
+const MAKING_DRIED = [
+  ['Washing, peeling and cutting', 'Fresh onion, garlic or vegetables are washed and trimmed, then sliced or diced to an even size so that every piece dries at the same rate.'],
+  ['Hot-air drying', 'The cut pieces are dried in hot air until they are below the moisture limit in your contract.'],
+  ['Sorting, sieving and milling', 'Skins, dark pieces and metal are removed. The dried pieces are sieved to the cut you order, or milled to the agreed mesh.'],
+  MAKING[3],
+];
+const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
 const FIRST_STEP = {
+  'fried-onion': ['Slicing and frying', 'Fresh onion is peeled, sliced thin and fried in vegetable oil until golden, then drained, cooled and packed the same day. The coated type is dusted with flour before frying.'],
+  'potato-flakes': ['Cooking and drum drying', 'Washed, peeled potato is cooked and mashed, dried in a thin sheet on a hot drum, and broken into flakes of the size you order.'],
+  'spray-dried-onion-powder': SPRAY_STEP, 'spray-dried-garlic-powder': SPRAY_STEP,
   'roasted-chana': ['Roasting', 'Cleaned chickpeas are roasted in hot sand or hot air, then skinned if you order them without skin.'],
   'corn-starch': STARCH_STEP, 'tapioca-starch': STARCH_STEP,
   'poha-flattened-rice': ['Soaking, roasting and flattening', 'Paddy is soaked, roasted and pressed flat to the thickness you order, then sieved to remove dust and broken flakes.'],
@@ -77,6 +87,7 @@ const FIRST_STEP = {
 function makingFor(p) {
   if (FIRST_STEP[p.slug]) return [FIRST_STEP[p.slug], MAKING[3]];
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
+  if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'rice') return MAKING_RICE;
   if (p.category === 'pulses-legumes') return MAKING_PULSES;
   if (p.category === 'flours-milling') return p.subcategory === 'whole-millets' || p.slug === 'indian-wheat' ? MAKING_GRAIN : MAKING_FLOUR;
@@ -173,7 +184,9 @@ function buildFaqs(p) {
   // Product-specific questions from the write-up come first.
   const own = contentFor(p.slug)?.faqs || [];
   if (line) faqs.unshift({ question: `Which ${p.shortName.toLowerCase()} brands can you supply?`, answer: `Brands in our product list include ${line.brands.join(', ')}. We source them for export and do not claim to be their authorised distributor. Availability depends on the brand and destination.` });
-  return [...own, ...faqs];
+  // The product's own HS code answer replaces the general one.
+  const ownCode = own.some((f) => f.question.includes('HS code'));
+  return [...own, ...faqs.filter((f) => !(ownCode && f.question.includes('(HSN)')))];
 }
 
 export default async function ProductDetailPage({ params }) {
@@ -341,14 +354,14 @@ export default async function ProductDetailPage({ params }) {
             <p className={x.quick}><b>In short:</b> {quick}</p>
 
             {content && (
-              <div className={`${styles.block} ${x.anchor}`} id="overview">
+              <div className={x.anchor} id="overview">
                 <h2 className={styles.blockTitle}>{headTermPage(product) ? `About our ${labelInSentence(n)}` : `${n} export from India`}</h2>
                 <div className={x.overview}>{content.overview.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>
               </div>
             )}
 
             {guide && (
-              <div className={`${styles.block} ${x.anchor}`} id="guide">
+              <div className={x.anchor} id="guide">
                 <h2 className={styles.blockTitle}>Buying guide: {labelInSentence(n)}</h2>
                 <h3 className={x.guideH}>{guide.compare ? 'How it compares' : 'Which grade to buy'}</h3>
                 <div className={styles.tableWrap}>
@@ -366,7 +379,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {reading.length > 0 && (
-              <div className={`${styles.block} ${x.anchor}`} id="reading">
+              <div className={x.anchor} id="reading">
                 <h2 className={styles.blockTitle}>Related guides for buyers</h2>
                 <ul className={x.priceList}>
                   {reading.map((g) => <li key={g.slug}><Link href={`/blog/${g.slug}/`}>{g.title}</Link></li>)}
@@ -375,7 +388,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {uses.length > 0 && (
-              <div className={`${styles.block} ${x.anchor}`} id="uses">
+              <div className={x.anchor} id="uses">
                 <h2 className={styles.blockTitle}>Uses of {labelInSentence(n)}</h2>
                 <ul className={x.uses} role="list">
                   {uses.map((u, i) => (
@@ -389,7 +402,7 @@ export default async function ProductDetailPage({ params }) {
               </div>
             )}
 
-            <div className={`${styles.block} ${x.anchor}`} id="details">
+            <div className={x.anchor} id="details">
               <h2 className={styles.blockTitle}>Product details</h2>
               <div className={styles.tableWrap}>
                 <table className="spec-table">
@@ -401,7 +414,7 @@ export default async function ProductDetailPage({ params }) {
               {product.containerLoad && <p className={styles.note}>Container loads are indicative and depend on packing and shipping-line weight limits.</p>}
             </div>
 
-            <div className={`${styles.block} ${x.anchor}`} id="specs">
+            <div className={x.anchor} id="specs">
               <h2 className={styles.blockTitle}>{specs.length ? 'Typical specifications' : 'Specifications'}</h2>
               {specs.length > 0 ? (
                 <>
@@ -421,7 +434,7 @@ export default async function ProductDetailPage({ params }) {
             </div>
 
             {(product.grades.length > 0 || farming.length > 0) && (
-              <div className={`${styles.block} ${x.anchor}`} id="grades">
+              <div className={x.anchor} id="grades">
                 <h2 className={styles.blockTitle}>Available varieties</h2>
                 {farming.length > 0 && (
                   <ul className={x.farming} role="list">
@@ -446,7 +459,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {product.packaging?.length > 0 && (
-              <div className={`${styles.block} ${x.anchor}`} id="packing">
+              <div className={x.anchor} id="packing">
                 <h2 className={styles.blockTitle}>Packing options</h2>
                 <ul className={x.packs} role="list">
                   {product.packaging.map((pk) => (
@@ -458,7 +471,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {isBulk && (
-              <div className={`${styles.block} ${x.anchor}`} id="containers">
+              <div className={x.anchor} id="containers">
                 <h2 className={styles.blockTitle}>Container loads</h2>
                 <div className={x.containers}>
                   {CONTAINERS.map((c) => (
@@ -477,7 +490,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {localNames.length > 0 && (
-              <div className={styles.block}>
+              <div>
                 <h2 className={styles.blockTitle}>{n} in other languages</h2>
                 <dl className={`notranslate ${styles.names}`} translate="no">
                   {localNames.map(([code, language, name]) => (
@@ -491,7 +504,7 @@ export default async function ProductDetailPage({ params }) {
             )}
 
             {isBulk && (
-              <div className={`${styles.block} ${x.anchor}`} id="quality">
+              <div className={x.anchor} id="quality">
                 <h2 className={styles.blockTitle}>How we make and check {labelInSentence(n)}</h2>
                 <ul className={`${x.uses} ${x.making}`} role="list">
                   {makingFor(product).map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
@@ -499,7 +512,7 @@ export default async function ProductDetailPage({ params }) {
               </div>
             )}
 
-            <div className={`${styles.block} ${x.anchor}`} id="faq">
+            <div className={x.anchor} id="faq">
               <h2 className={styles.blockTitle}>{n}: questions buyers ask</h2>
               <div className="faq-list">
                 {faqs.map((f, i) => (

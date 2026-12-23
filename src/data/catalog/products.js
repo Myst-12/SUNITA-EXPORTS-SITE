@@ -3175,13 +3175,7 @@ export const products = [
       "Flakes"
     ],
     "description": "Air-dried white onion flakes from Mahuva, Gujarat — India's dehydrated onion hub — for seasonings, soups, sauces and ready meals.",
-    "specifications": {
-      "Moisture": "Max 6.0%",
-      "Hot Water Insoluble Ash": "Max 0.5%",
-      "Total Plate Count (TPC)": "< 100,000 cfu/g (standard) / < 10,000 cfu/g (sterilized)",
-      "Coliforms / E. coli": "Absent",
-      "SO2 Content": "Max 50 ppm"
-    },
+    "specifications": {},
     "shelfLife": "12 months",
     "packaging": [
       "20kg Multi-wall Paper Bags with inner PE liner",
@@ -3282,13 +3276,7 @@ export const products = [
       "Flakes"
     ],
     "description": "Dehydrated garlic flakes (cloves and slices) for seasonings, sauces and further milling.",
-    "specifications": {
-      "Moisture": "Max 6.0%",
-      "Acid Insoluble Ash": "Max 0.5%",
-      "Foreign Matter": "Nil",
-      "Yeasts & Molds": "Max 100 cfu/g",
-      "Salmonella": "Absent in 25g"
-    },
+    "specifications": {},
     "shelfLife": "12 months",
     "packaging": [
       "20kg/25kg Cartons with inner double polybag"

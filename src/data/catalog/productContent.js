@@ -201,7 +201,7 @@ export const PRODUCT_CONTENT = {
     ],
     faqs: [
       q('What size are onion flakes?', 'Typically 8–20 mm; smaller cuts are chopped (3–5 mm), minced (1–3 mm), granules and powder.'),
-      q('How long do dehydrated onion flakes keep?', 'About 12–24 months stored cool and dry in sealed liners.'),
+      q('How long do dehydrated onion flakes keep?', 'At least 12 months in sealed liners, cool and dry. Some packers print 24 months.'),
       q('Where are they made?', 'Mainly in the Mahuva area of Gujarat, from white onions grown for dehydration.'),
     ],
   },
@@ -210,7 +210,6 @@ export const PRODUCT_CONTENT = {
       'Dehydrated white onion powder is milled from dried Gujarat white onion to about 80–100 mesh. It dissolves into snack seasonings, instant soups, gravies, dressings and spice blends, giving onion flavour without moisture.',
       'Powder picks up moisture from the air, so it is packed in double polythene liners inside cartons and should be stored cool and dry. Lots are tested for moisture, mesh, colour and microbiology, with steam-treated powder available.',
     ],
-    specs: { Mesh: '80 – 100 mesh', Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Total Plate Count': 'Max 100,000 cfu/g (lower if steam-treated)', 'E. coli': 'Absent', Salmonella: 'Absent in 25 g' },
     faqs: [
       q('Does onion powder cake?', 'It can in humid air. It is packed in sealed double liners; keep it cool and dry after opening.'),
       q('Can onion powder be steam treated?', 'Yes, for seasonings and ready-to-eat foods needing low counts.'),
@@ -224,7 +223,7 @@ export const PRODUCT_CONTENT = {
     ],
     faqs: [
       q('What garlic cuts do you supply?', 'Flakes, chopped, minced, granules and powder.'),
-      q('How should dehydrated garlic be stored?', 'Cool, dry and sealed; shelf life is usually 12–24 months.'),
+      q('How should dehydrated garlic be stored?', 'Cool, dry and sealed. Allow 12 months; some packers print 24 months for flakes.'),
       q('Is steam-treated garlic available?', 'Yes, on request for food manufacturers.'),
     ],
   },
@@ -233,7 +232,6 @@ export const PRODUCT_CONTENT = {
       'Dehydrated garlic powder is milled from dried Indian garlic to about 80–100 mesh, for seasonings, garlic bread mixes, sauces, dressings and processed foods. It gives a strong, consistent garlic flavour without peeling or chopping.',
       'Lots are tested for moisture, mesh, colour and microbiology, and packed in double polythene liners inside cartons. Steam-treated powder is available for ready-to-eat products.',
     ],
-    specs: { Mesh: '80 – 100 mesh', Moisture: 'Max 6.0%', Colour: 'Creamy white', 'Total Plate Count': 'Max 100,000 cfu/g (lower if steam-treated)', 'E. coli': 'Absent', Salmonella: 'Absent in 25 g' },
     faqs: [
       q('What is garlic powder used for?', 'Seasonings, garlic bread mixes, sauces, dressings and processed foods.'),
       q('Does garlic powder lose aroma?', 'Slowly; keep it sealed, cool and dry and use within its shelf life.'),

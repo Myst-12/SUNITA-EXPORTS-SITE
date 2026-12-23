@@ -44,7 +44,7 @@ export const FARMING = [
   { key: 'organic', label: 'Organic', note: 'Certified organic farms and processing, with certificates per shipment.' },
 ];
 // Not grown as a crop in India: wild lichen, and hing blended from imported resin.
-const NOT_FARMED = new Set(['stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder']);
+const NOT_FARMED = new Set(['stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder', 'fried-onion']);
 export const farmingFor = (p) => (p.type === 'fmcg' || NOT_FARMED.has(p.slug) ? [] : FARMING);
 
 // Indian 8-digit rice lines since 1 May 2025 (Finance Act 2025; DGFT Notification 44/2025-26).
@@ -59,6 +59,7 @@ const RICE_LINES = {
 const MUNG = '0713 31 90';
 const URAD = '0713 31 10';
 const millet = (line) => `In the husk ${line}; hulled 1104 29 00`;
+const DRY_ONION = '0712 20 00';
 const OTHER_LINES = {
   'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
   'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
@@ -76,6 +77,11 @@ const OTHER_LINES = {
   'finger-millet': '1008 29 30', 'sorghum-jowar': '1007 90 00 or 1008 29 10 (jawar)', 'pearl-millet-bajra': '1008 29 20',
   'barnyard-millet': millet('1008 29 40'), 'proso-millet': millet('1008 29 50'), 'foxtail-millet': millet('1008 29 60'), 'kodo-millet': millet('1008 29 70'), 'little-millet': millet('1008 29 80'),
   'poha-flattened-rice': '1904 10 20', 'puffed-rice-murmura': '1904 10 20', 'sabudana-tapioca-pearls': '1903 00 00', 'pearl-barley': '1104 29 00', 'idli-rava': '1103 19 00',
+  'dehydrated-white-onion-flakes': DRY_ONION, 'dehydrated-onion-kibbled': DRY_ONION, 'dehydrated-onion-minced': DRY_ONION, 'dehydrated-onion-granules': DRY_ONION, 'dehydrated-onion-powder': DRY_ONION,
+  'dehydrated-red-onion-flakes': DRY_ONION, 'dehydrated-pink-onion-flakes': DRY_ONION, 'red-onion-powder': DRY_ONION, 'pink-onion-powder': DRY_ONION, 'spray-dried-onion-powder': DRY_ONION,
+  'dehydrated-garlic-flakes': '0712 90 30', 'dehydrated-garlic-minced': '0712 90 40', 'dehydrated-garlic-granules': '0712 90 40', 'dehydrated-garlic-powder': '0712 90 20', 'spray-dried-garlic-powder': '0712 90 20',
+  'dehydrated-onion-chopped': DRY_ONION, 'fried-onion': '2005 99 00', 'potato-flakes': '1105 20 00', 'potato-powder': '1105 10 00', 'green-chilli-powder': '0904 22 11', 'tomato-powder': '0712 90 90; from tomato paste 2002 90 00',
+  ...Object.fromEntries(['beetroot-powder', 'spinach-powder', 'dehydrated-carrot', 'carrot-powder', 'dehydrated-cabbage', 'dehydrated-coriander-leaves', 'dehydrated-okra', 'bitter-gourd-powder'].map((s) => [s, '0712 90 90'])),
 };
 export function indianCode(p) {
   if (OTHER_LINES[p.slug]) return OTHER_LINES[p.slug];

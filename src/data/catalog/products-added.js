@@ -12,6 +12,8 @@ const OIL = ['HDPE or aluminium containers (1–25 kg)', '180–200 kg drums for
 const EXTRACT = ['25 kg fibre drums with double poly liner', 'Smaller packs for samples and trial orders'];
 const FEED = ['50 kg PP bags', 'Bulk in containers for large orders'];
 
+const DRY_PACK = ['12–20 kg multi-wall paper bags or cartons with sealed inner liner', 'Retail and private-label packs on request'];
+const FRIED_PACK = ['10 kg cartons with sealed inner liner', '1 kg and 5 kg catering packs', 'Retail and private-label packs on request'];
 const RICE_PACK = ['5 / 10 / 20 / 25 kg BOPP or non-woven bags', '50 kg PP bags', 'Private-label retail packs'];
 const GRAIN_PACK = ['25 kg / 50 kg PP bags', 'Retail packs 500 g – 5 kg, private label available'];
 const FLOUR_PACK = ['25 kg PP or paper bags with inner liner', 'Retail packs 200 g – 5 kg, private label available'];
@@ -151,6 +153,38 @@ export const addedProducts = [
     'Free-flowing spray-dried onion powder for instant soups, seasonings, sauces and processed foods that need fast, even dispersion.', { hsCode: '0712.20', packaging: POWDER }),
   item('dehydrated-onion-garlic', 'dehydrated-garlic', 'spray-dried-garlic-powder', 'Spray-Dried Garlic Powder', 'Allium sativum', ['Spray-dried powder'],
     'Spray-dried garlic powder with consistent flavour and solubility for instant foods, marinades, dressings and seasoning houses.', { hsCode: '0712.90', packaging: POWDER }),
+
+  // Added 23 Dec 2026 (full-site audit, batch 4): cuts and vegetables buyers search for that the list lacked.
+  item('dehydrated-onion-garlic', 'dehydrated-onion', 'dehydrated-onion-chopped', 'Dehydrated Chopped Onion', 'Allium cepa', ['Chopped 3–5 mm', 'Large chopped 5–8 mm'],
+    'Dried white onion chopped to 3–5 mm for soups, pickles, sausages, pizza toppings and ready meals; red and pink on request.', { hsCode: '0712.20', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-onion', 'fried-onion', 'Fried Onion (Birista)', 'Allium cepa', ['Uncoated slices', 'Flour-coated crispy onion', 'Toasted onion flakes (on request)'],
+    'Golden, crisp fried onion slices for biryani, korma, burgers and salads, plain or flour-coated, in catering and retail packs.', { hsCode: '2005.99', packaging: FRIED_PACK, metaTitle: 'Fried Onion (Birista) Manufacturer & Exporter in India' }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'tomato-powder', 'Tomato Powder', 'Solanum lycopersicum', ['Milled powder', 'Spray-dried powder', 'Dried tomato flakes'],
+    'Dried tomato powder for soups, sauces, seasoning, snacks and noodle sachets, milled from whole tomato or spray-dried.', { hsCode: '0712.90', packaging: POWDER }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'beetroot-powder', 'Beetroot Powder', 'Beta vulgaris', ['Powder', 'Dried flakes'],
+    'Deep red powder milled from dried beetroot, for natural colour in food, drinks, pasta, bakery and health mixes.', { hsCode: '0712.90', packaging: POWDER }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'spinach-powder', 'Spinach Powder (Palak)', 'Spinacia oleracea', ['Powder', 'Dried leaf flakes'],
+    'Green powder and flakes from dried spinach leaves, for pasta, noodles, soups, snacks, baby food and smoothie blends.', { hsCode: '0712.90', packaging: POWDER, metaTitle: 'Spinach Powder (Palak) Manufacturer & Exporter in India' }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'dehydrated-carrot', 'Dehydrated Carrot', 'Daucus carota', ['Flakes', 'Cubes', 'Granules', 'Shreds'],
+    'Dried carrot flakes, cubes and granules for instant noodles, soup mixes, ready rice, stuffing and pet food.', { hsCode: '0712.90', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'carrot-powder', 'Carrot Powder', 'Daucus carota', ['Powder'],
+    'Orange powder milled from dried carrot, for colour, sweetness and fibre in soups, baby food, bakery and pet food.', { hsCode: '0712.90', packaging: POWDER }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'dehydrated-cabbage', 'Dehydrated Cabbage', 'Brassica oleracea var. capitata', ['Flakes 5 × 5 mm', 'Flakes 10 × 10 mm', 'Shreds'],
+    'Pale green dried cabbage flakes for cup noodles, soup sachets, dumpling fillings and mixed dried vegetables.', { hsCode: '0712.90', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'potato-flakes', 'Potato Flakes', 'Solanum tuberosum', ['Flakes', 'Granules'],
+    'Cooked, drum-dried potato flakes for instant mash, snack pellets, extruded snacks, bakery and soups.', { hsCode: '1105.20', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'potato-powder', 'Potato Powder', 'Solanum tuberosum', ['Powder'],
+    'Fine dried potato powder that thickens soups, gravies, batters, snack doughs and gluten-free baking.', { hsCode: '1105.10', packaging: POWDER }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'green-chilli-powder', 'Green Chilli Powder', 'Capsicum annuum', ['Powder'],
+    'Powder milled from dried green chillies: fresh, sharp heat and a natural olive-green colour for snacks, sauces and masala.', { hsCode: '0904.22', packaging: POWDER }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'green-chilli-flakes', 'Green Chilli Flakes', 'Capsicum annuum', ['Flakes 2–5 mm', 'Cut rings'],
+    'Dried green chilli flakes and rings with seeds, for pizza, noodles, dips, cheese and snack toppings.', { hsCode: '0904.22', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'dehydrated-coriander-leaves', 'Dehydrated Coriander Leaves', 'Coriandrum sativum', ['Leaf flakes', 'Powder'],
+    'Dried coriander (cilantro) leaf flakes for soups, noodles, rice mixes, dips, chutney premix and namkeen.', { hsCode: '0712.90', packaging: DRY_PACK }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'dehydrated-okra', 'Dehydrated Okra (Bhindi)', 'Abelmoschus esculentus', ['Cut rings 7–10 mm', 'Powder'],
+    'Air-dried okra rings and powder for gumbo, stews, curries, soup mixes and ready meals.', { hsCode: '0712.90', packaging: DRY_PACK, metaTitle: 'Dehydrated Okra (Bhindi) Exporter in India' }),
+  item('dehydrated-onion-garlic', 'dehydrated-vegetables', 'bitter-gourd-powder', 'Bitter Gourd Powder (Karela)', 'Momordica charantia', ['Powder', 'Dried slices'],
+    'Karela (bitter melon) powder milled from dried green fruit, for supplement, herbal tea and Ayurvedic brands.', { hsCode: '0712.90', packaging: POWDER, metaTitle: 'Bitter Gourd Powder (Karela) Exporter in India' }),
 
   // ── Coconut ───────────────────────────────────────────────────
 

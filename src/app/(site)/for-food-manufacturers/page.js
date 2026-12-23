@@ -35,7 +35,7 @@ const SECTIONS = [
 const RANGE = [
   { title: 'Whole spices', text: 'Cumin, coriander, fennel, fenugreek, pepper, chillies and turmeric fingers.', href: '/products/indian-spices/' },
   { title: 'Spice powders', text: 'Turmeric, chilli, coriander and cumin powders, ground to your mesh size.', href: '/products/indian-spices/' },
-  { title: 'Dehydrated onion & garlic', text: 'Flakes, kibbled, minced, granules and powder.', href: '/products/dehydrated-onion-garlic/' },
+  { title: 'Dehydrated onion, garlic & vegetables', text: 'Flakes, minced, granules and powder; also tomato, beetroot, carrot and potato.', href: '/products/dehydrated-onion-garlic/' },
   { title: 'Oilseeds', text: 'Hulled and natural sesame, black sesame and other seeds.', href: '/products/' },
   { title: 'Psyllium', text: 'Psyllium seeds, husk and husk powder.', href: '/products/' },
   { title: 'Herbs & botanicals', text: 'Ayurvedic herbs and powders for supplement makers.', href: '/products/herbs-botanicals/' },

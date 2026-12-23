@@ -7,7 +7,7 @@ export const categorySummaries = {
   'herbs-botanicals':
     'Sunita Agri Exports supplies {count} Indian herbs and botanicals to herbal, Ayurvedic, cosmetic and extraction companies: roots such as ashwagandha, shatavari and licorice, plus leaves, barks, seeds, gums, resins, botanical extracts and henna. Each herb is identity-checked by botanical name, packed in 20–25 kg PP or jute bags or pressed bales, and shipped from Nhava Sheva, Mumbai.',
   'dehydrated-onion-garlic':
-    'Sunita Agri Exports exports {count} dehydrated onion and garlic products from Gujarat — white, red and pink onion and garlic as flakes, kibbled, minced, granules and powder — for seasoning blenders and food manufacturers. They are packed in 20–25 kg multi-wall paper bags or cartons with a double PE liner, or in private-label packs, and shipped from Nhava Sheva, Mumbai.',
+    'Sunita Agri Exports exports {count} dehydrated onion, garlic and vegetable products from India: white, red and pink onion and garlic as flakes, kibbled, chopped, minced, granules and powder; fried onion; and tomato, beetroot, spinach, carrot, cabbage, potato, green chilli, coriander leaf, okra and bitter gourd as flakes or powder. Dried pieces hold no more than 8% moisture and powders no more than 5%, the Indian food-law limits. They are packed in 12–25 kg multi-wall paper bags or cartons with a sealed liner, or in private-label packs, and shipped from Nhava Sheva, Mumbai.',
   'coconut-products':
     'Sunita Agri Exports supplies desiccated coconut and dry copra from Kerala, Tamil Nadu and Karnataka to bakery, sweet and oil-milling buyers, and cocopeat blocks to nurseries and growers. They ship from Mumbai alone or in a mixed container.',
   'pulses-legumes':

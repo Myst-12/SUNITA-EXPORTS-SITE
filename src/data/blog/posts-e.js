@@ -76,7 +76,7 @@ export const postsE = [
         <li><strong>Powder:</strong> for seasonings, sauces and processed foods.</li>
       </ul>
       <h2>Specifications</h2>
-      <p>Moisture (usually max 6–7%), colour (white to cream), particle size, hot-water-insoluble ash, total plate count, coliforms and E. coli, and pesticide residues for your market. Sterilised garlic with low microbial counts is available for ready-to-eat use.</p>
+      <p>Moisture (usually max 6% for flakes and granules, and 5% for powder, which is the Indian limit), colour (white to cream), particle size, acid-insoluble ash (max 0.5%), total plate count, coliforms and E. coli, and pesticide residues for your market. Sterilised garlic with low microbial counts is available for ready-to-eat use.</p>
       <h2>Storage</h2>
       <p>Dehydrated garlic absorbs moisture and can cake, so it ships in multi-wall paper bags or cartons with inner liners and should be stored cool and dry.</p>
       <p>See <a href="/products/dehydrated-onion-garlic/dehydrated-garlic-powder/">dehydrated garlic powder</a> and our <a href="/dehydrated-onion-exporter-in-india/">dehydrated onion and garlic exporter page</a>.</p>

@@ -16,7 +16,13 @@ const CHILLI_POWDER = (asta, shu) => ({ 'Colour (ASTA)': `Set per order; whole p
 // of India (bird's eye). 'Tested per lot' stays where the published figures disagree or come from one seller only.
 // Curcumin by origin: GI ranges (ICRIER turmeric report), TNAU for Salem, exporters' published ranges for Nizamabad and Alleppey.
 const TURMERIC = { Purity: null, Moisture: 'Max 10.0%', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%', Lead: 'Within market limits; tested per lot' };
-const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', ...MICRO };
+// Dried onion, garlic and vegetables stay inside the Indian limits (FSSAI 2.9.26, 2.9.28 and 2.3.36, 2025 versions): moisture 8%
+// for cuts and 5% for powders, acid-insoluble ash 0.5%, peroxidase negative. Onion and garlic cuts keep the 6% exporters quote.
+const DRIED = { 'Acid Insoluble Ash': 'Max 0.5% (dry basis)', Peroxidase: 'Negative', ...MICRO };
+const ONION = { Moisture: 'Max 6.0%', Colour: 'White to creamy', 'Dark specks / skins': 'Max 1%', 'Total Ash': 'Max 5.0% (dry basis)', 'Extraneous matter': 'Max 0.5%', ...DRIED, 'Total Plate Count': 'Max 100,000 cfu/g (max 10,000 steam-sterilised)' };
+const GARLIC = { ...ONION, Colour: 'White to pale cream', 'Volatile organic sulphur': 'Min 0.3% (dry basis)' };
+const DRIED_POWDER = { Moisture: 'Max 5.0%', 'Stalks, peel and scorched pieces': null, Flow: 'Free-flowing, no lumps' };
+const VEGETABLE = { Moisture: 'Max 8.0%', 'Stalks, peel and scorched pieces': 'Free from', ...DRIED };
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
 // Basmati shape, elongation, amylose, foreign matter: India's basmati export rules (S.O. 67(E) 2016, APEDA eligibility sheet).
 const BASMATI = { 'Average grain length': 'Min 7.0 mm', 'Length-to-breadth ratio': 'Min 3.5', 'Elongation on cooking': 'Min 1.7 times (raw), 1.5 times (sella)', Amylose: '20% – 25%', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 95% basmati', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0% (raw)', 'Foreign Matter': 'Max 0.1%', Ageing: '6 – 12 months on request' };
@@ -51,7 +57,8 @@ export const GROUP_SPECS = {
   'superfoods-functional-seeds/moringa-functional-seeds': { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Foreign Matter': 'Max 1.0%', ...MICRO },
   'superfoods-functional-seeds/quinoa-amaranth': { Purity: 'Min 99.5%', Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', Saponin: 'Washed; negative foam test', ...MICRO },
   'dehydrated-onion-garlic/dehydrated-onion': ONION,
-  'dehydrated-onion-garlic/dehydrated-garlic': { ...ONION, Colour: 'Creamy white' },
+  'dehydrated-onion-garlic/dehydrated-garlic': GARLIC,
+  'dehydrated-onion-garlic/dehydrated-vegetables': VEGETABLE,
   'coconut-products/dried-coconut-derivatives': { Moisture: 'Max 6.0%', 'Free Fatty Acid': 'Max 0.3%', 'Oil content': 'Min 60%', ...MICRO },
   'pulses-legumes/chickpeas-chana': PULSE,
   'pulses-legumes/pigeon-peas-tur-arhar': PULSE,
@@ -236,17 +243,37 @@ export const PRODUCT_SPECS = {
   'moringa-leaf-powder': { Colour: 'Green', Protein: '20% – 28%', Mesh: '80 mesh' },
   'basil-seeds': { 'Swell ratio': 'Min 1 : 30' },
   // Dehydrated onion and garlic: particle sizes
+  'dehydrated-white-onion-flakes': { 'Particle size': '8 – 20 mm', 'Sulphur dioxide': 'Max 50 ppm; sulphite-free on request' },
   'dehydrated-onion-kibbled': { 'Particle size': '8 – 20 mm' },
   'dehydrated-onion-minced': { 'Particle size': '1 – 3 mm' },
-  'dehydrated-onion-granules': { 'Particle size': '0.2 – 1 mm' },
+  'dehydrated-onion-granules': { 'Particle size': '0.2 – 0.5 mm or 0.5 – 1 mm' },
+  'dehydrated-onion-powder': { Mesh: '80 – 100 mesh (100 – 120 on request)', Moisture: 'Max 5.0%' },
+  'dehydrated-garlic-flakes': { 'Particle size': 'Slices about 1.5 – 2 mm thick, 8 – 15 mm across' },
+  'dehydrated-garlic-powder': { Mesh: '80 – 100 mesh (100 – 120 on request)', Moisture: 'Max 5.0%' },
   'dehydrated-red-onion-flakes': { Colour: 'Red-purple', 'Particle size': 'Flakes 8 – 20 mm; other cuts on request' },
   'dehydrated-pink-onion-flakes': { Colour: 'Pink', 'Particle size': 'Flakes 8 – 20 mm; other cuts on request' },
-  'red-onion-powder': { Mesh: '80 – 100 mesh', Colour: 'Pink-brown' },
-  'pink-onion-powder': { Mesh: '80 – 100 mesh', Colour: 'Light pink' },
-  'spray-dried-onion-powder': { Mesh: '100 mesh', Carrier: 'Maltodextrin (to specification)' },
+  'red-onion-powder': { Mesh: '80 – 100 mesh', Moisture: 'Max 5.0%', Colour: 'Pink-brown' },
+  'pink-onion-powder': { Mesh: '80 – 100 mesh', Moisture: 'Max 5.0%', Colour: 'Light pink' },
+  'spray-dried-onion-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin (to specification)' },
   'dehydrated-garlic-minced': { 'Particle size': '1 – 3 mm' },
-  'dehydrated-garlic-granules': { 'Particle size': '0.2 – 1 mm' },
-  'spray-dried-garlic-powder': { Mesh: '100 mesh', Carrier: 'Maltodextrin (to specification)' },
+  'dehydrated-onion-chopped': { 'Particle size': '3 – 5 mm (5 – 8 mm large)' },
+  'fried-onion': { Moisture: 'Max 5.0%', Colour: 'Golden brown', 'Dark specks / skins': null, 'Burnt pieces': 'Max 2%', 'Total Ash': null, 'Extraneous matter': null, 'Acid Insoluble Ash': null, Peroxidase: null, 'Oil content': 'Per order; low-oil on request', 'Peroxide value': 'Max 5 meq/kg', 'Total Plate Count': 'Max 10,000 cfu/g' },
+  // Dehydrated vegetables: values exporters publish, inside the food-law limits above
+  'tomato-powder': { ...DRIED_POWDER, Mesh: '80 – 100 mesh', Colour: 'Orange-red to red', pH: '4.0 – 4.6', Carrier: 'None in milled powder; stated for spray-dried' },
+  'beetroot-powder': { ...DRIED_POWDER, Mesh: '80 – 100 mesh', Colour: 'Deep red to purple-red' },
+  'spinach-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Green' },
+  'dehydrated-carrot': { Moisture: 'Max 7.0%', 'Particle size': 'Flakes and cubes 3 – 10 mm (to specification)', Colour: 'Orange to orange-red' },
+  'carrot-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Orange' },
+  'dehydrated-cabbage': { Moisture: 'Max 6.0%', 'Particle size': '5 × 5 mm or 10 × 10 mm', Colour: 'Pale green to cream' },
+  'potato-flakes': { Moisture: 'Max 7.0%', 'Particle size': '0.5 – 4 mm', Colour: 'Creamy white to pale yellow', 'Reducing sugars': 'Max 3.0%', 'Total Ash': 'Max 3.0%' },
+  'potato-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Creamy white', 'Reducing sugars': 'Max 3.0%' },
+  'green-chilli-powder': { ...DRIED_POWDER, Mesh: '40 – 60 mesh', Colour: 'Olive to light green', 'Pungency (SHU)': 'Tested per lot', 'Sudan Dye (1,2,3,4)': 'Strictly Negative' },
+  'green-chilli-flakes': { 'Particle size': '2 – 5 mm', Colour: 'Olive to light green', 'Pungency (SHU)': 'Tested per lot' },
+  'dehydrated-coriander-leaves': { 'Particle size': 'Leaf flakes 2 – 5 mm', Colour: 'Green' },
+  'dehydrated-okra': { 'Particle size': 'Rings 7 – 10 mm', Colour: 'Green to olive green' },
+  'bitter-gourd-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Greenish brown', Taste: 'Strongly bitter' },
+  'dehydrated-garlic-granules': { 'Particle size': '0.5 – 1 mm (40 – 60 mesh on request)' },
+  'spray-dried-garlic-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin (to specification)' },
   // Coconut
   'desiccated-coconut': { Moisture: 'Max 3.0%', Grade: 'Fine / medium', Colour: 'White' },
   'dry-copra': { Moisture: 'Max 6.0%', 'Oil content': 'Min 65%' },
@@ -395,7 +422,22 @@ const TURMERIC_POWDER = ['approx. 12–14 MT', 'approx. 24–26 MT'];
 const MILLED = ['approx. 17–19 MT', 'approx. 25–26 MT', '6 months'];
 const GRAIN = ['approx. 24 MT', 'approx. 26 MT (weight-limited)', '12 months'];
 const STARCH = ['approx. 18 MT', 'approx. 25–26 MT', '12 months'];
+// Dried onion and garlic: loads published by Mahuva and Gujarat packers; flakes are light, so they fill a container before it is heavy.
+const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
+const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
+const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  ...Object.fromEntries(['dehydrated-white-onion-flakes', 'dehydrated-onion-kibbled', 'dehydrated-red-onion-flakes', 'dehydrated-pink-onion-flakes'].map((s) => [s, ONION_CUTS])),
+  ...Object.fromEntries(['dehydrated-onion-granules', 'dehydrated-onion-powder', 'red-onion-powder', 'pink-onion-powder'].map((s) => [s, ONION_FINE])),
+  ...Object.fromEntries(['dehydrated-garlic-minced', 'dehydrated-garlic-granules', 'dehydrated-garlic-powder'].map((s) => [s, GARLIC_FINE])),
+  'dehydrated-onion-minced': ['approx. 12 MT', 'approx. 24 MT', '12 months'],
+  'dehydrated-onion-chopped': ['approx. 10 MT', 'approx. 20 MT', '12 months'],
+  'fried-onion': [null, null, '6–12 months'],
+  'potato-flakes': ['approx. 8 MT', 'approx. 22–23 MT', '12 months'],
+  ...Object.fromEntries(['tomato-powder', 'beetroot-powder', 'spinach-powder', 'dehydrated-carrot', 'carrot-powder', 'dehydrated-cabbage', 'potato-powder', 'green-chilli-powder', 'green-chilli-flakes', 'dehydrated-coriander-leaves', 'dehydrated-okra', 'bitter-gourd-powder'].map((s) => [s, [null, null, '12 months']])),
+  'dehydrated-garlic-flakes': [null, null, '12 months'], // exporters' published loads disagree (7–16 MT in 20 ft)
+  'spray-dried-onion-powder': [null, null, '12 months'],
+  'spray-dried-garlic-powder': [null, null, '12 months'],
   'red-chilli-powder': SPICE_POWDER,
   'kashmiri-chilli-powder': SPICE_POWDER,
   'byadgi-chilli-powder': SPICE_POWDER,
