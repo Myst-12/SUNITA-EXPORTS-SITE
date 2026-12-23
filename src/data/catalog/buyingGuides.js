@@ -353,9 +353,10 @@ export const BUYING_GUIDES = {
       ['Best time to book', 'March–June for new crop.'],
     ],
     grades: [
-      ['Bold 9mm (42-44 count)', 'Largest seed, about 42–44 per ounce.', 'Retail packs, canning and premium markets.'],
-      ['Medium 8mm (44-46 count)', 'Medium size, the most traded export grade.', 'Wholesale, hummus and food service.'],
-      ['Small 7mm (58-60 count)', 'Smaller seed at a lower price.', 'Processing, flour and price-led buyers.'],
+      ['42/44 count', 'Largest seed, about 11–12 mm; 42–44 seeds per ounce.', 'Premium retail packs and salads.'],
+      ['44/46 count', 'Large, about 10–11 mm.', 'Retail, wholesale and food service.'],
+      ['58/60 count', 'Medium, about 8–9 mm.', 'Canning, hummus and everyday retail.'],
+      ['75/80 count', 'Small, about 7–8 mm, at a lower price.', 'Hummus, flour and price-led buyers.'],
     ],
     price: [
       'Indian crop size and supply from Mexico, Russia and Turkey.',

@@ -58,7 +58,7 @@ const products = {
   'coriander-seeds': { category: 'indian-spices', name: 'Koriandersamen', description: 'Koriandersamen aus Rajasthan und Gujarat, ganz oder gebrochen, gereinigt und sortiert für Vermahlung und Abpackung.', uses: 'Gewürzmischungen, Eingelegtes und Fleischwaren.' },
   '1121-basmati-rice': { category: 'rice', name: 'Basmati-Reis 1121', description: 'Extralanger Basmati-Reis 1121, weiß, parboiled (Sella) oder golden, mit einer durchschnittlichen Kornlänge von über 8,3 mm vor dem Kochen.', uses: 'Biryani, Pilaw und Gastronomie.' },
   'split-toor-dal': { category: 'pulses-legumes', name: 'Toor Dal (geschälte Straucherbsen)', description: 'Geschälte, halbierte Straucherbsen, gereinigt, poliert oder unpoliert.', uses: 'Dal, Suppen und indische Lebensmittelgeschäfte.' },
-  'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Kabuli-Kichererbsen', description: 'Weiße Kabuli-Kichererbsen in 7, 8 und 9 mm, gereinigt und kalibriert.', uses: 'Hummus, Falafel, Konserven und Fertiggerichte.' },
+  'kabuli-chickpeas': { category: 'pulses-legumes', name: 'Kabuli-Kichererbsen', description: 'Weiße Kabuli-Kichererbsen von 7 bis 12 mm, gereinigt und kalibriert.', uses: 'Hummus, Falafel, Konserven und Fertiggerichte.' },
   'garam-masala': { category: 'indian-spices', name: 'Garam Masala (Gewürzmischung)', description: 'Indische Gewürzmischung aus Kreuzkümmel, Koriander, schwarzem Pfeffer, Kardamom, Zimt und Nelken, lose oder unter Ihrer Marke.', uses: 'Restaurants, Großküchen und Einzelhandelsabpackung.' },
 };
 

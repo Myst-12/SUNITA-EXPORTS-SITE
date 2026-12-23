@@ -3,11 +3,15 @@
 // rice", "is byadgi chilli spicy"). `overview` paragraphs are added after the product's introduction; `faqs`
 // come first in its FAQ list. Trade facts and typical values only: no capacity, price or health claims.
 import { RICE_EXTRAS } from './productExtrasRice.js';
+import { PULSE_EXTRAS } from './productExtrasPulses.js';
+import { FLOUR_EXTRAS } from './productExtrasFlours.js';
 
 const q = (question, answer) => ({ question, answer });
 
 export const PRODUCT_EXTRAS = {
   ...RICE_EXTRAS,
+  ...PULSE_EXTRAS,
+  ...FLOUR_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
@@ -90,33 +94,9 @@ export const PRODUCT_EXTRAS = {
     ],
   },
 
-  'bajra-flour': {
-    overview: ["Bajra is pearl millet, grown mainly in Rajasthan, Gujarat, Haryana and Maharashtra. The flour has a high natural oil content and turns rancid sooner than wheat flour, so buyers order close to the shipment date and specify moisture-barrier packing."],
-    faqs: [q("Is bajra flour gluten-free?", "Pearl millet contains no gluten. If your label claims gluten-free, ask for testing, because milling on shared equipment can introduce traces."), q("How should bajra flour be shipped?", "In lined bags, kept cool and dry. Order freshly milled lots, as the flour has a shorter shelf life than wheat flour.")],
-  },
-  'maida': {
-    overview: ["Maida is refined wheat flour milled from the endosperm, with the bran and germ removed. Bakeries and snack makers usually specify protein, ash and mesh to suit the product."],
-    faqs: [q("Is maida the same as all-purpose flour?", "They are close. Maida is a finely milled white wheat flour used much like all-purpose flour, though protein and ash vary by mill, so compare specifications."), q("What protein level should I ask for?", "Soft products such as biscuits use lower protein, and breads and naan use higher protein. Tell us the end use.")],
-  },
-  'kala-chana': {
-    overview: ["Kala chana is the desi type of chickpea, smaller and darker than kabuli, with a thicker seed coat. It is grown widely in Madhya Pradesh, Rajasthan and Maharashtra."],
-    faqs: [q("What is the difference between kala chana and kabuli chana?", "Kala chana is small and dark with a thick skin; kabuli chana is larger and cream coloured. Kala chana is also split to make chana dal and milled into besan."), q("What should I specify when ordering?", "Size, moisture, foreign matter, damaged grains and the cleaning standard, plus the pack size.")],
-  },
   'dry-ginger-powder': {
     overview: ["Dry ginger powder is milled from dried ginger rhizomes, known as sonth in India. Kerala and the north-eastern states are important growing areas."],
     faqs: [q("Is dry ginger powder the same as sonth?", "Yes. Sonth or saunth is the Hindi name for dried ginger."), q("What do importers check?", "Volatile oil, moisture, total ash, mesh size and microbiology. Steam sterilisation can be requested where low counts are needed.")],
-  },
-  'red-kidney-beans': {
-    overview: ["Red kidney beans, or rajma, are sold by type, including Chitra, Jammu and dark red. Size and colour differ between types, so name the type in your enquiry."],
-    faqs: [q("What is rajma called in English?", "Rajma is the Hindi name for kidney beans."), q("Which type should I choose?", "Dark red types suit canning and retail where colour matters; speckled Chitra is popular in North Indian cooking. Ask for a sample of each.")],
-  },
-  'urad-gota': {
-    overview: ["Urad gota is black gram with the black skin removed and the kernel left whole. Batter and papad makers buy it for its white colour and binding quality."],
-    faqs: [q("What is urad gota?", "Whole urad dal without its skin, also called white whole urad."), q("How is it different from split urad dal?", "Gota is the whole kernel; dhuli urad dal is split into two halves. Both are skinless.")],
-  },
-  'dhuli-urad-dal': {
-    overview: ["Dhuli urad dal is split black gram with the skin washed off. It is the base of idli and dosa batter, medu vada and many papads."],
-    faqs: [q("What does dhuli urad dal mean?", "Dhuli means washed: the split dal has had its black skin removed."), q("What matters for batter makers?", "Clean white colour, even splits, low foreign matter and recent crop, which affects fermentation and yield.")],
   },
   'black-pepper': {
     overview: ["Indian black pepper is grown mainly in Kerala and Karnataka. Bulk lots are traded by density in grams per litre, and by berry size for Tellicherry grades."],
@@ -125,10 +105,6 @@ export const PRODUCT_EXTRAS = {
   'garden-cress-seeds': {
     overview: ["Garden cress seeds are small reddish-brown seeds, called halim or aliv in India. They swell and form a gel in water."],
     faqs: [q("Are garden cress seeds the same as halim or aliv?", "Yes. Halim, aliv and asaliya are Indian names for garden cress (Lepidium sativum) seed."), q("What should the specification cover?", "Purity, moisture, foreign matter and microbiology.")],
-  },
-  'ragi-flour': {
-    overview: ["Ragi is finger millet, grown largely in Karnataka and Tamil Nadu. Food makers buy it plain or ask for sprouted or roasted versions."],
-    faqs: [q("Is ragi the same as finger millet?", "Yes. Ragi, nachni and finger millet are the same grain."), q("Is ragi flour gluten-free?", "Finger millet contains no gluten. Ask for testing if your label makes the claim.")],
   },
   'reetha-soapnut': {
     overview: ["Soapnut shells contain saponins that lather in water, which is why they are used in shampoos and laundry products."],

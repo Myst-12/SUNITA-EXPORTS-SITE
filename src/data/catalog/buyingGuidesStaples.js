@@ -7,6 +7,7 @@ const BASMATI = [['Harvest', 'October–November in Punjab, Haryana and western 
 const BASMATI_BROKEN = [['Paddy harvest', 'October–November in Punjab, Haryana and western Uttar Pradesh.'], ['Supply', 'Separated when head rice is milled and graded, so it follows the milling season.']];
 const ANDHRA = [['Harvest', 'In Andhra Pradesh, kharif paddy is cut in November–December and rabi paddy in May–June.']];
 const MOONG = [['Harvest', 'Kharif moong September–October and summer moong May–June, mainly in Rajasthan and Madhya Pradesh.'], ['Best time to book', 'October–January and June–August, after each harvest.']];
+const GRAM = [['Sowing', 'September–November, as a winter (rabi) crop.'], ['Harvest', 'February–April, mainly in Madhya Pradesh, Maharashtra and Rajasthan.'], ['Best time to book', 'March–June, when new crop is in the market.']];
 const WHEAT = [['Wheat sowing', 'October–November.'], ['Wheat harvest', 'March–April.']];
 
 export const STAPLE_GUIDES = {
@@ -369,10 +370,10 @@ export const STAPLE_GUIDES = {
     [
       ['Desi chickpea (this page)', 'Small, brown, thick-skinned.', 'Whole cooking, dal and besan mills.'],
       ['Kala chana', 'The dark desi type sold for the table.', 'Retail packs.', 'kala-chana'],
-      ['Kabuli chickpea', 'Large and cream; 7–9 mm.', 'Hummus, cans and salads.', 'kabuli-chickpeas'],
+      ['Kabuli chickpea', 'Large and cream; about 7–12 mm.', 'Hummus, cans and salads.', 'kabuli-chickpeas'],
       ['Chana dal', 'Desi chickpea, hulled and split.', 'Buyers without a dal mill.', 'chana-dal'],
     ],
-    null,
+    GRAM,
     ['Size and evenness.', 'Dal recovery, for millers.', 'Weevilled and damaged grains.', 'Import duty in your country, which can change quickly.'],
   ),
   'kala-chana': g(
@@ -382,7 +383,7 @@ export const STAPLE_GUIDES = {
       ['Roasted chana', 'Ready to eat.', 'Snack packs.', 'roasted-chana'],
       ['Kabuli chickpea', 'Large, cream, thin-skinned.', 'Chole and hummus.', 'kabuli-chickpeas'],
     ],
-    null,
+    GRAM,
     ['Colour and size.', 'Cooking time; ask for a sample to boil.', 'Damaged and weevilled grains.', '1–5 kg retail packing.'],
   ),
   'chana-dal': g(
@@ -392,7 +393,7 @@ export const STAPLE_GUIDES = {
       ['Toor dal', 'Split pigeon pea; cooks softer.', 'Sambar and daily dal.', 'split-toor-dal'],
       ['Kala chana', 'Whole, skin on.', 'Curry and sprouts.', 'kala-chana'],
     ],
-    null,
+    GRAM,
     ['Bold or standard grade.', 'Polished or unpolished.', 'Under-sized grains, up to 2%.', 'Broken pieces and powder in the bag.'],
   ),
   'roasted-chana': g(
@@ -454,7 +455,7 @@ export const STAPLE_GUIDES = {
   ),
   'whole-white-urad': g(
     [
-      ['Whole white urad (this page)', 'Another trade name for urad gota: skinless, whole.', 'Idli, dosa and vada.'],
+      ['Whole white urad (this page)', 'Skinless whole black gram, the standard size.', 'Idli, dosa and vada.'],
       ['Dhuli urad dal', 'Split, not whole.', 'Dal and vada.', 'dhuli-urad-dal'],
       ['Whole black urad', 'Skin on.', 'Dal makhani.', 'whole-black-urad'],
     ],
@@ -646,7 +647,7 @@ export const STAPLE_GUIDES = {
       ['Feed barley', 'Whole grain for livestock.', 'Feed and malting.', 'feed-barley'],
     ],
     WHEAT,
-    ['India’s export rules for wheat on the day.', 'Protein and gluten.', 'Test weight, at least 76 kg/hl.', 'Moisture and foreign matter.'],
+    ['Export rule: free since 24 August 2026; we recheck it for each order.', 'Protein and gluten.', 'Test weight, at least 76 kg/hl.', 'Moisture and foreign matter.'],
   ),
   'wheat-flour': g(
     [
@@ -656,7 +657,7 @@ export const STAPLE_GUIDES = {
       ['Sooji', 'Coarse middlings.', 'Upma, halwa and pasta.', 'sooji-rava'],
     ],
     WHEAT,
-    ['India’s export rules for wheat flour on the day.', 'Protein, gluten and ash you specify.', 'Fortified or plain.', 'Bag size.'],
+    ['Export rule: free since 24 August 2026; we recheck it for each order.', 'Protein, gluten and ash you specify.', 'Fortified or plain.', 'Bag size.'],
   ),
   'chakki-atta': g(
     [
@@ -666,7 +667,7 @@ export const STAPLE_GUIDES = {
       ['Besan', 'Gram flour, not wheat.', 'Missi roti and snacks.', 'besan'],
     ],
     WHEAT,
-    ['India’s export rules for atta on the day.', 'Wheat variety and grind.', '5, 10 or 20 kg bags in your brand.', 'Shelf life at arrival: whole wheat keeps for less time than maida.'],
+    ['Export rule: free since 24 August 2026; we recheck it for each order.', 'Wheat variety and grind.', '5, 10 or 20 kg bags in your brand.', 'Shelf life at arrival: whole wheat keeps for less time than maida.'],
   ),
   maida: g(
     [
@@ -676,7 +677,7 @@ export const STAPLE_GUIDES = {
       ['Corn starch', 'Pure starch, no gluten.', 'Thickening and crisp coatings.', 'corn-starch'],
     ],
     WHEAT,
-    ['India’s export rules for wheat products on the day.', 'Protein, ash and whiteness.', 'Bleached or unbleached, as your country allows.', 'Bag size.'],
+    ['Export rule: free since 24 August 2026; we recheck it for each order.', 'Protein, ash and whiteness.', 'Bleached or unbleached, as your country allows.', 'Bag size.'],
   ),
   'sooji-rava': g(
     [
@@ -685,7 +686,7 @@ export const STAPLE_GUIDES = {
       ['Maize grits', 'Cracked maize, no wheat.', 'Snacks and brewing.', 'maize-grits'],
     ],
     WHEAT,
-    ['Granule size: name it, or send a sample.', 'Bran specks and colour.', 'India’s export rules for semolina on the day.'],
+    ['Granule size: name it, or send a sample.', 'Bran specks and colour.', 'Export rule: free since 24 August 2026; we recheck it for each order.'],
   ),
   besan: g(
     [
@@ -755,5 +756,217 @@ export const STAPLE_GUIDES = {
     ],
     null,
     ['Food, industrial or pharmaceutical grade.', 'Moisture and viscosity.', 'Whiteness.', '25 kg or 50 kg bags.'],
+  ),
+
+  // ── Whole millets, new flours and other staples (seasons: ICAR millets institute and FAO) ──
+  'finger-millet': g(
+    [
+      ['Finger millet (this page)', 'Whole ragi, 1–2 mm, red-brown, eaten with its seed coat.', 'Flour mills, malt and porridge.'],
+      ['Ragi flour', 'The same grain, milled.', 'Buyers without a mill.', 'ragi-flour'],
+      ['Pearl millet (bajra)', 'Larger, grey-green, stronger taste.', 'Rotla and porridge.', 'pearl-millet-bajra'],
+      ['Sorghum (jowar)', 'Larger, pale and mild.', 'Bhakri and baking.', 'sorghum-jowar'],
+    ],
+    [['Harvest', 'November for the monsoon crop in Karnataka.']],
+    ['Destoned grain: stones of the same size are the usual complaint.', 'Purity and moisture.', 'Untreated, recent grain if you will malt it.', 'Red-brown or white type.'],
+  ),
+  'sorghum-jowar': g(
+    [
+      ['Jowar (this page)', 'Food-grade white sorghum.', 'Flour, popping and whole-grain packs.'],
+      ['Jowar flour', 'The same grain, milled.', 'Bhakri and gluten-free baking.', 'jowar-flour'],
+      ['Feed sorghum', 'Feed grade, mixed colours, looser limits.', 'Poultry and livestock.', 'feed-sorghum'],
+      ['Pearl millet (bajra)', 'Smaller, grey-green.', 'Rotla.', 'pearl-millet-bajra'],
+    ],
+    [['Monsoon crop', 'Sown in June–July.'], ['Winter crop', 'Sown in September–October; the grain is usually brighter.']],
+    ['Colour, and marks from rain.', 'Monsoon or winter crop.', 'Damaged grain and moisture.', 'Low-tannin statement, if your miller needs it.'],
+  ),
+  'pearl-millet-bajra': g(
+    [
+      ['Bajra (this page)', 'Whole pearl millet, food grade.', 'Flour mills, porridge and grocery packs.'],
+      ['Bajra flour', 'Milled; keeps for a much shorter time.', 'Buyers without a mill.', 'bajra-flour'],
+      ['Feed millet', 'Feed grade.', 'Poultry and cattle.', 'feed-millet'],
+      ['Sorghum (jowar)', 'Larger and milder.', 'Bhakri.', 'sorghum-jowar'],
+    ],
+    [['Sowing', 'Mid-June to mid-July, with the first monsoon rain.'], ['Arrivals', 'September–November.']],
+    ['Ergot test on food lots.', 'Colour: grey, yellow-grey or green-grey.', 'Moisture and weevilled grain.', 'Food or feed use, stated on the contract.'],
+  ),
+  'foxtail-millet': g(
+    [
+      ['Foxtail (this page)', 'Pale yellow, fluffy when cooked.', 'Rice substitute and health-food packs.'],
+      ['Little millet', 'Creamy white, cooks softer.', 'People who like soft rice.', 'little-millet'],
+      ['Proso millet', 'Rounder, brighter yellow.', 'Porridge and bread.', 'proso-millet'],
+      ['Kodo millet', 'Browner and chewier.', 'Pulao and salads.', 'kodo-millet'],
+    ],
+    [['Harvest', 'September–October, with a smaller crop in January–February.']],
+    ['Hulled or in the husk: about 75% of the weight is left after hulling.', 'Unhulled grains in the lot.', 'Stones and moisture.', 'Pack size and shelf-life date.'],
+  ),
+  'little-millet': g(
+    [
+      ['Little millet (this page)', 'Tiny, creamy white, soft when cooked.', 'Rice substitute, idli and dosa.'],
+      ['Barnyard millet', 'White and round; the fasting-day “samak rice”.', 'Navratri packs.', 'barnyard-millet'],
+      ['Foxtail millet', 'Pale yellow, fluffier.', 'Upma and pongal.', 'foxtail-millet'],
+      ['Kodo millet', 'Larger, light brown.', 'Pulao.', 'kodo-millet'],
+    ],
+    [['Sowing', 'June to early July.'], ['Crop time', 'About three months.']],
+    ['The botanical name on the contract, because local names overlap.', 'Hulled or in the husk: about 77% is left after hulling.', 'A composite sample of the whole lot.', 'Moisture and stones.'],
+  ),
+  'kodo-millet': g(
+    [
+      ['Kodo (this page)', 'Light brown, chewy, tough husk.', 'Pulao, salads and health-food packs.'],
+      ['Foxtail millet', 'Yellow, quicker to cook.', 'Upma and pongal.', 'foxtail-millet'],
+      ['Barnyard millet', 'White, soft.', 'Fasting foods.', 'barnyard-millet'],
+      ['Brown rice', 'Longer grain, bran on.', 'Whole-grain ranges.', 'brown-rice'],
+    ],
+    [['Sowing', 'Mid-June to July, with the monsoon.']],
+    ['Mycotoxin report for the lot.', 'Polished or unpolished.', 'Hulled or in the husk: about 66% is left after hulling.', 'Moisture, purity and stones.'],
+  ),
+  'barnyard-millet': g(
+    [
+      ['Barnyard (this page)', 'White, small; sold as samak rice, sanwa and moraiyo.', 'Fasting foods and health-food packs.'],
+      ['Little millet', 'Creamy white; a different grain with overlapping local names.', 'Soft millet rice.', 'little-millet'],
+      ['Amaranth flour', 'Rajgira atta.', 'Fasting-day puri.', 'rajgira-flour'],
+      ['Sabudana', 'Tapioca pearls.', 'Fasting khichdi.', 'sabudana-tapioca-pearls'],
+    ],
+    [['Sowing', 'June–July; in the Uttarakhand hills April–May.'], ['Festival demand', 'Book two to three months before Navratri.']],
+    ['Kept clear of wheat and other cereals for fasting packs.', 'Hulled grain and unhulled share.', 'Moisture and purity.', '500 g and 1 kg packs, or 25 kg bags.'],
+  ),
+  'proso-millet': g(
+    [
+      ['Proso (this page)', 'Round, bright yellow when hulled; food grade.', 'Porridge, bread and mixes.'],
+      ['Foxtail millet', 'Smaller and paler.', 'Rice substitute.', 'foxtail-millet'],
+      ['Red millet', 'In-husk proso for birds.', 'Cage-bird mixes.', 'red-millet'],
+      ['Bird-feed millet', 'Feed grade.', 'Wild-bird mixes.', 'bird-feed-millet'],
+    ],
+    [['Crop time', '60–100 days, grown in summer or the monsoon.']],
+    ['Food grade or bird grade.', 'Hulled or in the husk: about 73% is left after hulling.', 'Even yellow colour.', 'Purity and moisture.'],
+  ),
+  sattu: g(
+    [
+      ['Sattu (this page)', 'Roasted gram, ground; ready to eat.', 'Drinks, parathas and litti.'],
+      ['Besan', 'Raw chana dal, ground; must be cooked.', 'Pakora, sev and sweets.', 'besan'],
+      ['Roasted chana', 'The whole roasted gram.', 'Snacks and buyers who grind.', 'roasted-chana'],
+      ['Moong flour', 'Ground mung bean.', 'Chilla and snacks.', 'moong-flour'],
+    ],
+    null,
+    ['Pure gram, or a blend with barley: say which.', 'Protein of at least 20% and moisture up to 8%.', 'Fineness: grit shows in drinks.', 'Retail pouches or 25 kg bags.'],
+  ),
+  'moong-flour': g(
+    [
+      ['Moong flour (this page)', 'From skinless dal (pale yellow) or whole moong (greenish).', 'Chilla, dhokla, noodles and namkeen.'],
+      ['Besan', 'Gram flour, stronger taste.', 'Pakora and sev.', 'besan'],
+      ['Urad flour', 'White and sticky.', 'Papad and vada.', 'urad-flour'],
+      ['Yellow moong dal', 'The dal before grinding.', 'Buyers with a mill.', 'yellow-moong-dal'],
+    ],
+    null,
+    ['Skinless or whole-bean flour.', 'Mesh.', 'Moisture up to 12%.', 'Raw or roasted.'],
+  ),
+  'urad-flour': g(
+    [
+      ['Urad flour (this page)', 'White flour of skinless black gram.', 'Papad, idli and dosa mixes, vada.'],
+      ['Urad mogar', 'Skinless split pieces.', 'Papad makers who grind.', 'urad-mogar'],
+      ['Moong flour', 'Pale yellow, less sticky.', 'Chilla and namkeen.', 'moong-flour'],
+      ['Rice flour', 'Crisp, no stretch.', 'Mixed into murukku dough.', 'rice-flour'],
+    ],
+    null,
+    ['Whiteness.', 'Pure urad, with no other pulse flour.', 'Fineness for papad dough.', 'Moisture up to 12%.'],
+  ),
+  'rajgira-flour': g(
+    [
+      ['Rajgira atta (this page)', 'Ground amaranth seed, malty taste.', 'Fasting puri and gluten-free baking.'],
+      ['Amaranth seeds', 'The whole seed.', 'Popping, granola and laddoo.', 'amaranth-seeds'],
+      ['Singhara flour', 'Water chestnut; starchy and mild.', 'Halwa and thickening.', 'singhara-flour'],
+      ['Kuttu flour', 'Buckwheat; nutty.', 'Fasting puri and noodles.', 'kuttu-flour'],
+    ],
+    [['Festival demand', 'Book two to three months before Navratri and Shravan.']],
+    ['Milled away from wheat.', 'Fine or coarse grind.', 'Freshness and shelf life at arrival.', '200 g – 1 kg packs.'],
+  ),
+  'singhara-flour': g(
+    [
+      ['Singhara atta (this page)', 'Dried water chestnut, off-white and starchy.', 'Fasting foods and thickening.'],
+      ['Kuttu flour', 'Buckwheat; greyish brown and nutty.', 'Fasting puri.', 'kuttu-flour'],
+      ['Rajgira atta', 'Amaranth; malty.', 'Soft fasting puri.', 'rajgira-flour'],
+      ['Corn starch', 'White, neutral.', 'Thickening outside fasting.', 'corn-starch'],
+    ],
+    [['Crop', 'Gathered once a year, in autumn.']],
+    ['Sand: check acid-insoluble ash.', 'Off-white, not grey.', 'Moisture up to 12%.', 'Pack size and best-before date.'],
+  ),
+  'kuttu-flour': g(
+    [
+      ['Kuttu atta (this page)', 'Buckwheat flour, whole or light.', 'Navratri packs, noodles and pancakes.'],
+      ['Buckwheat', 'The whole grain or groats.', 'Millers and roasters.', 'buckwheat'],
+      ['Rajgira atta', 'Amaranth flour.', 'Softer fasting puri.', 'rajgira-flour'],
+      ['Singhara atta', 'Water chestnut flour.', 'Halwa and thickening.', 'singhara-flour'],
+    ],
+    null,
+    ['Milling date: buy fresh lots only.', 'Whole or light flour.', 'Buckwheat allergen label where your country asks for it.', 'Lined bags and a short best-before date.'],
+  ),
+  'poha-flattened-rice': g(
+    [
+      ['Poha (this page)', 'Flattened, part-cooked rice flakes.', 'Breakfast poha and chivda.'],
+      ['Puffed rice', 'Puffed with heat, eaten dry.', 'Bhel puri and snack mixes.', 'puffed-rice-murmura'],
+      ['Packaged rice and staples', 'Poha in branded retail packs.', 'Mixed grocery containers.', 'packaged-rice-staples'],
+      ['Idli rava', 'Cracked parboiled rice.', 'Idli batter.', 'idli-rava'],
+    ],
+    null,
+    ['Thickness: thick, medium, thin or nylon. Approve a sample.', 'Broken flakes and dust.', 'White or red poha.', 'Moisture and liner bags.'],
+  ),
+  'puffed-rice-murmura': g(
+    [
+      ['Murmura (this page)', 'Rice puffed on hot sand or in hot air.', 'Bhel puri, chikki and snack mixes.'],
+      ['Poha', 'Flattened, not puffed.', 'Breakfast and chivda.', 'poha-flattened-rice'],
+      ['Roasted chana', 'Crunchy and high in protein.', 'Mixed with murmura in snacks.', 'roasted-chana'],
+      ['Snacks and namkeen', 'Ready-to-eat mixes.', 'Retail snack shelves.', 'snacks-namkeen'],
+    ],
+    null,
+    ['Round or long, thin grain.', 'Plain or salted.', 'Crispness at arrival: sealed liners.', 'Space: it fills a container by volume, so mix it with heavy goods.'],
+  ),
+  'sabudana-tapioca-pearls': g(
+    [
+      ['Sabudana (this page)', 'Pearls of cassava starch, roasted or nylon.', 'Khichdi, vada, kheer and papad.'],
+      ['Tapioca starch', 'The same starch as powder.', 'Thickening and gluten-free baking.', 'tapioca-starch'],
+      ['Packaged rice and staples', 'Sabudana in branded retail packs.', 'Mixed grocery containers.', 'packaged-rice-staples'],
+      ['Barnyard millet', 'Samak rice.', 'Another fasting-day staple.', 'barnyard-millet'],
+    ],
+    [['Festival demand', 'Book two to three months before Navratri and Shravan.']],
+    ['Pearl size, matched to a sample.', 'Roasted white or nylon type.', 'A soak test in your kitchen.', 'Whiteness and sulphur dioxide.'],
+  ),
+  'broken-wheat-dalia': g(
+    [
+      ['Dalia (this page)', 'Raw cracked whole wheat, bran on.', 'Porridge, upma, khichdi and lapsi.'],
+      ['Sooji', 'Refined inner part of the grain.', 'Halwa and rava idli.', 'sooji-rava'],
+      ['Pearl barley', 'Whole pearled barley.', 'Soups and salads.', 'pearl-barley'],
+      ['Indian wheat', 'The whole grain.', 'Millers.', 'indian-wheat'],
+    ],
+    WHEAT,
+    ['Fine, medium or coarse, by sieve or sample.', 'Dust and flour in the lot.', 'Moisture and shelf life.', 'Raw dalia or parboiled bulgur: they are different goods.'],
+  ),
+  'pearl-barley': g(
+    [
+      ['Pearl barley (this page)', 'Hulled and polished, cream-white.', 'Soups, barley water and salads.'],
+      ['Feed barley', 'Whole grain in the husk.', 'Livestock and malting trials.', 'feed-barley'],
+      ['Dalia', 'Cracked wheat.', 'Porridge and khichdi.', 'broken-wheat-dalia'],
+      ['Brown rice', 'Bran-on rice.', 'Whole-grain ranges.', 'brown-rice'],
+    ],
+    [['Harvest', 'March–April, as a winter crop.']],
+    ['Size and whiteness of the kernel.', 'Fully pearled or pot barley.', 'Other grains, up to 1%.', 'Moisture.'],
+  ),
+  'idli-rava': g(
+    [
+      ['Idli rava (this page)', 'Cracked parboiled rice.', 'Quick idli batter.'],
+      ['Idli rice', 'Whole short, bold rice to grind.', 'Traditional batter.', 'idli-rice'],
+      ['Sooji', 'Wheat semolina, contains gluten.', 'Upma and rava idli.', 'sooji-rava'],
+      ['Urad gota', 'The dal ground with the rava.', 'Order both together.', 'urad-gota'],
+    ],
+    null,
+    ['Even granules with little dust.', 'Parboiled or raw rice base.', 'White or cream colour.', '“Rice” in the name on the contract, so wheat rava is not sent.'],
+  ),
+  'tapioca-starch': g(
+    [
+      ['Tapioca starch (this page)', 'Cassava starch; clear, stretchy paste.', 'Gluten-free baking, sauces and noodles.'],
+      ['Corn starch', 'Cloudy, firm gel; stands long boiling.', 'Custard, sauces and paper.', 'corn-starch'],
+      ['Sabudana', 'The same starch as pearls.', 'Khichdi and kheer.', 'sabudana-tapioca-pearls'],
+      ['Rice flour', 'Whole ground rice.', 'Crisp batter.', 'rice-flour'],
+    ],
+    null,
+    ['Food or industrial grade.', 'Whiteness, viscosity and pH.', 'Sulphur dioxide and cyanide limits in your market.', 'Moisture up to 13%.'],
   ),
 };

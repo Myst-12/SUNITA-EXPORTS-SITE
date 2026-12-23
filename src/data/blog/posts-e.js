@@ -170,12 +170,12 @@ export const postsE = [
     content: `
       <p>Kabuli (white) chickpeas are sold by size, and size sets the price. Bigger chickpeas look better in a retail pack and command a premium; smaller ones are fine for hummus, flour and canning.</p>
       <h2>Millimetre sizes and counts</h2>
-      <p>Chickpeas are screened by size — commonly 7 mm, 8 mm, 9 mm and up to 12 mm — and traded by count, the number of seeds in an ounce. A lower count means bigger seeds. For example, 9 mm chickpeas are often around 42–44 count and 8 mm around 44–46 count.</p>
+      <p>Chickpeas are screened by size — commonly 7 mm, 8 mm, 9 mm and up to 12 mm — and traded by count, the number of seeds in an ounce. A lower count means bigger seeds. As a guide, 42/44 is sold as about 11–12 mm, 44/46 as 10–11 mm, 58/60 as 8–9 mm and 75/80 as 7–8 mm. Sellers round the millimetres differently, so order by count and approve a sample.</p>
       <h2>Which size for which use</h2>
       <ul>
         <li><strong>Large (10–12 mm):</strong> premium retail packs and salads.</li>
         <li><strong>Medium (8–9 mm):</strong> everyday retail and food service.</li>
-        <li><strong>Small (7 mm):</strong> hummus, canning, flour and price-sensitive markets.</li>
+        <li><strong>Small (7–8 mm):</strong> hummus, canning, flour and price-sensitive markets.</li>
       </ul>
       <h2>Other specifications</h2>
       <p>Moisture (usually max 12%), purity, foreign matter, split and damaged seeds, weevilled seeds and colour. Lots are Sortex-cleaned and fumigated where the destination requires it.</p>

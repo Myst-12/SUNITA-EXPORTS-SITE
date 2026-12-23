@@ -15,7 +15,7 @@ export const categorySummaries = {
   rice:
     'Sunita Agri Exports, an APEDA-registered exporter, ships {count} Indian rice varieties: basmati (1121, 1509, 1718 and traditional) and non-basmati (IR64, Sona Masuri, Ponni and more) in raw, steam, parboiled, sella, brown and broken forms. Rice is packed in 5–25 kg BOPP or non-woven bags, 50 kg PP bags or private-label packs and shipped from Nhava Sheva, Mumbai.',
   'flours-milling':
-    'Sunita Agri Exports supplies {count} Indian flours and milling products: chakki atta, maida, sooji, besan, rice flour and millet flours such as bajra, jowar and ragi, plus wheat and rice bran for feed. Flours are packed in 25 or 50 kg bags or 500 g–10 kg retail packs, including private label, and ship from Mumbai in full or mixed containers.',
+    'Sunita Agri Exports supplies {count} Indian flours, millets and staples: chakki atta, maida, sooji, besan, sattu, rice, ragi, jowar and bajra flour; whole ragi, jowar, bajra, foxtail, little, kodo, barnyard and proso millet; poha, sabudana, dalia, pearl barley and starches; and wheat and rice bran. Goods are packed in 25 or 50 kg bags or 500 g–10 kg retail packs, including private label, and ship from Mumbai in full or mixed containers.',
   oilseeds:
     'Sunita Agri Exports exports {count} oilseed products: hulled and natural white sesame, black sesame, raw groundnuts, mustard, soybeans, niger and flax seeds, plus oilseed meals and de-oiled cakes for feed manufacturers. They are packed in 25 or 50 kg PP or paper bags, or jumbo bags on request, and shipped from Nhava Sheva, Mumbai.',
   'indian-coffee':
