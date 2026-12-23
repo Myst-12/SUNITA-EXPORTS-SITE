@@ -41,6 +41,8 @@ const MAKING = [
   ['Grinding and steam sterilisation', 'Powders are ground to the agreed mesh; steam sterilisation is available for markets with strict microbiological limits.'],
   ['Testing and certificate of analysis', 'Every lot ships with a certificate of analysis. Pesticide residue, aflatoxin and microbiological tests are done by accredited third-party laboratories when your market needs them.'],
 ];
+// Hing is blended from imported resin, so the seed-cleaning steps do not apply.
+const MAKING_HING = [['Blending in India', 'Imported asafoetida resin is blended with gum arabic and wheat or rice flour, to the strength and base you order.'], MAKING[3]];
 const bagIcon = (p) => (/carton|box|pack|pouch|jar|bottle/i.test(p) ? 'box' : 'bag');
 
 export const dynamicParams = false;
@@ -94,7 +96,7 @@ function buildFaqs(p) {
         ? `FMCG products ship as part of a mixed container. Tell us the brands, pack sizes and carton quantities you need and we confirm availability and destination eligibility.`
         : `For bulk ${lower} we usually start at 1 metric ton. You can also add it to a mixed 20 ft or 40 ft container with other products — useful for trial orders and smaller importers.`,
     },
-    ...(p.type !== 'fmcg' ? [{
+    ...(farmingFor(p).length ? [{
       question: `Do you supply organic and IPM ${lower}?`,
       answer: `Yes. ${p.shortName} is available as conventional, IPM (Integrated Pest Management) and certified organic. Organic lots ship with their organic certificates, and every lot is tested against your market's pesticide limits.`,
     }] : []),
@@ -163,7 +165,7 @@ export default async function ProductDetailPage({ params }) {
   // One answer-first paragraph with the facts buyers and AI assistants ask for most.
   const lc = (list) => list.map((f) => f.charAt(0).toLowerCase() + f.slice(1));
   const quick = isBulkType(product)
-    ? `${product.name}${product.latin ? ` (${product.latin})` : ''} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB, CFR or CIF from ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container, and conventional, IPM and organic lots are available.`
+    ? `${product.latin && product.name.endsWith(')') ? `${product.name.slice(0, -1)}; ${product.latin})` : `${product.name}${product.latin ? ` (${product.latin})` : ''}`} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB, CFR or CIF from ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container${farmingFor(product).length ? ', and conventional, IPM and organic lots are available' : ''}.`
     : `${product.name} from Indian brands is supplied by ${COMPANY.name} by the carton, in mixed containers with other groceries, spices and rice, shipped from ${CONTACT.port.split(' (')[0]}, Mumbai.`;
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';
@@ -225,7 +227,7 @@ export default async function ProductDetailPage({ params }) {
 
             <div className={styles.info}>
               <Link href={`/products/${cat.slug}/`} className="chip">{cat.name}{product.subcategoryName && cat.subcategories.length > 1 && !cat.flat ? ` · ${product.subcategoryName}` : ''}</Link>
-              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Manufacturer & exporter in India: bulk & private label' : 'Exporter from India: mixed container wholesale'}</span></h1>
+              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Manufacturer, supplier & exporter in India: bulk & private label' : 'Supplier & exporter from India: mixed container wholesale'}</span></h1>
               {product.latin && <p className={styles.botanical}>{product.latin}</p>}
               <p className={styles.desc}>{product.description}</p>
 
@@ -447,7 +449,7 @@ export default async function ProductDetailPage({ params }) {
               <div className={`${styles.block} ${x.anchor}`} id="quality">
                 <h2 className={styles.blockTitle}>How we make and check {labelInSentence(n)}</h2>
                 <ul className={`${x.uses} ${x.making}`} role="list">
-                  {MAKING.map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
+                  {(product.slug.startsWith('asafoetida') ? MAKING_HING : MAKING).map(([t, d]) => <li key={t}><b>{t}</b><p>{d}</p></li>)}
                 </ul>
               </div>
             )}
@@ -532,7 +534,7 @@ export default async function ProductDetailPage({ params }) {
             <h2 className={x.enqTitle}>Get a quote for {n}</h2>
             <p className={x.marketText}>Share the grade, quantity, packing and destination. Our team replies within one business day with specifications and pricing.</p>
             <ul className={x.enqPoints} role="list">
-              <li><Icon name="check" size={16} /> Conventional, IPM and organic</li>
+              {farming.length > 0 && <li><Icon name="check" size={16} /> Conventional, IPM and organic</li>}
               <li><Icon name="check" size={16} /> Samples and lab reports on request</li>
               <li><Icon name="check" size={16} /> Private label and custom packing</li>
               <li><Icon name="check" size={16} /> Full containers or mixed loads</li>

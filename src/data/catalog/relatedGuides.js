@@ -11,7 +11,7 @@ const RULES = [
   [/nutmeg|\/mace/, 'nutmeg-and-mace-buying-guide'],
   [/tamarind/, 'tamarind-from-india-buying-guide'],
   [/(dry|cut)-ginger|ginger-extract/, 'dry-ginger-from-india-buying-guide'],
-  [/black-pepper/, 'black-pepper-density-garbled-ungarbled'],
+  [/(black|white)-pepper/, 'black-pepper-density-garbled-ungarbled'],
   [/basmati/, '1121-vs-1509-vs-1718-basmati-rice', 'basmati-rice-quality-specs-length-broken-moisture', 'how-to-import-basmati-rice-from-india'],
   [/sella|parboiled/, 'parboiled-sella-raw-rice-difference'],
   [/^rice\//, 'non-basmati-rice-varieties-from-india', 'how-to-choose-a-rice-exporter-in-india'],
@@ -41,6 +41,7 @@ const RULES = [
   [/bird-?(seed|food)|canary/, 'bird-seed-from-india-millet-canary-mixes'],
   [/namkeen|snack/, 'indian-snacks-namkeen-export-guide'],
   [/^foodstuff-fmcg\//, 'importing-indian-fmcg-groceries', 'planning-an-indian-fmcg-mixed-container'],
+  [/^indian-spices\/.*(-masala|(curry|rasam|jaljeera)-powder)$/, 'private-label-spices-from-india'],
   [/^indian-spices\//, 'how-to-choose-an-indian-spices-exporter', 'how-to-import-spices-from-india', 'pesticide-residues-and-eu-mrls-for-spices', 'steam-sterilised-spices-explained'],
 ];
 

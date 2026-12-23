@@ -734,6 +734,7 @@ export const OTHER_GUIDES = {
       ['Indian bay leaf (this page)', 'Tejpatta; large leaf, at least 1.0% v/w oil.', 'Biryani, pulao and garam masala.'],
       ['Cassia', 'Bark with a stronger, sweeter flavour.', 'Ground spice.', 'cassia'],
       ['Cinnamon', 'Thin quills or chips.', 'Baking and tea.', 'cinnamon'],
+      ['Bay leaf powder', 'The same leaf, ground.', 'Masalas and soup mixes.', 'bay-leaf-powder'],
     ],
     null,
     ['Green colour.', 'Whole leaves or crushed.', 'Stems and broken leaf.', 'Freight: leaves are light and fill the container by volume.'],
@@ -742,6 +743,7 @@ export const OTHER_GUIDES = {
     [
       ['Black pepper powder (this page)', 'Fine, or coarse cracked.', 'Seasoning, sauces and table packs.'],
       ['Whole black pepper', 'Keeps its aroma longer.', 'Grinders and retail.', 'black-pepper'],
+      ['White pepper powder', 'Pale; no dark specks.', 'White sauces and soups.', 'white-pepper-powder'],
       ['Red chilli powder', 'Heat with red colour.', 'Curries and snacks.', 'red-chilli-powder'],
     ],
     null,
@@ -749,8 +751,9 @@ export const OTHER_GUIDES = {
   ),
   'cassia': g(
     [
-      ['Cassia (this page)', 'Thick bark, at least 1.5% v/w oil.', 'Curry blends, bakery and drinks.'],
+      ['Cassia (this page)', 'Thick bark, at least 2.0% v/w oil.', 'Curry blends, bakery and drinks.'],
       ['Cinnamon', 'The milder product; see its page for grades.', 'Desserts and tea.', 'cinnamon'],
+      ['Cassia powder', 'The same bark, ground.', 'Bakery and curry blends.', 'cassia-powder'],
       ['Star anise', 'Sweet, anise flavour.', 'Biryani and tea blends.', 'star-anise'],
     ],
     null,
@@ -787,6 +790,7 @@ export const OTHER_GUIDES = {
     [
       ['Fenugreek seed (methi) (this page)', 'Golden seed; 99% machine clean or 99.5% Sortex.', 'Curry powder, pickles and extraction.'],
       ['Fenugreek powder', 'Ground seed.', 'Blends and feed.', 'fenugreek-powder'],
+      ['Kasuri methi', 'The dried leaf, not the seed.', 'Curries and breads.', 'kasuri-methi'],
       ['Mustard seeds', 'Pungent, not bitter.', 'Tempering.', 'mustard-seeds'],
     ],
     [['Harvest', 'February to April in Rajasthan, Madhya Pradesh and Gujarat.']],
@@ -821,7 +825,7 @@ export const OTHER_GUIDES = {
   ),
   'nigella-seeds': g(
     [
-      ['Nigella (kalonji) (this page)', 'Matt black, three-sided seed; at least 0.5% v/w oil.', 'Bread, pickles and black seed oil.'],
+      ['Nigella (kalonji) (this page)', 'Matt black, three-sided seed; at least 1% v/w oil.', 'Bread, pickles and black seed oil.'],
       ['Black sesame', 'Flat and nutty.', 'Toppings and paste.', 'black-sesame'],
       ['Black cumin (shahi jeera)', 'Thin and curved; a different plant.', 'Biryani.', 'shahi-jeera'],
     ],
@@ -830,7 +834,7 @@ export const OTHER_GUIDES = {
   ),
   'star-anise': g(
     [
-      ['Star anise (this page)', 'Whole stars or broken; at least 2.5% v/w oil.', 'Biryani masala, tea and extraction.'],
+      ['Star anise (this page)', 'Whole stars or broken; at least 8% v/w oil.', 'Biryani masala, tea and extraction.'],
       ['Cassia', 'Sweet bark.', 'Blends with star anise.', 'cassia'],
       ['Fennel seeds', 'A gentler anise taste.', 'Mukhwas and bakery.', 'fennel-seeds'],
     ],
@@ -842,6 +846,7 @@ export const OTHER_GUIDES = {
       ['Biryani masala (this page)', 'Aromatic blend; 40–80 mesh.', 'Rice dishes, retail and restaurants.'],
       ['Garam masala', 'Warm all-purpose blend.', 'Curries.', 'garam-masala'],
       ['Kitchen king', 'Milder, with turmeric.', 'Vegetable dishes.', 'kitchen-king-masala'],
+      ['Stone flower', 'Smoky lichen used in many biryani recipes.', 'Your own blend.', 'stone-flower'],
     ],
     null,
     ['Share of costly spices such as cardamom and mace.', 'Your recipe or ours.', 'Salt or no salt.', 'Pack size and printing.'],
@@ -851,6 +856,8 @@ export const OTHER_GUIDES = {
       ['Chaat masala (this page)', 'Tangy; dry mango, black salt, cumin and mint.', 'Fruit, snacks and street food.'],
       ['Pav bhaji masala', 'Cooked-in, spicy blend.', 'Mashed vegetable dish.', 'pav-bhaji-masala'],
       ['Chole masala', 'Dark and sour.', 'Chickpea curry.', 'chole-masala'],
+      ['Jaljeera powder', 'Cumin and mint; mixed with water.', 'Drinks.', 'jaljeera-powder'],
+      ['Amchur powder', 'The dry mango on its own.', 'Your own blend.', 'amchur-powder'],
     ],
     null,
     ['Share of dry mango and black salt.', 'Caking: sour, salty blends draw moisture.', 'Mesh.', 'Pack type.'],
@@ -860,6 +867,7 @@ export const OTHER_GUIDES = {
       ['Chole masala (this page)', 'Dark blend with pomegranate seed and dry mango.', 'Chickpea curry.'],
       ['Chaat masala', 'Sprinkled on, not cooked.', 'Snacks.', 'chaat-masala'],
       ['Garam masala', 'No sourness.', 'Finishing curries.', 'garam-masala'],
+      ['Anardana powder', 'The pomegranate seed on its own.', 'Your own blend.', 'anardana-powder'],
       ['Kabuli chickpeas', 'The main ingredient.', 'A matching line.', 'kabuli-chickpeas'],
     ],
     null,
@@ -869,6 +877,8 @@ export const OTHER_GUIDES = {
     [
       ['Curry powder (this page)', 'Mild, medium or hot Madras; European standard.', 'Sauces, ready meals and retail.'],
       ['Garam masala', 'No turmeric base; stronger.', 'Finishing.', 'garam-masala'],
+      ['Chicken masala', 'An Indian blend for chicken gravies.', 'Curries.', 'chicken-masala'],
+      ['Sambar masala', 'South Indian, with roasted dal.', 'Lentil stew.', 'sambar-masala'],
       ['Turmeric powder', 'Single spice.', 'Colour.', 'turmeric-powder'],
     ],
     null,
@@ -879,6 +889,7 @@ export const OTHER_GUIDES = {
       ['Kitchen king (this page)', 'All-purpose blend with fenugreek leaf.', 'Vegetables and paneer.'],
       ['Garam masala', 'Stronger, used at the end.', 'Curries.', 'garam-masala'],
       ['Curry powder', 'The Western-style blend.', 'Sauces.', 'curry-powder'],
+      ['Kasuri methi', 'The dried leaf in the blend.', 'Finishing.', 'kasuri-methi'],
     ],
     null,
     ['Recipe.', 'Colour and heat.', 'Bulk bag or retail box.'],

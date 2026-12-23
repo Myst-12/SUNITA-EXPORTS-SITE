@@ -18,7 +18,9 @@ export const FARMING = [
   { key: 'ipm', label: 'IPM', note: 'Integrated Pest Management: fewer, controlled sprays for low-residue lots.' },
   { key: 'organic', label: 'Organic', note: 'Certified organic farms and processing, with certificates per shipment.' },
 ];
-export const farmingFor = (p) => (p.type === 'fmcg' ? [] : FARMING);
+// Not grown as a crop in India: wild lichen, and hing blended from imported resin.
+const NOT_FARMED = new Set(['stone-flower', 'asafoetida', 'asafoetida-powder', 'anardana', 'anardana-powder']);
+export const farmingFor = (p) => (p.type === 'fmcg' || NOT_FARMED.has(p.slug) ? [] : FARMING);
 
 export function containerLoadText(p) {
   const c = p.containerLoad;
@@ -40,10 +42,10 @@ export function detailRows(p) {
     ['Category', p.subcategoryName && p.subcategoryName !== p.categoryName ? `${p.categoryName} › ${p.subcategoryName}` : p.categoryName],
     p.forms.length > 0 && [p.type === 'fmcg' ? 'Pack types' : 'Forms available', p.forms.join(', ')],
     p.grades.length > 0 && ['Varieties / grades', p.grades.join(', ')],
-    p.type !== 'fmcg' && ['Cultivation', 'Conventional, IPM and Organic'],
+    farmingFor(p).length > 0 && ['Cultivation', 'Conventional, IPM and Organic'],
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
-    bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
+    bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
     bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
     bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^count/i) || PER_CONTRACT],
     ['Packing', `${p.packaging.join('; ')}${bulk ? '; retail packs and private label on request' : ''}`],

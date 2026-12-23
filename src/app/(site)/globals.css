@@ -274,6 +274,10 @@ strong { font-weight: 700; }
 .spec-table th { width: 42%; color: var(--muted); font-weight: 600; }
 .spec-table td { color: var(--ink); font-weight: 600; }
 .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: 0; }
+@media (max-width: 480px) {
+  .spec-table { font-size: 0.86rem; }
+  .spec-table th, .spec-table td { padding: 0.6rem 0.55rem; }
+}
 
 /* ===== FAQ (details/summary) ===== */
 .faq-list { display: grid; gap: 10px; }

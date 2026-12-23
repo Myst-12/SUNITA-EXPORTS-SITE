@@ -159,6 +159,7 @@ export const BUYING_GUIDES = {
       ['Malabar Garbled 1 (MG-1)', 'Cleaned berries, about 550 g/l density.', 'Whole-pepper retail and grinding.'],
       ['Malabar Garbled 2 (MG-2)', 'Slightly lighter berries, about 500 g/l.', 'Grinders and value packs.'],
       ['Tellicherry Extra Bold (TGSEB)', 'Largest berries, 4.75 mm and above.', 'Premium retail and gourmet buyers.'],
+      ['White pepper', 'Ripe berries with the skin removed.', 'Pale sauces, soups and pepper mixes.', 'white-pepper'],
     ],
     price: [
       'Indian crop size and the world price set by Vietnam, Brazil and Indonesia.',
@@ -390,6 +391,7 @@ export const BUYING_GUIDES = {
       ['Lal Pari (Premium Grade)', 'Bold, reddish-brown buds with heads intact and high oil.', 'Premium retail packs and the Gulf market.'],
       ['Handpicked Grade', 'Hand-sorted to remove stems, headless and khoker (exhausted) buds.', 'Whole-clove retail and food service.'],
       ['Standard Export Grade', 'Machine-cleaned with some headless buds and stems.', 'Grinding and blending.'],
+      ['Clove powder', 'Ground from whole buds.', 'Masalas, bakery and meat products.', 'clove-powder'],
     ],
     price: [
       'World supply from Madagascar, Indonesia and Zanzibar, which sets the price.',
@@ -407,6 +409,7 @@ export const BUYING_GUIDES = {
     grades: [
       ['Premium Quills (Cochin)', 'Rolled quills of even length and thickness.', 'Retail packs, whole-spice blends and food service.'],
       ['Broken Cinnamon Bark', 'Broken pieces and featherings.', 'Grinding and extraction.'],
+      ['Cinnamon powder', 'Ground true cinnamon.', 'Bakery, cereals and tea.', 'cinnamon-powder'],
     ],
     price: [
       'World supply of cinnamon and cassia from Sri Lanka, Indonesia, Vietnam and China.',
@@ -442,6 +445,7 @@ export const BUYING_GUIDES = {
       ['Standard Indian Blend', 'A classic north Indian recipe in standard proportions.', 'Retail packs for Indian and South Asian communities.'],
       ['Premium Export Quality', 'Higher share of cardamom, cloves and cinnamon; Sortex-cleaned inputs.', 'Premium retail and restaurants.'],
       ['Custom Formula', 'Your own recipe, mesh size and pack.', 'Private-label brands and food manufacturers.'],
+      ['Meat masala', 'A darker blend, cooked in from the start.', 'Mutton, lamb and beef curries.', 'meat-masala'],
     ],
     price: [
       'Prices of the most expensive inputs: cardamom, cloves and black pepper.',
