@@ -5,3 +5,6 @@
 .list a { font-weight: 650; color: var(--green-700); }
 .note { margin-top: 2rem; font-size: 0.9rem; color: var(--muted); }
 .wrap :global(.spec-table) a { color: var(--green-700); font-weight: 650; }
+.wrap :global(.spec-table) td { overflow-wrap: anywhere; }
+.certs { overflow-x: auto; }
+.certs table { min-width: 560px; }

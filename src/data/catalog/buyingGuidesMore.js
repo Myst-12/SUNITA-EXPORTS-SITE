@@ -497,4 +497,228 @@ export const MORE_GUIDES = {
     [['Season', 'Sown from about August for the samba season in Tamil Nadu. The crop takes 125–130 days, so it is ready from about December.']],
     ['Aroma of the lot.', 'The paddy crop in Tamil Nadu.', 'Broken grains.', 'Small retail packs for Indian grocers.'],
   ),
+  // ── New spice pages (23 Dec 2026) ──
+  'white-pepper': g(
+    [
+      ['White pepper (this page)', 'Ripe berries without skin; pale, sharp, no dark specks.', 'Sauces, soups and pepper mixes.'],
+      ['White pepper powder', 'The same berries, ground.', 'Seasoning and meat products.', 'white-pepper-powder'],
+      ['Black pepper', 'Dried with the skin on; more aroma.', 'Table pepper and masalas.', 'black-pepper'],
+      ['Long pepper', 'A related spike, hot and slightly sweet.', 'Specialty jars and Ayurvedic mixes.', 'long-pepper'],
+    ],
+    null,
+    ['Price of black pepper, the raw material.', 'Weight lost with the skin.', 'Bulk density and colour.', 'Share of black berries.', 'Clean smell and low microbial count.'],
+  ),
+  'long-pepper': g(
+    [
+      ['Long pepper (this page)', 'Dried spikes of Piper longum.', 'Ayurvedic mixes, pickles and specialty spice.'],
+      ['Black pepper', 'Round berries; more pungent aroma.', 'Everyday pepper.', 'black-pepper'],
+      ['White pepper', 'Skinned berries; pale and sharp.', 'Light sauces.', 'white-pepper'],
+      ['Dry ginger', 'The third part of trikatu.', 'Ayurvedic and tea mixes.', 'dry-ginger'],
+    ],
+    null,
+    ['Spike size and unbroken spikes.', 'Dryness and freedom from mould.', 'Stalk and dust.', 'Farmed or hill-collected lots.'],
+  ),
+  asafoetida: g(
+    [
+      ['Compounded lumps (bandhani hing)', 'Resin, gum arabic and flour pressed into lumps.', 'Traders and kitchens that like to break or grind fresh.'],
+      ['Granules', 'Small free-flowing pieces that melt in hot oil.', 'Food factories and catering.'],
+      ['Asafoetida powder', 'The easiest form to measure.', 'Retail jars and masala makers.', 'asafoetida-powder'],
+      ['Pure resin (hing or hingra)', 'Very strong and sticky; imported.', 'Hing blenders, by enquiry only.'],
+    ],
+    null,
+    ['Share and origin of the resin.', 'Exchange rate, because the resin is imported.', 'Wheat or rice flour base.', 'Pack: sealed tins, jars or lined cartons.'],
+  ),
+  'asafoetida-powder': g(
+    [
+      ['Asafoetida powder (this page)', 'Compounded, free flowing; white or yellow.', 'Retail jars, namkeen, papad and masalas.'],
+      ['Lumps and granules', 'Same compound in larger pieces.', 'Catering and traders.', 'asafoetida'],
+      ['Dehydrated garlic powder', 'A different savoury note; not for no-garlic recipes.', 'Seasonings.', 'dehydrated-garlic-powder'],
+    ],
+    null,
+    ['Alcoholic extract: the measure of strength.', 'Wheat or rice flour base.', 'Yellow or white.', 'Jar, tin or bulk pack.'],
+  ),
+  'kasuri-methi': g(
+    [
+      ['Whole dried leaves', 'Green leaf with little stalk.', 'Retail pouches and restaurants.'],
+      ['Crushed leaves', 'Smaller pieces; packs more weight per carton.', 'Food factories and bakeries.'],
+      ['Fenugreek seeds', 'The seed: bitter, nutty and hard.', 'Pickles, masalas and extraction.', 'fenugreek-seeds'],
+      ['Fenugreek powder', 'Ground seed, not leaf.', 'Curry powders.', 'fenugreek-powder'],
+    ],
+    [['Crop', 'Sown in the second half of October around Nagaur, Rajasthan.'], ['Cuttings', 'First cut 30–35 days after sowing, then every 10–15 days, until about the first half of April.']],
+    ['Green colour and aroma.', 'Which cutting the leaf comes from.', 'Stalk, sand and dust.', 'Freight: a 20 ft container holds only about 5–7 MT.'],
+  ),
+  'dried-raw-mango-slices': g(
+    [
+      ['Dried raw mango slices (this page)', 'Whole or broken sour slices.', 'Grinding, pickles and dals.'],
+      ['Amchur powder', 'The slices, ground.', 'Seasoning and masalas.', 'amchur-powder'],
+      ['Tamarind', 'Dark, sticky and fruitier.', 'Sauces and sambar.', 'tamarind'],
+      ['Anardana', 'Dried pomegranate seed; dark and fruity.', 'Chole and chutneys.', 'anardana'],
+    ],
+    null,
+    ['The raw mango crop of the year.', 'Pale or dark slices.', 'Moisture and insect damage.', 'Age of the lot: fresh slices are more sour and cleaner.'],
+  ),
+  'amchur-powder': g(
+    [
+      ['Amchur powder (this page)', 'Pale, dry sourness of green mango.', 'Chaat masala, snacks and samosa filling.'],
+      ['Dried raw mango slices', 'Whole amchur, to grind yourself.', 'Millers and pickle makers.', 'dried-raw-mango-slices'],
+      ['Tamarind pulp powder', 'Fruitier and browner; often with a carrier.', 'Rasam, sauces and drinks.', 'tamarind-pulp-powder'],
+      ['Anardana powder', 'Dark, coarse and fruity.', 'Chole masala and chutneys.', 'anardana-powder'],
+    ],
+    null,
+    ['Acidity.', 'Pale colour.', 'Salted or unsalted.', 'Mesh and flow: damp powder cakes.'],
+  ),
+  anardana: g(
+    [
+      ['Anardana (this page)', 'Whole dried seeds with pulp.', 'Chutneys, chole and breads.'],
+      ['Anardana powder', 'The same seeds, ground coarse.', 'Masalas and marinades.', 'anardana-powder'],
+      ['Dried raw mango slices', 'Paler and sharper.', 'Amchur and pickles.', 'dried-raw-mango-slices'],
+      ['Chole masala', 'A ready blend that uses anardana.', 'Chickpea curry.', 'chole-masala'],
+    ],
+    [['Collection', 'Wild sour pomegranate ripens from August to October in the Himalayan hills; the seeds are then sun-dried.']],
+    ['The wild crop of the season.', 'Sourness.', 'Dark red colour and dryness.', 'Cleaning: skin, membrane and grit.'],
+  ),
+  'anardana-powder': g(
+    [
+      ['Anardana powder (this page)', 'Dark, coarse and fruity-sour.', 'Chole masala, chutneys and kebabs.'],
+      ['Anardana, whole', 'Whole seeds with pulp.', 'Buyers who grind fresh.', 'anardana'],
+      ['Amchur powder', 'Pale, dry and sharper.', 'Snack seasoning.', 'amchur-powder'],
+    ],
+    null,
+    ['Price of whole anardana.', 'Sourness and colour.', 'Mesh: coarse flows better.', 'Moisture-proof packing.'],
+  ),
+  'stone-flower': g(
+    [
+      ['Whole flakes', 'Large, curled pieces, dark on one side.', 'Retail pouches and restaurants.'],
+      ['Cleaned pieces', 'Smaller flakes, sifted free of bark and grit.', 'Masala makers.'],
+      ['Biryani masala', 'A ready blend; stone flower can be added.', 'Rice dishes.', 'biryani-masala'],
+      ['Meat masala', 'A dark, strong blend.', 'Slow-cooked curries.', 'meat-masala'],
+    ],
+    null,
+    ['Cleaning loss: bark, moss and grit.', 'Flake size and colour.', 'Dryness.', 'Freight: flakes are light and fill the carton by volume.'],
+  ),
+  'panch-phoron': g(
+    [
+      ['Panch phoron (this page)', 'Five whole seeds, mixed.', 'Dals, vegetables and pickles.'],
+      ['Nigella seeds', 'One of the five, on its own.', 'Breads and pickles.', 'nigella-seeds'],
+      ['Fennel seeds', 'The sweet part of the mix.', 'Tea, sweets and spice.', 'fennel-seeds'],
+      ['Garam masala', 'A ground blend, added late.', 'Curries.', 'garam-masala'],
+    ],
+    null,
+    ['Prices of cumin, fennel, fenugreek, nigella and mustard.', 'Your ratio.', 'Purity of each seed.', 'Retail pouch or bulk bag.'],
+  ),
+  'white-pepper-powder': g(
+    [
+      ['White pepper powder (this page)', 'Pale; no dark specks.', 'White sauces, soups and noodles.'],
+      ['White pepper, whole', 'Keeps its flavour longer.', 'Grinders and pepper mixes.', 'white-pepper'],
+      ['Black pepper powder', 'Darker, with more aroma.', 'Seasoning and masalas.', 'black-pepper-powder'],
+    ],
+    null,
+    ['Price of whole white pepper.', 'Mesh.', 'Colour and clean smell.', 'Steam sterilisation and microbiology.'],
+  ),
+  'clove-powder': g(
+    [
+      ['Clove powder (this page)', 'Ground buds; at least 16% volatile oil.', 'Masalas, bakery and meat products.'],
+      ['Cloves, whole', 'Whole buds, graded.', 'Retail and grinding.', 'cloves'],
+      ['Cinnamon powder', 'Milder and sweeter.', 'Bakery.', 'cinnamon-powder'],
+      ['Nutmeg powder', 'Warm and nutty.', 'Bakery and sausages.', 'nutmeg-powder'],
+    ],
+    null,
+    ['World clove market.', 'Volatile oil.', 'Freedom from ground stems (crude fibre).', 'Mesh and lined packing.'],
+  ),
+  'cinnamon-powder': g(
+    [
+      ['Cinnamon powder (this page)', 'True cinnamon, Cinnamomum verum; mild and light brown.', 'Desserts, cereals and tea.'],
+      ['Cassia powder', 'Stronger, redder and usually cheaper.', 'Buns, biscuits and curry blends.', 'cassia-powder'],
+      ['Cinnamon, whole', 'Quills and broken bark.', 'Retail and food service.', 'cinnamon'],
+    ],
+    null,
+    ['True cinnamon or cassia: state the botanical name.', 'Coumarin limit.', 'Volatile oil.', 'Mesh.'],
+  ),
+  'cassia-powder': g(
+    [
+      ['Cassia powder (this page)', 'Strong, sweet and reddish brown.', 'Bakery, cinnamon sugar and masalas.'],
+      ['Cinnamon powder', 'Milder, with little coumarin.', 'Daily-use and children’s foods.', 'cinnamon-powder'],
+      ['Cassia, whole', 'Thick bark, at least 2% v/w oil.', 'Grinding and retail.', 'cassia'],
+    ],
+    null,
+    ['Volatile oil.', 'Coumarin limit in your market.', 'Label name: cassia or cinnamon.', 'Mesh.'],
+  ),
+  'bay-leaf-powder': g(
+    [
+      ['Bay leaf powder (this page)', 'Ground tejpatta; cinnamon-clove aroma.', 'Masalas, soups and rice mixes.'],
+      ['Bay leaves, whole', 'Whole or crushed leaf.', 'Retail and restaurants.', 'bay-leaves'],
+      ['Cassia powder', 'Bark of a related tree; sweeter.', 'Bakery and masalas.', 'cassia-powder'],
+    ],
+    null,
+    ['Green colour of the leaf.', 'Fine mesh: the leaf is fibrous.', 'Stems ground in.', 'Steam sterilisation.'],
+  ),
+  'sambar-masala': g(
+    [
+      ['Sambar masala (this page)', 'Coriander, chilli and roasted dal; thickens the stew.', 'Sambar for rice, idli and dosa.'],
+      ['Rasam powder', 'Pepper and cumin lead; thin and sharp.', 'Rasam.', 'rasam-powder'],
+      ['Curry powder', 'Turmeric base, no dal.', 'Western-style curries.', 'curry-powder'],
+      ['Toor dal', 'The dal used in sambar.', 'A matching line.', 'split-toor-dal'],
+    ],
+    null,
+    ['Chilli level and colour.', 'Share of dal in the recipe.', 'Hing on a wheat or rice base.', 'Bulk bag or retail box.'],
+  ),
+  'rasam-powder': g(
+    [
+      ['Rasam powder (this page)', 'Black pepper, cumin and coriander.', 'Rasam and soups.'],
+      ['Sambar masala', 'Thicker and milder.', 'Lentil stew.', 'sambar-masala'],
+      ['Tamarind pulp powder', 'The sour part of rasam.', 'Instant rasam mixes.', 'tamarind-pulp-powder'],
+    ],
+    null,
+    ['Share of black pepper.', 'Coarse or fine grind.', 'With or without salt.', 'Bulk bag or retail box.'],
+  ),
+  'tandoori-masala': g(
+    [
+      ['Tandoori masala (this page)', 'Red, smoky-warm marinade blend.', 'Chicken, paneer and fish.'],
+      ['Chicken masala', 'Cooked into a gravy.', 'Chicken curry.', 'chicken-masala'],
+      ['Kashmiri chilli powder', 'Red colour with mild heat.', 'Extra colour.', 'kashmiri-chilli-powder'],
+      ['Kasuri methi', 'The leaf note in many tandoori recipes.', 'Finishing.', 'kasuri-methi'],
+    ],
+    null,
+    ['Colour from chilli alone or with food colour.', 'Heat.', 'Salt level.', 'Catering bag or retail box.'],
+  ),
+  'chicken-masala': g(
+    [
+      ['Chicken masala (this page)', 'Full curry blend; cooked in from the start.', 'Chicken gravies.'],
+      ['Meat masala', 'Darker and stronger.', 'Mutton, lamb and beef.', 'meat-masala'],
+      ['Tandoori masala', 'A marinade for grilling.', 'Tikka and tandoori.', 'tandoori-masala'],
+      ['Garam masala', 'Warm spices only; added late.', 'Finishing.', 'garam-masala'],
+    ],
+    null,
+    ['Heat and colour.', 'Share of coriander and turmeric.', 'Salt level.', 'Bulk bag or retail box.'],
+  ),
+  'meat-masala': g(
+    [
+      ['Meat masala (this page)', 'Dark, with pepper, clove and black cardamom.', 'Mutton, lamb and beef.'],
+      ['Chicken masala', 'Lighter and quicker to cook.', 'Chicken gravies.', 'chicken-masala'],
+      ['Biryani masala', 'Aromatic blend for rice.', 'Biryani.', 'biryani-masala'],
+      ['Garam masala', 'Warm spices only.', 'Finishing.', 'garam-masala'],
+    ],
+    null,
+    ['Share of pepper, clove and cardamom.', 'Dark colour.', 'Coarse or fine grind.', 'Steam-sterilised spices for processors.'],
+  ),
+  'jaljeera-powder': g(
+    [
+      ['Jaljeera powder (this page)', 'Cumin, mint and black salt; stirred into water.', 'Drinks and soda.'],
+      ['Pani puri masala', 'Hotter and more sour.', 'Water for pani puri.', 'pani-puri-masala'],
+      ['Chaat masala', 'Sprinkled dry on food.', 'Fruit and snacks.', 'chaat-masala'],
+      ['Cumin powder', 'Single spice.', 'Your own blend.', 'cumin-powder'],
+    ],
+    null,
+    ['Share of cumin and mint.', 'Salt level.', 'Sachet, jar or bulk pack.', 'Moisture-proof film.'],
+  ),
+  'pani-puri-masala': g(
+    [
+      ['Pani puri masala (this page)', 'Hot, sour and minty.', 'Spiced water for golgappa.'],
+      ['Jaljeera powder', 'Milder; made to drink.', 'Cumin water.', 'jaljeera-powder'],
+      ['Chaat masala', 'Dry finishing blend.', 'Snacks and fruit.', 'chaat-masala'],
+      ['Tamarind', 'For the sweet-sour chutney.', 'A matching line.', 'tamarind'],
+    ],
+    null,
+    ['Chilli and black pepper level.', 'Sourness.', 'Salt level.', 'Moisture-proof packing.'],
+  ),
 };

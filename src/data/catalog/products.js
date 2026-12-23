@@ -366,8 +366,8 @@ export const products = [
     "description": "Hand-picked, sun-dried clove buds sorted to remove headless cloves and stems, for whole-spice packs, grinding and blends.",
     "specifications": {
       "Moisture": "Max 12.0%",
-      "Volatile Oil": "Min 15.0% v/w (rich in Eugenol)",
-      "Headless Cloves": "Max 5.0% by count",
+      "Volatile Oil": "Min 17.0% v/w (rich in Eugenol)",
+      "Headless Cloves": "Max 2.0% by weight",
       "Stems/Khoker": "Max 1.0% by count",
       "Foreign Matter": "Max 0.5%"
     },
@@ -453,7 +453,8 @@ export const products = [
     "origin": "Northeast India",
     "forms": [
       "Whole stars",
-      "Broken"
+      "Broken",
+      "Powder"
     ],
     "grades": [
       "Premium Hand-selected Whole (Sortex)",
@@ -462,7 +463,7 @@ export const products = [
     "description": "Whole star anise with eight-pointed pods and a liquorice aroma, used in biryani masala, Asian cooking and beverages.",
     "specifications": {
       "Moisture": "Max 10.0%",
-      "Volatile Oil": "Min 2.5% v/w",
+      "Volatile Oil": "Min 8.0% v/w",
       "Broken/Fragments": "Max 5.0% by weight",
       "Seedless Pods": "Max 2.0% by weight",
       "Foreign Matter": "Max 0.5%"

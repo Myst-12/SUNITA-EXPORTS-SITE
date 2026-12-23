@@ -55,10 +55,10 @@ export default function CompanyFacts() {
           </table>
 
           <h2 className={s.h2}>Certificates and registrations</h2>
-          <table className="spec-table">
+          <div className={s.certs}><table className="spec-table">
             <thead><tr><th>Certificate</th><th>Scope</th><th>Issued by</th><th>Validity</th></tr></thead>
             <tbody>{certificates.map((c) => <tr key={c.key}><td><a href={c.pdf}>{c.name}</a></td><td>{c.what}</td><td>{c.issuer}</td><td>{c.valid}</td></tr>)}</tbody>
-          </table>
+          </table></div>
 
           <h2 className={s.h2}>Product categories</h2>
           <ul className={s.list}>

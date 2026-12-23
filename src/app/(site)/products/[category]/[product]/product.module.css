@@ -30,9 +30,9 @@
 .assurance svg { color: var(--green-600); }
 
 .detailGrid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(24px, 4vw, 48px); align-items: start; }
-.detailMain { display: grid; gap: clamp(28px, 4vw, 40px); }
+.detailMain { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 40px); }
 .blockTitle { font-size: clamp(1.3rem, 2.2vw, 1.65rem); margin-bottom: 1rem; }
-.tableWrap { border: 1px solid transparent; border-radius: var(--radius); overflow: hidden; background: #fff; }
+.tableWrap { border: 1px solid transparent; border-radius: var(--radius); overflow-x: auto; background: #fff; }
 .note { font-size: 0.82rem; color: var(--muted); margin-top: 0.6rem; }
 .packGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
 .packItem { display: flex; align-items: center; gap: 0.75rem; padding: 0.8rem; border: 1px solid transparent; border-radius: 12px; background: #fff; font-weight: 650; font-size: 0.9rem; color: var(--ink); }
@@ -58,7 +58,7 @@
 .mobileBar { display: none; }
 
 @media (max-width: 960px) {
-  .topGrid, .detailGrid { grid-template-columns: 1fr; }
+  .topGrid, .detailGrid { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; }
 }
 @media (max-width: 640px) {
