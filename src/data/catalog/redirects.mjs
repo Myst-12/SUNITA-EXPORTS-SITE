@@ -8,6 +8,9 @@ export const catalogueRedirects = [
   // PDFs of products that were removed or merged: Search Console still lists them as 404, so they follow the product page redirect.
   ['/spec-sheets/dried-red-chillies.pdf', '/spec-sheets/guntur-chilli.pdf'],
   ['/spec-sheets/crushed-chilli.pdf', '/spec-sheets/red-chilli-flakes.pdf'],
+  ['/spec-sheets/calendula-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/jasmine-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/palash-flowers.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/hibiscus-flowers.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/chamomile-flowers.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/mahua-flowers.pdf', '/products/herbs-botanicals/'],
