@@ -86,6 +86,50 @@ const MAKING_HERBS = [
   ['Cutting or milling', 'It is packed whole, cut to size, or milled and sieved to the mesh you order. Steam sterilisation is available for markets with strict microbiological limits.'],
   MAKING[3],
 ];
+// Forest and farm seeds, tapped gums and resins, extracts, and henna and dye leaves (full-site audit, batch 8).
+const MAKING_SEEDBOT = [
+  ['Collection and identity check', 'Seed is collected in season, from farms or as forest produce bought through the state collection agencies, and the botanical name on your order is checked on the lot.'],
+  ['Cleaning and drying', 'Pod, husk, dust, stones and immature seed are taken out, and the seed is dried below the moisture limit in your contract.'],
+  ['Grading or milling', 'It is graded by size and shipped whole, decorticated into kernels, or milled and sieved to the mesh you order.'],
+  MAKING[3],
+];
+const MAKING_GUM = [
+  ['Tapping or collection', 'The gum or resin is tapped from the tree, or collected after it has dried on the bark, in season. Forest lots come in through the collectors and the state agency.'],
+  ['Hand sorting and cleaning', 'Bark, sand and discoloured pieces are picked out by hand, and the tears are dusted or washed and dried.'],
+  ['Grading, kibbling or milling', 'Lots are graded by colour and size and shipped as tears, kibbled pieces or powder. Spray-dried and de-waxed grades are made to order.'],
+  MAKING[3],
+];
+const MAKING_EXTRACT = [
+  ['Raw material and identity', 'The herb is bought to the plant part and the botanical name your extract needs, and it is identified before it goes into the plant.'],
+  ['Extraction', 'It is extracted with water, ethanol or a water and ethanol mixture, and the solvent is recovered. The solvent used is written on the certificate of analysis.'],
+  ['Standardising and drying', 'The concentrate is set to the marker percentage you order, dried on the agreed carrier, sieved to mesh, and tested for the marker, solvent residues, heavy metals and microbiology.'],
+  MAKING[3],
+];
+const MAKING_HENNA = [
+  ['Harvest and shade drying', 'Leaves are cut in the dry season and dried in the shade on clean floors. Shade and dry storage are what hold the dye strength.'],
+  ['Sifting and milling', 'Stalk, sand and dust are sifted out, and the leaf is milled and sieved to the mesh you order. Body-art grades are sifted two or three times.'],
+  ['Testing and sealing', 'Lots are tested for lawsone, sand, moisture and microbiology and sealed in liners at once, because the dye fades in open air. No metal salts, synthetic dyes or PPD are added.'],
+  MAKING[3],
+];
+const MAKING_GUAR = [
+  ['Buying and cleaning', 'Guar from Rajasthan and Gujarat is cleaned, destoned and sized before splitting.'],
+  ['Splitting', 'The seed is dehusked and the germ is separated, which leaves the endosperm splits that carry the gum.'],
+  ['Milling to viscosity', 'Splits are milled and sieved to the viscosity and mesh you order, then tested for viscosity, protein, ash and microbiology.'],
+  MAKING[3],
+];
+const MAKING_LAC = [
+  ['Scraping and washing', 'Sticklac scraped from the host trees is washed free of twig, insect bodies and lac dye, then sieved and dried into seedlac.'],
+  ['Making shellac', 'Seedlac is turned into shellac by the heat process, by hot solvent or by bleaching. The solvent route gives the de-waxed and decolourised grades.'],
+  ['Grading and flaking', 'It is graded by colour index and hot-alcohol insolubles, flaked or ground, and tested against IS 15 or IS 16 before the SHEFEXIL quality certificate is issued.'],
+  MAKING[3],
+];
+const MAKING_PAPAIN = [
+  ['Scoring and collecting latex', 'Green papayas are scored on the tree and the latex is collected in trays, within hours, so that the enzyme keeps its activity.'],
+  ['Drying', 'The latex is dried at low temperature into crude papain, or spray-dried on the agreed carrier.'],
+  ['Setting the activity', 'Lots are blended and tested to the enzyme activity you order, then sealed and kept cool.'],
+  MAKING[3],
+];
+const MAKING_OWN = { 'guar-gum': MAKING_GUAR, 'seedlac-shellac': MAKING_LAC, papain: MAKING_PAPAIN };
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
 const FIRST_STEP = {
@@ -97,6 +141,10 @@ const FIRST_STEP = {
   'green-tea-leaves': ['Heating, rolling and drying', 'Plucked leaf is steamed or pan-heated the same day so that it stays green, then rolled, dried and sifted into leaf grades and tea-bag cut.'],
   'tamarind-kernel-powder': ['Roasting, hulling and milling', 'Tamarind seed is cleaned and roasted until the brown coat loosens. The coat is removed, and the white kernel is split and milled to 100, 200 or 300 mesh. De-oiled grades have most of the fat taken out.'],
   'tamarind-pulp-powder': ['Pulp to powder', 'Tamarind is soaked and strained free of seed, shell and fibre. The pulp is mixed with the agreed carrier, usually maltodextrin, and spray- or drum-dried into a free-flowing powder.'],
+  saffron: ['Picking and drying', 'Flowers are picked by hand at first light, the three red stigmas are separated the same day, and they are dried in shade or in a low-heat drier until the moisture is below the limit. Lots are then graded and sealed away from light.'],
+  'shilajit-resin': ['Purification', 'Raw exudate is dissolved in water, filtered free of rock and plant matter, and dried back to a resin at low temperature, or spray-dried into powder. Every lot is tested for fulvic acid and heavy metals.'],
+  triphala: ['Blending', 'Amla, haritaki and bibhitaki are milled from the rind only, with the stones removed, then blended in the ratio you order, sieved and tested as one lot.'],
+  'cassia-gum-powder': ['Seed to gum', 'Cassia tora seed is cleaned and dehulled, the endosperm is split away from husk and germ, and it is milled, sieved and purified so that anthraquinones stay below the feed limit.'],
   'flaxseed-powder': ['Cleaning and milling', 'Flax is cleaned and destoned, milled whole at a low temperature so that the oil does not heat, and sealed soon after milling.'],
   'cashew-kernels': ['Shelling, peeling and grading', 'Raw nuts are steamed, shelled and dried, and the thin skin is peeled off. Kernels are then graded by count, colour and breakage, and packed under vacuum or gas.'],
   'mustard-meal': OIL_STEP, 'cottonseed-meal': OIL_STEP, 'other-oilseed-meals': OIL_STEP,
@@ -115,11 +163,16 @@ const FIRST_STEP = {
   'rice-bran': ['Separated in milling', 'Bran comes off when brown rice is whitened. It is sold raw, or de-oiled after the oil is extracted.'],
 };
 function makingFor(p) {
+  if (MAKING_OWN[p.slug]) return MAKING_OWN[p.slug];
   if (FIRST_STEP[p.slug]) return [FIRST_STEP[p.slug], MAKING[3]];
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
   if (['roots-root-products', 'rhizomes', 'barks-woods', 'leaves-leaf-products', 'fruits-fruit-products'].includes(p.subcategory)) return MAKING_HERBS;
+  if (p.subcategory === 'seeds-seed-products') return MAKING_SEEDBOT;
+  if (p.subcategory === 'gums-botanical-resins') return MAKING_GUM;
+  if (p.subcategory === 'botanical-extracts' || p.slug === 'botanical-extracts') return MAKING_EXTRACT;
+  if (p.subcategory === 'henna-natural-dyes') return MAKING_HENNA;
   if (p.subcategory === 'groundnuts-other-oilseeds') return MAKING_GRAIN;
   if (['oilseeds', 'superfoods-functional-seeds'].includes(p.category) && !/powder|husk/.test(p.slug)) return MAKING_SEED;
   if (p.category === 'rice') return MAKING_RICE;

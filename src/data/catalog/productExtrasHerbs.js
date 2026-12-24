@@ -1,4 +1,5 @@
-// Extra write-up for roots, rhizomes, barks, leaves and fruits (full-site audit, batches 6 and 7, December 2026): how to recognise the right plant part
+// Extra write-up for roots, rhizomes, barks, leaves, fruits, seeds, gums, resins, extracts and dyes (full-site audit,
+// batches 6 to 8, December 2026): how to recognise the right plant part
 // and the questions buyers type into Google. Look, taste, smell and limits: The Ayurvedic Pharmacopoeia of India, Part I. Export
 // rules: DGFT ITC(HS) Schedule 2, chapters 12 and 44. No health, price or stock claims.
 const q = (question, answer) => ({ question, answer });
@@ -1209,6 +1210,648 @@ export const HERB_EXTRAS = {
       q('Is jamun seed powder the same as jamun powder?', 'Not always. Jamun powder may mean dried fruit pulp, which is purple and sweet-sour. Seed powder is brown and astringent. Check the plant part on the offer.'),
       q('Can I make blood-sugar claims for jamun seed powder?', 'Not without approval in your country. We sell it as a plant raw material with a test report and make no health claim.'),
       q('How should jamun seed powder be stored?', 'Sealed, cool and dry, at under 10% moisture. Milled seed goes stale sooner than whole seed, so order powder for near-term use.'),
+    ],
+  },
+  // ── Seeds and kernels (batch 8) ──
+  'mucuna-seeds': {
+    overview: [
+      'Kaunch beej is the seed of the velvet bean, a climbing legume grown across central and southern India. The seed is oval and flattened, 10–15 mm long, and comes in black, grey-brown, white and mottled types; buyers who extract L-DOPA usually ask for the black or grey-brown kind. The pod is covered in stinging hairs, so seed is threshed and cleaned before it is bagged. The Indian pharmacopoeia allows at most 1% foreign matter, 5% total ash and 1% acid-insoluble ash, and at least 3% fixed oil.',
+    ],
+    faqs: [
+      q('How much L-DOPA does kaunch seed contain?', 'Natural seed runs about 3–6% L-DOPA, and we ship against a minimum of 4% when you ask for it. Anything above that is an extract, not a seed. The figure moves with variety, soil and crop year, so test the lot you buy.'),
+      q('Which colour of mucuna seed should I order?', 'Black and grey-brown seed is the usual choice for extraction and for churna. White seed is sold mostly in India for traditional use. Tell us the colour and the L-DOPA figure you need and we quote against both.'),
+      q('Is Mucuna pruriens allowed in food supplements?', 'Not everywhere. Malaysia told makers to take Mucuna pruriens out of natural products and health supplements, with a deadline of 30 June 2026, because of the levodopa it contains. Other markets treat it as a herbal raw material. Check your own rules before you order.'),
+      q('Do the itching hairs come with the seed?', 'No. The hairs are on the pod, not the seed. Lots are threshed, winnowed and cleaned, so cleaned seed does not itch. Ask for a sample if your staff handle it by hand.'),
+      q('Can you supply kaunch beej powder?', 'Yes. We mill the deseeded kernel to 60–100 mesh. Whole seed keeps far longer, so order powder for near-term use.'),
+    ],
+  },
+  'malkangni-seeds': {
+    overview: [
+      'Malkangni, also called jyotishmati, is the seed of Celastrus paniculatus, a woody climber of the dry forests of central India. The seeds are small, angular and reddish brown, each wrapped in an orange-red aril, and they are very oily: the Indian pharmacopoeia asks for at least 45% fixed oil, with at most 2% foreign matter, 6% total ash and 1.5% acid-insoluble ash. Nearly all of the trade goes to oil pressing and to Ayurvedic preparations, not to food.',
+    ],
+    faqs: [
+      q('Is malkangni seed the same as jyotishmati?', 'Yes. Jyotishmati is the Sanskrit name for Celastrus paniculatus, and malkangni is the Hindi trade name. Both appear on invoices; we put the botanical name on every document.'),
+      q('Why is the oil content so high?', 'The seed is pressed for malkangni oil, so varieties and grades are chosen for oil. Lots below about 45% oil are usually old or badly dried, and they also smell rancid.'),
+      q('Should the aril be removed?', 'For oil pressing it does not matter. For powder and for display lots, ask for deseeded, cleaned seed without the orange coat, and we sieve it out.'),
+      q('Is malkangni seed edible?', 'It is used in Ayurvedic preparations after processing, not as a food seed. We supply it as a plant raw material with a test report and make no health claim.'),
+    ],
+  },
+  'nirmali-seeds': {
+    overview: [
+      'Nirmali, or kataka, is the seed of Strychnos potatorum, the clearing-nut tree of central and southern India. The seeds are round and flattened, 8–12 mm across, pale grey to fawn, with a silky surface and a horny inside. They are the traditional way of clearing muddy water: rubbing a seed round the inside of a pot makes the silt settle. The Indian pharmacopoeia sets unusually low limits, 2% total ash and 0.5% acid-insoluble ash, so clean, well-dried seed is easy to tell apart from a dirty lot.',
+    ],
+    faqs: [
+      q('Is nirmali the same plant as nux vomica?', 'No. Both are Strychnos species, but nux vomica is Strychnos nux-vomica, which contains strychnine and is a controlled poison in most countries. Nirmali is Strychnos potatorum and does not. Always put the botanical name on the order, because the Hindi names are close.'),
+      q('How is the clearing nut used?', 'The seed is rubbed on the inside of the water vessel, or ground and stirred in; the plant matter in it makes clay particles clump and settle. Research buyers and water-treatment projects are the usual customers.'),
+      q('What should I check on arrival?', 'Whole, unbroken seeds without insect holes, a pale grey colour rather than dark brown, and total ash under 2%. A dark, dull lot has usually been stored damp.'),
+      q('Do you supply nirmali powder?', 'Yes, milled to order. Whole seed keeps much better, so most buyers take seed and mill it themselves.'),
+    ],
+  },
+  'chironji-seeds': {
+    overview: [
+      'Chironji, or charoli, is the kernel inside the stone of Buchanania cochinchinensis, a forest tree of central India. The kernels are small, flat and lens-shaped, about 5 mm across, pale brown to cream, and taste faintly of almond. They are collected from the forest, the hard stone is cracked, and the kernels are graded by size and colour. Because they are oily, they go rancid faster than most nuts: we ship at under 6% moisture and advise cool storage. The Indian pharmacopoeia allows at most 2% foreign matter, 4% total ash and 0.5% acid-insoluble ash.',
+    ],
+    faqs: [
+      q('Why is chironji so expensive?', 'It is collected from forest trees, not farmed, and each stone holds one small kernel that has to be cracked out. Supply follows the forest crop, so prices move with the season. We quote against the lot we can actually ship.'),
+      q('How do I spot adulterated charoli?', 'The common substitute is a broken or shaved piece of another kernel. Real charoli is a flat lens, pale and uniform, with a soft almond smell. Ask for a counted sample: a fixed number of kernels per 10 g is the simplest check.'),
+      q('What grades are there?', 'Lots are sorted by size and by how many are broken. A premium grade is whole, uniform and pale, with under 5% broken kernels; cheaper grades carry more small and broken pieces, which suit grinding into sweets.'),
+      q('How long does chironji keep?', 'About 6–12 months sealed, cool and dry. The oil turns, and a rancid smell is the first sign. Buy to a schedule rather than holding stock.'),
+    ],
+  },
+  'ambrette-seeds': {
+    overview: [
+      'Ambrette, or musk mallow, is Abelmoschus moschatus, a relative of okra grown for its scented seed. The seeds are kidney-shaped, 3–4 mm long, grey-brown with fine ridged lines, and smell of musk when crushed. Perfumers buy them for ambrette seed oil and absolute; Ayurvedic makers buy them as lata kasturi. India gives the seed its own customs line, 1211 90 11. Oil yield depends on how long the seed has been stored, so perfumery buyers usually ask for the crop year.',
+    ],
+    faqs: [
+      q('What is ambrette seed used for?', 'Mostly perfumery: the seed is steam-distilled or extracted for a musk-like note used in fine fragrance. It is also used in Ayurvedic preparations and, in small amounts, as a flavouring. We supply the seed, not the oil.'),
+      q('Does the smell get stronger with storage?', 'Perfumers say the musk note develops as the seed ages, which is why crop year is asked for. We state the crop year on the offer and can hold older stock when it is available.'),
+      q('Is it the same as okra seed?', 'No, although the plants are close relatives. Ambrette is Abelmoschus moschatus; okra is Abelmoschus esculentus. Put the botanical name on the order.'),
+      q('What is lata kasturi?', 'The Ayurvedic name for the same seed, from the Sanskrit for musk. Invoices may carry either name; we add the botanical name so customs and your lab agree.'),
+    ],
+  },
+  'gymnema-seeds': {
+    overview: [
+      'These are the seeds of Gymnema sylvestre, the plant whose leaves are sold as gurmar. The seeds are flat, winged and brown, carried in a slender follicle, and they are bought mostly for nursery planting and for research, not for extraction: the gymnemic acids sit in the leaf. Lots are cleaned of wing and chaff and tested for germination when they are sold for sowing. For the active material, see our gurmar leaves and gymnema extract.',
+    ],
+    faqs: [
+      q('Do gymnema seeds contain gymnemic acids?', 'Not in any useful amount. The gymnemic acids are in the leaf. Buyers who want the actives should order gurmar leaves or a gymnema extract standardised to 25% or 75%.'),
+      q('Are the seeds viable for planting?', 'Fresh seed germinates well, and viability falls off within a year. We state the crop year and can have germination tested before shipment when the seed is for sowing.'),
+      q('How are the seeds cleaned?', 'The papery wing and the silky floss are winnowed off, and the seed is sieved and graded. Ask for deswinged seed if you plan to sow it with a machine.'),
+      q('Can you supply seed and leaf together?', 'Yes, on one order and in one container. Many nursery and extract buyers take leaf for production and a small lot of seed for their own planting.'),
+    ],
+  },
+  'cassia-tora-seeds': {
+    overview: [
+      'Cassia tora, now named Senna tora, is a wild legume that grows as a weed across India. Its seeds are small, rhomboid and glossy brown, and nearly all of the trade goes two ways: roasted as a coffee substitute and tea, or dehulled and milled into cassia gum. The gum is made from the endosperm, and the international food-additive monograph for it asks for raw material with less than 0.05% Senna occidentalis seed mixed in, because that species is the harmful one. We clean lots to that standard and state it on the certificate.',
+    ],
+    faqs: [
+      q('What is cassia gum made from?', 'The endosperm of cassia tora or cassia obtusifolia seed. The husk and germ are taken off, and the endosperm is milled into a galactomannan gum with a mannose-to-galactose ratio of about 5 to 1, sold as food additive INS 427.'),
+      q('Are the anthraquinones in cassia seed a problem?', 'In the raw seed, yes: it carries a high level. Purified semi-refined cassia gum has to come down to 0.5 mg/kg or less, and the European food authority judged only gum at that level safe for cats and dogs at up to 1.5% of the feed. Raw seed is sold for roasting and for gum processing, not as a feed ingredient.'),
+      q('Is roasted cassia tora the same as coffee?', 'No. Roasted and ground cassia tora seed is a caffeine-free coffee substitute, sold in Korea and Japan as a tea as well. It must be labelled for what it is.'),
+      q('How clean are the lots?', 'Machine-cleaned to at least 98% purity, with split and immature seed under 2%, and sorted so that Senna occidentalis stays under 0.05%. Send your own limit and we work to it.'),
+    ],
+  },
+  'red-gunja-seeds': {
+    overview: [
+      'Gunja, or rati, is the seed of Abrus precatorius: a bright scarlet bead with one black eye, about 6 mm long and remarkably even in weight, which is why jewellers once used it as a weight standard. The seeds are sold for crafts and jewellery, for display, and for Ayurvedic preparations made only after the traditional purification. The raw seed is toxic if it is chewed or swallowed, so it is never sold as food, and every pack carries that warning.',
+    ],
+    faqs: [
+      q('Are gunja seeds safe to handle?', 'Handling whole, unbroken seed is the normal trade practice; the danger is in chewing or swallowing a broken seed. Lots are supplied for craft, display and purified Ayurvedic use only, with a written warning, and never for food.'),
+      q('Can gunja seeds be imported into my country?', 'That depends on your own rules: some countries restrict Abrus precatorius seed and some restrict seed jewellery at the border. Check with your customs authority before you order, and tell us the use you will declare.'),
+      q('Why are they used as a weight?', 'The seeds are unusually uniform, about 0.12 g each, so Indian goldsmiths used the rati as a unit. Collectors and craft buyers still ask for seed sorted to one size.'),
+      q('Do you supply the black-and-white type?', 'Red with a black eye is the usual grade. White and black seed exist but are far rarer; tell us which you need and we say what can be sourced.'),
+    ],
+  },
+  'neem-seeds': {
+    overview: [
+      'Neem seed is collected from the fallen fruit of Azadirachta indica between May and July. The pulp is washed off, the seed is dried, and the kernel inside the shell carries the oil: about 35–45% of the kernel, with azadirachtin as the active that farm-input buyers test for. Lots are graded by kernel content and by how dry they are, because damp neem seed heats up and loses azadirachtin fast. The shell, the cake and the leaf all have their own customs lines, so say which part you want.',
+    ],
+    faqs: [
+      q('What is the azadirachtin content?', 'It varies widely with the crop and with how quickly the seed was dried, so we test it per lot rather than quote one figure. Buyers making farm inputs usually set a minimum in ppm on the contract.'),
+      q('Should I buy seed or kernel?', 'Kernel if you are pressing oil: it saves freight and gives a higher yield. Whole seed is cheaper and keeps better, and it suits buyers who decorticate themselves.'),
+      q('How fresh does neem seed need to be?', 'Very. Azadirachtin breaks down in heat and damp, so we ship new-crop seed at under 8% moisture and advise use within 6–9 months. Old seed presses to oil but tests low on the active.'),
+      q('Is neem seed for food use?', 'No. It is an oil seed for oil, cake and farm inputs. Neem leaf and leaf powder are the lines sold for herbal and cosmetic use.'),
+    ],
+  },
+  'karanj-seeds': {
+    overview: [
+      'Karanj, or pongamia, is Millettia pinnata, a hardy tree planted along roads, canals and field edges across India. The flat brown pod holds one kidney-shaped seed with 27–35% oil, which is pressed for karanja oil and biodiesel, and the cake is used as a farm input. The Indian pharmacopoeia allows at most 1% foreign matter, 3% total ash and only 0.1% acid-insoluble ash, so the seed must be clean of soil. It is not a food seed.',
+    ],
+    faqs: [
+      q('Is karanj the same as pongamia?', 'Yes. The botanical name has changed from Pongamia pinnata to Millettia pinnata, and both appear in trade papers. We put both on the documents so your lab and your customs broker agree.'),
+      q('What oil yield should I expect?', 'About 27–35% of the seed by weight, and more from decorticated kernel. The exact figure depends on the tree, the crop and how dry the seed is, so we state it per lot.'),
+      q('What is the cake used for?', 'Karanja cake is used as an organic soil amendment and a pest deterrent. It is not a feed ingredient, because of the karanjin it contains.'),
+      q('Do you supply seed or kernel?', 'Both. Kernel saves freight for oil millers; whole seed stores better and costs less. Tell us your press and we advise which suits it.'),
+    ],
+  },
+  'mahua-seeds': {
+    overview: [
+      'Mahua seed comes from the fruit of Madhuca longifolia, a forest tree of central and eastern India that is central to tribal collection income. The fruit is gathered in summer, the pulp removed, and the seed dried; the kernel inside carries 35–45% fat, which is pressed into mahua or illipe butter for soaps, candles and, after refining, for food use in some markets. Lots are graded by kernel content, and damp seed moulds quickly, so new-crop material is shipped within the season.',
+    ],
+    faqs: [
+      q('Is mahua fat edible?', 'In India refined mahua fat has food uses, and elsewhere it is mostly a soap, candle and cosmetic fat. We supply the seed and the kernel; what the fat may be used for is set by the rules of your own market.'),
+      q('What is the difference between mahua seed and mahua flower?', 'They are different goods with different customs lines. The dried flower is a sugar-rich product used for food and distilling; the seed is an oil seed. Say which you want on the enquiry.'),
+      q('How is the kernel content checked?', 'By cracking a counted sample and weighing the kernels. Good lots give at least 70% kernel. Low kernel content usually means immature or insect-damaged fruit.'),
+      q('How long will mahua seed keep?', 'About 6–9 months in cool, dry storage. The fat turns and the seed moulds if the moisture goes above about 9%, so it is bought close to the crop.'),
+    ],
+  },
+  'sal-seeds': {
+    overview: [
+      'Sal seed is the winged fruit of Shorea robusta, the main timber tree of the forests of central and eastern India, and it is collected by forest communities in May and June. The kernel holds 15–20% of a hard fat, sal fat, which is one of the permitted cocoa-butter equivalents in several markets, and the de-oiled cake has its own Indian customs line. Lots are dewinged, dried and graded; wet seed heats in the bag and the fat turns, so drying in the first days decides the quality.',
+    ],
+    faqs: [
+      q('What is sal fat used for?', 'Mainly as a cocoa-butter equivalent in chocolate and confectionery where local rules allow it, and in cosmetics. We supply the seed and kernel; the refined fat is made by the crushers.'),
+      q('How is sal seed graded?', 'By kernel content, moisture and how much wing and shell is left. Buyers usually set a minimum fat figure on the kernel and a maximum moisture on the seed.'),
+      q('Is sal seed collected from the wild?', 'Yes. It is minor forest produce, gathered by village collectors and bought through the state collection agencies. We buy through those channels and can show where a lot came from.'),
+      q('Do you supply sal de-oiled cake?', 'That is a separate feed and fertiliser line with its own customs code. Ask for it by name and we quote it alongside the seed.'),
+    ],
+  },
+  'kusum-seeds': {
+    overview: [
+      'Kusum, Schleichera oleosa, is the lac-host tree whose seed is also pressed for macassar or kusum oil. The fruit is collected in summer, the pulp removed, and the kernel dried; it carries roughly 30–40% oil, used for hair oil, soap and lamp oil, and the cake goes to farm use. The same tree carries the kusmi lac crop, which is why the best seedlac grades are named after it. Kusum seed is a forest-collected item, so supply follows the season.',
+    ],
+    faqs: [
+      q('What is kusum oil used for?', 'Hair oil, soap and lighting, and in some places as a lubricant. It is also known as macassar oil. We supply the seed and kernel; pressing is done by the oil mills.'),
+      q('Is kusum seed connected to shellac?', 'Yes, through the tree. Kusmi lac, the best seedlac grade, is grown on kusum trees; Golden Kusmi seedlac takes its name from them. The seed and the lac are separate crops from the same forest.'),
+      q('How much kernel is in the seed?', 'Roughly half by weight, depending on the crop. We crack and weigh a counted sample before the offer and state the figure on it.'),
+      q('Is kusum seed for food?', 'No. It is an oil seed for technical and cosmetic oils, not a food item.'),
+    ],
+  },
+  'undi-seeds': {
+    overview: [
+      'Undi, also called punnai or tamanu, is the seed of Calophyllum inophyllum, a coastal tree of western and southern India. The round fruit is gathered under the tree, dried for weeks until the kernel shrinks away from the shell, and cracked; the kernel holds 50–65% of a thick green oil that cosmetic makers know as tamanu. Drying is the whole of the quality: kernels dried slowly in shade give the dark green oil buyers expect, while fresh or sun-blasted kernels give a pale, thin oil.',
+    ],
+    faqs: [
+      q('Is undi the same as tamanu?', 'Yes. Tamanu is the Polynesian name, undi and punnai the Indian ones, and the plant is Calophyllum inophyllum in every case. We put the botanical name on the documents.'),
+      q('Why does the drying method matter?', 'Slow shade drying for several weeks is what develops the dark green, resinous oil used in skin care. Kernels that are pressed too fresh give a pale oil with a different profile, and cosmetic buyers reject them.'),
+      q('What oil content should I expect?', 'Between 50% and 65% of the kernel, which is high for any seed. The figure depends on how far the kernel has dried, so we state moisture and oil per lot.'),
+      q('Is the oil edible?', 'No. Tamanu oil is a cosmetic and traditional topical oil, not a food oil. The seed is sold for pressing on that basis.'),
+    ],
+  },
+  // ── Gums, resins and lac (batch 8) ──
+  'guggul-resin': {
+    overview: [
+      'Guggul is the oleo-gum-resin tapped from Commiphora wightii, a thorny desert shrub of Gujarat and Rajasthan. The resin comes out as pale yellow to brown nodules that soften in the hand and smell balsamic. The Indian pharmacopoeia allows up to 4% foreign matter, 5% total ash and 1% acid-insoluble ash, and asks for at least 1% volatile oil, 27% alcohol-soluble and 53% water-soluble extractive. The species is now listed in CITES Appendix II, which changes the paperwork for every shipment.',
+    ],
+    faqs: [
+      q('Does guggul need a CITES permit?', 'Yes, since 5 March 2026. Commiphora wightii was added to CITES Appendix II at the 2025 conference with annotation 19, which covers the resin, its extracts and the powder. Finished products packaged and ready for retail sale, such as tablets, capsules, cosmetics and incense sticks, are outside the listing. We ship only with an export permit and proof of a legal source, so quote and delivery dates follow the permit.'),
+      q('Why is guggul so scarce?', 'The plant is slow growing and has been over-tapped; the conservation assessment lists it as critically endangered, which is what led to the CITES listing. Supply now comes from documented plantings and managed tapping, and it is limited.'),
+      q('What is the difference between guggul and gum guggul extract?', 'The resin is the raw exudate. Guggul extract is concentrated, usually standardised to guggulsterones. Both are inside the CITES annotation, so both need the permit; only finished retail packs are exempt.'),
+      q('Is salai guggul the same thing?', 'No. Salai guggul is the resin of Boswellia serrata, a different tree, sold as Indian frankincense. The Hindi names are close, so we put the botanical name on every document.'),
+      q('How should guggul be stored?', 'Cool and sealed. The resin softens and sticks together in heat, and the volatile oil escapes in open air. We pack it in lined drums and advise storage under 25 °C.'),
+    ],
+  },
+  'boswellia-resin': {
+    overview: [
+      'Salai guggul is the resin of Boswellia serrata, tapped from trees in the dry forests of Madhya Pradesh, Chhattisgarh and Odisha. It dries into pale yellow to amber tears that smell of pine and lemon and burn with a clean smoke. The Indian pharmacopoeia allows up to 5% foreign matter, 10% total ash and 8% acid-insoluble ash, and asks for at least 45% alcohol-soluble extractive. Grading is by size and colour: big, pale, clean tears go to incense and to extraction, while the smaller and darker siftings go to powder.',
+    ],
+    faqs: [
+      q('Is Indian frankincense the same as Arabian frankincense?', 'No. Indian frankincense is Boswellia serrata; the Arabian and African kinds are Boswellia sacra, carterii and papyrifera. The resins smell different and the boswellic acid profiles differ. We supply Boswellia serrata and name it on the certificate.'),
+      q('What boswellic acid content can you quote?', 'The raw resin is not sold to a percentage; it is tested on request, and buyers who need a figure order a standardised extract at 65% or 85% boswellic acids. We can supply both from the same lot of resin.'),
+      q('Why is acid-insoluble ash allowed up to 8%?', 'Because the resin is scraped off bark and dries with sand and bark in it. Hand sorting takes most of it out, and the pharmacopoeia limit reflects what a clean, honest lot still carries.'),
+      q('Which grade goes into incense?', 'The larger, paler tears. Extract makers often prefer the mid grades, which cost less and dissolve just as well. Send a photograph of the grade you buy now and we match it.'),
+      q('Is boswellia resin collected from the wild?', 'Yes, by tapping trees in state forests through the collection agencies. We buy through those channels and can show the chain for a lot.'),
+    ],
+  },
+  'gum-arabic': {
+    overview: [
+      'Gum arabic is the dried exudate of Senegalia senegal, and in the seyal grade of Vachellia seyal, tapped from trees in the African gum belt and cleaned and graded in India for export. The international food-additive monograph, INS 414, sets the limits buyers test against: loss on drying at most 15% for granular gum and 10% for spray-dried, total ash at most 4%, acid-insoluble ash at most 0.5%, acid-insoluble matter at most 1%, lead at most 2 mg/kg, and Salmonella and E. coli negative. It is fully water soluble, which is what sets it apart from the other gums.',
+    ],
+    faqs: [
+      q('Where does your gum arabic come from?', 'The trees grow in the African gum belt, so the raw gum is imported; cleaning, sorting, kibbling and spray drying are done in India. We state the country of origin on every offer and on the certificate of origin, and we do not describe the gum as Indian-grown.'),
+      q('What is the difference between hashab and talha gum?', 'Hashab is Senegalia senegal, the premium grade: paler, better in emulsions and higher in viscosity. Talha or seyal gum is Vachellia seyal, darker and cheaper, used where emulsifying power matters less. Both are allowed under INS 414; say which you need.'),
+      q('Granular, kibbled or spray-dried?', 'Granular and kibbled gum costs less and suits buyers who dissolve it themselves. Spray-dried powder dissolves instantly, carries a tighter moisture limit at 10%, and suits beverage and encapsulation lines.'),
+      q('Do you test for microbiology?', 'Yes. The monograph asks for Salmonella negative in 25 g and E. coli negative in 1 g, and we ship a certificate of analysis showing both for every lot.'),
+      q('Is gum arabic a fibre?', 'It is a soluble dietary fibre as well as an additive, and many markets allow a fibre declaration. The claim you may make is set by your own labelling rules, not by us.'),
+    ],
+  },
+  'tragacanth-gum': {
+    overview: [
+      'Gum tragacanth is the exudate of Astragalus species, shrubs of the dry highlands of Iran and Turkey, so the raw gum is imported and graded in India. It comes as curved white ribbons, flakes or powder and swells in water into a stiff paste rather than dissolving. The food-additive monograph INS 413 allows loss on drying up to 16%, sulphated ash up to 4%, acid-insoluble ash up to 0.5% and acid-insoluble matter up to 2%. Ribbon grades are sorted by whiteness, and the whitest fetch the most.',
+    ],
+    faqs: [
+      q('Is tragacanth grown in India?', 'No. The Astragalus shrubs that yield it grow in Iran, Turkey and nearby highlands, so the gum is imported, then cleaned, sorted and milled in India. We state the origin on the documents.'),
+      q('What is the difference between ribbon and flake tragacanth?', 'Ribbon is the gum as it dried on the plant, in curved strips, graded by whiteness; it is the grade confectioners and artists ask for. Flake is broken and less uniform and costs less. Powder is milled from either.'),
+      q('Why is tragacanth used instead of gum arabic?', 'It thickens and suspends at very low doses and holds an acid mixture, which gum arabic does not. Sugar paste, artist pigments, pharmaceutical suspensions and leather dressing are the usual uses.'),
+      q('How much does it swell?', 'It takes up many times its weight in water into a gel-like paste rather than a solution. Viscosity depends on grade, concentration and standing time, so send your target and we match a grade to it.'),
+    ],
+  },
+  'karaya-gum': {
+    overview: [
+      'Gum karaya, also called Indian tragacanth, is tapped from Sterculia urens, a soft-wooded tree of the dry forests of Andhra Pradesh, Telangana, Madhya Pradesh and Gujarat. It dries into irregular, pale to pinkish tears with a faint vinegar smell: the gum carries acetyl groups, and the food-additive monograph INS 416 asks for at least 14% volatile acid as acetic acid, with loss on drying up to 20%, total ash up to 8%, acid-insoluble ash up to 1% and acid-insoluble matter up to 3%. Indian export policy requires registration with SHEFEXIL or TRIFED before shipment.',
+    ],
+    faqs: [
+      q('Why does karaya gum smell of vinegar?', 'Because it is an acetylated gum: it slowly releases acetic acid. A faint vinegar smell is normal and is in fact part of the identity test. A strong, sour smell means the gum has been stored damp.'),
+      q('Does karaya gum need an export registration?', 'Yes. Gum karaya under Indian customs line 1301 90 16 is free to export but only after registration with TRIFED or the Shellac and Forest Products Export Promotion Council. We hold the registration and the paperwork goes with the shipment.'),
+      q('What is karaya gum used for?', 'Ostomy and wound-care adhesives, denture fixatives, bulk laxatives, and as a thickener and stabiliser in food. The pharmaceutical grades carry tighter microbiology than the food ones.'),
+      q('How is it graded?', 'By colour and by how much bark and sand it carries. The palest, cleanest tears go to pharmaceutical use; darker lots are milled for industrial thickening. Send your spec and we quote the grade that meets it.'),
+      q('Is karaya the same as tragacanth?', 'No, although it is called Indian tragacanth. Karaya is Sterculia urens from India; tragacanth is Astragalus from Iran and Turkey. They have different customs lines, 1301 90 16 and 1301 90 17.'),
+    ],
+  },
+  'myrrh-resin': {
+    overview: [
+      'Myrrh is the oleo-gum-resin of Commiphora myrrha, from the dry country of the Horn of Africa and Arabia; the raw resin is imported and cleaned and graded in India. It comes as reddish-brown, waxy tears that are bitter to taste and smell warm and balsamic. Buyers grade it by colour, by how much bark and sand it carries and by the volatile oil, which is tested on request. Most of the trade goes to incense, perfumery, oral-care preparations and Unani and Ayurvedic makers.',
+    ],
+    faqs: [
+      q('Is myrrh produced in India?', 'No. The Commiphora myrrha trees grow in Somalia, Ethiopia and Arabia, so the resin is imported and then cleaned, sorted and milled here. The origin is on the certificate of origin and on the offer.'),
+      q('What is the difference between myrrh and guggul?', 'Both are Commiphora resins, but guggul is Commiphora wightii from India and is now CITES-listed, while myrrh is Commiphora myrrha from Africa and is not. The names and even the look are close, so the botanical name goes on every document.'),
+      q('How is myrrh graded?', 'By tear size, colour and cleanliness. Large, clean, reddish tears go to perfumery and incense; siftings and dust go to powder and extraction. Send a sample of the grade you use and we match it.'),
+      q('Do you supply myrrh powder?', 'Yes, milled to order. Powder loses volatile oil faster than tears, so we mill close to shipment and pack in lined drums.'),
+    ],
+  },
+  'dammar-resin': {
+    overview: [
+      'Dammar is the resin of Shorea and other trees of the Dipterocarpaceae, collected in India and South-East Asia. It comes as brittle, water-white to pale yellow lumps that dissolve in turpentine and in other solvents but not in water. Painters use it for varnish, because it stays pale and can be removed again; it is also used in incense, in batik work, and as a glaze and a binder. Grading is by colour and clarity: the palest lumps, free of bark and dust, are the varnish grades.',
+    ],
+    faqs: [
+      q('Which dammar grade do picture restorers buy?', 'The palest, clearest lumps, picked by hand and free of bark, usually sold as dammar batu. Darker and cloudier lots make a yellow varnish and go to industrial uses. Tell us the use and we sort to it.'),
+      q('Is dammar soluble in water?', 'No. It dissolves in turpentine, white spirit and similar solvents, not in water. That is what separates it from the water-soluble gums such as arabic and karaya.'),
+      q('How should dammar be stored?', 'Cool and dry, out of sunlight. Warm storage makes the lumps cake together and slowly yellows them, which matters for varnish buyers.'),
+      q('Do you supply powdered dammar?', 'Yes. Powder dissolves faster but picks up moisture and cakes, so it is milled to order and packed in lined drums.'),
+    ],
+  },
+  'benzoin-resin': {
+    overview: [
+      'Benzoin, or loban, is the balsamic resin of Styrax trees: Styrax benzoin gives Sumatra benzoin and Styrax tonkinensis gives Siam benzoin. The raw resin is imported and cleaned and graded in India. Sumatra benzoin comes as grey-brown blocks with milky tears set in them and smells of cinnamon and vanilla; Siam benzoin comes as separate pale tears and is sweeter. Both go to incense, perfumery, and compound tinctures. Buyers specify the type by name, because the two are not interchangeable in a fragrance.',
+    ],
+    faqs: [
+      q('Siam or Sumatra benzoin: which do I need?', 'Siam benzoin, from Styrax tonkinensis, is sweeter and vanilla-like and is the usual perfumery choice. Sumatra benzoin, from Styrax benzoin, is more cinnamic and is used in incense, loban and tinctures. Say which on the order, because they price differently.'),
+      q('Is benzoin produced in India?', 'No. The trees grow in Sumatra, Laos, Thailand and Vietnam, so the resin is imported and then cleaned and graded here. The origin is stated on the documents.'),
+      q('What is loban?', 'The Indian name for benzoin burned as incense, usually the Sumatra type in block or piece form. Some sellers also call frankincense loban, so we always add the botanical name.'),
+      q('Does benzoin cause skin reactions?', 'Benzoin and compound benzoin tincture are known contact allergens for some people, and the EU fragrance rules require certain benzoin extracts to be declared on a cosmetic label. Check your own cosmetic rules before formulating.'),
+    ],
+  },
+  'seedlac-shellac': {
+    overview: [
+      'Lac is the resin secreted by the insect Kerria lacca on host trees, mostly in Jharkhand, Chhattisgarh and West Bengal. Sticklac scraped from the branches is washed and sieved into seedlac, and seedlac is made into shellac by heat, by hot solvent or by bleaching. The Indian standards set the grades: IS 15 names seedlac Special or Golden Kusmi, A, B, C and D, with hot-alcohol insolubles from 2% to 5%; IS 16 Part 2 names four shellac types with insolubles from 0.2% to 0.6%, colour index limits by grade, no rosin and no orpiment. Export needs a SHEFEXIL registration and quality certificate.',
+    ],
+    faqs: [
+      q('What is the difference between seedlac and shellac?', 'Seedlac is the washed, sieved granule, still carrying wax and some colour. Shellac is seedlac refined by heat, by hot solvent or by bleaching into flakes or powder, with far less insoluble matter. De-waxed and decolourised grades come only from the solvent route.'),
+      q('Which grade is food grade?', 'De-waxed, bleached grades are the ones used for confectionery and tablet coating, sold as additive INS 904. Ask for the grade by its IS 16 type and we send the matching certificate.'),
+      q('Does lac export need a certificate?', 'Yes. Indian export policy lists shellac and all forms of lac as free to export only after registration with TRIFED or the Shellac and Forest Products Export Promotion Council, and with a quality certificate from that council. Both go with the shipment.'),
+      q('What is kusmi lac?', 'Lac grown on kusum trees, which gives the palest and best seedlac; the top grade is called Golden Kusmi. Bysacki lac, grown on other hosts, is darker and cheaper. The grade names on the contract follow IS 15.'),
+      q('How long does shellac keep?', 'Seedlac keeps about a year and shellac about one to two years, because both slowly polymerise and then stop dissolving properly. We ship fresh lots and date them, and advise cool storage.'),
+    ],
+  },
+  'gum-ghatti': {
+    overview: [
+      'Gum ghatti, known in the additive lists as Indian gum, is the exudate of Anogeissus latifolia, a common forest tree of central and southern India. It dries into rounded, pale to amber tears and gives a cloudy solution with a strong emulsifying power that rivals gum arabic at lower dose. The food-additive monograph INS 220 allows loss on drying up to 14%, total ash up to 6% and acid-insoluble ash up to 1.75%. It is used for beverage emulsions, waxes and as a binder.',
+    ],
+    faqs: [
+      q('How does gum ghatti compare with gum arabic?', 'It emulsifies strongly at a lower dose, which is why beverage makers use it, but it gives a cloudier solution and a more variable viscosity. Many buyers blend the two. Send your application and we suggest the grade.'),
+      q('Is gum ghatti Indian?', 'Yes. Anogeissus latifolia grows across the Indian forests, and the additive lists call it Indian gum for that reason. It is tapped and collected locally, then cleaned and graded.'),
+      q('Does it have an ADI?', 'The joint food additive committee did not allocate a numerical acceptable daily intake for gum ghatti, which it does for gums it considers of no toxicological concern at use levels. Follow your own market rules for permitted foods and levels.'),
+      q('What forms do you supply?', 'Tears for buyers who dissolve and filter themselves, and milled powder in the mesh you order. Powder picks up moisture, so it is packed in lined drums.'),
+    ],
+  },
+  // ── Botanical extracts (batch 8) ──
+  'ashwagandha-extract': {
+    overview: [
+      'Ashwagandha extract is made from the dried root of Withania somnifera, extracted with water or with a water and ethanol mixture, concentrated and dried on a carrier. Grades are sold by withanolide content measured by HPLC, usually 1.5%, 2.5% or 5%, and water-only extracts are chosen by buyers who want no solvent declaration. Since April 2026 India allows only root and root extract in health supplements and nutraceuticals, so every lot we ship is root-based and says so on the certificate.',
+    ],
+    faqs: [
+      q('Is your ashwagandha extract made from root or from leaf?', 'Root only. The Indian food authority and the Ministry of Ayush told makers in April 2026 to use root and root extract in health supplements, nutraceuticals and foods for special dietary use. An identity test can confirm that no leaf or stem went in.'),
+      q('Which withanolide level should I order?', 'Match it to your label. 2.5% withanolides by HPLC is the common supplement grade; 5% is used where the serving is small. If your label makes no withanolide claim, a 1.5% or a ratio extract costs less.'),
+      q('Is ashwagandha allowed in every market?', 'No. Denmark does not allow it in food supplements, and some other countries set a maximum daily amount. The Netherlands withdrew a draft restriction in December 2026. Check with your own authority before you order.'),
+      q('Water extract or hydro-alcoholic?', 'Water extraction keeps the profile closer to the traditional decoction and avoids a solvent declaration. A water and ethanol mixture pulls more withanolides, so higher percentages usually come that way. The solvent used is written on the certificate of analysis.'),
+      q('Can you supply a standardised extract and the root powder together?', 'Yes, on one order. Many makers use powder in a churna line and extract in capsules, and a single container can carry both.'),
+    ],
+  },
+  'gymnema-extract': {
+    overview: [
+      'Gymnema extract is made from the leaf of Gymnema sylvestre, the plant called gurmar, which means sugar destroyer because chewing the leaf dulls the taste of sweetness for a while. Extracts are sold at 25% and 75% gymnemic acids, measured gravimetrically, and India gives gymnema extract its own customs line, 1302 19 17. Supplement and tablet makers are the main buyers, and most specify the assay method as well as the figure, because gravimetric and HPLC results are not the same.',
+    ],
+    faqs: [
+      q('25% or 75% gymnemic acids?', '25% is the usual choice for capsules and tea blends, 75% where a small serving must carry the claim. The price difference is large, so match the grade to the label rather than buying the highest figure.'),
+      q('How are gymnemic acids measured?', 'Usually by a gravimetric method, which is what the trade figures are based on. HPLC against a reference standard gives a different, lower number. Put the method on your purchase specification and we test it that way.'),
+      q('Is the extract made from leaf or seed?', 'Leaf. The actives sit in the leaf; the seed carries almost none. We state the plant part on the certificate.'),
+      q('Does gymnema extract taste bitter?', 'Yes, and it blocks the taste of sweetness for about half an hour after it touches the tongue. Tablet and capsule makers avoid the effect; chewable products use it on purpose.'),
+    ],
+  },
+  'bacopa-extract': {
+    overview: [
+      'Bacopa extract is made from the whole herb of Bacopa monnieri, a small creeping plant of wet ground, sold at 20% or 50% bacosides by HPLC. The name brahmi is used in India for both Bacopa monnieri and Centella asiatica, which are different plants, so the botanical name and the plant part go on every certificate. Buyers also set limits for lead, arsenic, cadmium and mercury, because the plant grows in wet soil and takes up what is in it.',
+    ],
+    faqs: [
+      q('Is bacopa the same as gotu kola?', 'No. Bacopa monnieri and Centella asiatica are both called brahmi in parts of India, but they are different plants with different markers: bacosides in bacopa, asiaticosides in gotu kola. We name the botanical on every document.'),
+      q('Which bacoside level should I buy?', '20% bacosides is the common supplement grade; 50% is used in small-serving formats. State the HPLC method, because the figure depends on which bacosides are counted.'),
+      q('Why are heavy metals a concern for bacopa?', 'The plant grows in marshy ground and can take up metals from the soil and water. Every lot is tested for lead, arsenic, cadmium and mercury, and we can work to a tighter limit if your market needs one.'),
+      q('Can you supply bacopa herb as well as extract?', 'Yes. Brahmi herb and brahmi powder are separate lines, and they can ship with the extract in one container.'),
+    ],
+  },
+  'andrographis-extract': {
+    overview: [
+      'Andrographis extract comes from the aerial parts of Andrographis paniculata, the plant called kalmegh or king of bitters, extracted with ethanol and standardised to andrographolides at 10% or 30% by HPLC. The herb is intensely bitter, and the extract keeps that taste, so most of it goes into capsules and tablets rather than drinks. Leaf carries more of the marker than stem, so the leaf share of the raw material changes the yield and the price.',
+    ],
+    faqs: [
+      q('10% or 30% andrographolides?', '10% suits capsules and traditional-use products; 30% is used where a small serving carries the claim. Both are tested by HPLC; put the method on the specification.'),
+      q('Does the leaf-to-stem ratio matter?', 'Yes. Andrographolides concentrate in the leaf, so a raw material with more leaf gives a better yield. We state the plant part, and the leaf share where a buyer asks for it.'),
+      q('Can andrographis extract be used in drinks?', 'It can, but it is extremely bitter and needs masking. Most buyers use capsules, tablets or coated granules.'),
+      q('Is kalmegh herb available as well?', 'Yes, as cut herb and as powder. Extract makers often take herb for their own processing; we quote both.'),
+    ],
+  },
+  'fenugreek-extract': {
+    overview: [
+      'Fenugreek extract is made from the seed of Trigonella foenum-graecum and is sold mainly on saponin content, commonly 50%, with 4-hydroxyisoleucine tested on request. India is the largest grower of fenugreek, and most Indian extract comes from Rajasthan and Madhya Pradesh seed. Debittered and galactomannan-fibre grades are separate products from the saponin extract, so buyers should say which of the three they mean.',
+    ],
+    faqs: [
+      q('Saponins, 4-hydroxyisoleucine or fibre: which fenugreek extract do I need?', 'Three different products. Saponin extracts, usually 50%, are the general supplement grade. 4-hydroxyisoleucine grades are bought by makers who name that compound. Galactomannan fibre grades are sold on fibre content, not on saponins. Tell us the claim on your label.'),
+      q('Does the extract smell of fenugreek?', 'Yes, strongly; the smell comes through into capsules and can carry into sweat. Debittered and deodorised grades reduce it, at a cost. Ask for a sample before you commit.'),
+      q('Is fenugreek extract allergenic?', 'Fenugreek is a legume, and some markets treat it as an allergen that must be declared or warn of cross-reaction with peanut and chickpea. Follow your own labelling rules.'),
+      q('Can you supply fenugreek seed and powder too?', 'Yes. Whole seed, powder and kasuri methi leaf are separate lines on the same order.'),
+    ],
+  },
+  'garcinia-extract': {
+    overview: [
+      'Garcinia extract is made from the dried rind of Garcinia cambogia, now named Garcinia gummi-gutta, which grows in the Western Ghats. It is standardised to hydroxycitric acid at 50% to 60%, usually as a potassium or a calcium salt, and the salt form goes on the certificate because it changes how the powder behaves. Rules differ by market: France does not allow Garcinia cambogia in food supplements until 18 April 2027, and the European food authority is working on an opinion.',
+    ],
+    faqs: [
+      q('Can garcinia extract be sold in the European Union?', 'Not in France, where food supplements with Garcinia cambogia are banned until 18 April 2027. Elsewhere in the EU it is on the market while the European food authority finishes its opinion, which is expected in February 2027, after which the EU may restrict it. Ask your authority before you order.'),
+      q('Potassium or calcium salt?', 'Potassium salts dissolve better and are usual in drinks and capsules; calcium and mixed potassium-calcium salts are cheaper and flow better in tablets. The salt is named on the certificate of analysis.'),
+      q('What HCA level do you supply?', '50% to 60% hydroxycitric acid is the standard commercial range. Higher figures exist but are rarer and cost much more; send your specification and we say what can be sourced.'),
+      q('Is garcinia the same as kokum?', 'No, but they are relatives. Kokum is Garcinia indica, a culinary souring fruit, while garcinia cambogia is Garcinia gummi-gutta. We supply both and name the botanical on each.'),
+    ],
+  },
+  'forskolin-extract': {
+    overview: [
+      'Forskolin extract is made from the root of Coleus forskohlii, now named Plectranthus barbatus, grown mainly in Tamil Nadu, Karnataka and Gujarat. It is sold at 10% or 20% forskolin by HPLC. Only the root carries forskolin in any amount, so the plant part on the certificate matters, and so does the botanical name, because the plant is sold under both of its names and under the trade name coleus.',
+    ],
+    faqs: [
+      q('10% or 20% forskolin?', '10% is the common supplement grade and 20% is used where the serving is small. Both are measured by HPLC against a forskolin standard; state the method on your specification.'),
+      q('Is the extract from root or from leaf?', 'Root. Leaf and stem carry very little forskolin. We name the plant part on the certificate so your laboratory can match it.'),
+      q('Which botanical name goes on the documents?', 'Both: Coleus forskohlii and Plectranthus barbatus are the same plant, and different pharmacopoeias use different names. Putting both on the papers avoids questions at customs and in your own quality check.'),
+      q('Can you supply the dried root as well?', 'Yes, as cut root or powder. Extract makers often buy root for their own plant; we quote root and extract together.'),
+    ],
+  },
+  'senna-extract': {
+    overview: [
+      'Senna extract is made from the leaf or the pod of Senna alexandrina, grown mainly around Tirunelveli in Tamil Nadu, and standardised to sennosides, usually 20% by HPLC. India is the main source of senna for the world. The European Union has decided to ban food and food-supplement preparations from senna leaf and fruit that contain hydroxyanthracene derivatives, the group sennosides belong to, so EU buyers need to read the dates carefully before they order.',
+    ],
+    faqs: [
+      q('Can senna extract still be sold in the EU?', EU_SENNA),
+      q('Leaf or pod extract?', 'Both are used. Pod extract is usually gentler and is the choice for tea and consumer products; leaf extract is stronger and cheaper per unit of sennoside. The plant part is on the certificate.'),
+      q('Which sennoside level do you supply?', '20% sennosides by HPLC is the standard grade, and other levels are quoted on request. Put the method on the specification, because titrimetric and HPLC results differ.'),
+      q('Is senna a medicine or a food?', 'It depends on the country: some treat senna preparations as medicines, some as food supplements, and the EU is moving them out of food altogether. Tell us how you will register the product and we match the grade and papers.'),
+    ],
+  },
+  'moringa-extract': {
+    overview: [
+      'Moringa extract is made from the leaf of Moringa oleifera, usually by water extraction, and is sold as a ratio extract such as 10 to 1 rather than on a single marker compound. Tamil Nadu, Andhra Pradesh and Karnataka supply most of the leaf. Buyers who want a marker figure ask for total polyphenols or for isothiocyanates; buyers who want the whole leaf profile take moringa leaf powder instead, which costs far less.',
+    ],
+    faqs: [
+      q('Extract or leaf powder?', 'Leaf powder is the milled dried leaf and carries the whole profile, including the protein and the minerals. Extract is concentrated, water-soluble and far stronger per gram, with the fibre removed. Price per kilo is very different, so match it to the format.'),
+      q('What does a 10 to 1 ratio mean?', 'Ten kilos of dried leaf went into one kilo of extract. It is a process statement, not an assay, so if your label names a compound, order a marker-standardised grade instead.'),
+      q('Which marker can be tested?', 'Total polyphenols is the usual one, and isothiocyanates can be tested where a buyer needs them. Say which on the specification and we send the method with the quote.'),
+      q('Is moringa extract allowed as a food in the EU?', 'Moringa leaf has a history of food use in the EU and is widely sold; some other plant parts are treated as novel foods. Check the status of the exact plant part and preparation with your own authority.'),
+    ],
+  },
+  'aloe-vera-extract': {
+    overview: [
+      'Aloe extract is made from the leaf of Aloe barbadensis. Two very different products carry the name: decolourised inner-leaf gel powder, sold as a 200 to 1 concentrate with aloin under 0.1 ppm, and whole-leaf preparations that still carry the yellow latex and its anthraquinones. The European Union does not allow aloe leaf preparations containing hydroxyanthracene derivatives in food, so the aloin limit and the process are what decide whether a lot can be used.',
+    ],
+    faqs: [
+      q('Why does the aloin limit matter?', 'Aloin is the bitter yellow compound in the latex just under the skin. The EU has banned aloe leaf preparations with hydroxyanthracene derivatives in food, so food and supplement buyers take decolourised inner-gel material with aloin at or under 0.1 ppm. Cosmetic rules are separate.'),
+      q('What does 200 to 1 mean for aloe?', 'Two hundred parts of fresh gel went into one part of powder, because fresh aloe gel is mostly water. It is a concentration ratio, not an assay. Polysaccharide content can be tested where your label states one.'),
+      q('Inner gel or whole leaf?', 'Inner gel, decolourised, for food and supplements. Whole-leaf material carries the latex and is restricted in food in several markets; we do not supply it for those uses.'),
+      q('Can you supply aloe gel powder and the leaf?', 'Yes. Fresh aloe leaf is a separate, perishable line that we quote only where the route allows it; the dried gel powder and extract travel normally.'),
+    ],
+  },
+  papain: {
+    overview: [
+      'Papain is the protein-cutting enzyme from the latex of green papaya, Carica papaya. The fruit is scored on the tree, the latex is collected within hours and dried at low temperature, and the crude dried latex is either sold as it is or purified and spray-dried on a carrier to a stated enzyme activity, from about 100 to 1,200 tyrosine units per milligram. The Food Chemicals Codex monograph is the usual reference. Activity falls with heat and time, so papain is shipped fresh and kept cool.',
+    ],
+    faqs: [
+      q('How is papain activity measured?', 'In tyrosine units per milligram, or in other unit systems such as NFU or USP units, depending on the method. The numbers are not interchangeable, so put the unit and the method on your purchase specification.'),
+      q('Crude latex or spray-dried powder?', 'Crude dried latex is cheaper and is bought by processors who purify it themselves. Spray-dried powder on a carrier is standardised to activity, dissolves cleanly and is what food, brewing and pharmaceutical buyers use.'),
+      q('What is papain used for?', 'Meat tenderising, chill-proofing beer, leather bating, textile treatment, wound-care preparations and digestive supplements. Each use has its own activity and purity requirement.'),
+      q('How should papain be stored?', 'Cool, sealed and dry; refrigerated for the higher-activity grades. Activity drops with heat and humidity, so we ship fresh lots and state the manufacturing date.'),
+      q('Is papain an allergen?', 'It is a known occupational and food allergen for some people, and several markets require it to be declared on the label. Follow your own labelling rules and handle the powder with dust control.'),
+    ],
+  },
+  // ── Henna, natural dyes and specialty botanicals (batch 8) ──
+  'henna-leaves': {
+    overview: [
+      'Henna is Lawsonia inermis, a hardy shrub grown for its leaf around Sojat in Rajasthan, which supplies most of the world crop. The leaf is cut in the dry season and dried in the shade; shade and dry storage are what hold the lawsone, the orange dye in it. The Indian pharmacopoeia allows at most 2% foreign matter, 11% total ash and 3% acid-insoluble ash in the leaf, and the US colour-additive rule allows up to 10% of other plant material of the same species and no other species at all.',
+    ],
+    faqs: [
+      q('Why buy leaves instead of powder?', 'Whole leaf keeps its dye strength much longer than powder, so extractors, oil makers and buyers who mill their own prefer it. Powder is ready to use but begins to fade from the day it is milled.'),
+      q('Which crop is best?', 'The Sojat belt in Rajasthan is the main one, and buyers usually ask for new-crop leaf and the crop year on the documents. Leaf stored over a year dyes weaker.'),
+      q('How is lawsone tested?', 'By extraction and measurement against a lawsone standard. We ship against a minimum of 1.5% on the leaf and send the figure for the lot; the Indian powder standard asks for only 1.0%.'),
+      q('Is henna leaf allowed on skin?', 'In the United States the colour-additive rule allows henna for colouring hair only, not for the eye area and not on the skin, and an FDA import alert covers henna meant for skin use. Other markets differ. Check your own rules before you sell it for body art.'),
+    ],
+  },
+  'henna-powder': {
+    overview: [
+      'Sojat henna powder is milled from shade-dried Lawsonia inermis leaf and sieved to the fineness you order. The Indian standard IS 11142 sets the trade limits: at least 95% through a 250 micron sieve, moisture at most 10%, cold-water extract 25% to 32%, crude fibre 10% to 15%, mineral matter 8% to 12%, acid-insoluble ash 3% to 6%, extraneous sand at most 5%, no added dyes, and lawsone at least 1.0%. We supply at 1.5% lawsone and in 150 to 200 mesh, and seal every lot at once, because the dye fades in open air.',
+    ],
+    faqs: [
+      q('What lawsone content should henna powder have?', 'The Indian standard asks for at least 1.0%. Trade grades run 1.2% to 2.0%, and body-art powders go above 2.5%. We ship hair-colour powder at a minimum of 1.5% and state the figure per lot.'),
+      q('How can I tell if a henna powder has been adulterated?', 'Ask for the sand and silica figure, the acid-insoluble ash, and a test for extraneous dyes and for PPD. Cheap powders are cut with sand or with other green leaf, and dark, instant-staining powders usually carry a chemical dye. Our certificate shows all three.'),
+      q('What are the US rules for henna powder?', 'The colour-additive rule 21 CFR 73.2190 allows henna for colouring hair only. It sets moisture at most 10%, total ash at most 15%, acid-insoluble ash at most 5%, lead at most 20 ppm and arsenic at most 3 ppm, and the pack must say not to use it in the area of the eye or on cut or abraded scalp.'),
+      q('How long does henna powder keep?', 'About 12 to 24 months sealed and cool for hair colour, and less for body art, where the staining strength falls first. Buy to a schedule and keep the lot sealed until use.'),
+      q('Can you pack henna under our own brand?', 'Yes. We fill retail pouches, boxes and sachets to your artwork, with the warnings your market requires printed on the pack.'),
+    ],
+  },
+  'baq-henna-powder': {
+    overview: [
+      'Body art quality henna is the finest grade: Sojat leaf milled and sifted two or three times to 200 mesh or finer, so that the paste runs through a cone without blocking it, and tested for a high lawsone, at least 2.5%. It carries no metal salts, no synthetic dyes and no PPD, and the crop year is stated, because staining strength falls within months. In the United States the colour-additive rule allows henna on hair only, and an import alert covers henna meant for the skin.',
+    ],
+    faqs: [
+      q('What makes a henna powder body art quality?', 'Fineness and freshness. The powder is sifted two or three times to 200 mesh or finer so it does not clog a cone, the lawsone is high, and the lot is new crop and sealed. A gritty or stale powder stains weakly and drags on the skin.'),
+      q('Is black henna the same thing?', 'No, and we do not supply it. Black henna owes its colour to p-phenylenediamine, which is not permitted in products applied to the skin in the EU or the USA and causes severe reactions. Our powders are tested and declared free of PPD.'),
+      q('Can BAQ henna be sold in the United States?', 'The US colour-additive rule allows henna for hair only and there is an import alert for henna intended for skin use, so US buyers need to take their own advice on how they label and sell it. We state the position and ship what the paperwork allows.'),
+      q('How fresh is the powder you ship?', 'New crop, with the crop year and the milling date on the documents, and sealed in foil-lined packs. Body art buyers should use it within about a year.'),
+    ],
+  },
+  'neutral-henna': {
+    overview: [
+      'Neutral henna is not henna at all: it is the milled leaf of Senna italica, long traded as Cassia obovata. It carries no lawsone, so it does not change hair colour; it is used as a conditioning treatment and as a base in herbal hair packs, where it adds body without a stain. Powder is sifted to 150 to 200 mesh and tested for added dyes, because a product sold as neutral must not stain at all.',
+    ],
+    faqs: [
+      q('Does neutral henna colour hair?', 'No. It has no lawsone. Very fair hair can pick up a faint warm tint from the plant itself, but it does not dye. If you want colour, order henna powder or indigo.'),
+      q('Is cassia obovata the correct botanical name?', 'The accepted name is now Senna italica; Cassia obovata is the older name still used in the trade. We put both on the documents so your label and your customs papers agree.'),
+      q('What is it used for?', 'Conditioning treatments, herbal hair packs and as a bulking base in blends with henna, amla, shikakai and bhringraj, where the maker wants body and slip without changing the shade.'),
+      q('How do I check that it is really neutral?', 'Ask for the extraneous-dye test and a strand test on a white swatch. A powder that stains orange has henna in it; one that stains at once has a chemical dye.'),
+    ],
+  },
+  'indigo-powder': {
+    overview: [
+      'Indigo powder is the milled leaf of Indigofera tinctoria, grown in Tamil Nadu and Andhra Pradesh. Used after henna it turns the orange stain to brown or black, which is how plant-based hair colour works without PPD; dyers use the same leaf, fermented, for textile indigo. The Indian pharmacopoeia allows at most 2% foreign matter, 10% total ash and 2% acid-insoluble ash in the leaf. We sift to 150 to 200 mesh and test for added dyes.',
+    ],
+    faqs: [
+      q('How is indigo used for hair colour?', 'In two steps: henna first, then indigo, which converts the orange to brown or black. A one-step mix gives a weaker, browner result. The powder is fresh-mixed with warm water and used at once, because it loses strength quickly.'),
+      q('Is indigo powder the same as textile indigo?', 'Same plant, different product. Hair-colour indigo is simply milled dried leaf. Textile indigo is the pigment extracted from the leaf by fermentation and oxidation, which is a different customs line and a different specification.'),
+      q('Does indigo contain PPD?', 'Ours does not, and we test for it. Products sold as black henna or one-step black hair colour often do contain p-phenylenediamine, which is not permitted on the skin in the EU or the USA.'),
+      q('How long does indigo keep?', 'About two years sealed and cool, but the colour it gives weakens from the first year. Buy new crop and keep the pack sealed.'),
+    ],
+  },
+  'herbal-henna-hair-colour': {
+    overview: [
+      'Herbal hair colour is a blend: henna for the orange base, indigo for brown and black, and conditioning herbs such as amla, bhringraj, shikakai and neutral henna. Shades are built by the ratio, and the formula is yours. Every plant is named on the label, no p-phenylenediamine or metal salts are added, and we declare that in writing, because PPD is not allowed in products put on the skin in the EU or the USA and is the main reason herbal colours are tested at the border.',
+    ],
+    faqs: [
+      q('How are the shades made without chemicals?', 'By the ratio of henna to indigo, and by what else goes in. More henna gives red and copper, more indigo gives brown and black, and amla cools the tone down. We make a sample batch and a strand test before the first production run.'),
+      q('Will a herbal colour cover grey?', 'It coats and stains grey rather than lifting it, so the result on grey hair is warmer and lighter than on dark hair, and it builds over repeated use. We say this plainly rather than promise a single-application match.'),
+      q('Can you make our formula under our brand?', 'Yes. Send the formula or the shade targets, and we blend, sift, test and fill into your pouches, boxes or sachets with your artwork and your market warnings.'),
+      q('What must the label say?', 'That depends on the market. The EU requires the full ingredient list in INCI names and a list of plant extracts, and the USA has its own colour-additive wording for henna. We supply the ingredient data; your regulatory adviser sets the final wording.'),
+    ],
+  },
+  'henna-cones': {
+    overview: [
+      'Mehndi cones are rolled, ready-to-use paste for body art. Natural cones are made from sifted body-art henna, water, sugar and essential oil, with nothing else, and must be kept frozen, because fresh paste loses its staining power in days. Instant cones are made shelf stable and stain faster but less deeply. We supply both, with no p-phenylenediamine and no metal salts, and state which type each carton holds.',
+    ],
+    faqs: [
+      q('Natural or instant cones?', 'Natural cones give the deepest stain and the best colour over two days, but they must be frozen and used soon after thawing. Instant cones keep on a shelf and suit retail, with a lighter stain. Many shops carry both.'),
+      q('How should natural cones be shipped and stored?', 'Frozen, and kept frozen until sale. We pack in insulated cartons for reefer shipment, and we tell you plainly how long the paste holds its strength rather than printing a long shelf life on it.'),
+      q('Do your cones contain PPD?', 'No. We do not make or supply black henna. Every lot is declared free of p-phenylenediamine and of metal salts, and the pack says what is in it.'),
+      q('Can cones be made under our brand?', 'Yes. Your artwork on the cone and the carton, and your market warnings printed on both, with the fill weight you specify.'),
+    ],
+  },
+  'hair-care-herb-powders': {
+    overview: [
+      'Amla, reetha and shikakai are the three herbs of the traditional Indian hair wash: amla for the sour, tannin-rich fruit, reetha for its soapnut lather and shikakai for a milder foam. They are sold singly or blended to your ratio, milled to 80 to 150 mesh and sieved so the powder mixes without grit. All three are for external use, and they are often paired with henna, indigo and bhringraj in a private-label range.',
+    ],
+    faqs: [
+      q('What does each of the three herbs do in a hair wash?', 'Reetha, the soapnut, provides the lather, because its shells are rich in saponins. Shikakai gives a milder foam and is gentler on the scalp. Amla has no lather at all and is used for its tannins and its sour fruit character. A blend balances the three.'),
+      q('What is the usual blend ratio?', 'Equal parts is the common starting point, with more reetha where strong lather is wanted and more amla where it is not. There is no single correct ratio; tell us yours and we blend to it, or we send sample blends to try.'),
+      q('Can these powders be used on the skin?', 'They are sold for external hair and scalp use. Saponins sting the eyes, so packs carry that warning. Any other use is for your own formulator to assess.'),
+      q('Do you supply them separately as well?', 'Yes. Amla powder, reetha powder and shikakai powder each have their own page and can be ordered alone, blended, or packed under your brand.'),
+    ],
+  },
+  saffron: {
+    overview: [
+      'Saffron is the dried red stigma of Crocus sativus, picked by hand at first light and separated the same day. Kashmir saffron, from the Pampore karewas, is known for deep red threads and a high colouring strength. The Indian standard, FSSAI clause 2.9.17, sets the limits: moisture at most 12%, total ash at most 8%, acid-insoluble ash at most 1.5%, extraneous matter at most 1%, floral waste at most 10%, cold-water solubility at most 65%, crude fibre at most 6%, picrocrocin at least 30, safranal 20 to 50, colouring strength at least 80, and no added colour.',
+    ],
+    faqs: [
+      q('What does ISO 3632 category I mean?', 'It is the top grade of the international saffron standard, set by colouring strength measured at 440 nm. Category I asks for at least 190, and the third edition of the standard, published in July 2025, adds an extra class above it. We supply at a minimum of 190 and send the laboratory report.'),
+      q('How do I spot fake or stretched saffron?', 'Check the colouring strength, the floral-waste figure and the absence of added colour. Dyed threads release colour instantly in cold water; real saffron takes several minutes. Style and stamen pieces lower the strength and are limited by the standard. We state the floral-waste figure on every lot.'),
+      q('Kashmir or imported saffron?', 'Kashmir saffron is prized for colour and aroma and is scarce and expensive; Iranian saffron is the bulk of world supply. We say on the offer which origin a lot is and do not describe imported saffron as Kashmiri.'),
+      q('How should saffron be stored?', 'Sealed, cool and in the dark. Light and air take the colour and the aroma first. Properly stored, it holds for two to three years; we date every lot.'),
+      q('Do you supply saffron powder?', 'Yes, though threads are the safer buy, because powder is easy to adulterate. The Indian standard for powder is slightly tighter on moisture, at 10%. Where a buyer needs powder we mill from a tested lot of threads.'),
+    ],
+  },
+  'shilajit-resin': {
+    overview: [
+      'Shilajit is the dark exudate that seeps from rock in the high Himalaya, carrying humic and fulvic compounds from centuries of plant matter. Raw material is dissolved in water, filtered free of rock and plant debris and dried back to a resin at low temperature, or spray-dried into powder. Buyers test fulvic acid, usually at least 20%, and heavy metals, because the raw exudate comes out of rock and can carry lead, arsenic, cadmium and mercury. We state the source and the purification method on the certificate.',
+    ],
+    faqs: [
+      q('Why do heavy metals matter so much for shilajit?', 'Because the material comes out of rock, and unpurified shilajit has been found with high lead and arsenic. Every lot we ship is tested for lead, arsenic, cadmium and mercury against the limits of your market, and we do not supply raw, unpurified exudate.'),
+      q('Resin or powder?', 'Resin is the traditional form, sticky and sold in jars; powder is spray-dried, easier to capsule and to weigh. The fulvic figure can be the same in both. Choose by the format you fill.'),
+      q('How is fulvic acid measured?', 'By a colorimetric or gravimetric method, and the figures from different methods do not match. Put the method on your purchase specification; we test to it and send the report.'),
+      q('Is shilajit a food, a supplement or a medicine?', 'It depends on the market, and the customs line follows: 1302 19 90 as a plant extract, or 3004 90 11 when it is registered as an Ayurvedic medicine. Tell us how you will register it and we prepare the papers accordingly.'),
+    ],
+  },
+  triphala: {
+    overview: [
+      'Triphala is the classic Ayurvedic blend of three fruits in equal parts: amla, haritaki and bibhitaki. Quality turns on what goes in: the rind only, with the stones removed, each fruit milled separately and then blended, so the ratio is real and not a guess. We mill to 80 to 100 mesh, blend one to one to one unless you ask for another ratio, and test the blend as one lot for tannins, ash and microbiology. All three fruits are collected rather than farmed.',
+    ],
+    faqs: [
+      q('How do I know the ratio is right?', 'Only by how it is made. We mill amla, haritaki and bibhitaki separately, weigh them into the blender and record the batch, so the ratio on your certificate is the ratio in the bag. A blend made from mixed whole fruit cannot be checked afterwards.'),
+      q('Should the stones be removed?', 'Yes. Haritaki and bibhitaki have a hard stone that carries no value and raises the ash and the fibre. Good triphala is milled from rind only, and we state that on the certificate.'),
+      q('Can you blend a different ratio?', 'Yes. Equal parts is the classical formula, but some houses use more haritaki or more amla. Send your ratio and we blend to it and label it as yours.'),
+      q('What tannin level should triphala have?', 'We ship against a minimum of 15% tannins tested on request, which reflects the three fruits in equal parts. The figure moves with the crop and with how much amla the blend carries.'),
+    ],
+  },
+  'botanical-extracts': {
+    overview: [
+      'This page is the general line for standardised and ratio extracts of Indian herbs made to a buyer specification. A standardised extract is set to a stated percentage of a named marker, measured by a named method; a ratio extract states how much herb went into one part of extract and makes no marker claim. Every lot carries the plant part, the extraction solvent, the carrier, the marker figure, the residual solvents, the heavy metals and the microbiology. Where a herb has its own page, that page carries the detail.',
+    ],
+    faqs: [
+      q('Standardised or ratio extract: which should I buy?', 'Standardised, if your label names a compound and a percentage. A ratio extract such as 10 to 1 is a process statement, not an assay, and cannot support a marker claim. Standardised grades cost more and are tested against a reference standard.'),
+      q('Which extracts can you supply?', 'The herbs with their own pages here are the ones we hold specifications for, and beyond them we source to a written specification. Send the plant, plant part, marker, method and limits and we tell you what can be made and in what time.'),
+      q('What should a purchase specification include?', 'Plant and plant part, botanical name, marker and percentage with the test method, extraction solvent, carrier and its percentage, mesh and loss on drying, residual solvents, heavy metals, pesticide residues and microbiology. Those nine items settle almost every dispute before it starts.'),
+      q('Do you make the extracts yourselves?', 'Cleaning, sorting and milling are done at our own plants. Extraction is done at partner plants to our written specification, and the certificate of analysis names the lot and every test on it. The testing itself is by accredited third-party laboratories.'),
+    ],
+  },
+  // ── Added in batch 8 (24 December 2026) ──
+  'mucuna-seed-powder': {
+    overview: [
+      'Kaunch beej powder is milled from the deseeded, cleaned kernel of Mucuna pruriens to 60 to 100 mesh. Natural seed carries about 3 to 6% L-DOPA, and we ship against a minimum of 4% when a buyer asks for it; anything higher is an extract, not a powder. The Indian pharmacopoeia limits for the seed carry over: at most 1% foreign matter, 5% total ash and 1% acid-insoluble ash, with at least 3% fixed oil. Powder goes stale faster than seed, so it is milled close to shipment.',
+    ],
+    faqs: [
+      q('How much L-DOPA is in kaunch powder?', 'About 3 to 6%, the same as the seed it is milled from, and we can ship against a minimum of 4%. The figure moves with variety and crop, so test the lot you buy. Standardised 15% and 98% L-DOPA material is an extract, which we also supply.'),
+      q('Which mesh should I order?', '60 to 80 mesh for churna and traditional blends, 80 to 100 for capsules. Finer powder flows better but heats more in milling, so we mill cool and sieve rather than over-grind.'),
+      q('Is the powder free of the itching hairs?', 'Yes. The hairs are on the pod and are winnowed off before milling, and the kernel is cleaned again before it goes to the mill.'),
+      q('Can you supply steam-sterilised powder?', 'Yes, for markets with tight microbiological limits. Say so on the order, because sterilising changes the colour slightly.'),
+    ],
+  },
+  'cassia-gum-powder': {
+    overview: [
+      'Cassia gum is the milled, purified endosperm of Senna tora seed, a galactomannan with a mannose-to-galactose ratio of about 5 to 1, sold as food additive INS 427. The international monograph asks for at least 75% galactomannan, viscosity under 500 mPa·s at 1%, pH 5.5 to 8.0, loss on drying at most 12%, total ash at most 1.2%, acid-insoluble matter at most 2%, protein at most 7%, fat at most 1%, lead at most 1 mg/kg and anthraquinones at most 0.5 mg/kg. The anthraquinone limit is the one that matters.',
+    ],
+    faqs: [
+      q('Why is the anthraquinone limit so important?', 'Raw cassia seed carries a high level of anthraquinones, and the European food authority judged only purified semi-refined cassia gum at 0.5 mg/kg or less to be safe for cats and dogs at up to 1.5% of the feed. Every lot is tested against that limit and the figure is on the certificate.'),
+      q('What is cassia gum used for?', 'As a gelling and thickening agent, usually with other gums: in pet food, in dairy and frozen desserts where it is permitted, and in industrial thickening. Permitted uses differ by market, so check your own additive rules.'),
+      q('How does cassia gum compare with guar and locust bean gum?', 'All three are galactomannans. Cassia has the least galactose of the three, which makes it the strongest gelling partner with xanthan and carrageenan, and it costs less than locust bean gum. Viscosity on its own is low.'),
+      q('Can you supply the seed instead?', 'Yes. Cassia tora seed is a separate line for buyers who process the gum themselves; we clean it to under 0.05% Senna occidentalis seed.'),
+    ],
+  },
+  'boswellia-powder': {
+    overview: [
+      'Salai guggul powder is milled from the resin tears of Boswellia serrata. Resin is brittle when cold and sticky when warm, so it is chilled or milled with a small amount of an agreed anti-caking carrier, then sieved. The Indian pharmacopoeia limits for the resin apply: at most 5% foreign matter, 10% total ash and 8% acid-insoluble ash, with at least 45% alcohol-soluble extractive. Boswellic acids are tested on request; buyers who need a stated figure take the standardised extract.',
+    ],
+    faqs: [
+      q('Why does resin powder cake in the bag?', 'Because the resin softens above about 30 °C. We mill cold, sieve, and pack in lined drums, and an agreed free-flow carrier can be added where your process needs it. Keep the drums under 25 °C.'),
+      q('Is powder cheaper than tears?', 'Usually, because it is milled from the smaller and darker grades and from siftings. The large, pale tears go to incense and cost more. For extraction and for capsules, powder is the sensible buy.'),
+      q('What boswellic acid content does the powder have?', 'The natural level of the resin, which we test on request rather than guarantee. For a stated percentage, order boswellia extract at 65% or 85% boswellic acids.'),
+      q('Is this the same as guggul powder?', 'No. Salai guggul is Boswellia serrata; guggul is Commiphora wightii, which is CITES-listed and needs a permit. The names are close, so the botanical name goes on every document.'),
+    ],
+  },
+  'gum-arabic-powder': {
+    overview: [
+      'Spray-dried gum arabic powder dissolves instantly, which is why beverage, flavour-encapsulation and confectionery lines use it instead of granules. The food-additive monograph INS 414 sets a tighter moisture limit for the spray-dried form, at most 10% against 15% for granular, with total ash at most 4%, acid-insoluble ash at most 0.5%, acid-insoluble matter at most 1% and lead at most 2 mg/kg, and Salmonella and E. coli negative. The raw gum comes from the African gum belt and is cleaned, dissolved, filtered and dried in India.',
+    ],
+    faqs: [
+      q('Why choose spray-dried powder over granules?', 'It dissolves cold and without lumps, so it suits beverage pre-mixes, spray-dried flavours and instant products. Granules cost less and suit anyone who dissolves and filters in a tank anyway.'),
+      q('Does spray drying change the gum?', 'It dissolves, filters and dries it, which removes insoluble bark and sand and lowers the microbial count. The emulsifying behaviour stays that of the grade it was made from, so ask for hashab-based powder if you need emulsion strength.'),
+      q('Where does the gum come from?', 'The Senegalia senegal and Vachellia seyal trees grow in the African gum belt, so the raw gum is imported and processed in India. We state the origin on the offer and on the certificate of origin.'),
+      q('What moisture should I expect?', 'At most 10%, which is the monograph limit for the spray-dried form. Powder picks moisture up quickly, so it is packed in lined drums and should be kept sealed.'),
+    ],
+  },
+  'boswellia-extract': {
+    overview: [
+      'Boswellia extract is made from the resin of Boswellia serrata and is sold on boswellic acid content, commonly 65% or 85% total boswellic acids by HPLC, with AKBA grades quoted separately. The resin is extracted with ethanol or with a supercritical process, and the solvent is named on the certificate. Because the species and the acid profile differ between Indian, Arabian and African boswellia, the botanical name and the assay method both go on the specification.',
+    ],
+    faqs: [
+      q('65%, 85% or AKBA: which grade do I need?', '65% total boswellic acids is the usual capsule grade and 85% is used in small servings. AKBA grades are sold on one named acid, acetyl-11-keto-beta-boswellic acid, usually at 10% to 30%, and cost much more. Match the grade to the claim on your label.'),
+      q('Which boswellia species is it made from?', 'Boswellia serrata, the Indian tree, named on every certificate. Arabian and African species have different profiles and are not interchangeable in a specification.'),
+      q('How are boswellic acids measured?', 'By HPLC against reference standards, and the total is the sum of several acids. Different laboratories count different acids, so put the method and the list on your specification.'),
+      q('Can you supply the resin and the extract together?', 'Yes, on one order. Many buyers take resin for incense or milling and extract for capsules.'),
+    ],
+  },
+  'mucuna-extract': {
+    overview: [
+      'Mucuna extract is made from the seed of Mucuna pruriens and sold on L-DOPA content: natural-range grades at 15% or 20%, and a 98% grade that is close to isolated L-DOPA. The seed itself carries about 3 to 6%, so anything above that has been concentrated. Buyers set the assay method as well as the figure, because L-DOPA results differ between HPLC and UV methods, and some markets restrict the plant in supplements.',
+    ],
+    faqs: [
+      q('15%, 20% or 98% L-DOPA?', '15% and 20% are the usual supplement grades, made by concentrating the seed. The 98% grade is close to isolated L-DOPA and is treated as a near-pure compound; some markets regulate it differently. Tell us the format and the claim.'),
+      q('Is Mucuna pruriens allowed in supplements?', 'Not everywhere. Malaysia told makers to remove it from natural products and health supplements, with a deadline of 30 June 2026, because of the levodopa. Other markets allow it as a herbal ingredient. Check with your own authority first.'),
+      q('How is L-DOPA tested?', 'By HPLC against an L-DOPA standard for the higher grades, and by UV for the natural-range ones. The two do not give the same figure, so name the method on the specification.'),
+      q('Can you supply seed and powder too?', 'Yes. Whole kaunch seed and kaunch seed powder are separate lines and can ship with the extract.'),
+    ],
+  },
+  'tribulus-extract': {
+    overview: [
+      'Tribulus extract is made from the fruit, or in some grades the whole plant, of Tribulus terrestris, the plant sold in India as gokhru. It is sold on saponin content, commonly 40%, 60% or 90% by a gravimetric method, and protodioscin grades are quoted separately and tested by HPLC. The plant part changes the profile, so fruit-only material is specified where the traditional use is being followed, and it goes on the certificate.',
+    ],
+    faqs: [
+      q('Saponins or protodioscin?', 'Saponin grades at 40%, 60% or 90% are measured gravimetrically and are the common supplement grades. Protodioscin grades, usually 20% to 40%, are measured by HPLC against a standard and cost more. Match the grade to the compound your label names.'),
+      q('Fruit or whole plant?', 'Fruit is the traditional plant part and is what most specifications ask for. Whole-plant material is cheaper and has a different saponin profile. We name the plant part on the certificate.'),
+      q('Why do saponin figures differ between suppliers?', 'Because the gravimetric method measures a fraction, not a single compound, and laboratories set it up differently. Put the method on your purchase specification and we test it that way.'),
+      q('Is gokhru fruit available as well?', 'Yes, as whole cleaned fruit and as powder. Extract makers often buy the fruit; we quote both.'),
+    ],
+  },
+  'amla-extract': {
+    overview: [
+      'Amla extract is made from the fruit of Phyllanthus emblica and sold either on tannins, commonly 30% to 60%, or on vitamin C where the process protects it. Natural vitamin C breaks down in heat, so a high figure usually means the extract has been fortified with ascorbic acid, which has to be declared. Ratio extracts of 4 to 1 and 10 to 1 are also traded. The plant part is the seedless fruit, and the fruit is collected rather than farmed.',
+    ],
+    faqs: [
+      q('Is the vitamin C in amla extract natural?', 'Not always. Natural vitamin C degrades with heat and time, so extracts standardised to a high ascorbic acid figure are often fortified. If you need naturally occurring vitamin C only, say so on the specification and we supply a tannin-standardised extract with the vitamin C tested as found.'),
+      q('Tannins or ratio extract?', 'Tannin-standardised grades at 30% to 60% support a label that names a figure. Ratio extracts such as 10 to 1 are process statements and suit general herbal blends. Tannins are also what give amla its astringency.'),
+      q('What is the plant part?', 'Seedless fruit. The stone carries no value and raises the ash, so it is removed before extraction. We state the plant part on the certificate.'),
+      q('Do you supply amla powder as well?', 'Yes. Amla powder, dried amla and triphala are separate lines on the same order; many buyers use powder in churna and extract in capsules.'),
+    ],
+  },
+  'black-pepper-extract': {
+    overview: [
+      'Black pepper extract is made from Piper nigrum and is sold on piperine, usually 95% by HPLC, the grade used as a bioavailability enhancer in supplement formulas. Oleoresin, the darker extract that carries the volatile oil as well as the pungency, is a separate product sold on both figures. Kerala and the Western Ghats supply the pepper, and India is a centre of the world oleoresin industry.',
+    ],
+    faqs: [
+      q('Piperine 95% or black pepper oleoresin?', 'Two different products. Piperine 95% is a near-pure compound used in small doses in supplement blends. Oleoresin carries the volatile oil as well and is a flavour ingredient sold on both volatile oil and piperine. Say which you need.'),
+      q('How is piperine measured?', 'By HPLC against a piperine standard. Put the method on the specification, together with your limits for residual solvents, because the 95% grade is a solvent extract.'),
+      q('What dose is piperine used at?', 'Very small, in milligrams per serving, in combination products. The permitted use and any limit are set by the rules of your market, and we make no health claim.'),
+      q('Can you supply pepper and extract together?', 'Yes. Black pepper, black pepper powder and the extract are separate lines; they ship in one container.'),
+    ],
+  },
+  'indigo-leaves': {
+    overview: [
+      'Whole dried indigo leaf is Indigofera tinctoria, cut and shade-dried in Tamil Nadu and Andhra Pradesh. Buyers who mill their own hair colour, and dyers who ferment the leaf for textile indigo, take the leaf rather than the powder, because whole leaf holds its strength far longer. The Indian pharmacopoeia allows at most 2% foreign matter, 10% total ash and 2% acid-insoluble ash in the leaf, with at least 25% water-soluble extractive.',
+    ],
+    faqs: [
+      q('Why buy indigo leaf instead of powder?', 'Whole leaf keeps its dyeing strength for far longer, because the surface exposed to air is small. Powder begins to weaken from the day it is milled. Millers, dyers and extract makers take leaf.'),
+      q('How is leaf turned into textile indigo?', 'The leaf is steeped and fermented, the liquor is beaten to oxidise it, and the pigment settles out and is dried into cakes. Hair-colour indigo skips all of that and is simply milled leaf.'),
+      q('What should I check on arrival?', 'Dark green-blue leaf rather than brown, little stalk, and the ash figures. A brown, dusty lot has been sun-dried or stored damp and will dye weakly.'),
+      q('Do you supply the powder too?', 'Yes. Indigo powder, sifted to 150 to 200 mesh for hair colour, is a separate line on the same order.'),
     ],
   },
 };

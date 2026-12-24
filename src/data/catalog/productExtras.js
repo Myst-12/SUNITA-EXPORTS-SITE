@@ -28,6 +28,9 @@ export const PRODUCT_EXTRAS = {
       q('What viscosity of guar gum should I buy?', 'It depends on the use. Food grades are commonly 3,500–5,500 cps (1% solution, Brookfield viscometer); higher-viscosity grades are used where less gum must do the same thickening. Tell us your application and test method and we quote the matching grade.'),
       q('What is the difference between guar splits and guar gum powder?', 'Splits are the refined endosperm halves left after dehusking and removing the germ. They are the raw material for powder: processors buy splits to mill themselves, while food and industrial users buy ready-milled powder.'),
       q('Is guar gum the same as E412?', 'Yes. Food-grade guar gum carries the additive number E412 in the EU and is a permitted thickener in the USA and most other markets. We send the specification and documents your importer needs.'),
+      q('What extra papers does guar gum need for the EU?', 'Lots for human or animal consumption need a health certificate from SHEFEXIL and an original pentachlorophenol test report showing not more than 0.01 mg/kg, from an Indian laboratory approved for it. This has applied since 2017, and we send both with the shipment.'),
+      q('Is guar gum gluten free?', 'Guar is a legume and contains no gluten by nature. If your label says gluten-free, ask us for a test on the lot, because the claim depends on the whole supply chain and not only on the plant.'),
+      q('What is guar korma?', 'The protein-rich meal left after the gum is taken out, sold as a feed ingredient. It is a separate line from the gum; ask for it by name and we quote it alongside.'),
     ],
   },
   'green-tea-extract': {
@@ -39,6 +42,8 @@ export const PRODUCT_EXTRAS = {
       q('Which green tea extract grade should I buy?', 'Food and beverage makers often use about 50% polyphenols; supplement makers usually specify 95–98% polyphenols or a named EGCG level. Tell us the claim on your label and we suggest the grade.'),
       q('Can you supply low-caffeine green tea extract?', 'Yes, we can source low-caffeine (decaffeinated) grades. State the maximum caffeine your product allows when you ask for a quote.'),
       q('How is the marker content tested?', 'Each lot comes with a certificate of analysis showing the polyphenol or EGCG assay (by UV or HPLC, as specified), plus moisture, heavy metals and microbiology. Third-party testing can be arranged on request.'),
+      q('What does the EU rule on EGCG mean for my product?', 'Food supplements that give 800 mg or more EGCG a day must carry a warning, and they are not for pregnant or breastfeeding women or for under-18s (Regulation (EU) 2022/2340). Work out the figure from your serving size before you choose a grade; we can supply a lower-EGCG grade instead.'),
+      q('Can green tea extract be used in drinks?', 'Yes, at the lower polyphenol grades, which dissolve more cleanly and taste less bitter. High-EGCG grades are astringent and are normally capsuled.'),
     ],
   },
   'fenugreek-powder': {
@@ -78,6 +83,8 @@ export const PRODUCT_EXTRAS = {
     faqs: [
       q('What is the difference between ginger oleoresin and ginger oil?', 'Ginger oil is steam-distilled and carries the aroma without the bite. Oleoresin contains both the volatile oil and the pungent gingerols, so it gives the taste as well as the smell of ginger.'),
       q('What gingerol level is available?', 'Powder extracts are commonly standardised to 5% gingerols. Other levels, and oleoresin to your volatile-oil and pungency specification, are quoted on request.'),
+      q('What carrier is the powder on?', 'Usually maltodextrin, and the share is stated on the certificate of analysis. Ask for the carrier and its percentage on your specification, because they change the assay and the flow.'),
+      q('Which ginger goes into the extract?', 'Dried Indian ginger, mainly from Kerala and the North-East. We name the origin on the offer, and dry ginger and ginger powder are separate lines you can order alongside.'),
     ],
   },
   'byadgi-chilli': {
@@ -393,9 +400,15 @@ export const PRODUCT_EXTRAS = {
     ],
   },
   'curcumin-extract': {
+    overview: [
+      'Turmeric extract is made from the rhizome of Curcuma longa and concentrated to at least 95% curcuminoids by HPLC, against about 2–5% in the ground spice. Extraction uses ethanol or ethyl acetate, and the solvent is named on the certificate of analysis. The powder is a strong orange-yellow and stains, so capsule and tablet lines plan for that. In the European Union curcumin is also the food colour E 100, which has its own purity rules.',
+    ],
     faqs: [
       q('Is turmeric extract the same as turmeric powder?', 'No. Turmeric powder is the whole ground rhizome, with about 2–5% curcumin. The extract is concentrated to at least 95% curcuminoids, measured by HPLC.'),
       q('What should I specify for 95% curcumin?', 'Curcuminoid content by HPLC, solvent residues, heavy metals, mesh and microbiology, with the limits for your market.'),
+      q('Is curcumin 95% the same as the food colour E 100?', 'They overlap but are not the same specification. E 100 curcumin is a colour additive with its own purity criteria in EU law; a 95% curcuminoid supplement extract is bought on assay. Say which use you have, because the papers differ.'),
+      q('Does curcumin extract dissolve in water?', 'Barely. Plain 95% curcuminoids are nearly insoluble in water, which is why drink makers use formulated grades with a carrier or an emulsifier. Tell us the format and we say which grade suits it.'),
+      q('Can you supply turmeric powder and extract together?', 'Yes. Turmeric fingers, powder and the 95% extract are separate lines on one order, and they can travel in the same container.'),
     ],
   },
   // ── Seed spices, whole spices, ground pepper and mustard, masalas (batch 1 of the full audit, 23 Dec 2026).

@@ -48,7 +48,7 @@ export const HERB_GUIDES = {
       ['Curcumin extract', 'From turmeric.', 'Supplement ranges.', 'curcumin-extract'],
     ],
     null,
-    ['Withanolide level: each step up costs more.', 'Test method: HPLC.', 'Root-only source.', 'Heavy metals, up to 10 ppm in total.'],
+    ['Withanolide level: each step up costs more.', 'Test method: HPLC.', 'Root-only source: an FSSAI advisory of 16 April 2026 limits it to root and root extract, and Denmark does not allow it in supplements.', 'Heavy metals, up to 10 ppm in total.'],
   ),
   'reetha-soapnut': g(
     [
@@ -78,7 +78,7 @@ export const HERB_GUIDES = {
       ['Neutral henna', 'Cassia obovata, a different plant that adds no colour.', 'Conditioning hair packs.', 'neutral-henna'],
     ],
     [['Cutting', 'Rain-fed henna gives one leaf cut a year.'], ['Weather', 'Rain on the ripe crop turns the leaf brownish yellow.']],
-    ['Lawsone content.', 'Green leaf colour.', 'Stalks, and sand up to 1%.', 'Crop year of the leaf.', 'USA: henna is permitted for colouring hair only (21 CFR 73.2190).'],
+    ['Lawsone content.', 'Green leaf colour.', 'Stalks and sand up to 1%; total ash up to 11% and acid-insoluble ash up to 3%.', 'Crop year of the leaf.', 'USA: henna is permitted for colouring hair only (21 CFR 73.2190).'],
   ),
   'oud-salib': g(
     [
@@ -847,12 +847,13 @@ export const HERB_GUIDES = {
   'cassia-tora-seeds': g(
     [
       ['Cassia tora seeds (this page)', 'Whole seed; at least 98% purity.', 'Gum processing, coffee substitutes and feed.'],
+      ['Cassia gum powder', 'Purified endosperm gum, INS 427.', 'Pet food and gelling blends.', 'cassia-gum-powder'],
       ['Cassia tora meal', 'At least 18% protein.', 'Feed.', 'cassia-tora-meal'],
       ['Guar gum', 'Thickener from guar.', 'Food and industry.', 'guar-gum'],
       ['Senna leaves', 'Tinnevelly senna leaf.', 'Tea and extraction.', 'senna-leaves'],
     ],
     null,
-    ['Limit for other cassia seeds.', 'Purity.', 'Moisture.', 'Food, feed or industrial use on the papers.'],
+    ['Senna occidentalis seed, up to 0.05%.', 'Anthraquinones, for gum buyers: max 0.5 mg/kg in purified cassia gum.', 'Moisture.', 'Food, feed or industrial use on the papers.'],
   ),
   'karanj-seeds': g(
     [
@@ -903,7 +904,7 @@ export const HERB_GUIDES = {
       ['Green cardamom', 'The usual partner in sweets.', 'Kheer and mithai.', 'green-cardamom'],
     ],
     [['Harvest', 'Late October to mid-November in Kashmir, once a year.']],
-    ['Colouring strength (crocin): at least 190.', 'Floral waste, up to 0.5%, and yellow style.', 'Whole threads, which can be checked by eye.', 'Moisture, up to 12%.', 'ISO 3632 report for the lot.'],
+    ['Colouring strength (crocin): at least 190.', 'Floral waste, up to 0.5%, and yellow style.', 'Whole threads, which can be checked by eye.', 'Moisture up to 12%; picrocrocin at least 30 and safranal 20–50 (FSSAI 2.9.17).', 'ISO 3632 report for the lot.'],
   ),
   'guggul-resin': g(
     [
@@ -913,17 +914,18 @@ export const HERB_GUIDES = {
       ['Benzoin (loban)', 'Loban resin.', 'Incense.', 'benzoin-resin'],
     ],
     [['Tapping', 'November–February, from plants at least five to six years old.']],
-    ['Guggulsterone test.', 'Raw or purified resin.', 'Bark and sand; foreign matter up to 1%.', 'Papers for the source.'],
+    ['Guggulsterone test.', 'Raw or purified resin.', 'Bark and sand; foreign matter up to 4%, total ash up to 5%.', 'CITES papers: Commiphora wightii has been in Appendix II since 5 March 2026, and resin, extracts and powder are covered.'],
   ),
   'boswellia-resin': g(
     [
       ['Boswellia (this page)', 'Shallaki, Boswellia serrata; tears or lumps.', 'Extraction, herbal products and incense.'],
+      ['Boswellia powder', 'Milled resin.', 'Extraction and capsules.', 'boswellia-powder'],
       ['Guggul', 'Resin lumps from Rajasthan and Gujarat.', 'Ayurvedic formulas.', 'guggul-resin'],
       ['Myrrh', 'Hirabol.', 'Incense and perfumery.', 'myrrh-resin'],
       ['Benzoin (loban)', 'Loban resin.', 'Incense.', 'benzoin-resin'],
     ],
     null,
-    ['Boswellic acid test, for extractors.', 'Tears or lumps.', 'Bark; foreign matter up to 1%.', 'Species on the order: Boswellia serrata.'],
+    ['Boswellic acid test, for extractors.', 'Tears or lumps.', 'Bark and sand; foreign matter up to 5%, acid-insoluble ash up to 8%.', 'Species on the order: Boswellia serrata.'],
   ),
   'myrrh-resin': g(
     [
@@ -933,7 +935,7 @@ export const HERB_GUIDES = {
       ['Benzoin (loban)', 'Loban resin.', 'Incense.', 'benzoin-resin'],
     ],
     null,
-    ['Aroma.', 'Clean lumps.', 'Origin of the resin: ask for it on the offer.', 'Foreign matter, up to 1%.'],
+    ['Aroma.', 'Clean lumps.', 'Origin of the resin: ask for it on the offer.', 'Foreign matter, up to 2%; total ash up to 5%.'],
   ),
   'dammar-resin': g(
     [
@@ -943,7 +945,7 @@ export const HERB_GUIDES = {
       ['Boswellia', 'Aromatic resin.', 'Incense.', 'boswellia-resin'],
     ],
     null,
-    ['Colour and purity.', 'Acid-insoluble matter, up to 1%.', 'Lumps or powder.', 'Solubility in your solvent.'],
+    ['Colour and purity.', 'Matter insoluble in toluene, up to 2%.', 'Lumps or powder.', 'Solubility in your solvent.'],
   ),
   'benzoin-resin': g(
     [
@@ -953,7 +955,7 @@ export const HERB_GUIDES = {
       ['Pooja items', 'Ready incense and dhoop.', 'Indian stores and temples.', 'pooja-items-agarbatti'],
     ],
     null,
-    ['Botanical name on the order: Styrax benzoin.', 'Aroma.', 'Lump size.', 'Origin; foreign matter up to 1%.'],
+    ['Botanical name on the order: Styrax benzoin.', 'Aroma.', 'Lump size.', 'Siam or Sumatra type, and the origin; foreign matter up to 2%.'],
   ),
   'seedlac-shellac': g(
     [
@@ -963,7 +965,7 @@ export const HERB_GUIDES = {
       ['Dammar resin', 'Sal tree resin.', 'Incense and varnish.', 'dammar-resin'],
     ],
     null,
-    ['Colour grade.', 'Wax content.', 'Hot alcohol insolubles, up to 1%.', 'Food or industrial grade.', 'Cool, dry storage.'],
+    ['Colour grade.', 'Wax, up to 5.5%, or 0.2% de-waxed.', 'Hot-alcohol insolubles: seedlac 2% (Special) to 5% (D), shellac up to 0.6% (IS 15 and IS 16 Part 2).', 'Food or industrial grade.', 'SHEFEXIL registration and quality certificate: India requires both for every form of lac.'],
   ),
   'shilajit-resin': g(
     [
@@ -979,6 +981,7 @@ export const HERB_GUIDES = {
   'botanical-extracts': g(
     [
       ['Standardised extract', 'A stated percentage of one marker.', 'Labels that name an active.'],
+      ['New extract pages', 'Boswellia, mucuna, tribulus, amla and black pepper.', 'Buyers with a marker figure on the label.', 'boswellia-extract'],
       ['Ratio extract', 'For example 10 : 1, herb to extract.', 'Whole-herb labels and drinks.'],
       ['Ashwagandha extract', '1.5%, 2.5% or 5% withanolides.', 'Supplements.', 'ashwagandha-extract'],
       ['Green tea extract', '50–98% polyphenols.', 'Supplements and drinks.', 'green-tea-extract'],
@@ -1033,7 +1036,7 @@ export const HERB_GUIDES = {
       ['Kokum', 'Purple rind of a related tree.', 'Cooking and syrup.', 'kokum'],
     ],
     null,
-    ['HCA percentage and test method.', 'Form of HCA your recipe needs.', 'Solubility, for drinks.', 'Supplement rules on HCA in your country.'],
+    ['HCA percentage and test method.', 'Form of HCA your recipe needs.', 'Solubility, for drinks.', 'Supplement rules on HCA: France has renewed its ban to 18 April 2027 and an EFSA opinion is due on 28 February 2027.'],
   ),
   'forskolin-extract': g(
     [
@@ -1051,7 +1054,7 @@ export const HERB_GUIDES = {
       ['Senna leaf powder', 'At least 1.5% sennosides.', 'Capsules and blends.', 'senna-leaf-powder'],
     ],
     null,
-    ['Sennoside A and B, or total sennosides.', 'Pharmacopoeia named in the contract.', 'Leaf or pod source.', 'Medicine licence, where your country asks for one.'],
+    ['Sennoside A and B, or total sennosides.', 'Pharmacopoeia named in the contract.', 'Leaf or pod source.', 'EU: Regulation 2026/2761 prohibits senna hydroxyanthracene preparations in food, with sell-through to 3 January 2028.'],
   ),
   'moringa-extract': g(
     [
@@ -1071,7 +1074,7 @@ export const HERB_GUIDES = {
       ['Guar gum', 'Thickener for gels.', 'Cosmetic and drink texture.', 'guar-gum'],
     ],
     null,
-    ['Aloin limit of your market.', 'Decolourised or not.', 'Maltodextrin: ask for its share.', 'Clear solution at the 200 : 1 dilution.'],
+    ['Aloin limit of your market: the EU prohibits aloe-emodin and hydroxyanthracene preparations from aloe leaf in food.', 'Decolourised or not.', 'Maltodextrin: ask for its share.', 'Clear solution at the 200 : 1 dilution.'],
   ),
   papain: g(
     [
@@ -1116,12 +1119,13 @@ export const HERB_GUIDES = {
   'indigo-powder': g(
     [
       ['Indigo powder (this page)', 'Indigofera tinctoria; 150–200 mesh.', 'Hair colour with henna, and natural dyeing.'],
+      ['Indigo leaves', 'Whole shade-dried leaf.', 'Millers, dyers and extract makers.', 'indigo-leaves'],
       ['Henna powder', 'Leaf dye; at least 1.5% lawsone.', 'Mixing brown and black shades.', 'henna-powder'],
       ['Herbal hair colour', 'Henna and indigo already mixed.', 'Retail packs.', 'herbal-henna-hair-colour'],
       ['Manjistha', 'Red dye root.', 'Textile dye.', 'manjistha-root'],
     ],
     null,
-    ['Leaf powder for hair, or extracted dye for cloth: say which.', 'Dye content.', 'Plant indigo or ultramarine pigment: name it on the order.', 'Air-tight packing.'],
+    ['Leaf powder for hair, or extracted dye for cloth: say which.', 'Dye content.', 'Plant indigo or ultramarine pigment: name it on the order.', 'No PPD: ask for the test, above all on one-step black products.'],
   ),
   'herbal-henna-hair-colour': g(
     [
@@ -1398,5 +1402,106 @@ export const HERB_GUIDES = {
     ],
     null,
     ['Seed washed free of pulp.', 'Seed powder, not fruit powder.', 'Total ash, up to 5%.', 'Moisture and microbiology.'],
+  ),
+  // ── Seeds, gums, extracts and dye leaves added in batch 8 ──
+  'mucuna-seed-powder': g(
+    [
+      ['Kaunch beej powder (this page)', 'Milled seed, 60–100 mesh; about 4% L-DOPA.', 'Churna, capsules and herbal blends.'],
+      ['Mucuna seeds', 'Whole seed, black or grey-brown.', 'Your own milling and extraction.', 'mucuna-seeds'],
+      ['Mucuna extract', '15%, 20% or 98% L-DOPA.', 'Labels that state a figure.', 'mucuna-extract'],
+      ['Ashwagandha root powder', 'Bitter root powder.', 'Herbal ranges.', 'ashwagandha-root-powder'],
+    ],
+    null,
+    ['L-DOPA figure and the test method.', 'Mesh: 60–80 for churna, 80–100 for capsules.', 'Milling date, because powder goes stale.', 'Import rules for Mucuna pruriens in your country.'],
+  ),
+  'cassia-gum-powder': g(
+    [
+      ['Cassia gum powder (this page)', 'Purified endosperm gum, INS 427.', 'Pet food, dairy and industrial gelling.'],
+      ['Cassia tora seeds', 'The raw seed.', 'Your own gum processing and roasting.', 'cassia-tora-seeds'],
+      ['Guar gum powder', 'A galactomannan with more galactose.', 'Food thickening.', 'guar-gum'],
+      ['Gum ghatti', 'A tree exudate.', 'Beverage emulsions.', 'gum-ghatti'],
+    ],
+    null,
+    ['Anthraquinones, at most 0.5 mg/kg.', 'Galactomannan, at least 75%.', 'Viscosity and the gelling partner you use.', 'Permitted uses in your own market.'],
+  ),
+  'boswellia-powder': g(
+    [
+      ['Boswellia powder (this page)', 'Milled Boswellia serrata resin.', 'Extraction, capsules and incense cones.'],
+      ['Boswellia resin', 'Graded tears.', 'Incense and your own milling.', 'boswellia-resin'],
+      ['Boswellia extract', '65% or 85% boswellic acids.', 'Labels that state a figure.', 'boswellia-extract'],
+      ['Guggul resin', 'Commiphora wightii; CITES-listed.', 'Ayurvedic makers.', 'guggul-resin'],
+    ],
+    null,
+    ['Species on the order: Boswellia serrata.', 'Caking: keep drums under 25 °C.', 'Acid-insoluble ash, up to 8%.', 'Carrier, if a free-flow agent is added.'],
+  ),
+  'gum-arabic-powder': g(
+    [
+      ['Gum arabic powder (this page)', 'Spray-dried; dissolves cold.', 'Beverages, flavour encapsulation and confectionery.'],
+      ['Gum arabic', 'Granular or kibbled tears.', 'Buyers who dissolve in a tank.', 'gum-arabic'],
+      ['Gum ghatti', 'Stronger emulsifier, cloudier solution.', 'Beverage emulsions.', 'gum-ghatti'],
+      ['Tragacanth gum', 'Swells into a paste.', 'Sugar paste and suspensions.', 'tragacanth-gum'],
+    ],
+    null,
+    ['Hashab or seyal base.', 'Moisture, up to 10% for spray-dried.', 'Lead, up to 2 mg/kg; Salmonella negative.', 'Sealed drums: powder takes up moisture.'],
+  ),
+  'boswellia-extract': g(
+    [
+      ['Boswellia extract (this page)', '65% or 85% boswellic acids.', 'Capsules and tablets.'],
+      ['Boswellia resin', 'Raw tears.', 'Incense and extraction.', 'boswellia-resin'],
+      ['Boswellia powder', 'Milled resin.', 'Capsules and your own extraction.', 'boswellia-powder'],
+      ['Curcumin 95%', 'Turmeric extract.', 'Blended with boswellia.', 'curcumin-extract'],
+    ],
+    null,
+    ['Which acids the total counts: name them.', 'HPLC report for the lot.', 'AKBA grade, if your label names it.', 'Residual solvents and heavy metals.'],
+  ),
+  'mucuna-extract': g(
+    [
+      ['Mucuna extract (this page)', '15%, 20% or 98% L-DOPA.', 'Capsules and tablets.'],
+      ['Mucuna seeds', 'Whole seed, about 4% L-DOPA.', 'Extraction and milling.', 'mucuna-seeds'],
+      ['Kaunch beej powder', 'Milled seed.', 'Churna and capsules.', 'mucuna-seed-powder'],
+      ['Ashwagandha extract', 'Root extract, 2.5% or 5%.', 'Herbal blends.', 'ashwagandha-extract'],
+    ],
+    null,
+    ['L-DOPA figure and method: HPLC or UV.', 'Natural-range or near-pure grade.', 'Import rules for Mucuna pruriens in your country.', 'Residual solvents.'],
+  ),
+  'tribulus-extract': g(
+    [
+      ['Tribulus extract (this page)', '40%, 60% or 90% saponins.', 'Capsules and tablets.'],
+      ['Gokhru fruit', 'Whole cleaned fruit.', 'Kwath and extraction.', 'gokhru'],
+      ['Gokhru powder', 'Milled fruit.', 'Churna and capsules.', 'gokhru-powder'],
+      ['Safed musli', 'White root.', 'Supplement blends.', 'safed-musli'],
+    ],
+    null,
+    ['Saponin figure and the gravimetric method.', 'Protodioscin, if your label names it.', 'Fruit or whole plant.', 'Heavy metals and microbiology.'],
+  ),
+  'amla-extract': g(
+    [
+      ['Amla extract (this page)', '30–60% tannins, or a ratio extract.', 'Capsules, drinks and cosmetics.'],
+      ['Amla powder', 'Milled seedless fruit.', 'Churna, drinks and hair packs.', 'amla-powder'],
+      ['Dried amla', 'Seedless pieces.', 'Candy, tea and your own milling.', 'amla'],
+      ['Triphala', 'Amla with haritaki and bibhitaki.', 'Ready blend.', 'triphala'],
+    ],
+    null,
+    ['Tannins or vitamin C: say which you buy on.', 'Whether the vitamin C is natural or added.', 'Seedless fruit as the plant part.', 'Ratio extracts state process, not assay.'],
+  ),
+  'black-pepper-extract': g(
+    [
+      ['Black pepper extract (this page)', 'Piperine 95% by HPLC.', 'Supplement blends.'],
+      ['Black pepper', 'Whole pepper by grade.', 'Grinding and oleoresin.', 'black-pepper'],
+      ['Black pepper powder', 'Ground pepper.', 'Food and seasoning.', 'black-pepper-powder'],
+      ['Ginger extract', 'Gingerols or oleoresin.', 'Blended with pepper.', 'ginger-extract'],
+    ],
+    null,
+    ['Piperine figure and the HPLC method.', 'Piperine or oleoresin: they are different goods.', 'Residual solvents.', 'Permitted use and dose in your market.'],
+  ),
+  'indigo-leaves': g(
+    [
+      ['Indigo leaves (this page)', 'Whole shade-dried Indigofera tinctoria leaf.', 'Millers, dyers and extract makers.'],
+      ['Indigo powder', 'Milled leaf, 150–200 mesh.', 'Hair colour after henna.', 'indigo-powder'],
+      ['Henna leaves', 'Whole Lawsonia inermis leaf.', 'Milling and extraction.', 'henna-leaves'],
+      ['Neutral henna', 'Senna italica; no colour.', 'Conditioning blends.', 'neutral-henna'],
+    ],
+    null,
+    ['Dark green-blue leaf, not brown.', 'Stalk share and ash figures.', 'Crop year.', 'Air-tight packing.'],
   ),
 };

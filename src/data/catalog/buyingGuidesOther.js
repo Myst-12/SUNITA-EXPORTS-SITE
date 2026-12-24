@@ -680,7 +680,7 @@ export const OTHER_GUIDES = {
       ['Tamarind kernel powder', 'Lower-cost seed gum.', 'Textile printing and sizing.', 'tamarind-kernel-powder'],
     ],
     null,
-    ['Viscosity at 2 and 24 hours: name the test method.', 'Food or industrial grade.', 'Mesh and hydration speed.', 'Microbiology, for food buyers.', 'Guar seed prices in Rajasthan.'],
+    ['Viscosity at 2 and 24 hours: name the test method.', 'Food or industrial grade.', 'Mesh and hydration speed.', 'EU food and feed lots: a SHEFEXIL health certificate and an original pentachlorophenol report, max 0.01 mg/kg.', 'Guar seed prices in Rajasthan.'],
   ),
   'karaya-gum': g(
     [
@@ -690,7 +690,7 @@ export const OTHER_GUIDES = {
       ['Guar gum', 'General thickener.', 'Sauces, dairy and textiles.', 'guar-gum'],
     ],
     null,
-    ['Hand-picked colour grade.', 'Bark and foreign matter.', 'Viscosity, and volatile acidity of at least 14%.', 'Lump, kibbled or powder.'],
+    ['Hand-picked colour grade.', 'Bark and foreign matter.', 'Viscosity, and volatile acidity of at least 14%.', 'Lump, kibbled or powder; loss on drying up to 20%.'],
   ),
   'tragacanth-gum': g(
     [
@@ -699,16 +699,17 @@ export const OTHER_GUIDES = {
       ['Gum arabic', 'Dissolves without swelling.', 'Beverages and confectionery.', 'gum-arabic'],
     ],
     null,
-    ['Colour, from white to yellow.', 'Swelling in water.', 'Botanical identity: ask for it on the certificate.'],
+    ['Colour, from white to yellow.', 'Swelling in water; loss on drying up to 16%.', 'Botanical identity: ask for it on the certificate.'],
   ),
   'gum-arabic': g(
     [
       ['Gum arabic (this page)', 'Kibbled or powder; dissolves to a thin solution.', 'Emulsions, sweets and coatings.'],
+      ['Gum arabic powder', 'Spray-dried; dissolves cold.', 'Beverages and encapsulation.', 'gum-arabic-powder'],
       ['Gum ghatti', 'Emulsifier from an Indian tree.', 'A second option for emulsions.', 'gum-ghatti'],
       ['Guar gum', 'Thickens at a low dose.', 'Sauces and dairy.', 'guar-gum'],
     ],
     null,
-    ['Grade and origin.', 'Solubility and colour.', 'Kibbled or spray-dried powder.'],
+    ['Grade and origin.', 'Solubility and colour; moisture up to 15% granular, 10% spray-dried.', 'Kibbled or spray-dried powder; lead up to 2 mg/kg and Salmonella negative.'],
   ),
   'gum-ghatti': g(
     [
@@ -717,7 +718,7 @@ export const OTHER_GUIDES = {
       ['Karaya gum', 'Swells rather than dissolves.', 'Pharma use.', 'karaya-gum'],
     ],
     null,
-    ['Colour grade of the tears.', 'Solubility.', 'Food approval in your country.'],
+    ['Colour grade of the tears.', 'Solubility.', 'Food approval in your country: JECFA allocated no ADI, and loss on drying runs up to 14%.'],
   ),
   // ── Fruits, leaves, roots and seeds ──
   kokum: g(
@@ -775,7 +776,7 @@ export const OTHER_GUIDES = {
       ['Haritaki', 'Single fruit.', 'Changing the ratio.', 'haritaki'],
     ],
     null,
-    ['The ratio on your specification.', 'Mesh.', 'Heavy-metal and microbiology tests.'],
+    ['The ratio on your specification.', 'Rind only, with the stones removed.', 'Heavy-metal and microbiology tests.'],
   ),
   'gudmar-leaves': g(
     [
@@ -790,11 +791,12 @@ export const OTHER_GUIDES = {
   'mucuna-seeds': g(
     [
       ['Mucuna seeds (this page)', 'Kaunch: whole seed or powder.', 'Supplements and L-DOPA extraction.'],
+      ['Kaunch beej powder', 'Milled seed, 60–100 mesh.', 'Churna and capsules.', 'mucuna-seed-powder'],
       ['Ashwagandha root', 'Sold on withanolides.', 'Supplement ranges.', 'ashwagandha-root'],
       ['Moringa seeds', 'For oil and planting.', 'Pressing.', 'moringa-seeds'],
     ],
     null,
-    ['L-DOPA content.', 'White or black seed.', 'Whole seed or powder.', 'Import rules for L-DOPA products in your country.'],
+    ['L-DOPA content.', 'White or black seed.', 'Whole seed or powder.', 'Import rules for L-DOPA products: Malaysia told makers to remove Mucuna pruriens from supplements by 30 June 2026.'],
   ),
   'red-gunja-seeds': g(
     [
