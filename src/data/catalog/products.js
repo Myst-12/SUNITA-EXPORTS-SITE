@@ -3513,6 +3513,7 @@ export const products = [
     "subcategory": "chickpeas-chana",
     "type": "bulk",
     "botanicalName": "Cicer arietinum",
+    "hsCode": "2008.19",
     "origin": "Madhya Pradesh, Rajasthan",
     "forms": [
       "With skin",
