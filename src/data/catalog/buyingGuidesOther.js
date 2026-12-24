@@ -494,6 +494,16 @@ export const OTHER_GUIDES = {
     ['EC: unwashed, washed or buffered.', 'Expansion per block.', 'Moisture and block weight.', 'Pallets or loose loading.'],
   ),
   // ── Coffee ──
+  buckwheat: g(
+    [
+      ['Buckwheat (this page)', 'Triangular seed, 99% purity; whole, groats or flour.', 'Parakeet and wild-bird mixes, and gluten-free food.'],
+      ['Canary seed', 'The base seed of canary and finch mixes.', 'Cage-bird packers.', 'canary-seed'],
+      ['White bird millet', 'Proso millet, the bulk of most mixes.', 'Budgerigars and finches.', 'bird-feed-millet'],
+      ['Bird feed mix', 'Blended to your recipe.', 'Packers who buy ready-mixed.', 'bird-feed-mix'],
+    ],
+    [['Harvest', 'September\u2013November in the Himalayan states; the Madhya Pradesh crop follows.'], ['Best time to book', 'October\u2013January, when the new crop is cleanest.']],
+    ['Whole seed, groats or flour.', 'Purity and dust, if it goes into a bird mix.', 'A dedicated line, if you sell it as gluten free.', 'Moisture, for a long voyage.'],
+  ),
   'instant-coffee': g(
     [
       ['Instant coffee (this page)', 'Spray-dried, agglomerated or freeze-dried; min 2.8% caffeine.', 'Retail jars, sachets and vending.'],

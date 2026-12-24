@@ -5863,6 +5863,7 @@ export const products = [
   {
     "slug": "bird-feed-mix",
     "name": "Bird Feed Mix",
+    "hsCode": "2309.90",
     "category": "animal-bird-feed",
     "subcategory": "bird-feed-ingredients",
     "type": "bulk",
