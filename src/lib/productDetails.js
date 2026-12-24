@@ -71,6 +71,21 @@ const BASIL_SAGE = '1211 90 56';
 const HERB_WHOLE = '1211 90 90 (whole herb) or 1211 90 29 (leaf)';
 const MYROBALAN = '1211 90 19 (herbal use) or 1404 90 90 (tanning and dyeing)';
 const OTHER_LINES = {
+  // Jaggery, coffee and coconut lines (batch 9). Codes read from India’s ITC(HS) schedule, December 2026.
+  'desiccated-coconut': '0801 11 00', 'dry-copra': '1203 00 00', 'cocopeat': '5305 00 40',
+  'green-coffee-beans': '0901 11 11 (Plantation A), 0901 11 12 (B), 0901 11 13 (C)',
+  'indian-arabica-coffee': '0901 11 11 (Plantation A), 0901 11 12 (B), 0901 11 13 (C)',
+  'indian-robusta-coffee': '0901 11 41 (Cherry AB); other grades under 0901 11',
+  'roasted-coffee-beans': '0901 21 10 (bulk packing) or 0901 21 90',
+  'ground-coffee': '0901 21 10 (bulk packing) or 0901 21 90',
+  'jaggery-blocks': '1701 13 10',
+  'jaggery-cubes': '1701 13 10',
+  'jaggery-powder': '1701 13 10',
+  'organic-jaggery': '1701 13 10',
+  'liquid-jaggery': '1701 13 10',
+  'flavoured-jaggery': '1701 13 10',
+  'palm-jaggery': '1702 90 10',
+  'date-palm-jaggery': '1702 90 10',
   'kabuli-chickpeas': '0713 20 10', 'desi-chickpeas': '0713 20 20', 'kala-chana': '0713 20 20', 'chana-dal': '0713 20 20',
   'whole-toor': '0713 60 00', 'split-toor-dal': '0713 60 00',
   'whole-green-moong': MUNG, 'yellow-moong-dal': MUNG, 'split-moong': MUNG, 'moong-chilka': MUNG,

@@ -494,12 +494,32 @@ export const OTHER_GUIDES = {
     ['EC: unwashed, washed or buffered.', 'Expansion per block.', 'Moisture and block weight.', 'Pallets or loose loading.'],
   ),
   // ── Coffee ──
+  'instant-coffee': g(
+    [
+      ['Instant coffee (this page)', 'Spray-dried, agglomerated or freeze-dried; min 2.8% caffeine.', 'Retail jars, sachets and vending.'],
+      ['Ground coffee', 'Roasted and milled; brewed by the cup.', 'Filter and espresso.', 'ground-coffee'],
+      ['Roasted beans', 'Whole bean, ground by the buyer.', 'Cafés and retail.', 'roasted-coffee-beans'],
+      ['Green coffee', 'Unroasted; the feedstock for extraction.', 'Roasters and soluble plants.', 'green-coffee-beans'],
+    ],
+    null,
+    ['Spray-dried or freeze-dried.', 'Solubility, bulk density and colour.', 'The Arabica-to-Robusta ratio of the feed.', 'Pack barrier: the powder takes up moisture.'],
+  ),
+  'monsooned-malabar-coffee': g(
+    [
+      ['Monsooned Malabar (this page)', 'Monsooned 12–16 weeks; AAA 7.50 mm, AA 7.10 mm, A 6.70 mm.', 'Espresso blends and single origin.'],
+      ['Indian Arabica', 'Unmonsooned Plantation and Cherry grades.', 'Filter and single origin.', 'indian-arabica-coffee'],
+      ['Indian Robusta', 'Parchment and Cherry; body and crema.', 'Espresso blends.', 'indian-robusta-coffee'],
+      ['Green coffee beans', 'The whole Indian green range by grade.', 'Roasters.', 'green-coffee-beans'],
+    ],
+    [['Monsooning', 'June–September on the Malabar coast, during the south-west monsoon.'], ['Shipment', 'From about October, once the season\u2019s lots are graded.']],
+    ['Grade and screen retention.', 'How recently the lot was monsooned.', 'Moisture, and that it has levelled off.', 'Mould checks after the humid process.'],
+  ),
   'green-coffee-beans': g(
     [
       ['Indian green coffee (this page)', 'Shade-grown; AA, A, AB and PB; washed or natural.', 'Roasters.'],
       ['Indian Arabica', 'Mild acidity and good body.', 'Filter and single origin.', 'indian-arabica-coffee'],
       ['Indian Robusta', 'Body and crema.', 'Espresso blends.', 'indian-robusta-coffee'],
-      ['Roasted beans', 'Ready to grind.', 'Cafés and retail.', 'roasted-coffee-beans'],
+      ['Monsooned Malabar', 'Monsooned on the coast; mellow and heavy-bodied.', 'Espresso blends and speciality.', 'monsooned-malabar-coffee'],
     ],
     null,
     ['The world coffee price on the day.', 'Arabica or Robusta, washed or natural.', 'Screen size and defects.', 'Cup score of the sample.'],

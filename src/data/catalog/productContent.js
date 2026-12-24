@@ -299,7 +299,7 @@ export const PRODUCT_CONTENT = {
       'Jaggery powder is unrefined cane sugar made by boiling sugarcane juice and drying it into a free-flowing powder, mostly in Maharashtra, Uttar Pradesh and Karnataka. It is used as a natural sweetener in baking, drinks, sweets and as a sugar replacement in health-food ranges.',
       'Buyers look at colour (golden to brown), moisture, sucrose and the absence of chemicals used for clarifying. Powder is less sensitive to humidity than blocks when well sealed, and ships in lined bags or retail pouches.',
     ],
-    specs: { Colour: 'Golden to light brown', Moisture: 'Max 3.0%', Sucrose: '70% – 85%', 'Reducing sugars': '8% – 15%', 'Insoluble matter': 'Max 1.5%', Additives: 'Chemical-free on request' },
+    specs: { Colour: 'Golden to light brown', Moisture: 'Max 3.0%', Sucrose: 'Min 70.0%', 'Total sugars': 'Min 90.0%', 'Reducing sugars': '5.5% – 20.0%', 'Sulphated ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Extraneous matter': 'Max 2.0%', 'Added colour': 'None', Additives: 'Chemical-free on request', Mesh: 'Granules or fine powder' },
     faqs: [
       q('Is jaggery powder chemical-free?', 'Chemical-free jaggery is available; ask for it on the order and we confirm with the producer.'),
       q('Does jaggery powder go sticky?', 'Only if exposed to humid air. It is packed in moisture-proof liners; keep it sealed and dry.'),

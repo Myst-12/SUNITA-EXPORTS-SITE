@@ -30,11 +30,52 @@ export const HERB_GUIDES = {
     null,
     ['Polyphenol or EGCG level, and the test method (UV or HPLC).', 'Regular or low caffeine.', 'Solvent residues, heavy metals and pesticides.', 'EU foods and supplements: the daily portion must hold less than 800 mg of EGCG from green tea extract (Regulation 2022/2340).'],
   ),
+  'assam-ctc-tea': g(
+    [
+      ['Assam CTC (this page)', 'Cut, tear and curl granules; BP, BOP, PF, PD, Dust.', 'Teabags, chai and blending.'],
+      ['Assam orthodox', 'Whole rolled leaf, bright and malty.', 'Loose-tea markets and premium blends.', 'assam-orthodox-tea'],
+      ['Nilgiri tea', 'Brisk and bright; does not cloud when chilled.', 'Iced-tea bases.', 'nilgiri-tea'],
+      ['Green tea leaves', 'Unfermented leaf, loose or tea-bag cut.', 'Green-tea brands and extraction.', 'green-tea-leaves'],
+    ],
+    [['Assam flushes', 'First flush from March, second flush in May and June, then the rains and autumn flushes.'], ['Darjeeling flushes', 'First flush March–April, second flush May–June, monsoon and autumn to November.'], ['Nilgiri', 'Cropped most of the year; frost teas December–February.']],
+    ['CTC or orthodox, and the leaf grade.', 'Flush and garden, where the offer names them.', 'Residue testing against your market limits.', 'Moisture and the barrier of the pack.'],
+  ),
+  'assam-orthodox-tea': g(
+    [
+      ['Assam orthodox (this page)', 'Whole rolled leaf; FTGFOP, TGFOP, OP and brokens.', 'Loose tea and premium blends.'],
+      ['Assam CTC', 'Granules that brew fast and strong.', 'Teabags and chai.', 'assam-ctc-tea'],
+      ['Darjeeling tea', 'High-grown, floral, muscatel in second flush.', 'Speciality and single-garden packs.', 'darjeeling-tea'],
+      ['Nilgiri tea', 'Brisk, bright, available most of the year.', 'Blending and iced tea.', 'nilgiri-tea'],
+    ],
+    [['Assam flushes', 'First flush from March, second flush in May and June, then the rains and autumn flushes.'], ['Darjeeling flushes', 'First flush March–April, second flush May–June, monsoon and autumn to November.'], ['Nilgiri', 'Cropped most of the year; frost teas December–February.']],
+    ['CTC or orthodox, and the leaf grade.', 'Flush and garden, where the offer names them.', 'Residue testing against your market limits.', 'Moisture and the barrier of the pack.'],
+  ),
+  'darjeeling-tea': g(
+    [
+      ['Darjeeling (this page)', 'Orthodox, 600–2,000 m; sold by flush and garden.', 'Speciality retail and single-garden packs.'],
+      ['Assam orthodox', 'Lower-grown, maltier, far larger volume.', 'Everyday loose tea and blends.', 'assam-orthodox-tea'],
+      ['Nilgiri tea', 'South Indian, brisk and clear when chilled.', 'Iced tea and blending.', 'nilgiri-tea'],
+      ['Green tea leaves', 'Unfermented leaf from the same gardens.', 'Green-tea ranges.', 'green-tea-leaves'],
+    ],
+    [['Assam flushes', 'First flush from March, second flush in May and June, then the rains and autumn flushes.'], ['Darjeeling flushes', 'First flush March–April, second flush May–June, monsoon and autumn to November.'], ['Nilgiri', 'Cropped most of the year; frost teas December–February.']],
+    ['Flush, garden and lot number on the invoice.', 'The geographical-indication claim, and the paperwork behind it.', 'Residue testing against your market limits.', 'Leaf grade: whole leaf or broken.'],
+  ),
+  'nilgiri-tea': g(
+    [
+      ['Nilgiri (this page)', 'Orthodox and CTC; frost teas December–February.', 'Iced tea, blending and loose tea.'],
+      ['Assam CTC', 'Stronger, maltier granules.', 'Teabags and chai.', 'assam-ctc-tea'],
+      ['Assam orthodox', 'Whole leaf with a malty cup.', 'Premium loose tea.', 'assam-orthodox-tea'],
+      ['Darjeeling tea', 'High-grown and floral.', 'Speciality packs.', 'darjeeling-tea'],
+    ],
+    [['Assam flushes', 'First flush from March, second flush in May and June, then the rains and autumn flushes.'], ['Darjeeling flushes', 'First flush March–April, second flush May–June, monsoon and autumn to November.'], ['Nilgiri', 'Cropped most of the year; frost teas December–February.']],
+    ['CTC or orthodox, and the leaf grade.', 'Flush and garden, where the offer names them.', 'Residue testing against your market limits.', 'Moisture and the barrier of the pack.'],
+  ),
   'green-tea-leaves': g(
     [
       ['Green tea leaves (this page)', 'From Assam, Darjeeling and the Nilgiris; moisture up to 7%.', 'Tea brands, blenders and extractors.'],
       ['Green tea extract', 'Powder with 50–98% polyphenols.', 'Supplements and drinks.', 'green-tea-extract'],
       ['Tulsi leaves', 'Aromatic herb, whole or tea-bag cut.', 'Blending with green tea.', 'tulsi-leaves'],
+      ['Assam CTC tea', 'Fermented black granules for teabags and chai.', 'Black-tea ranges.', 'assam-ctc-tea'],
       ['Packed tea', 'Indian brands in retail packs.', 'Grocery shelves.', 'tea-instant-beverages'],
     ],
     null,

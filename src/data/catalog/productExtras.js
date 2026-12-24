@@ -8,6 +8,7 @@ import { FLOUR_EXTRAS } from './productExtrasFlours.js';
 import { VEGETABLE_EXTRAS } from './productExtrasVegetables.js';
 import { SEED_EXTRAS } from './productExtrasSeeds.js';
 import { HERB_EXTRAS } from './productExtrasHerbs.js';
+import { BEVERAGE_EXTRAS } from './productExtrasBeverages.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -18,6 +19,7 @@ export const PRODUCT_EXTRAS = {
   ...VEGETABLE_EXTRAS,
   ...SEED_EXTRAS,
   ...HERB_EXTRAS,
+  ...BEVERAGE_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
@@ -64,6 +66,9 @@ export const PRODUCT_EXTRAS = {
       q('What do AA, A, AB and PB mean in Indian coffee?', 'They are size grades, sorted on screens. AA is the largest flat bean and A the next size; B and C are smaller. AB is a mix of A and B sizes, and PB is peaberry, a single round bean from a cherry that grew one seed instead of two.'),
       q('What is Monsooned Malabar coffee?', 'Natural Arabica or Robusta stored in open coastal warehouses during the monsoon for about 12–16 weeks. The beans swell, turn pale gold and lose acidity, giving a mellow, heavy-bodied cup.'),
       q('Do you send coffee samples before shipment?', 'Yes. We send pre-shipment samples for cupping, and the lot ships once you approve it.'),
+      q('Is there a composition standard for green coffee in India?', 'Not for the green bean. FSSAI clause 2.10.2 defines green, raw or unroasted coffee as the dried seed with the husk removed, and sets analytical limits only once the coffee is roasted or made soluble. Green coffee therefore ships against the contract specification: moisture, screen, defect count and cup.'),
+      q('Do I need a licence to import Indian green coffee?', 'The export side is licensed, not the import side. Indian exporters register with the Coffee Board of India, which issues the registration-cum-membership certificate covering the types and grades they may ship; your own import rules depend on your country.'),
+      q('At what moisture is green coffee shipped?', 'Usually 10% to 12.5%. Drier coffee risks brittle beans and flat cups; wetter coffee risks mould in a long voyage, so the figure is fixed in the contract and checked before loading.'),
     ],
   },
   'tea-masala': {
@@ -119,11 +124,19 @@ export const PRODUCT_EXTRAS = {
   },
   'jaggery-powder': {
     overview: ["Jaggery powder is made from sugarcane juice boiled down without separating the molasses, then granulated and sieved."],
-    faqs: [q("How is jaggery powder different from brown sugar?", "Jaggery is unrefined cane juice solids; most brown sugar is refined sugar with molasses added back."), q("How should it be packed for export?", "In moisture-proof liners, because jaggery absorbs moisture and can cake in humid conditions.")],
+    faqs: [
+      q('What are the legal limits for jaggery in India?', 'FSSAI clause 2.8.4(2) covers cane jaggery or cane gur. On dry weight it requires moisture of not more than 7.0%, sucrose of not less than 70.0%, total sugars of not less than 90.0%, reducing sugars between 5.5% and 20.0%, sulphated ash of not more than 4.0%, acid-insoluble ash of not more than 0.5% and extraneous plus water-insoluble matter of not more than 2.0%. Added colour is not permitted, and sodium bicarbonate used to clarify the juice must be food grade.'),
+      q('What granule size is jaggery powder supplied in?', 'Free-flowing granules for retail and dry mixes, or a fine powder where it has to dissolve fast or blend into a dough. Tell us the mesh and we sieve to it.'),
+      q('Does jaggery powder dissolve in cold water?', 'Slowly, and never completely: it is unrefined, so a little insoluble matter stays behind — FSSAI allows up to 2.0%. In hot water or milk it dissolves in under a minute.'),
+      q("How is jaggery powder different from brown sugar?", "Jaggery is unrefined cane juice solids; most brown sugar is refined sugar with molasses added back."), q("How should it be packed for export?", "In moisture-proof liners, because jaggery absorbs moisture and can cake in humid conditions.")],
   },
   'date-palm-jaggery': {
     overview: ["Date-palm jaggery, called nolen gur or khejur gur in Bengali, is made from date-palm sap tapped in the winter months."],
-    faqs: [q("Is date palm jaggery the same as cane jaggery?", "No. It comes from date-palm sap and has its own aroma."), q("When is it available?", "The sap is tapped in winter, so fresh supply is seasonal. Enquire ahead.")],
+    faqs: [
+      q('Which standard covers date palm jaggery?', 'FSSAI clause 2.8.4(1), the clause for gur made from palmyra, date or coconut palm sap. On dry weight it requires total sugars as invert sugar of not less than 90% with sucrose of not less than 60%, water-insoluble extraneous matter of not more than 2%, total ash of not more than 6% and acid-insoluble ash of not more than 0.5%, with moisture of not more than 10% for anything that is not liquid or semi-liquid.'),
+      q('What forms does nolen gur come in?', 'Blocks and patali discs set in moulds, and the liquid form, jhola gur, filled into jars. The liquid is the one Bengali sweet makers buy for sandesh and rosogolla.'),
+      q('Why is date palm jaggery only made in winter?', 'Because the date palm is tapped in the cold months, roughly November to February. The sap runs sweetest then and ferments fastest in warm weather, so the whole crop is boiled within hours of collection and the season is short.'),
+      q("Is date palm jaggery the same as cane jaggery?", "No. It comes from date-palm sap and has its own aroma."), q("When is it available?", "The sap is tapped in winter, so fresh supply is seasonal. Enquire ahead.")],
   },
   'fennel-powder': {
     overview: ["Fennel powder is ground saunf. Green, evenly sized seed gives the best colour and aroma."],
