@@ -86,6 +86,12 @@ export const metadata = {
   },
 };
 
+// A page of ours copied onto someone else's domain sends the visitor to the real site. Direct IPs, localhost,
+// Google Translate and the Wayback Machine are left alone. A determined copier can strip this script, so it is
+// a deterrent against lazy mirrors, not a lock.
+const CLONE_GUARD =
+  "(function(){try{var h=location.hostname;if(!h||/(^|\\.)sunitaexports\\.com$/i.test(h)||/^[0-9.]+$/.test(h)||/(^|\\.)localhost$/i.test(h)||/\\.translate\\.goog$/i.test(h)||/(^|\\.)(webcache\\.googleusercontent\\.com|archive\\.org)$/i.test(h))return;location.replace('https://www.sunitaexports.com'+location.pathname+location.search);}catch(e){}})()";
+
 export default function RootLayout({ children }) {
   const organizationSchema = buildOrganizationSchema();
 
@@ -94,6 +100,7 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="alternate" type="application/rss+xml" title="Sunita Agri Exports Guides" href="/feed.xml" />
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: CLONE_GUARD }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
