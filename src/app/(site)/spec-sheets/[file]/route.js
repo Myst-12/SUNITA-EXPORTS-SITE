@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 import { PDFDocument, PDFString, StandardFonts, rgb } from 'pdf-lib';
-import { getAllProducts, getProduct, productUrl, quoteUrl } from '@/data/products';
+import { getAllProducts, getProduct, madeByUs, productUrl, quoteUrl } from '@/data/products';
 import { COMPANY, CONTACT, CERTIFICATIONS, SITE_URL, whatsappLink } from '@/config/site';
 import { containerLoadText, ON_REQUEST, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE } from '@/lib/productDetails';
 
@@ -56,7 +56,9 @@ function keyFeatures(p) {
     ];
   }
   return [
-    'Machine-cleaned and graded to buyer specification (destoner, gravity separator, Sortex).',
+    madeByUs(p)
+      ? 'Machine-cleaned and graded to buyer specification (destoner, gravity separator, Sortex).'
+      : 'Supplied from established Indian mills, gardens and plants; graded and packed to buyer specification.',
     p.steamSterilized && 'Steam sterilisation available for the USA, EU, Australia and New Zealand.',
     'Certificate of analysis for every lot; third-party inspection on request.',
     'Bulk, retail or private-label packing; can ship alone or in a mixed container.',
