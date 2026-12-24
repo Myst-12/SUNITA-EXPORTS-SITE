@@ -184,6 +184,50 @@ const MAKING_CHIKKI = [
   ['Cutting and wrapping', 'Sheets are cut into bars or squares, cooled to room temperature so they stay crisp, and wrapped in laminate with a moisture barrier.'],
   MAKING[3],
 ];
+// Feed grains, bird seeds and feed meals are not cleaned on the spice line (batch 10).
+const MAKING_FEEDGRAIN = [
+  ['Buying and drying', 'Grain is bought in the growing belt and dried to the moisture in your contract before it goes into store, because wet grain heats and makes aflatoxin.'],
+  ['Cleaning and grading', 'Destoners, gravity separators and sieves take out dust, light grain, stones and other seeds to the limits you set.'],
+  ['Bagging and loading', 'It is bagged in 50 kg PP bags, or loaded loose with a liner for a bulk container, and sealed under survey.'],
+  MAKING[3],
+];
+const MAKING_BIRDSEED = [
+  ['Cleaning to pet-bird standard', 'Seed goes over gravity tables and indented cylinders until other seeds, hulls and light grain are out, to the purity you name.'],
+  ['De-dusting and polishing', 'Dust is drawn off and the seed polished, because a dusty mix irritates a caged bird.'],
+  ['Treating and blending', 'Where the destination needs non-germinating seed it is heat treated, and mixes are blended to your percentages before bagging.'],
+  MAKING[3],
+];
+const MAKING_MEAL = [
+  ['Oil extraction', 'Seed is cleaned, flaked and pressed or solvent extracted at the oil mill; what is left is the meal.'],
+  ['Desolventising and toasting', 'Solvent-extracted meal is steamed to drive off the solvent and toasted enough to destroy the anti-nutritional factors, without burning the lysine.'],
+  ['Grinding or pelleting', 'It is ground to the mesh you ask for, or pelleted to cut dust and raise the container weight.'],
+  MAKING[3],
+];
+const MAKING_DORB = [
+  ['Rice milling', 'Bran is separated from the grain at the rice mill, as the paddy is polished.'],
+  ['Oil extraction', 'The bran is solvent extracted for rice-bran oil and desolventised; the de-oiled bran is what ships.'],
+  ['Pelleting or bagging', 'It is pelleted or bagged within days: bran holds a little oil and does not sit well in a warm store.'],
+  MAKING[3],
+];
+const MAKING_GUMMEAL = [
+  ['Splitting the seed', 'Guar or cassia tora seed is split and the endosperm taken for gum. The germ and hull that remain are the feed meal.'],
+  ['Separating germ and hull', 'The germ gives the high-protein korma and the hull the high-fibre churi; they are separated and sold as separate grades.'],
+  ['Roasting, toasting and grinding', 'The meal is roasted or lightly toasted to lower the residual gum, then ground — microfine for aquaculture pellets.'],
+  MAKING[3],
+];
+const MAKING_CGM = [
+  ['Wet milling', 'Maize is steeped and separated into starch, germ, fibre and gluten.'],
+  ['Recovering the gluten', 'The gluten fraction is centrifuged off and dried; this is where the protein and the yellow xanthophyll pigments concentrate.'],
+  ['Grinding and packing', 'It is ground and packed in lined bags, kept dry because the meal takes up moisture.'],
+  MAKING[3],
+];
+const MAKING_GRITS = [
+  ['Cleaning and degerming', 'Maize is cleaned, tempered and degermed, which takes out the oily germ that would turn the grits rancid.'],
+  ['Milling and sieving', 'The endosperm is milled and sieved into coarse, medium and fine grits to the mesh in your contract.'],
+  ['Packing', 'Grits are packed in 25 or 50 kg bags, food grade or labelled for feed use as you order.'],
+  MAKING[3],
+];
+const GUM_MEALS = new Set(['microfine-guar-meal', 'roasted-guar-korma-meal', 'toasted-guar-korma-meal', 'guar-churi-meal', 'cassia-tora-meal']);
 const PALM_SAP = new Set(['palm-jaggery', 'date-palm-jaggery', 'coconut-jaggery']);
 const ROASTED_COF = new Set(['roasted-coffee-beans', 'ground-coffee']);
 const TEA_GOODS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea']);
@@ -228,6 +272,15 @@ function makingFor(p) {
   if (p.category === 'jaggery-natural-sweeteners') return PALM_SAP.has(p.slug) ? MAKING_PALMJAG : MAKING_JAGGERY;
   if (p.category === 'indian-coffee') return ROASTED_COF.has(p.slug) ? MAKING_ROASTCOF : MAKING_COFFEE;
   if (p.category === 'coconut-products') return MAKING_COCONUT;
+  if (p.category === 'animal-bird-feed') {
+    if (p.slug === 'corn-gluten-meal') return MAKING_CGM;
+    if (p.slug === 'de-oiled-rice-bran') return MAKING_DORB;
+    if (p.slug === 'maize-grits') return MAKING_GRITS;
+    if (GUM_MEALS.has(p.slug)) return MAKING_GUMMEAL;
+    if (p.subcategory === 'meals-milling-by-products') return MAKING_MEAL;
+    if (p.subcategory === 'bird-feed-ingredients') return MAKING_BIRDSEED;
+    return MAKING_FEEDGRAIN;
+  }
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
   if (['roots-root-products', 'rhizomes', 'barks-woods', 'leaves-leaf-products', 'fruits-fruit-products'].includes(p.subcategory)) return MAKING_HERBS;

@@ -507,17 +507,17 @@ export const PRODUCT_SPECS = {
   'cottonseed-meal': { Protein: 'Min 38%', 'Free gossypol': 'Tested per lot', Aflatoxin: 'Max 20 ppb B1 (EU) / 50 ppb' },
   'other-oilseed-meals': { Protein: 'By meal: under 30% (undecorticated sunflower) to about 45% (groundnut)', Aflatoxin: 'Max 20 ppb B1 (EU) / 50 ppb' },
   // Feed meals
-  'soybean-meal': { Protein: 'Min 46% – 48%', 'Urease activity': 'Max 0.3 pH rise' },
-  'de-oiled-rice-bran': { Protein: 'Min 14%', 'Sand / silica': 'Max 3.0%' },
-  'groundnut-cake': { Protein: 'Min 45%', Aflatoxin: 'Max 50 ppb' },
-  'corn-gluten-meal': { Protein: 'Min 60%' },
-  'microfine-guar-meal': { Protein: 'Min 50%' },
-  'roasted-guar-korma-meal': { Protein: 'Min 55%' },
-  'toasted-guar-korma-meal': { Protein: 'Min 50%' },
-  'guar-churi-meal': { Protein: 'Min 35%' },
-  'cassia-tora-meal': { Protein: 'Min 18%' },
-  'feed-maize': { Moisture: 'Max 14.0%', Protein: 'Min 7.5%' },
-  'maize-grits': { 'Particle size': 'Coarse / medium / fine', Fat: 'Max 1.0%' },
+  'soybean-meal': { Protein: 'Min 46% \u2013 48%', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 7.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', 'Urease activity': '0.05 \u2013 0.30 pH rise', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure', 'Genetic modification': 'Non-GM: no GM soybean is grown in India' },
+  'de-oiled-rice-bran': { Protein: 'Min 14%', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 14.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 3.0%', 'Total Ash': 'Max 14.0%', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
+  'groundnut-cake': { Grade: 'Expeller cake (6% \u2013 8% oil) or solvent-extracted meal (max 2% oil)', Protein: 'Min 40% (cake) / Min 45% (meal)', Fibre: 'Max 10.0%', Moisture: 'Max 10.0%', 'Sand / silica': 'Max 2.5%', 'Fat / oil': null, Aflatoxin: 'Max 20 ppb (the EU feed-material limit), 5 ppb for dairy feed; tested every lot' },
+  'corn-gluten-meal': { Protein: 'Min 60%', 'Fat / oil': 'Max 3.0%', Fibre: 'Max 3.0%', Moisture: 'Max 12.0%', Xanthophyll: 'On request', 'Sand / silica': null, Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
+  'microfine-guar-meal': { Protein: 'Min 50%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Mesh: '95% through 60 mesh, or to your specification', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'roasted-guar-korma-meal': { Protein: 'Min 55%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Colour: 'Dark brown (roasted)', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'toasted-guar-korma-meal': { Protein: 'Min 50%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Colour: 'Light brown (toasted)', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'guar-churi-meal': { Protein: 'Min 35%', Fibre: '13% \u2013 16%', Moisture: 'Max 12.0%', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'cassia-tora-meal': { Protein: 'Min 18%', Fibre: 'Max 15.0%', Moisture: 'Max 12.0%', Supply: 'Wild-collected seed: analysis agreed lot by lot', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'feed-maize': { Moisture: 'Max 14.0%', Protein: 'Min 7.5%', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure', 'Genetic modification': 'Non-GM: no GM maize is grown in India' },
+  'maize-grits': { Moisture: 'Max 13.0%', Fat: 'Max 1.0%', 'Particle size': 'Coarse / medium / fine, to your mesh', 'Damaged grains': null, 'Broken grains': null, Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
   // Superfoods
   'psyllium-seeds': { Purity: '98% / 99%' }, // the group range is for husk
   // Coffee
@@ -547,6 +547,16 @@ export const PRODUCT_SPECS = {
   'assam-orthodox-tea': { ...TEA, Grades: 'FTGFOP, TGFOP, GFOP, OP, BOP, BPS, Fannings, Dust' },
   'darjeeling-tea': { ...TEA, Flush: 'First, second, monsoon or autumn', Traceability: 'Garden invoice and lot number' },
   'nilgiri-tea': { ...TEA, Manufacture: 'Orthodox or CTC', 'Frost teas': 'December to February, made to order' },
+  // Animal and bird feed (full-site audit, batch 10).
+  'feed-sorghum': { Moisture: 'Max 14.0%', Protein: 'Min 8.0%', Tannin: 'Low-tannin white or pale grain; figure on request', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
+  'feed-millet': { Moisture: 'Max 14.0%', Protein: 'Min 10.0%', Ergot: 'Absent', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
+  'feed-barley': { Moisture: 'Max 14.0%', Protein: 'Min 10.0%', 'Test weight': 'Min 60 kg/hl on request', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
+  'canary-seed': { Purity: 'Min 99%; 99.9% on request', Appearance: 'Bright, straw-coloured, polished', Moisture: 'Max 12.0%' },
+  'bird-feed-millet': { Purity: 'Min 99%; 99.5% on request', Variety: 'White proso or foxtail', Moisture: 'Max 12.0%' },
+  'grey-millet': { Purity: 'Min 99%; 99.5% on request', Variety: 'Grey panicum (proso)', Moisture: 'Max 12.0%' },
+  'red-millet': { Purity: 'Min 99%; 99.5% on request', Variety: 'Red panicum (proso)', Moisture: 'Max 12.0%' },
+  buckwheat: { Purity: 'Min 99%', Forms: 'Whole seed, hulled groats or flour', Gluten: 'None (not a cereal)', Moisture: 'Max 12.0%' },
+  'bird-feed-mix': { Recipe: 'Blended to your percentages', Purity: 'Each seed cleaned to 99% minimum', Dust: 'Max 0.5%', Moisture: 'Max 12.0%' },
 };
 
 /** Typical specifications for a product without its own: its group's set, adjusted for the product. */
@@ -583,6 +593,27 @@ const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
 const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
 const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  // Shelf life published for the feed grains, bird seeds and feed meals (batch 10).
+  'feed-maize': [null, null, '12 months'],
+  'feed-sorghum': [null, null, '12 months'],
+  'feed-millet': [null, null, '12 months'],
+  'feed-barley': [null, null, '12 months'],
+  'maize-grits': [null, null, '9 months'],
+  'canary-seed': [null, null, '12 months'],
+  'bird-feed-millet': [null, null, '12 months'],
+  'grey-millet': [null, null, '12 months'],
+  'red-millet': [null, null, '12 months'],
+  'buckwheat': [null, null, '12 months'],
+  'bird-feed-mix': [null, null, '9 months'],
+  'soybean-meal': [null, null, '6 months'],
+  'de-oiled-rice-bran': [null, null, '6 months'],
+  'groundnut-cake': [null, null, '4 months (cake), 6 months (meal)'],
+  'corn-gluten-meal': [null, null, '9 months'],
+  'microfine-guar-meal': [null, null, '9 months'],
+  'roasted-guar-korma-meal': [null, null, '9 months'],
+  'toasted-guar-korma-meal': [null, null, '9 months'],
+  'guar-churi-meal': [null, null, '9 months'],
+  'cassia-tora-meal': [null, null, '9 months'],
   // Shelf life published for jaggery, coffee, coconut products and tea (batch 9).
   'desiccated-coconut': [null, null, '12 months'],
   'dry-copra': [null, null, '9 months'],

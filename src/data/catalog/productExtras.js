@@ -9,6 +9,7 @@ import { VEGETABLE_EXTRAS } from './productExtrasVegetables.js';
 import { SEED_EXTRAS } from './productExtrasSeeds.js';
 import { HERB_EXTRAS } from './productExtrasHerbs.js';
 import { BEVERAGE_EXTRAS } from './productExtrasBeverages.js';
+import { FEED_EXTRAS } from './productExtrasFeed.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -20,6 +21,7 @@ export const PRODUCT_EXTRAS = {
   ...SEED_EXTRAS,
   ...HERB_EXTRAS,
   ...BEVERAGE_EXTRAS,
+  ...FEED_EXTRAS,
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
