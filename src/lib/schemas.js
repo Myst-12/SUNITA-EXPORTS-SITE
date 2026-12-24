@@ -61,7 +61,7 @@ export function organizationSchema({ full = false } = {}) {
     '@id': ORGANIZATION_ID,
     name: COMPANY.name,
     legalName: COMPANY.legalName,
-    alternateName: [SITE_COMPANY.name, SITE_COMPANY.shortName],
+    alternateName: [SITE_COMPANY.name, SITE_COMPANY.shortName, 'Sunita Agri Exports Private Limited'],
     url: COMPANY.url,
     logo: COMPANY.logo,
     foundingDate: COMPANY.foundingDate,
