@@ -244,7 +244,7 @@ export function detailRows(p) {
     ['Packing', `${p.packaging.join('; ')}${bulk && !/private.label/i.test(p.packaging.join()) ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
-    ['Shelf life', p.shelfLife || ON_REQUEST],
+    ['Shelf life', p.shelfLife || (p.type === 'fmcg' ? 'As printed on each pack by its maker' : ON_REQUEST)],
     ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
     bulk && ['Delivery time', p.regulated ? 'After the source and export permits are confirmed; dates come with your quote' : 'Ready stock 7–10 working days; private label 2–4 weeks'],
     bulk && ['Payment terms', 'T/T with an advance and the balance against documents, or irrevocable L/C at sight'],

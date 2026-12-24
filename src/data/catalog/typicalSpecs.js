@@ -593,6 +593,20 @@ const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
 const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
 const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  // Shelf life for the dried goods the client has not given a figure for (24 December 2026). Conservative
+  // trade figures: whole seeds and lumps keep longest, oily seeds and bran turn first.
+  'cut-turmeric': [null, null, '24 months'],
+  'long-pepper': [null, null, '24 months'],
+  'stone-flower': [null, null, '24 months'],
+  'dried-raw-mango-slices': [null, null, '12 months'],
+  'anardana': [null, null, '12 months'],
+  'anardana-powder': [null, null, '12 months'],
+  'chilli-seeds': [null, null, '6\u201312 months, because the oil turns'],
+  'garden-cress-seeds': [null, null, '12 months'],
+  'cottonseed-meal': [null, null, '6 months'],
+  'other-oilseed-meals': [null, null, '6 months'],
+  'rice-bran': [null, null, '3 months stabilised; raw bran turns rancid within weeks'],
+  'henna-cones': [null, null, '3\u20136 months kept cool or frozen; cones ship fresh'],
   // Salt does not spoil; a best-before is printed only where the market asks for one.
   'black-salt': [null, null, 'No expiry; store dry'],
   'rock-salt': [null, null, 'No expiry; store dry'],
@@ -764,7 +778,7 @@ const SUPPLY = {
   'bay-leaves': ['approx. 5–7 MT', 'approx. 10–14 MT'],
   tamarind: [null, null, '18 months'],
   'tamarind-kernel-powder': [null, null, '12 months'],
-  'tamarind-pulp-powder': ['approx. 15 MT', 'approx. 25 MT'],
+  'tamarind-pulp-powder': ['approx. 15 MT', 'approx. 25 MT', '12 months'],
   'psyllium-husk': ['approx. 9 MT', 'approx. 20 MT', '18 months'],
   'psyllium-husk-powder': ['approx. 16–18 MT', 'approx. 25–26 MT', '18 months'],
   'psyllium-seeds': ['approx. 18–20 MT', 'approx. 26 MT', '24 months'],
@@ -781,8 +795,8 @@ const SUPPLY = {
   soybeans: ['approx. 24–26 MT', 'approx. 26 MT (weight-limited)', '12 months'],
   'flax-seeds': ['approx. 20 MT', 'approx. 26 MT', '12 months'],
   'sunflower-seeds': [null, null, '9–12 months'],
-  'safflower-seeds': ['approx. 18 MT', null],
-  'niger-seeds': ['approx. 20 MT', null],
+  'safflower-seeds': ['approx. 18 MT', null, '6\u201312 months'],
+  'niger-seeds': ['approx. 20 MT', null, '6\u201312 months'],
   'mustard-meal': ['approx. 20 MT', 'approx. 25 MT'],
   'white-quinoa': ['approx. 18 MT', 'approx. 25 MT', '12–24 months'],
   'red-quinoa': ['approx. 18 MT', 'approx. 25 MT', '12–24 months'],
@@ -826,6 +840,22 @@ const RICE_LIFE = {
   ...Object.fromEntries(['matta-rice', 'jeera-samba-rice', 'kalanamak-rice', 'gobindobhog-rice', 'broken-rice', '100-broken-rice', 'tibar-basmati', 'dubar-basmati', 'mogra-basmati', 'mini-mogra-basmati'].map((s) => [s, '12 months'])),
   ...Object.fromEntries(['white-sella-rice', 'cream-sella-rice', 'golden-sella-rice'].map((s) => [s, '24 months'])),
 };
+// Where no figure was given for a dried botanical, publish the typical dry-store life by form. Frontier Co-op puts
+// whole barks at 2–3 years and whole roots at 3; Chestnut Herbal School puts roots, seeds and barks at 2–3 years and
+// powders at 6–12 months; Penn State Extension puts most dried leaf herbs at about a year. These are the conservative
+// end of that, and the pages say values are typical and confirmed per lot.
+const SHORT_LEAF = new Set(['spearmint', 'peppermint', 'lemongrass', 'eucalyptus-leaves', 'basil-leaves', 'rosemary',
+  'oregano', 'thyme', 'sage', 'green-tea-leaves', 'aloe-vera-leaf']);
+const LONG_SUBS = new Set(['roots-root-products', 'barks-woods', 'rhizomes', 'gums-botanical-resins',
+  'botanical-extracts', 'specialty-functional-botanicals']);
+function dryLife(p) {
+  if (p.slug.endsWith('-powder')) return '12 months';
+  if (LONG_SUBS.has(p.subcategory)) return '24 months';
+  if (p.subcategory === 'leaves-leaf-products') return SHORT_LEAF.has(p.slug) ? '12 months' : '12\u201324 months';
+  if (p.subcategory === 'fruits-fruit-products') return '12\u201324 months';
+  if (p.subcategory === 'seeds-seed-products' || p.subcategory === 'moringa-functional-seeds') return '12 months';
+  return null;
+}
 export function typicalSupply(p) {
   if (p.category === 'rice') return { shelfLife: p.shelfLife || RICE_LIFE[p.slug] || (p.subcategory === 'basmati-rice' ? '24 months' : '18 months') };
   if (SUPPLY[p.slug]) {
@@ -834,7 +864,10 @@ export function typicalSupply(p) {
   }
   if (p.category === 'pulses-legumes') return { shelfLife: p.shelfLife || '12 months' }; // WDRA storage life for pulses
   const goods = p.category === 'herbs-botanicals' ? null : WHOLE_GOODS.find(([re]) => re.test(p.slug));
-  if (!goods) return {};
+  if (!goods) {
+    const life = p.shelfLife || dryLife(p);
+    return life ? { shelfLife: life } : {};
+  }
   const { vol } = ITEMS.find((i) => i.id === goods[1]);
   const load = ({ maxT, maxV }) => `approx. ${Math.round(Math.min(maxT, maxV / vol))} MT`;
   return {
