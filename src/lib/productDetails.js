@@ -70,6 +70,10 @@ const OTHER_FRUIT = '1211 90 19';
 const BASIL_SAGE = '1211 90 56';
 const HERB_WHOLE = '1211 90 90 (whole herb) or 1211 90 29 (leaf)';
 const MYROBALAN = '1211 90 19 (herbal use) or 1404 90 90 (tanning and dyeing)';
+const TEA = '0902 40 20 (leaf in bulk) or 0902 40 30 (dust in bulk)';
+const CHILLI = '0904 21 10';
+const DRY_GINGER = '0910 11 20 (dried, unbleached) or 0910 11 30 (bleached)';
+const TURMERIC = '0910 30 20 (dried); powder 0910 30 30';
 const OTHER_LINES = {
   // Jaggery, coffee and coconut lines (batch 9). Codes read from India’s ITC(HS) schedule, December 2026.
   'desiccated-coconut': '0801 11 00', 'dry-copra': '1203 00 00', 'cocopeat': '5305 00 40',
@@ -203,6 +207,50 @@ const OTHER_LINES = {
   'henna-cones': '3304 99 90',
   'hair-care-herb-powders': '1404 90 21 and 1404 90 29 (soap-nut powder and other), or 3305 90 40 when packed as a hair preparation',
   'green-raisins': RAISIN, 'golden-raisins': RAISIN, 'black-raisins': RAISIN, 'other-raisin-grades': RAISIN,
+  // Spices, teas, grains, meals and salt (December 2026). Lines read from India's ITC(HS)
+  // tariff as it stands now (CBIC/ICEGATE), cross-checked against the DGFT Schedule 1 chapter text.
+  'dried-raw-mango-slices': '0804 50 30 (mangoes, sliced dried)', tamarind: '0813 40 10',
+  'monsooned-malabar-coffee': '0901 11 90 (other, not decaffeinated); the plantation and cherry grade lines sit under 0901 11',
+  'assam-ctc-tea': TEA, 'assam-orthodox-tea': TEA, 'darjeeling-tea': TEA, 'nilgiri-tea': TEA,
+  'black-pepper': '0904 11 30 (garbled) or 0904 11 40 (ungarbled)', 'white-pepper': '0904 11 90', 'long-pepper': '0904 11 10',
+  'black-pepper-powder': '0904 12 00', 'white-pepper-powder': '0904 12 00',
+  ...Object.fromEntries(['byadgi-chilli', 'guntur-chilli', 'teja-chilli', 'resham-patti-chilli', 'kashmiri-chilli', 'wrinkled-273-chilli', 'endo-5-chilli', 's10-chilli', '334-chilli', 'wonder-hot-chilli', 'dd-chilli', 'mundu-chilli', 'birds-eye-chilli'].map((s) => [s, CHILLI])),
+  'chilli-seeds': '0904 21 10, with the dried fruit; the separate chilli-seed line 0904 22 12 has been omitted',
+  ...Object.fromEntries(['red-chilli-powder', 'kashmiri-chilli-powder', 'byadgi-chilli-powder', 'guntur-chilli-powder', 'teja-chilli-powder'].map((s) => [s, '0904 22 11'])),
+  'red-chilli-flakes': '0904 22 19 (crushed, not powder)', 'green-chilli-flakes': '0904 22 19 (crushed, not powder)',
+  cinnamon: '0906 11 10', cassia: '0906 19 10', 'cinnamon-powder': '0906 20 00', 'cassia-powder': '0906 20 00',
+  cloves: '0907 10 20 (not extracted, other than stem)', 'clove-powder': '0907 20 00',
+  nutmeg: '0908 11 20 (shelled) or 0908 11 10 (in shell)', 'nutmeg-powder': '0908 12 00', mace: '0908 21 00', 'mace-powder': '0908 22 00',
+  'green-cardamom': '0908 31 20 (Alleppey green), 0908 31 30 (Coorg green) or 0908 31 50 (mixed)', 'black-cardamom': '0908 31 10 (large, Amomum)',
+  'green-cardamom-powder': '0908 32 10', 'green-cardamom-husk': '0908 32 30',
+  'coriander-seeds': '0909 21 90 (0909 21 10 for seed quality)', 'coriander-powder': '0909 22 00',
+  'cumin-seeds': '0909 31 29 (0909 31 21 for seed quality)', 'shahi-jeera': '0909 31 19 (black cumin)', 'cumin-powder': '0909 32 00',
+  'fennel-seeds': '0909 61 39 (0909 61 31 for seed quality)', 'star-anise': '0909 61 29 (badian)', 'fennel-powder': '0909 62 30',
+  'dill-seeds': '0910 99 13; the Indian tariff lists dill seed under 0910 99, not under 0909',
+  'dry-ginger': DRY_GINGER, 'cut-ginger': DRY_GINGER, 'dry-ginger-powder': '0910 12 10',
+  ...Object.fromEntries(['turmeric-fingers', 'cut-turmeric', 'erode-turmeric', 'salem-turmeric', 'nizamabad-turmeric', 'rajapuri-turmeric', 'alleppey-turmeric', 'lakadong-turmeric', 'mango-ginger'].map((s) => [s, TURMERIC])),
+  'turmeric-powder': '0910 30 30', 'lakadong-turmeric-powder': '0910 30 30',
+  ...Object.fromEntries(['garam-masala', 'kitchen-king-masala', 'biryani-masala', 'chaat-masala', 'tea-masala', 'curry-powder', 'pav-bhaji-masala', 'chole-masala', 'panch-phoron', 'sambar-masala', 'rasam-powder', 'tandoori-masala', 'chicken-masala', 'meat-masala', 'jaljeera-powder', 'pani-puri-masala'].map((s) => [s, '0910 91 00'])),
+  // 0910 99 runs Seed 11-19, Powder 21-29, Husk 30, Other 90
+  'fenugreek-seeds': '0910 99 12', 'ajwain-seeds': '0910 99 14', 'celery-seeds': '0910 99 11; powder 0910 99 23', 'nigella-seeds': '0910 99 19 (other seed)',
+  'fenugreek-powder': '0910 99 24', 'ajwain-powder': '0910 99 29 (other powder)', 'bay-leaf-powder': '0910 99 29 (other powder)',
+  'bay-leaves': '0910 99 90', 'kasuri-methi': '0910 99 90', 'stone-flower': '0910 99 90',
+  'feed-barley': '1003 90 00', 'feed-maize': '1005 90 11 (yellow) or 1005 90 19', 'feed-sorghum': '1007 90 00',
+  buckwheat: '1008 10 90 (1008 10 10 for seed quality)', 'feed-millet': '1008 29 20 (bajra)', 'bird-feed-millet': '1008 29 20 (bajra) or 1008 29 60 (foxtail)',
+  'grey-millet': '1008 29 50 (proso)', 'red-millet': '1008 29 50 (proso)', 'canary-seed': '1008 30 90 (1008 30 10 for seed quality)',
+  'maize-grits': '1103 13 00', 'amchur-powder': '1106 30 30 (mango flour)', 'mustard-seeds': '1207 50 90 (1207 50 10 for seed quality)',
+  anardana: '1209 99 90', 'anardana-powder': '1209 99 90', 'tamarind-seed': '1209 99 90; kernel powder 1302 39 10',
+  'black-turmeric': OTHER_ROOT, 'wild-turmeric': OTHER_ROOT, 'wild-turmeric-powder': OTHER_ROOT, dashmool: OTHER_ROOT,
+  asafoetida: '1301 90 13', 'asafoetida-powder': '1301 90 13', 'coconut-jaggery': '1702 90 90; palmyra sugar is 1702 90 10',
+  'roasted-chana': '2008 19 40 (other roasted and fried vegetable products)',
+  'instant-coffee': '2101 11 20 (not flavoured) or 2101 11 10 (flavoured)', 'mustard-powder': '2103 30 00',
+  'corn-gluten-meal': '2303 10 00', 'soybean-meal': '2304 00 30 (solvent-extracted meal); expeller cake 2304 00 10',
+  'groundnut-cake': '2305 00 10 (expeller) or 2305 00 20 (solvent-extracted)',
+  'other-oilseed-meals': '2306 90 19 (expeller, other seeds) or 2306 90 29 (solvent-extracted, other seeds)',
+  'de-oiled-rice-bran': '2306 90 90; raw bran is 2302 40 00',
+  ...Object.fromEntries(['microfine-guar-meal', 'roasted-guar-korma-meal', 'toasted-guar-korma-meal', 'guar-churi-meal', 'cassia-tora-meal'].map((s) => [s, '2308 00 00'])),
+  'bird-feed-mix': '2309 90 90, or 2309 90 10 when it is a compounded feed',
+  'rock-salt': '2501 00 20', 'black-salt': '2501 00 90 (other); the rock salt it is made from is 2501 00 20',
 };
 export function indianCode(p) {
   if (OTHER_LINES[p.slug]) return OTHER_LINES[p.slug];
