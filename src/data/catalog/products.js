@@ -2668,6 +2668,7 @@ export const products = [
       "Kernels"
     ],
     "description": "Small almond-flavoured chironji kernels used in Indian sweets, kheer and bakery.",
+    "hsCode": "0802.99",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -2836,6 +2837,7 @@ export const products = [
   },
   {
     "slug": "guggul-resin",
+    "regulated": true,
     "name": "Guggul Resin",
     "category": "herbs-botanicals",
     "subcategory": "gums-botanical-resins",
@@ -3059,6 +3061,7 @@ export const products = [
       "Powder"
     ],
     "description": "Purified Himalayan shilajit resin and powder for supplement and Ayurvedic manufacturers, tested per lot.",
+    "hsCode": "1302.19",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -3081,6 +3084,7 @@ export const products = [
       "Powder"
     ],
     "description": "The classic Ayurvedic blend of amla, haritaki and bibhitaki, supplied as powder in bulk or private-label packs.",
+    "hsCode": "1211.90",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",

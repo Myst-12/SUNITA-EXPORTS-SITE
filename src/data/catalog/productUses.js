@@ -522,6 +522,16 @@ export const CATEGORY_USES = {
   'foodstuff-fmcg': u(['Indian grocers', 'Shelves of Indian and South Asian stores.'], ['Supermarkets', 'World-food aisles.'], ['Food service', 'Restaurants and caterers.'], ['Distributors', 'Mixed containers of many brands.']),
   'jaggery-natural-sweeteners': u(['Sweetener', 'Unrefined sweetener for homes.'], ['Sweets', 'Mithai, chikki and desserts.'], ['Beverages', 'Tea and traditional drinks.'], ['Food makers', 'Bakery, cereals and bars.']),
   'raisins': u(['Bakery', 'Breads, cakes and cookies.'], ['Cereals & snacks', 'Muesli, trail mixes and bars.'], ['Sweets', 'Mithai, kheer and desserts.'], ['Retail packing', 'Dry-fruit packs.']),
+  'mucuna-seed-powder': u(['Churna and blends', 'Ayurvedic powders and traditional mixes.'], ['Capsules', 'Filled at 80–100 mesh.'], ['Extraction', 'Feedstock for L-DOPA grades.'], ['Private label', 'Jars, pouches and sachets.']),
+  'cassia-gum-powder': u(['Pet food', 'Gelling agent in wet and canned food.'], ['Dairy and frozen desserts', 'With xanthan and carrageenan, where permitted.'], ['Industrial thickening', 'Paper, textile and mining uses.'], ['Gum blenders', 'Bought to a galactomannan figure.']),
+  'boswellia-powder': u(['Extraction', 'Feedstock for boswellic acid grades.'], ['Capsules and tablets', 'Milled resin at the natural level.'], ['Incense', 'Cones, sticks and dhoop.'], ['Ayurvedic makers', 'Classical salai guggul preparations.']),
+  'gum-arabic-powder': u(['Beverages', 'Emulsion and cloud stability in soft drinks.'], ['Flavour encapsulation', 'Spray-dried flavour and colour carriers.'], ['Confectionery', 'Pastilles, gums and panning.'], ['Supplements', 'A soluble fibre and a tablet binder.']),
+  'boswellia-extract': u(['Capsules and tablets', 'Standardised boswellic acid grades.'], ['Joint-care formulas', 'Blended with curcumin and other extracts.'], ['Topical products', 'Creams and balms.'], ['Private label', 'Bulk drums or filled packs.']),
+  'mucuna-extract': u(['Capsules and tablets', 'Standardised L-DOPA grades.'], ['Sports and mood formulas', 'Blended products that state a figure.'], ['Ayurvedic ranges', 'With kaunch seed powder.'], ['Research buyers', 'Near-pure 98% grade.']),
+  'tribulus-extract': u(['Capsules and tablets', 'Saponin-standardised grades.'], ['Sports nutrition', 'Blends that name saponins or protodioscin.'], ['Ayurvedic ranges', 'With gokhru fruit and powder.'], ['Private label', 'Bulk drums or filled packs.']),
+  'amla-extract': u(['Capsules and churna', 'Tannin-standardised grades.'], ['Drinks and gummies', 'Water-soluble amla concentrate.'], ['Hair and skin care', 'Astringent plant extract.'], ['Triphala products', 'With haritaki and bibhitaki extracts.']),
+  'black-pepper-extract': u(['Supplement blends', 'Small doses of piperine 95%.'], ['Tablets and capsules', 'Combination formulas.'], ['Functional drinks', 'Where the dose is tightly controlled.'], ['Flavour houses', 'Oleoresin grades for taste and pungency.']),
+  'indigo-leaves': u(['Hair-colour millers', 'Milled on site into indigo powder.'], ['Textile dyers', 'Fermented into natural indigo.'], ['Extract makers', 'Pigment extraction.'], ['Herbal blenders', 'Mixed with henna leaf.']),
 };
 
 export const usesFor = (p) => PRODUCT_USES[p.slug] || CATEGORY_USES[p.category] || [];
