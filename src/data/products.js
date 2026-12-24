@@ -120,7 +120,7 @@ function normalize(raw) {
 
 // Tea comes from the garden's own factory, salt from a mine or a kiln, and the meals, cakes and brans from other
 // people's oil mills, wet mills and gum plants: on those we are the supplier and exporter, not the maker.
-const SUPPLIED_SLUGS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea', 'black-salt', 'rock-salt', 'maize-grits']);
+const SUPPLIED_SLUGS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea', 'black-salt', 'rock-salt', 'maize-grits', 'instant-coffee']);
 const SUPPLIED_SUBS = new Set(['meals-milling-by-products', 'milling-by-products', 'oilseed-meals-de-oiled-cakes']);
 export const madeByUs = (p) => p.type !== 'fmcg' && !SUPPLIED_SLUGS.has(p.slug) && !SUPPLIED_SUBS.has(p.subcategory);
 
