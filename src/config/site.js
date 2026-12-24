@@ -148,7 +148,8 @@ export const LISTINGS = [
   GOOGLE_PROFILE,
   'https://www.indiamart.com/sunita-agri-exports-private-limited/',
   'https://www.justdial.com/jdmart/Mumbai/Sunita-Agri-Exports-Pvt-Ltd-Lalji-Pada-Police-Station/022PXX22-XX22-210517121019-L6V6_BZDET/catalogue',
-  'https://www.gulfood.com/exhibitors/sunita-agri-exports-pvtltd',
+  // The company's own ExportersIndia profile (same directors and address).
+  'https://www.exportersindia.com/sunita-exports/',
   WIKIDATA_URL,
   APEDA_URL,
   SPICES_BOARD_URL,
