@@ -415,4 +415,20 @@ export const productImages = {
   'sabudana-tapioca-pearls': '/images/catalog/sabudana-tapioca-pearls.webp', // client (own shipment photo)
   'pearl-millet-bajra': '/images/catalog/feed-millet.webp', // same grain as feed millet
   'proso-millet': '/images/catalog/bird-feed-millet.webp', // same grain as bird-feed millet
+  // Free Wikimedia Commons photographs, December 2026. Credited in public/images/CREDITS.md.
+  'broken-wheat-dalia': '/images/catalog/broken-wheat-dalia.webp', // stock (commons, CC BY-SA 3.0)
+  'dehydrated-okra': '/images/catalog/dehydrated-okra.webp', // stock (commons, CC0)
+  'java-peanuts': '/images/catalog/java-peanuts.webp', // stock (commons, CC BY-SA 4.0)
+  'rasam-powder': '/images/catalog/rasam-powder.webp', // stock (commons, CC BY-SA 4.0)
+  'black-salt': '/images/catalog/black-salt.webp', // stock (commons, Public domain)
+  'rock-salt': '/images/catalog/rock-salt.webp', // stock (commons, CC BY-SA 4.0)
+  'kuttu-flour': '/images/catalog/kuttu-flour.webp', // stock (commons, CC BY-SA 2.0)
+  'shikakai-pods': '/images/catalog/shikakai-pods.webp', // stock (commons, CC BY-SA 4.0)
+  'bold-peanuts': '/images/catalog/bold-peanuts.webp', // stock (commons, CC BY-SA 4.0)
+  'sharbati-rice': '/images/catalog/sharbati-rice.webp', // stock (commons, CC0)
+  'kasuri-methi': '/images/products/kasuri-methi.webp', // stock (commons, CC BY-SA 4.0)
+  'asafoetida': '/images/catalog/asafoetida.webp', // stock (commons, CC BY-SA 4.0)
+  'chia-seeds': '/images/catalog/chia-seeds.webp', // stock (commons, CC0)
+  'pumpkin-seeds': '/images/catalog/pumpkin-seeds.webp', // stock (commons, CC BY 3.0)
+  'roasted-peanuts': '/images/catalog/roasted-peanuts.webp', // stock (commons, CC BY-SA 4.0)
 };

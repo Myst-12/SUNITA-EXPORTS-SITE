@@ -267,3 +267,17 @@ Unsplash images: Unsplash License (free commercial use, no attribution required)
 | catalog/clove-powder.webp | Kitchenshaman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Groundcloves.jpg |
 | catalog/cinnamon-powder.webp | formulatehealth | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg |
 | catalog/sambar-masala.webp | Keerthinellikkalaya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sambar_powder.jpg |
+| catalog/broken-wheat-dalia.webp | Sanjay Acharya | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cracked_wheat.jpg |
+| catalog/dehydrated-okra.webp | Fumikas Sagisavas | CC0 | https://commons.wikimedia.org/wiki/File:Dried_okra_%F0%9F%8D%AE.jpg |
+| catalog/java-peanuts.webp | Thamizhpparithi Maari | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Peanut_Kernels.jpg |
+| catalog/rasam-powder.webp | Nithyasrm | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rasam_powder_picture.JPG |
+| catalog/black-salt.webp | Miansari66 | Public domain | https://commons.wikimedia.org/wiki/File:Black_Salt_(kala_Namak).jpg |
+| catalog/rock-salt.webp | W.carter | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pink_rock_salt_crystal_1.jpg |
+| catalog/kuttu-flour.webp | Veganbaking.net from USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Buckwheat_Flour_(4107890675).jpg |
+| catalog/shikakai-pods.webp | Salil Kumar Mukherjee | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Shikakai_(Senegalia_rugata)_seed_pods.jpg |
+| catalog/bold-peanuts.webp | Abhay iari | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Groundnut_kernel.JPG |
+| catalog/sharbati-rice.webp | Uthman salma | CC0 | https://commons.wikimedia.org/wiki/File:Raw_White_Rice.jpg |
+| catalog/asafoetida.webp | Tricholome | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Asafoetida_resin_(Iran).jpg |
+| catalog/chia-seeds.webp | Fumikas Sagisavas | CC0 | https://commons.wikimedia.org/wiki/File:Mexican_chia_seeds_(2).jpg |
+| catalog/pumpkin-seeds.webp | Daniel Schwen | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Pumpkin_Seeds_macro_1.jpg |
+| catalog/roasted-peanuts.webp | Gogerr | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dry_Roasted_Virginia_Peanuts.jpg |
