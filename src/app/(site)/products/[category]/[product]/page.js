@@ -227,10 +227,25 @@ const MAKING_GRITS = [
   ['Packing', 'Grits are packed in 25 or 50 kg bags, food grade or labelled for feed use as you order.'],
   MAKING[3],
 ];
+const MAKING_KALANAMAK = [
+  ['Starting with rock salt', 'Kala namak is made, not mined: mined rock salt is the raw material, and its sodium chloride is what the finished salt is judged on.'],
+  ['Firing', 'The salt is fired in a sealed kiln with harad seed and other reducing material, which turns part of the sulphate into sulphide — the source of the smell, the dark colour and the pink-grey streak when it is ground.'],
+  ['Cooling, crushing and grading', 'The fired lumps are cooled, broken and sieved into lumps, granules or the mesh you order.'],
+  MAKING[3],
+];
+const MAKING_ROCKSALT = [
+  ['Mining', 'Rock salt is cut or quarried as crystal from a salt deposit, not evaporated from sea water.'],
+  ['Cleaning and sizing', 'Crystal is washed free of surface grit, dried and crushed into the crystal, granule or powder size in your contract.'],
+  ['Packing', 'Salt is packed in lined bags or retail packs, kept dry because it takes up moisture from the air.'],
+  MAKING[3],
+];
+const SALTS = new Set(['black-salt', 'rock-salt']);
 const GUM_MEALS = new Set(['microfine-guar-meal', 'roasted-guar-korma-meal', 'toasted-guar-korma-meal', 'guar-churi-meal', 'cassia-tora-meal']);
 const PALM_SAP = new Set(['palm-jaggery', 'date-palm-jaggery', 'coconut-jaggery']);
 const ROASTED_COF = new Set(['roasted-coffee-beans', 'ground-coffee']);
 const TEA_GOODS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea']);
+// Salt is mined, and kala namak fired, in specialist plants, not in our spice factories.
+const BOUGHT_IN = new Set(['black-salt', 'rock-salt']);
 const MAKING_OWN = { 'guar-gum': MAKING_GUAR, 'seedlac-shellac': MAKING_LAC, papain: MAKING_PAPAIN, cocopeat: MAKING_COCOPEAT, 'instant-coffee': MAKING_INSTANT, 'jaggery-chikki': MAKING_CHIKKI };
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
@@ -281,6 +296,7 @@ function makingFor(p) {
     if (p.subcategory === 'bird-feed-ingredients') return MAKING_BIRDSEED;
     return MAKING_FEEDGRAIN;
   }
+  if (SALTS.has(p.slug)) return p.slug === 'black-salt' ? MAKING_KALANAMAK : MAKING_ROCKSALT;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
   if (['roots-root-products', 'rhizomes', 'barks-woods', 'leaves-leaf-products', 'fruits-fruit-products'].includes(p.subcategory)) return MAKING_HERBS;
@@ -431,7 +447,7 @@ export default async function ProductDetailPage({ params }) {
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';
   // Tea is made in the garden's own factory and sold on its invoice, so we are the supplier, not the maker.
-  const madeByUs = isBulk && !TEA_GOODS.has(product.slug);
+  const madeByUs = isBulk && !TEA_GOODS.has(product.slug) && !BOUGHT_IN.has(product.slug);
   const toc = [
     content && ['overview', 'Overview'],
     guide && ['guide', 'Buying guide'],

@@ -6,6 +6,32 @@
 export const g = (grades, season, price) => ({ compare: true, grades, ...(season && { season }), price });
 
 export const MORE_GUIDES = {
+  'black-salt': g(
+    [
+      ['Lumps', 'Fired salt as it leaves the kiln, broken into pieces.', 'Buyers who grind their own; keeps the aroma longest.'],
+      ['Granules', 'Crushed and sieved to a table or blending grain.', 'Masala plants, table packs.'],
+      ['Powder', 'Ground fine, pink-grey in colour.', 'Chaat masala, instant mixes, vegan recipes.'],
+    ],
+    null,
+    [
+      'The rock salt it is fired from, plus the fuel and the harad used in the kiln.',
+      'Fineness: powder costs more than lumps, and cakes faster in a humid market.',
+      'Pack: moisture-proof liners and retail printing add to a bulk bag price.',
+    ],
+  ),
+  'rock-salt': g(
+    [
+      ['Crystal lumps', 'Mined crystal, clear to pink, washed and dried.', 'Grinders, salt blocks and tiles, retail crystal packs.'],
+      ['Granules', 'Crushed to a table grain.', 'Table packs and fasting-food shelves.'],
+      ['Powder', 'Ground fine.', 'Blending, masala plants, retail shakers.'],
+    ],
+    null,
+    [
+      'The mine, the crystal size and how far the colour is sorted — not the sodium chloride, which varies little.',
+      'Freight weighs more here than in most food lines, because salt is dense and cheap by weight.',
+      'Blocks and tiles are cut to size and cost far more per kilo than crushed salt.',
+    ],
+  ),
   // ── Whole chillies ──
   's10-chilli': g(
     [

@@ -5882,6 +5882,7 @@ export const products = [
   },
   {
     "slug": "packaged-atta-flours",
+    "hsCode": "1101.00",
     "name": "Packaged Atta & Flours",
     "category": "foodstuff-fmcg",
     "subcategory": "atta-flour",
@@ -5899,6 +5900,7 @@ export const products = [
   },
   {
     "slug": "packaged-rice-staples",
+    "hsCode": "1006.30",
     "name": "Packaged Rice & Staples",
     "category": "foodstuff-fmcg",
     "subcategory": "rice-staples",
@@ -5933,6 +5935,7 @@ export const products = [
   },
   {
     "slug": "packaged-spices-masalas",
+    "hsCode": "0910.91",
     "name": "Packaged Spices & Masalas",
     "category": "foodstuff-fmcg",
     "subcategory": "spices-masala",
@@ -5950,6 +5953,7 @@ export const products = [
   },
   {
     "slug": "biscuits-bakery",
+    "hsCode": "1905.31",
     "name": "Biscuits & Bakery",
     "category": "foodstuff-fmcg",
     "subcategory": "biscuits-bakery",
@@ -5972,6 +5976,7 @@ export const products = [
   },
   {
     "slug": "snacks-namkeen",
+    "hsCode": "2106.90",
     "name": "Snacks & Namkeen",
     "category": "foodstuff-fmcg",
     "subcategory": "snacks-namkeen",
@@ -5994,6 +5999,7 @@ export const products = [
   },
   {
     "slug": "sweets-confectionery",
+    "hsCode": "1704.90",
     "name": "Sweets & Confectionery",
     "category": "foodstuff-fmcg",
     "subcategory": "sweets-desserts",
@@ -6016,6 +6022,7 @@ export const products = [
   },
   {
     "slug": "ready-to-eat-instant-food",
+    "hsCode": "2106.90",
     "name": "Ready-to-Eat & Instant Food",
     "category": "foodstuff-fmcg",
     "subcategory": "ready-to-eat",
@@ -6037,6 +6044,7 @@ export const products = [
   },
   {
     "slug": "pickles-chutneys",
+    "hsCode": "2001.90",
     "name": "Pickles & Chutneys",
     "category": "foodstuff-fmcg",
     "subcategory": "pickles-chutneys",
@@ -6059,6 +6067,7 @@ export const products = [
   },
   {
     "slug": "papad-traditional-foods",
+    "hsCode": "1905.90",
     "name": "Papad & Traditional Foods",
     "category": "foodstuff-fmcg",
     "subcategory": "papad",
@@ -6080,6 +6089,7 @@ export const products = [
   },
   {
     "slug": "tea-instant-beverages",
+    "hsCode": "0902.30",
     "name": "Tea & Instant Beverages",
     "category": "foodstuff-fmcg",
     "subcategory": "tea",
@@ -6102,6 +6112,7 @@ export const products = [
   },
   {
     "slug": "packaged-coffee",
+    "hsCode": "0901.21",
     "name": "Packaged Coffee",
     "category": "foodstuff-fmcg",
     "subcategory": "coffee",
@@ -6119,6 +6130,7 @@ export const products = [
   },
   {
     "slug": "beverages",
+    "hsCode": "2202.99",
     "name": "Beverages",
     "category": "foodstuff-fmcg",
     "subcategory": "beverages",
@@ -6138,6 +6150,7 @@ export const products = [
   },
   {
     "slug": "dairy-products",
+    "hsCode": "0405.90",
     "name": "Dairy Products",
     "category": "foodstuff-fmcg",
     "subcategory": "dairy",
@@ -6159,6 +6172,7 @@ export const products = [
   },
   {
     "slug": "sauces-condiments",
+    "hsCode": "2103.90",
     "name": "Sauces & Condiments",
     "category": "foodstuff-fmcg",
     "subcategory": "sauces",
@@ -6178,6 +6192,7 @@ export const products = [
   },
   {
     "slug": "jaggery",
+    "hsCode": "1701.13",
     "name": "Jaggery (Balls & Powder)",
     "category": "foodstuff-fmcg",
     "subcategory": "jaggery",
@@ -6201,6 +6216,7 @@ export const products = [
   },
   {
     "slug": "makhana-healthy-snacks",
+    "hsCode": "2008.19",
     "name": "Makhana & Healthy Snacks",
     "category": "foodstuff-fmcg",
     "subcategory": "healthy-snacks",
@@ -6289,6 +6305,7 @@ export const products = [
   },
   {
     "slug": "mukhwas-confectionery",
+    "hsCode": "2106.90",
     "name": "Mukhwas & Confectionery",
     "category": "foodstuff-fmcg",
     "subcategory": "mukhwas",
@@ -6307,6 +6324,7 @@ export const products = [
   },
   {
     "slug": "dehydrated-vegetables",
+    "hsCode": "0712.90",
     "name": "Dehydrated Vegetables",
     "category": "foodstuff-fmcg",
     "subcategory": "dehydrated-vegetables",
@@ -6325,6 +6343,7 @@ export const products = [
   },
   {
     "slug": "pooja-items-agarbatti",
+    "hsCode": "3307.41",
     "name": "Pooja Items & Agarbatti",
     "category": "foodstuff-fmcg",
     "subcategory": "pooja",
@@ -6359,6 +6378,7 @@ export const products = [
   },
   {
     "slug": "kitchenware-utensils",
+    "hsCode": "7323.93",
     "name": "Kitchenware & Utensils",
     "category": "foodstuff-fmcg",
     "subcategory": "kitchenware",
