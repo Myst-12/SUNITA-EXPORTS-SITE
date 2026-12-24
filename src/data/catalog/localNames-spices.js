@@ -1,5 +1,7 @@
 // Spices, spice powders and masalas. Order: hi|gu|ta|ar|fa|es|pt|fr|de|it|nl|ru|tr|zh|ja|ko|ms|id
 export const NAMES_A = {
+  'black-salt': 'काला नमक|કાળું મીઠું|கருப்பு உப்பு|ملح أسود|نمک سیاه|Sal negra|Sal negro|Sel noir|Schwarzsalz|Sale nero|Zwart zout|Чёрная соль|Siyah tuz|黑盐|黒塩 (カラナマク)|검은 소금|Garam hitam|Garam hitam',
+  'rock-salt': 'सेंधा नमक|સિંધવ મીઠું|இந்துப்பு|ملح صخري|نمک سنگ|Sal de roca|Sal-gema|Sel gemme|Steinsalz|Salgemma|Steenzout|Каменная соль|Kaya tuzu|岩盐|岩塩|암염|Garam batu|Garam batu',
   'cumin-seeds': 'जीरा|જીરું|சீரகம்|كمون|زیره سبز|Comino|Cominho|Cumin|Kreuzkümmel|Cumino|Komijn|Зира (кумин)|Kimyon|孜然|クミンシード|커민 씨|Jintan putih|Jinten',
   'coriander-seeds': 'धनिया बीज|ધાણા|கொத்தமல்லி விதை|بذور الكزبرة|تخم گشنیز|Semillas de cilantro|Sementes de coentro|Graines de coriandre|Koriandersamen|Semi di coriandolo|Korianderzaad|Семена кориандра|Kişniş tohumu|芫荽籽|コリアンダーシード|고수 씨|Biji ketumbar|Biji ketumbar',
   'fennel-seeds': 'सौंफ|વરિયાળી|பெருஞ்சீரகம்|بذور الشمر|رازیانه|Semillas de hinojo|Sementes de funcho|Graines de fenouil|Fenchelsamen|Semi di finocchio|Venkelzaad|Семена фенхеля|Rezene tohumu|茴香籽|フェンネルシード|회향 씨|Jintan manis|Adas manis',

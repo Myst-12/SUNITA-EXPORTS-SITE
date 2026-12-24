@@ -23,6 +23,11 @@ const GRAIN_PACK = ['25 kg / 50 kg PP bags', 'Retail packs 500 g – 5 kg, priva
 const FLOUR_PACK = ['25 kg PP or paper bags with inner liner', 'Retail packs 200 g – 5 kg, private label available'];
 const RICE_LOAD = { twenty: 'approx. 24–25 MT', forty: 'approx. 26 MT (weight-limited)' };
 
+// Traditional salts: FSSAI exempts rock, black and pink salt from the iodisation that common white
+// salt must carry (gazette notification of 25 June 2019). NaCl floor from FSSAI's 2021 enforcement letter.
+const SALT_SPEC = { 'Sodium chloride (NaCl)': 'Min 96.0% on dry basis', Moisture: 'Max 1.0%', 'Matter insoluble in water': 'Max 1.0%', 'Particle size': 'Lumps, granules or powder, to your mesh', Iodine: 'Not iodised (traditional salts are exempt in India); iodised on request' };
+const SALT_PACK = ['25 kg / 50 kg PP bags with inner liner', 'Retail packs 100 g – 1 kg, private label available'];
+
 const item = (category, subcategory, slug, name, botanicalName, forms, description, extra = {}) => ({
   slug, name, category, subcategory, type: 'bulk',
   ...(botanicalName ? { botanicalName } : {}),
@@ -551,6 +556,15 @@ export const addedProducts = [
   item('indian-coffee', 'coffee-products', 'monsooned-malabar-coffee', 'Monsooned Malabar Coffee', 'Coffea arabica / Coffea canephora', ['Malabar AAA', 'Malabar AA', 'Malabar A', 'Robusta AA'],
     'Monsooned Malabar green coffee, held in open coastal warehouses through the monsoon for a mellow, heavy-bodied, low-acid cup.',
     { hsCode: '0901.11', packaging: ['60 kg jute bags (green coffee)', 'Hermetic liners on request', 'Retail and private-label packs on request'], metaTitle: 'Monsooned Malabar Coffee Exporter in India' }),
+  // ── Salt (24 Dec 2026, full-site audit batch 11) ───────────────
+  item('indian-spices', 'whole-spices', 'black-salt', 'Black Salt (Kala Namak)', null,
+    ['Lumps', 'Granules', 'Powder'],
+    'Kala namak, the sulphurous Indian black salt fired from rock salt, supplied as lumps, granules or powder for chaat masala, chutneys and vegan egg-flavoured cooking.',
+    { hsCode: '2501.00', specifications: SALT_SPEC, packaging: SALT_PACK, metaTitle: 'Black Salt (Kala Namak) Exporter & Supplier in India' }),
+  item('indian-spices', 'whole-spices', 'rock-salt', 'Rock Salt (Sendha Namak)', null,
+    ['Crystals', 'Granules', 'Powder'],
+    'Food-grade rock salt, the sendha namak used in Indian fasting food, supplied as crystals, granules or powder in bulk bags and retail packs.',
+    { hsCode: '2501.00', specifications: SALT_SPEC, packaging: SALT_PACK, metaTitle: 'Rock Salt (Sendha Namak) Exporter & Supplier in India' }),
   // ── Coconut (31 Oct 2026, client photos): the range is desiccated coconut, dry copra and cocopeat ──
   item('coconut-products', 'dried-coconut-derivatives', 'dry-copra', 'Dry Copra', 'Cocos nucifera', ['Edible (ball) copra', 'Milling copra'],
     'Dried coconut kernel from Kerala, Tamil Nadu and Karnataka — edible ball copra for cooking and sweets, and milling copra for coconut oil.', { hsCode: '1203.00' }),

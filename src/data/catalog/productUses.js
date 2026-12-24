@@ -3,6 +3,14 @@
 const u = (...pairs) => pairs.map(([title, text]) => ({ title, text }));
 
 export const PRODUCT_USES = {
+  'black-salt': u(['Chaat and street food', 'The salt in chaat masala, jaljeera, bhel and fruit chaat.'],
+    ['Vegan egg flavour', 'Tofu scramble, eggless mayonnaise and omelettes, where the sulphur note stands in for egg.'],
+    ['Chutneys and raita', 'Blended into mint and tamarind chutneys, raita and salads.'],
+    ['Digestive and ayurvedic mixes', 'Used in churnas and digestive tablets, where the tradition values it over common salt.']),
+  'rock-salt': u(['Fasting food', 'The salt used on Indian vrat days, when common salt is set aside.'],
+    ['Cooking and finishing', 'Coarse crystals for grinders and for finishing, granules for the table.'],
+    ['Salt blocks and tiles', 'Crystal blocks for cooking, serving and grilling.'],
+    ['Ayurvedic preparations', 'Called for by name in many classical formulations in place of sea salt.']),
   // Indian tea and coffee (batch 9).
   'assam-ctc-tea': u(['Teabags', 'PF and PD grades are the standard teabag fill in Europe, the Gulf and South Asia.'], ['Masala chai', 'Dust and PD grades brew strong enough to carry milk, sugar and spice.'], ['Vending and foodservice', 'Fast extraction suits vending machines, canteens and railway catering.'], ['Blending', 'Bought by blenders for strength and colour in everyday black-tea blends.']),
   'assam-orthodox-tea': u(['Loose-leaf retail', 'Sold as whole leaf in Iran, Iraq, Russia, the CIS and the Gulf.'], ['Premium blends', 'The malty base of English Breakfast and other named blends.'], ['Speciality packs', 'Tippy grades go into tins and gift packs under speciality brands.'], ['Blending', 'Used to lift aroma and leaf appearance in a blend of brokens.']),

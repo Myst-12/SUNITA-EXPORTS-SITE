@@ -593,6 +593,9 @@ const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
 const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
 const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  // Salt does not spoil; a best-before is printed only where the market asks for one.
+  'black-salt': [null, null, 'No expiry; store dry'],
+  'rock-salt': [null, null, 'No expiry; store dry'],
   // Shelf life published for the feed grains, bird seeds and feed meals (batch 10).
   'feed-maize': [null, null, '12 months'],
   'feed-sorghum': [null, null, '12 months'],

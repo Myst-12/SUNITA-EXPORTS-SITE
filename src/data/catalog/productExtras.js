@@ -10,6 +10,7 @@ import { SEED_EXTRAS } from './productExtrasSeeds.js';
 import { HERB_EXTRAS } from './productExtrasHerbs.js';
 import { BEVERAGE_EXTRAS } from './productExtrasBeverages.js';
 import { FEED_EXTRAS } from './productExtrasFeed.js';
+import { FMCG_EXTRAS } from './productExtrasFmcg.js';
 
 const q = (question, answer) => ({ question, answer });
 
@@ -22,6 +23,32 @@ export const PRODUCT_EXTRAS = {
   ...HERB_EXTRAS,
   ...BEVERAGE_EXTRAS,
   ...FEED_EXTRAS,
+  ...FMCG_EXTRAS,
+  'black-salt': {
+    overview: [
+      'Kala namak is India\u2019s fired black salt: rock salt heated in a sealed kiln with harad seed until part of its sulphate becomes sulphide, which gives the sulphurous smell, the dark lump and the pink-grey powder. It is the salt in chaat masala, jaljeera and most Indian street food.',
+      'Outside India it sells for another reason: that same sulphur note tastes of egg, so vegan kitchens use it in tofu scramble and eggless mayonnaise. We supply it as lumps, granules or powder, in bulk bags and retail packs.',
+    ],
+    faqs: [
+      q('Why does black salt smell of eggs?', 'Firing with harad and other reducing material converts part of the sodium sulphate in the rock salt into sulphide compounds. Those are what you smell, and they are why vegan cooks use kala namak where a recipe wants the taste of egg.'),
+      q('Is black salt iodised?', 'No. Indian law requires iodisation for common white salt sold for direct human consumption, but traditional salts — rock, black and pink salt — are exempt. Iodised lots are made to order where your market requires iodine.'),
+      q('What purity does it carry?', 'Minimum 96% sodium chloride on a dry basis, which is the floor Indian enforcement works to for the raw salt, with moisture under 1% and insoluble matter under 1%. The analysis goes on the certificate for each lot.'),
+      q('Lumps or powder?', 'Lumps keep the aroma longest and are ground by the buyer; granules and powder are ready to blend. Powder cakes in a humid market, so it ships in a moisture-proof liner.'),
+      q('Is it the same as Himalayan pink salt?', 'No. Pink salt is mined and sold as it comes out of the ground. Kala namak is fired in a kiln, which is what makes it dark and sulphurous. Both are exempt from India\u2019s iodisation rule.'),
+    ],
+  },
+  'rock-salt': {
+    overview: [
+      'Sendha namak is food-grade rock salt: crystal salt cut from a salt deposit rather than evaporated from the sea, sold as crystals, granules or powder. In India it is the fasting salt, eaten on vrat days when common salt is set aside.',
+      'It is also bought as a coarse cooking and finishing salt, and for salt blocks and grinders. Because it is mined rather than made, the mine decides the colour, which runs from clear to pink, and the colour is not a measure of purity.',
+    ],
+    faqs: [
+      q('Where does the rock salt come from?', 'It is mined, not made, and India\u2019s own rock-salt mining is small, so much of the sendha namak in the trade is mined elsewhere and packed here. We name the origin of the lot before you order and it goes on the certificate of origin.'),
+      q('Is rock salt iodised?', 'No. Traditional salts are exempt from the iodisation India requires for common white salt. Iodised lots are made to order.'),
+      q('Is pink salt the same thing?', 'Pink Himalayan salt is rock salt whose colour comes from traces of iron. It is the same product class; the colour is a grade, not a purity figure, and we quote the sodium chloride separately.'),
+      q('What sizes are available?', 'Crystal lumps for grinders and salt blocks, granules for the table, and powder for blending, to the mesh in your contract.'),
+    ],
+  },
   // ── Highest-impression product page on the site (about 1,000 impressions in 3 months) ──
   'guar-gum': {
     overview: [
