@@ -1,6 +1,10 @@
 // One-paragraph introductions for rice, pulses, flours, oilseeds, coffee, raisins, jaggery, dehydrated onion
 // and garlic, coconut and superfood product pages.
 export const INTROS_STAPLES = {
+  'instant-coffee': 'Instant, or soluble, coffee is brewed coffee with the water taken out: the extract is spray-dried into powder, agglomerated into grains or freeze-dried into granules. Indian law requires soluble coffee powder to be pure coffee, with no chicory or other added substance.',
+  'monsooned-malabar-coffee': 'Monsooned Malabar is natural Indian coffee held in open-sided coastal warehouses through the south-west monsoon for about 12 to 16 weeks. The beans swell and pale, and the cup loses acidity and gains a heavy, mellow body.',
+  'cocopeat': 'Cocopeat, or coir pith, is the spongy dust left when coir fibre is separated from the coconut husk. Washed free of salts and compressed into blocks, discs or grow bags, it is one of the world’s main soil-free growing media.',
+  'jaggery-powder': 'Jaggery powder is cane jaggery granulated instead of set in a mould: the juice is boiled, stirred as it cools and sieved into free-flowing granules or a fine powder that blends straight into a recipe.',
   // Rice
   'traditional-basmati-rice': 'Traditional basmati is the original tall-growing basmati of Punjab and Haryana, with a stronger aroma than the newer Pusa varieties and a slimmer cooked grain. It is aged before milling and sold raw, steam or sella to buyers who pay for aroma, often for premium retail and restaurant use.',
   '1509-basmati-rice': '1509 basmati, officially Pusa Basmati 1509 (PB-1509), is an early-maturing variety with long, slender grains close to 1121 at a lower price. It is a value basmati for Gulf, European and African buyers. Because it grows in a hotter part of the season, EU buyers should ask for residue test reports.',

@@ -1,6 +1,10 @@
 // Herbs, roots, barks, resins, flowers, seeds and dehydrated products. Order: hi|gu|ta|ar|fa|es|pt|fr|de|it|nl|ru|tr|zh|ja|ko|ms|id
 // Many Ayurvedic herbs have no established name outside India — those slots are left empty on purpose.
 export const NAMES_B = {
+  'assam-ctc-tea': 'असम सीटीसी चाय|આસામ સીટીસી ચા|அசாம் சிடிசி தேயிலை|شاي أسام CTC|چای آسام CTC|Té CTC de Assam|Chá CTC de Assam|Thé CTC d\'Assam|Assam-CTC-Tee|Tè CTC dell\'Assam|Assam CTC-thee|Ассамский чай CTC|Assam CTC çayı|阿萨姆CTC红茶|アッサムCTC紅茶|아삼 CTC 홍차|Teh CTC Assam|Teh CTC Assam',
+  'assam-orthodox-tea': 'असम ऑर्थोडॉक्स चाय|આસામ ઓર્થોડોક્સ ચા|அசாம் ஆர்த்தடாக்ஸ் தேயிலை|شاي أسام التقليدي|چای آسام ارتدکس|Té ortodoxo de Assam|Chá ortodoxo de Assam|Thé orthodoxe d\'Assam|Assam-Orthodox-Tee|Tè orthodox dell\'Assam|Assam orthodoxe thee|Ассамский ортодоксальный чай|Assam ortodoks çayı|阿萨姆传统工夫红茶|アッサム オーソドックス紅茶|아삼 정통 홍차|Teh ortodoks Assam|Teh ortodoks Assam',
+  'darjeeling-tea': 'दार्जिलिंग चाय|દાર્જિલિંગ ચા|டார்ஜிலிங் தேயிலை|شاي دارجيلنغ|چای دارجیلینگ|Té Darjeeling|Chá Darjeeling|Thé Darjeeling|Darjeeling-Tee|Tè Darjeeling|Darjeeling-thee|Чай «Дарджилинг»|Darjeeling çayı|大吉岭红茶|ダージリン紅茶|다즐링 홍차|Teh Darjeeling|Teh Darjeeling',
+  'nilgiri-tea': 'नीलगिरी चाय|નીલગીરી ચા|நீலகிரி தேயிலை|شاي نيلغيري|چای نیلگیری|Té Nilgiri|Chá Nilgiri|Thé Nilgiri|Nilgiri-Tee|Tè Nilgiri|Nilgiri-thee|Чай «Нилгири»|Nilgiri çayı|尼尔吉里红茶|ニルギリ紅茶|닐기리 홍차|Teh Nilgiri|Teh Nilgiri',
   'white-quinoa': 'सफेद क्विनोआ|સફેદ ક્વિનોઆ|வெள்ளை கினோவா|كينوا بيضاء|کینوای سفید|Quinua blanca|Quinoa branca|Quinoa blanc|Weißer Quinoa|Quinoa bianca|Witte quinoa|Белая киноа|Beyaz kinoa|白藜麦|白キヌア|화이트 퀴노아|Kuinoa putih|Kinoa putih',
   'red-quinoa': 'लाल क्विनोआ|લાલ ક્વિનોઆ|சிவப்பு கினோவா|كينوا حمراء|کینوای قرمز|Quinua roja|Quinoa vermelha|Quinoa rouge|Roter Quinoa|Quinoa rossa|Rode quinoa|Красная киноа|Kırmızı kinoa|红藜麦|赤キヌア|레드 퀴노아|Kuinoa merah|Kinoa merah',
   'amaranth-seeds': 'राजगिरा (रामदाना)|રાજગરો|ராஜ்கிரா விதை|بذور القطيفة|دانه تاج خروس|Semillas de amaranto|Sementes de amaranto|Graines d’amarante|Amarant|Semi di amaranto|Amarantzaad|Семена амаранта|Amarant tohumu|苋菜籽|アマランサス|아마란스|Biji bayam|Biji amaranth',

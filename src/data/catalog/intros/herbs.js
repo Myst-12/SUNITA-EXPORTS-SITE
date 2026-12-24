@@ -3,6 +3,10 @@
 const PERMIT = 'It is a protected species: only cultivated material may leave India, with a certificate of legal possession from the forest department and a CITES permit. We confirm the source and the papers before quoting.';
 
 export const INTROS_HERBS = {
+  'assam-ctc-tea': 'Assam CTC tea is cut, torn and curled into small hard granules that brew strong, dark and fast, which is why it fills most of the world’s teabags and every cup of Indian chai. Grades run from BP and BOP down to PF, PD and Dust.',
+  'assam-orthodox-tea': 'Assam orthodox tea is rolled whole instead of cut, so the leaf stays long and twisted and the cup is brighter and more aromatic. Grades are the leaf names — FTGFOP, TGFOP, GFOP and OP — and the price follows the golden tip in the leaf.',
+  'darjeeling-tea': 'Darjeeling tea is grown between about 600 and 2,000 metres in the Darjeeling hills and made as orthodox whole leaf. It is sold by flush and by garden, and the name is a registered geographical indication whose protection the Tea Board of India administers.',
+  'nilgiri-tea': 'Nilgiri tea comes from the Blue Mountains of Tamil Nadu, cropped through most of the year. It is bright, brisk and low in astringency, and it stays clear when it is chilled, which makes it the blender’s choice for iced tea.',
   // Roots and rhizomes
   'shatavari-root': 'Shatavari (Asparagus racemosus) root is cultivated mainly in Madhya Pradesh, Rajasthan and Gujarat and sold as dried peeled roots and powder. Ayurvedic and supplement makers buy it by cleanliness, moisture, ash and saponin content, often with heavy-metal and microbiology reports.',
   'safed-musli': 'Safed musli (Chlorophytum borivilianum) is a cultivated root from Madhya Pradesh, Maharashtra and Rajasthan, sold as dried peeled roots and powder. White, whole, well-peeled roots are the top grade; buyers check saponin, moisture and foreign matter.',

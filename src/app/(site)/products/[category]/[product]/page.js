@@ -129,7 +129,65 @@ const MAKING_PAPAIN = [
   ['Setting the activity', 'Lots are blended and tested to the enzyme activity you order, then sealed and kept cool.'],
   MAKING[3],
 ];
-const MAKING_OWN = { 'guar-gum': MAKING_GUAR, 'seedlac-shellac': MAKING_LAC, papain: MAKING_PAPAIN };
+// Jaggery is boiled, not cleaned and milled, so the spice-plant steps do not apply (batch 9).
+const MAKING_JAGGERY = [
+  ['Crushing and boiling', 'Cane is crushed within hours of cutting and the juice is strained and boiled in open pans. Where the juice is clarified, food-grade sodium bicarbonate is the only aid used, as FSSAI allows, and no colour is added.'],
+  ['Setting and shaping', 'The thickened mass is poured into moulds for blocks, balls or cubes, or stirred as it cools and sieved into powder. Liquid jaggery is taken off the fire before it crystallises.'],
+  ['Drying and packing', 'Pieces are cooled and dried to the moisture in your contract, then wrapped and packed in lined cartons or bags that keep moisture out.'],
+  MAKING[3],
+];
+const MAKING_PALMJAG = [
+  ['Tapping', 'The flower stalk of the palmyra, date or coconut palm is cut and the sap is collected by hand, tree by tree, through the tapping season.'],
+  ['Same-day boiling', 'Sap is boiled the day it is collected, because it ferments quickly. Nothing is added to lighten the colour.'],
+  ['Setting or granulating', 'It is poured into moulds for blocks and balls, or crystallised and sieved into granules for palm and coconut sugar.'],
+  MAKING[3],
+];
+const MAKING_COFFEE = [
+  ['Picking and processing', 'Ripe cherries are picked by hand. Washed lots are pulped, fermented and washed within hours; natural lots are dried whole in the fruit.'],
+  ['Curing', 'At the curing works the parchment or husk is hulled off, and the beans are graded on screens and sorted by colour.'],
+  ['Grading and cupping', 'Lots are made up to the grade you order, a pre-shipment sample is cupped, and the coffee ships once you approve it.'],
+  MAKING[3],
+];
+const MAKING_ROASTCOF = [
+  ['Blending and roasting', 'Green coffee is blended to your recipe and roasted to the Agtron or colour-disc number agreed with your sample, then cooled quickly.'],
+  ['Grinding', 'Whole beans are packed as they are, or milled to the grind you order. Chicory, where you want it, is blended in at the declared percentage.'],
+  ['Degassing and packing', 'Fresh roast gives off carbon dioxide, so packs carry a one-way valve or are gas-flushed before sealing.'],
+  MAKING[3],
+];
+const MAKING_COCONUT = [
+  ['De-husking and paring', 'Mature nuts are de-husked and split, and the brown testa is pared off the white kernel.'],
+  ['Drying', 'Kernel is grated and hot-air dried for desiccated coconut, or dried whole as copra in the sun or a drier, to the moisture in your contract.'],
+  ['Sifting and grading', 'Desiccated coconut is sifted into fine, medium, coarse, chip and shred cuts; copra is graded by kind and size.'],
+  MAKING[3],
+];
+const MAKING_TEA = [
+  ['Plucking and withering', 'Two leaves and a bud are plucked by hand and withered the same day in the garden factory.'],
+  ['Rolling or CTC', 'Orthodox tea is rolled whole in a roller table; CTC tea is passed through cutting, tearing and curling rollers into granules.'],
+  ['Fermenting, drying and sorting', 'The leaf is fermented under controlled humidity, dried, and sorted on mesh into its leaf or granule grades.'],
+  MAKING[3],
+];
+const MAKING_COCOPEAT = [
+  ['Separating and sieving', 'Coir pith is separated from the husk fibre and sieved to the particle mix you order.'],
+  ['Washing and buffering', 'Pith is rinsed until the conductivity meets your figure, and buffered with a calcium solution where you ask for it.'],
+  ['Drying and compressing', 'It is dried to the moisture agreed and pressed into 5 kg blocks, discs, grow bags or bales.'],
+  ['Testing and certificate of analysis', 'Every lot ships with a certificate of analysis for conductivity, pH, moisture and sand. Phytosanitary and treatment documents are arranged where the destination requires them.'],
+];
+const MAKING_INSTANT = [
+  ['Roasting and extraction', 'Roasted and ground coffee is extracted with hot water under pressure, and the extract is filtered and concentrated.'],
+  ['Drying', 'The concentrate is spray-dried into powder or freeze-dried into granules; powder is agglomerated where a faster-dissolving grain is wanted.'],
+  ['Packing', 'The powder is hygroscopic, so it is filled into lined drums, jars or sachets with a moisture barrier straight from the drier.'],
+  MAKING[3],
+];
+const MAKING_CHIKKI = [
+  ['Roasting the nuts', 'Groundnut, sesame or other seed is roasted, cooled and de-skinned, and damaged kernels are sorted out.'],
+  ['Cooking the jaggery', 'Jaggery is cooked to the hard-crack stage, the roasted seed is folded in, and the mass is rolled thin while hot.'],
+  ['Cutting and wrapping', 'Sheets are cut into bars or squares, cooled to room temperature so they stay crisp, and wrapped in laminate with a moisture barrier.'],
+  MAKING[3],
+];
+const PALM_SAP = new Set(['palm-jaggery', 'date-palm-jaggery', 'coconut-jaggery']);
+const ROASTED_COF = new Set(['roasted-coffee-beans', 'ground-coffee']);
+const TEA_GOODS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea']);
+const MAKING_OWN = { 'guar-gum': MAKING_GUAR, 'seedlac-shellac': MAKING_LAC, papain: MAKING_PAPAIN, cocopeat: MAKING_COCOPEAT, 'instant-coffee': MAKING_INSTANT, 'jaggery-chikki': MAKING_CHIKKI };
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
 const FIRST_STEP = {
@@ -166,6 +224,10 @@ function makingFor(p) {
   if (MAKING_OWN[p.slug]) return MAKING_OWN[p.slug];
   if (FIRST_STEP[p.slug]) return [FIRST_STEP[p.slug], MAKING[3]];
   if (p.slug.startsWith('asafoetida')) return MAKING_HING;
+  if (TEA_GOODS.has(p.slug)) return MAKING_TEA;
+  if (p.category === 'jaggery-natural-sweeteners') return PALM_SAP.has(p.slug) ? MAKING_PALMJAG : MAKING_JAGGERY;
+  if (p.category === 'indian-coffee') return ROASTED_COF.has(p.slug) ? MAKING_ROASTCOF : MAKING_COFFEE;
+  if (p.category === 'coconut-products') return MAKING_COCONUT;
   if (p.category === 'dehydrated-onion-garlic') return MAKING_DRIED;
   if (p.category === 'raisins') return MAKING_RAISINS;
   if (['roots-root-products', 'rhizomes', 'barks-woods', 'leaves-leaf-products', 'fruits-fruit-products'].includes(p.subcategory)) return MAKING_HERBS;
@@ -315,6 +377,8 @@ export default async function ProductDetailPage({ params }) {
     : `${product.name} from Indian brands is supplied by ${COMPANY.name} by the carton, in mixed containers with other groceries, spices and rice, shipped from ${CONTACT.port.split(' (')[0]}, Mumbai.`;
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';
+  // Tea is made in the garden's own factory and sold on its invoice, so we are the supplier, not the maker.
+  const madeByUs = isBulk && !TEA_GOODS.has(product.slug);
   const toc = [
     content && ['overview', 'Overview'],
     guide && ['guide', 'Buying guide'],
@@ -339,7 +403,7 @@ export default async function ProductDetailPage({ params }) {
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
     category: `${cat.name}${product.subcategoryName ? ` > ${product.subcategoryName}` : ''}`,
     // FMCG families are other companies' Indian brands that we supply, so we are not their brand or maker.
-    ...(isBulk ? { brand: { '@id': ORGANIZATION_ID }, manufacturer: { '@id': ORGANIZATION_ID } } : { seller: { '@id': ORGANIZATION_ID } }),
+    ...(madeByUs ? { brand: { '@id': ORGANIZATION_ID }, manufacturer: { '@id': ORGANIZATION_ID } } : { seller: { '@id': ORGANIZATION_ID } }),
     countryOfOrigin: { '@type': 'Country', name: 'India' },
     additionalProperty: [
       product.botanicalName && { '@type': 'PropertyValue', name: 'Botanical name', value: product.botanicalName },
@@ -373,7 +437,7 @@ export default async function ProductDetailPage({ params }) {
 
             <div className={styles.info}>
               <Link href={`/products/${cat.slug}/`} className="chip">{cat.name}{product.subcategoryName && cat.subcategories.length > 1 && !cat.flat ? ` · ${product.subcategoryName}` : ''}</Link>
-              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : isBulk ? 'Manufacturer, supplier & exporter in India: bulk & private label' : 'Supplier & exporter from India: mixed container wholesale'}</span></h1>
+              <h1 className={styles.title}>{product.name}{' '}<span className={styles.titleSub}>{headTermPage(product) ? 'Export grades & specifications' : madeByUs ? 'Manufacturer, supplier & exporter in India: bulk & private label' : isBulk ? 'Supplier & exporter from India: bulk & private label' : 'Supplier & exporter from India: mixed container wholesale'}</span></h1>
               {product.latin && <p className={styles.botanical}>{product.latin}</p>}
               <p className={styles.desc}>{product.description}</p>
 

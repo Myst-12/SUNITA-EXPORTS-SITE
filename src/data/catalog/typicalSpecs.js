@@ -50,7 +50,17 @@ const FEEDGRAIN = { Moisture: 'Max 14.0%', 'Foreign Matter': 'Max 2.0%', 'Damage
 const BIRD = { Purity: 'Min 99%', Moisture: 'Max 12.0%', Dust: 'Max 0.5%', 'Foreign Matter': 'Max 1.0%', Germination: 'Treated / non-germinating on request' };
 const GUM = { Moisture: 'Max 14.0%', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Matter': 'Max 1.0%', 'Foreign Matter': 'Max 1.0%', Grade: 'Food / industrial / pharmaceutical' };
 const EXTRACT = { Form: 'Fine powder', 'Loss on drying': 'Max 5.0%', Mesh: '80 mesh', 'Extraction solvent': 'Water, ethanol or a water and ethanol mixture; named on the certificate', 'Residual solvents': 'Within pharmacopoeial limits; tested on request', Identity: 'HPTLC or HPLC against a reference standard', 'Pesticide residues': 'Within the limits of your market; tested on request', 'Heavy metals': 'Max 10 ppm (total)', 'Total Plate Count': 'Max 10,000 cfu/g', 'Yeast & Mould': 'Max 100 cfu/g', Salmonella: 'Absent in 25 g' };
-const JAGGERY = { Colour: 'Golden to brown', Moisture: 'Max 8.0%', Sucrose: '65% – 85%', 'Reducing sugars': '10% – 15%', 'Insoluble matter': 'Max 1.5%', Additives: 'Chemical-free on request' };
+// FSSAI clause 2.8.4(2), cane jaggery or cane gur, on dry weight basis (reducing-sugar minimum in force
+// since 1 September 2023). Added colour is not permitted; sodium bicarbonate used to clarify juice must be food grade.
+const JAGGERY = { Colour: 'Golden to brown', Moisture: 'Max 7.0%', Sucrose: 'Min 70.0%', 'Total sugars': 'Min 90.0%', 'Reducing sugars': '5.5% – 20.0%', 'Sulphated ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Extraneous matter': 'Max 2.0%', 'Added colour': 'None', Additives: 'Chemical-free on request' };
+// FSSAI clause 2.8.4(1), gur or jaggery boiled from palmyra, date or coconut palm sap, on dry weight basis.
+const PALMJAG = { Colour: 'Dark brown', Moisture: 'Max 10.0%', 'Total sugars (as invert sugar)': 'Min 90.0%', Sucrose: 'Min 60.0%', 'Total Ash': 'Max 6.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Extraneous matter': 'Max 2.0%', 'Sulphated ash': null, 'Total sugars': null, 'Reducing sugars': null, 'Added colour': 'None' };
+// FSSAI clause 2.10.2(1.4), roasted and ground coffee, on dry basis. Ground coffee must also be free from husk.
+const ROASTCOFFEE = { Moisture: 'Max 5.0%', 'Total Ash': '3.0% – 6.0%', 'Acid Insoluble Ash': 'Max 0.1%', 'Water-soluble ash': 'Min 65% of total ash', 'Aqueous extract': '26.0% – 35.0%', Caffeine: 'Min 1.0%', 'Added colour or flavour': 'None' };
+// FSSAI clause 2.10.2(2), soluble (instant) coffee powder: no chicory or any other added substance.
+const INSTANT = { Moisture: 'Max 4.0%', 'Total Ash': 'Max 12.0%', Caffeine: 'Min 2.8%', 'Solubility, boiling water': 'Dissolves in 30 seconds', 'Solubility, cold water': 'Dissolves in 3 minutes at 16 ± 2 °C', Chicory: 'None' };
+// FSSAI clause 2.10.1(1), tea, on material oven-dried at 103 ± 2 °C. Added colouring matter is not permitted.
+const TEA = { 'Total Ash': '4.0% – 8.0%', 'Water-soluble ash': 'Min 45% of total ash', 'Alkalinity of ash (as KOH)': '1.0% – 3.0%', 'Acid Insoluble Ash': 'Max 1.0%', 'Water extract': 'Min 32.0%', 'Crude Fibre': 'Max 16.5%', 'Iron filings': 'Max 125 mg/kg', 'Added colour': 'None', Moisture: 'Max 8.0%', 'Foreign Matter': null, Identity: null, 'Heavy metals': 'Within market limits; tested on request', Stems: null };
 const COFFEE = { Moisture: 'Max 12.5%', 'Screen size': 'By grade (e.g. 17/18 for AA)', Defects: 'By grade', 'Foreign Matter': 'Max 0.5%', Cup: 'Clean; sample cupped before shipment' };
 
 export const GROUP_SPECS = {
@@ -397,9 +407,9 @@ export const PRODUCT_SPECS = {
   'dehydrated-garlic-granules': { 'Particle size': '0.5 – 1 mm (40 – 60 mesh on request)' },
   'spray-dried-garlic-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin (to specification)' },
   // Coconut
-  'desiccated-coconut': { Moisture: 'Max 3.0%', Grade: 'Fine / medium', Colour: 'White' },
-  'dry-copra': { Moisture: 'Max 6.0%', 'Oil content': 'Min 65%' },
-  cocopeat: { 'Electrical conductivity': '< 0.5 mS/cm (washed)', Moisture: 'Max 15.0%', Expansion: '12 – 15 L per kg', 'Free Fatty Acid': null, 'Oil content': null, 'Total Plate Count': null, 'E. coli': null, Salmonella: null },
+  'desiccated-coconut': { Colour: 'White to light creamy white', Moisture: 'Max 3.0%', 'Oil content': 'Min 60.0%', 'Acidity of oil (as lauric acid)': 'Max 0.3%', 'Total Ash': 'Max 2.5%', 'Extraneous vegetable matter': 'Max 15 fragments/100 g', 'Foreign matter': 'Absent', 'Free Fatty Acid': null, Grade: 'Fine / medium / coarse / chips / shreds' },
+  'dry-copra': { Grade: 'Ball, cup (edible) or milling, IS 6220', Moisture: 'Max 6.0%', 'Oil content': 'Min 65%', 'Free Fatty Acid': 'Max 0.3%', 'Mouldy or black kernels': 'Max 2%', Aflatoxin: 'Tested to your market limit' },
+  cocopeat: { 'EC (1:1.5 extract)': 'Low-EC washed: max 0.5 mS/cm', pH: '5.5 – 6.8 (EN 13037)', Moisture: 'Max 20%', 'Sand / silt': 'Max 3%', Expansion: '5 kg block: 70 – 80 litres', Compression: '5:1', 'Free Fatty Acid': null, 'Oil content': null, 'Total Plate Count': null, 'E. coli': null, Salmonella: null },
   // Pulses
   'kala-chana': { Colour: 'Dark brown to black' },
   'roasted-chana': { Moisture: 'Max 5.0%', Roast: 'Even, crunchy' },
@@ -511,16 +521,32 @@ export const PRODUCT_SPECS = {
   // Superfoods
   'psyllium-seeds': { Purity: '98% / 99%' }, // the group range is for husk
   // Coffee
-  'roasted-coffee-beans': { Roast: 'Light to dark', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
-  'ground-coffee': { Roast: 'Light to dark', Grind: 'Filter / espresso', Chicory: 'To blend', Moisture: 'Max 3.0%', Defects: null, 'Screen size': null },
+  'roasted-coffee-beans': { ...ROASTCOFFEE, Roast: 'To your Agtron or colour-disc number', Defects: null, 'Screen size': null, 'Foreign Matter': 'Max 0.5%' },
+  'ground-coffee': { ...ROASTCOFFEE, Roast: 'To your Agtron or colour-disc number', Grind: 'Filter / espresso / South Indian filter', Chicory: 'None, or declared percentage', Husk: 'Free from husk', Defects: null, 'Screen size': null },
   // Raisins
   'golden-raisins': { Colour: 'Golden yellow', Size: '250 – 350 berries per 100 g (by grade)' },
   'black-raisins': { Colour: 'Black', Seeds: 'Seedless or with seeds', 'Sulphur dioxide': 'Not added; tested on request' },
   'other-raisin-grades': { Colour: 'Mixed, brown or to your sample' },
   // Jaggery
-  'liquid-jaggery': { Brix: '75 – 80 °Bx', Moisture: 'Max 25.0%' },
+  'liquid-jaggery': { Brix: '75 – 80 °Bx', Moisture: 'Not limited (liquid variety, FSSAI 2.8.4)', 'Sulphated ash': null },
   'organic-jaggery': { Certification: 'Organic certificate per shipment' },
-  'jaggery-chikki': { Composition: 'Jaggery with peanut / sesame / nuts', Moisture: 'Max 3.0%' },
+  'jaggery-chikki': { Moisture: 'Max 3.0%', Composition: 'Jaggery with peanut, sesame, puffed rice or nuts', Aflatoxin: 'Tested on nut and groundnut recipes', Allergens: 'Peanut, sesame, tree nuts declared' },
+  // Jaggery, coffee, coconut and tea (full-site audit, batch 9).
+  'green-coffee-beans': { ...COFFEE, Grades: 'Plantation AA/A/B/C/PB; Cherry AB/PB/C/BBB; Robusta Parchment and Cherry' },
+  'indian-arabica-coffee': { ...COFFEE, Grades: 'Plantation (washed) AA/A/B/C/PB; Cherry (natural) AB/PB/C/BBB', 'Screen size': 'AA retained on 7.10 mm (screen 18), about 90%' },
+  'indian-robusta-coffee': { ...COFFEE, Grades: 'Parchment and Cherry AAA/AA/AB/PB/C/BBB; Kaapi Royale', 'Screen size': 'AA retained on 7.10 mm (screen 18), about 90%' },
+  'monsooned-malabar-coffee': { ...COFFEE, Moisture: 'Higher than unmonsooned coffee; levelled off before shipment', Grades: 'Malabar AAA 7.50 mm, AA 7.10 mm, A 6.70 mm; Robusta AA 7.10 mm', 'Screen size': '90% retained on the screen of the grade' },
+  'instant-coffee': { ...INSTANT, 'Bulk density': 'To your specification', Form: 'Spray-dried, agglomerated or freeze-dried' },
+  'jaggery-powder': { Moisture: 'Max 3.0%', Mesh: 'Granules or fine powder' },
+  'jaggery-cubes': { 'Piece weight': '5 – 20 g, to your tolerance' },
+  'palm-jaggery': { ...PALMJAG, Forms: 'Blocks, balls or powder' },
+  'date-palm-jaggery': { ...PALMJAG, Season: 'Tapped in winter; made to order' },
+  'coconut-jaggery': { ...PALMJAG, 'Granule size (coconut sugar)': '30 – 60 mesh' },
+  'flavoured-jaggery': { 'Added ingredient': '2% – 8% by weight, declared on the label' },
+  'assam-ctc-tea': { ...TEA, Grades: 'BP, BOP, PF, PD and Dust' },
+  'assam-orthodox-tea': { ...TEA, Grades: 'FTGFOP, TGFOP, GFOP, OP, BOP, BPS, Fannings, Dust' },
+  'darjeeling-tea': { ...TEA, Flush: 'First, second, monsoon or autumn', Traceability: 'Garden invoice and lot number' },
+  'nilgiri-tea': { ...TEA, Manufacture: 'Orthodox or CTC', 'Frost teas': 'December to February, made to order' },
 };
 
 /** Typical specifications for a product without its own: its group's set, adjusted for the product. */
@@ -557,6 +583,31 @@ const ONION_CUTS = ['approx. 7–8 MT', 'approx. 17–18 MT', '12 months'];
 const ONION_FINE = ['approx. 14 MT', 'approx. 25–26 MT', '12 months'];
 const GARLIC_FINE = ['approx. 13–15 MT', 'approx. 25–26 MT', '12 months'];
 const SUPPLY = {
+  // Shelf life published for jaggery, coffee, coconut products and tea (batch 9).
+  'desiccated-coconut': [null, null, '12 months'],
+  'dry-copra': [null, null, '9 months'],
+  'cocopeat': [null, null, '24 months (dry blocks)'],
+  'green-coffee-beans': [null, null, '12 months (green, in jute)'],
+  'indian-arabica-coffee': [null, null, '12 months (green, in jute)'],
+  'indian-robusta-coffee': [null, null, '12 months (green, in jute)'],
+  'monsooned-malabar-coffee': [null, null, '9 months (green, in jute)'],
+  'roasted-coffee-beans': [null, null, '12 months (valved pack)'],
+  'ground-coffee': [null, null, '9 months (sealed pack)'],
+  'instant-coffee': [null, null, '24 months'],
+  'jaggery-blocks': [null, null, '12 months'],
+  'jaggery-cubes': [null, null, '12 months'],
+  'jaggery-powder': [null, null, '12 months'],
+  'organic-jaggery': [null, null, '12 months'],
+  'liquid-jaggery': [null, null, '9 – 12 months'],
+  'palm-jaggery': [null, null, '12 months'],
+  'date-palm-jaggery': [null, null, '9 months'],
+  'coconut-jaggery': [null, null, '12 months'],
+  'flavoured-jaggery': [null, null, '9 months'],
+  'jaggery-chikki': [null, null, '6 – 9 months'],
+  'assam-ctc-tea': [null, null, '24 months'],
+  'assam-orthodox-tea': [null, null, '24 months'],
+  'darjeeling-tea': [null, null, '24 months'],
+  'nilgiri-tea': [null, null, '24 months'],
   // Shelf life that Indian exporters and extract makers publish for these seeds, gums, resins, extracts and dye powders (batch 8).
   'ashwagandha-extract': [null, null, '24 months'],
   'gymnema-extract': [null, null, '24 months'],
