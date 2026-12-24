@@ -118,13 +118,20 @@ function normalize(raw) {
   };
 }
 
-// Bulk products are made and packed by us; FMCG is other companies' brands that we supply in mixed containers.
+// Tea comes from the garden's own factory, salt from a mine or a kiln, and the meals, cakes and brans from other
+// people's oil mills, wet mills and gum plants: on those we are the supplier and exporter, not the maker.
+const SUPPLIED_SLUGS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea', 'black-salt', 'rock-salt', 'maize-grits', 'instant-coffee']);
+const SUPPLIED_SUBS = new Set(['meals-milling-by-products', 'milling-by-products', 'oilseed-meals-de-oiled-cakes']);
+export const madeByUs = (p) => p.type !== 'fmcg' && !SUPPLIED_SLUGS.has(p.slug) && !SUPPLIED_SUBS.has(p.subcategory);
+
+// Bulk products we process are made and packed by us; FMCG is other companies' brands that we supply in mixed containers.
 // Each title stays within about 60 characters so Google shows all of it; the longer wording is dropped first.
 function metaTitleFor(p, n) {
   const pick = (list) => list.find((t) => t.length <= 60) || list[list.length - 1];
-  return p.type === 'fmcg'
-    ? pick([`${n} Exporter from India: Mixed Container`, `${n} Exporter from India`, `${n} Exporter in India`])
-    : pick([`${n} Manufacturer & Exporter in India`, `${n} Exporter in India`]);
+  if (p.type === 'fmcg') return pick([`${n} Exporter from India: Mixed Container`, `${n} Exporter from India`, `${n} Exporter in India`]);
+  return madeByUs(p)
+    ? pick([`${n} Manufacturer & Exporter in India`, `${n} Exporter in India`])
+    : pick([`${n} Exporter & Supplier in India`, `${n} Exporter in India`]);
 }
 
 const all = productList.map(normalize);

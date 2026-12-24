@@ -1,6 +1,6 @@
 import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
-import { fitDescription, getAllProducts, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
+import { fitDescription, getAllProducts, madeByUs as madeByUsFor, getCategoryBySlug, getProductBySlug, getRelatedProducts, productUrl, quoteUrl, specSheetUrl } from '@/data/products';
 import Breadcrumb from '@/components/Breadcrumb';
 import { specialistForProduct, labelInSentence, headTermPage } from '@/data/specialist';
 import { faqSchema, ORGANIZATION_ID } from '@/lib/schemas';
@@ -244,8 +244,6 @@ const GUM_MEALS = new Set(['microfine-guar-meal', 'roasted-guar-korma-meal', 'to
 const PALM_SAP = new Set(['palm-jaggery', 'date-palm-jaggery', 'coconut-jaggery']);
 const ROASTED_COF = new Set(['roasted-coffee-beans', 'ground-coffee']);
 const TEA_GOODS = new Set(['assam-ctc-tea', 'assam-orthodox-tea', 'darjeeling-tea', 'nilgiri-tea']);
-// Salt is mined, and kala namak fired, in specialist plants, not in our spice factories.
-const BOUGHT_IN = new Set(['black-salt', 'rock-salt']);
 const MAKING_OWN = { 'guar-gum': MAKING_GUAR, 'seedlac-shellac': MAKING_LAC, papain: MAKING_PAPAIN, cocopeat: MAKING_COCOPEAT, 'instant-coffee': MAKING_INSTANT, 'jaggery-chikki': MAKING_CHIKKI };
 const SPRAY_STEP = ['Juice to powder', 'The strained juice or purée is mixed with the agreed carrier, usually maltodextrin, and sprayed into hot air, where it dries to a fine powder.'];
 const STARCH_STEP = ['Washing and separating', 'Starch is washed out of the crushed root or grain, separated from the fibre and protein, dried and sieved.'];
@@ -447,7 +445,7 @@ export default async function ProductDetailPage({ params }) {
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';
   // Tea is made in the garden's own factory and sold on its invoice, so we are the supplier, not the maker.
-  const madeByUs = isBulk && !TEA_GOODS.has(product.slug) && !BOUGHT_IN.has(product.slug);
+  const madeByUs = madeByUsFor(product);
   const toc = [
     content && ['overview', 'Overview'],
     guide && ['guide', 'Buying guide'],

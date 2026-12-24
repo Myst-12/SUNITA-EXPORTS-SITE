@@ -721,7 +721,7 @@ export const CATEGORY_PAGES = [
     categoryPage: true,
     category: 'animal-bird-feed',
     crumb: 'Animal feed exporter',
-    metaTitle: 'Animal and Bird Feed Exporter & Manufacturer in India',
+    metaTitle: 'Animal and Bird Feed Exporter & Supplier in India',
     description: 'Animal and bird feed exporter in India: feed maize, sorghum, millets, canary seed, bird seed mixes, soybean meal, rice bran, groundnut cake, guar meal. FOB/CIF.',
     keywords: ['animal feed exporter in India', 'bird feed exporter India', 'feed maize exporter India', 'millet for bird feed', 'guar meal exporter', 'soybean meal exporter India', 'de-oiled rice bran exporter', 'canary seed supplier'],
     eyebrow: 'Feed grains · meals · bird seed',
