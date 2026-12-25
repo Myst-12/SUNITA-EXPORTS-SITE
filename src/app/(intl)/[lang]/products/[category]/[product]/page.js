@@ -6,6 +6,7 @@ import { fitTitle } from '@/lib/seoTitle';
 import { langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import { SITE_URL, whatsappLink } from '@/config/site';
+import IntlTrust from '../../../IntlTrust';
 import s from '../../../intl.module.css';
 
 export const dynamicParams = false;
@@ -96,6 +97,7 @@ export default async function LangProduct({ params }) {
           <p className={s.note}><a href={path} hrefLang="en">{ui.englishVersion}</a></p>
         </div>
       </div>
+      <IntlTrust lang={lang} />
     </section>
   );
 }

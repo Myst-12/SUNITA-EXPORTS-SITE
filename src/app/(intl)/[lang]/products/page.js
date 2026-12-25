@@ -5,6 +5,7 @@ import { langProducts } from '@/lib/intlData';
 import { getAllProducts } from '@/data/products';
 import { langAlternates } from '@/lib/i18n';
 import ProductCards from '../ProductCards';
+import IntlTrust from '../IntlTrust';
 import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
@@ -28,6 +29,7 @@ export default async function LangProducts({ params }) {
         </div>
         <ProductCards lang={lang} products={langProducts(lang)} />
       </div>
+      <IntlTrust lang={lang} />
     </section>
   );
 }

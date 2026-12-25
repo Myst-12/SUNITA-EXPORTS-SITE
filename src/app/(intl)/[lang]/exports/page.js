@@ -4,6 +4,7 @@ import { fitTitle } from '@/lib/seoTitle';
 import { exportDestinations } from '@/data/countries';
 import { langMarkets } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
+import IntlTrust from '../IntlTrust';
 import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
@@ -36,6 +37,7 @@ export default async function LangMarkets({ params }) {
         </div>
         <p style={{ marginTop: 28 }}><Link href={`/${lang}/contact/`} className="btn btn-primary btn-lg">{ui.quote}</Link></p>
       </div>
+      <IntlTrust lang={lang} markets={false} />
     </section>
   );
 }
