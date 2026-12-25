@@ -154,7 +154,7 @@ export default function HomePage() {
         <ul className={styles.certStrip}>
           {certificates.map((c) => (
             <li key={c.key}>
-              <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={styles.certItem} aria-label={`${c.name} certificate (PDF)`}>
+              <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={styles.certItem} aria-label={`${c.short} — ${c.name} certificate (PDF)`}>
                 <span className={styles.certThumb}><Image src={c.image} alt={`${c.name} certificate of Sunita Agri Exports`} fill sizes="96px" /></span>
                 <span className={styles.certName}>{c.short}</span>
               </a>
