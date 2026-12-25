@@ -46,7 +46,7 @@ export default function LanguageSwitcher({ langPaths = {} }) {
 
   return (
     <div ref={ref} className={styles.wrap}>
-      <button type="button" className={styles.toggle} onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-label="English (EN) — change language" title="Change language">
+      <button type="button" className={styles.toggle} onClick={() => setOpen((v) => !v)} aria-expanded={open} title="Change language">
         <Icon name="globe" size={16} />
         <span className={styles.full}>English</span>
         <span className={styles.short}>EN</span>
