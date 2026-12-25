@@ -513,4 +513,7 @@ export const productImages = {
   'watermelon-seeds': '/images/catalog/watermelon-seeds.webp', // generated
   'white-pepper-powder': '/images/catalog/white-pepper-powder.webp', // generated
   'wild-turmeric-powder': '/images/catalog/wild-turmeric-powder.webp', // generated
+  'assam-ctc-tea': '/images/catalog/assam-ctc-tea.webp', // generated
+  'black-pepper-extract': '/images/catalog/black-pepper-extract.webp', // generated
+  'indigo-leaves': '/images/catalog/indigo-leaves.webp', // generated
 };
