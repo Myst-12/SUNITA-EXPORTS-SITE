@@ -11,8 +11,9 @@ export default function robots() {
       ...NAMED_BOTS.map((userAgent) => ({ userAgent, allow: '/', disallow: PRIVATE })),
       { userAgent: '*', allow: '/', disallow: PRIVATE },
     ],
-    // Google also reads an RSS feed listed as a sitemap, so the guides feed sits next to the XML sitemap.
-    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/feed.xml`],
+    // Only the real sitemap index. The guides RSS feed is still served at /feed.xml, but listing a feed
+    // here made Search Console report a sitemap it could not parse.
+    sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,
   };
 }

@@ -20,7 +20,7 @@ const ui = {
   specNote: 'Typische Werte; jede Lieferung erhält ein Analysezertifikat, und wir liefern auch nach Ihrer Spezifikation.',
   englishVersion: 'Englische Version und Datenblatt (PDF)',
   footer: 'Exporteur indischer Gewürze, Reis, Hülsenfrüchte und Lebensmittel aus Mumbai seit 2010.',
-  productsHubText: 'Das sind unsere meistgefragten Produkte. Insgesamt führen wir über 380 Produkte: Sehen Sie sich den vollständigen Katalog auf Englisch an oder senden Sie uns Ihre Liste.',
+  productsHubText: 'Das sind unsere meistgefragten Produkte. Insgesamt führen wir {count} Exportprodukte: Sehen Sie sich den vollständigen Katalog auf Englisch an oder senden Sie uns Ihre Liste.',
   fullCatalogue: 'Vollständiger Katalog (Englisch)',
   sendList: 'Ihre Liste senden',
   exportsLead: 'Wir liefern in über 40 Länder. Zu jedem Markt unten gibt es einen ausführlichen Leitfaden (auf Englisch): Häfen, Kennzeichnung und Dokumente.',

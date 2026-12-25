@@ -20,7 +20,7 @@ const ui = {
   specNote: 'Valores típicos; cada envío incluye un certificado de análisis y podemos suministrar según su especificación.',
   englishVersion: 'Versión en inglés y ficha técnica (PDF)',
   footer: 'Exportador de especias, arroz, legumbres y alimentos de la India desde Bombay, desde 2010.',
-  productsHubText: 'Estos son nuestros productos más solicitados. Tenemos más de 380 productos: consulte el catálogo completo en inglés o envíenos su lista.',
+  productsHubText: 'Estos son nuestros productos más solicitados. Tenemos {count} productos de exportación: consulte el catálogo completo en inglés o envíenos su lista.',
   fullCatalogue: 'Catálogo completo (inglés)',
   sendList: 'Enviar su lista',
   exportsLead: 'Enviamos a más de 40 países. Cada mercado de abajo tiene una guía detallada (en inglés): puertos, etiquetado y documentos.',

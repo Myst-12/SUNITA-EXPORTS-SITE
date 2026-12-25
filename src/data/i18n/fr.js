@@ -20,7 +20,7 @@ const ui = {
   specNote: 'Valeurs typiques ; un certificat d’analyse accompagne chaque expédition et nous pouvons livrer selon votre cahier des charges.',
   englishVersion: 'Version anglaise et fiche technique (PDF)',
   footer: 'Exportateur d’épices, de riz, de légumineuses et de produits alimentaires indiens depuis Mumbai, depuis 2010.',
-  productsHubText: 'Voici nos produits les plus demandés. Notre gamme compte plus de 380 produits : consultez le catalogue complet en anglais ou envoyez-nous votre liste.',
+  productsHubText: 'Voici nos produits les plus demandés. Notre gamme compte {count} produits d’exportation : consultez le catalogue complet en anglais ou envoyez-nous votre liste.',
   fullCatalogue: 'Catalogue complet (anglais)',
   sendList: 'Envoyer votre liste',
   exportsLead: 'Nous expédions vers plus de 40 pays. Chaque marché ci-dessous dispose d’un guide détaillé (en anglais) : ports, étiquetage et documents.',

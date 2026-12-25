@@ -4,9 +4,11 @@ import { exportDestinations } from '@/data/countries';
 import { SITE_URL } from '@/config/site';
 import { LANG_CODES, languagesFor } from '@/lib/i18n';
 import { SPECIALIST_PAGES } from '@/data/specialist';
+import LASTMOD from '@/data/lastmod.json';
 
-// lastmod is only given where we know when the page really changed (blog posts). A build date on every URL
-// teaches Google to ignore lastmod, so other pages leave it out.
+// lastmod is the date each page's own source last changed in git, from scripts/gen-lastmod.mjs — never the
+// build date, which would be the same on every URL and teach Google to ignore lastmod. Blog posts carry
+// their own published/updated date instead. Re-run `npm run lastmod` after editing pages or catalogue data.
 /** Entries grouped for the four sitemap files: pages, products, markets, blog. */
 export function sitemapGroups() {
   const baseUrl = SITE_URL;
@@ -40,6 +42,7 @@ export function sitemapGroups() {
     '/terms',
   ].map((route) => ({
     url: `${baseUrl}${route}/`,
+    lastModified: LASTMOD[`${route}/`],
     changeFrequency: 'monthly',
     priority: route === '' ? 1.0 : 0.8,
   }));
@@ -47,6 +50,7 @@ export function sitemapGroups() {
   // "Exporter in India" pages: one per buyer search, at the root.
   const specialistRoutes = SPECIALIST_PAGES.map((p) => ({
     url: `${baseUrl}/${p.slug}/`,
+    lastModified: LASTMOD[`/${p.slug}/`],
     changeFrequency: 'monthly',
     priority: 0.9,
     ...img([p.image]),
@@ -55,6 +59,7 @@ export function sitemapGroups() {
   // Categories dynamic pages
   const categoryRoutes = productCategories.map((cat) => ({
     url: `${baseUrl}/products/${cat.slug}/`,
+    lastModified: LASTMOD[`/products/${cat.slug}/`],
     changeFrequency: 'monthly',
     priority: 0.7,
   }));
@@ -62,6 +67,7 @@ export function sitemapGroups() {
   // Product pages (canonical URL only, even when a product is listed in two categories)
   const productRoutes = getAllProducts().map((prod) => ({
     url: `${baseUrl}${productUrl(prod)}`,
+    lastModified: LASTMOD[productUrl(prod)],
     changeFrequency: 'monthly',
     priority: 0.65,
     ...img([prod.image, ...(prod.gallery || [])]),
@@ -70,6 +76,7 @@ export function sitemapGroups() {
   // Country destinations dynamic pages
   const countryRoutes = exportDestinations.map((country) => ({
     url: `${baseUrl}/exports/${country.slug}/`,
+    lastModified: LASTMOD[`/exports/${country.slug}/`],
     changeFrequency: 'monthly',
     priority: 0.9,
   }));
@@ -101,7 +108,7 @@ export function sitemapGroups() {
       const alternates = { languages: abs(languages) };
       out.push({ ...e, alternates });
       for (const l of LANG_CODES) {
-        if (languages[l]) out.push({ url: `${baseUrl}${languages[l]}`, changeFrequency: 'monthly', priority: e.priority, alternates });
+        if (languages[l]) out.push({ url: `${baseUrl}${languages[l]}`, lastModified: e.lastModified, changeFrequency: 'monthly', priority: e.priority, alternates });
       }
     }
     return out;

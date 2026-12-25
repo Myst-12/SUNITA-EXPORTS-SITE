@@ -13,7 +13,7 @@ import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'FMCG & Grocery Exporter from India',
+  title: 'Branded Indian FMCG Exporter & Consolidator',
   description:
     'Indian FMCG and grocery export: snacks, biscuits, instant food, sweets, tea, pickles, ghee and personal care, shipped with spices and rice in mixed containers.',
   keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
@@ -48,7 +48,7 @@ export default function FmcgPage() {
       <PageHero
         crumbs={[{ label: 'Indian FMCG', href: '/fmcg/' }]}
         eyebrow="Indian FMCG & grocery export"
-        title="Stock a complete Indian aisle from one Mumbai partner"
+        title="Branded Indian FMCG, consolidated by one Mumbai exporter"
         lead={`Packaged foods, beverages, staples and household essentials — consolidated with spices, rice and pulses into one container. Trusted by grocery importers since ${COMPANY.foundingYear}.`}
         image="/images/scenes/grocery-shelf.webp"
         imageAlt="Indian snacks and grocery products on store shelves"

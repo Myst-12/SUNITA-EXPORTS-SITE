@@ -18,6 +18,8 @@ import { getSpecialist, specialistHref, labelInSentence } from '@/data/specialis
 import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
 import { landingProductSchema, speakableSchema, itemListSchema } from '@/lib/schemas';
+import ExporterComparison, { exporterListSchema } from '@/components/ExporterComparison';
+import { SITE_URL } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 import x from './SpecialistLanding.module.css';
 
@@ -75,6 +77,7 @@ export default function SpecialistLanding({ slug }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: href, name: p.metaTitle || p.h1 })) }} />
       {BROAD_HUBS.includes(slug) && featured.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: p.featuredTitle || p.h1, path: href, items: featured.map((q) => ({ name: q.name, path: productUrl(q) })) })) }} />}
       {productSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />}
+      {p.compare && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(exporterListSchema({ tag: p.compare, name: p.h1, path: href, siteUrl: SITE_URL })) }} />}
       <PageHero crumbs={[{ label: p.crumb, href }]} eyebrow={p.eyebrow} title={p.h1} lead={p.lead} image={p.image} imageAlt={p.imageAlt}>
         <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(p.quote)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>
         <a href={whatsappLink(`Hello, I am interested in: ${p.quote}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg"><Icon name="whatsapp" /> WhatsApp</a>
@@ -95,6 +98,8 @@ export default function SpecialistLanding({ slug }) {
           {p.sections.slice(0, half).map((sec) => <Section key={sec.title} sec={sec} />)}
         </div>
       </section>
+
+      {p.compare && <ExporterComparison tag={p.compare} what={p.compareWhat || p.quote} />}
 
       {p.units && <FactoryProof units={p.units} what={p.quote} />}
 
