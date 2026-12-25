@@ -4,6 +4,7 @@ import { fitTitle } from '@/lib/seoTitle';
 import { langAlternates } from '@/lib/i18n';
 import { CONTACT, whatsappLink } from '@/config/site';
 import QuoteForm from './QuoteForm';
+import IntlTrust from '../IntlTrust';
 import s from '../intl.module.css';
 
 export async function generateMetadata({ params }) {
@@ -27,6 +28,7 @@ export default async function LangContact({ params }) {
           {CONTACT.emails.map((e) => <a key={e} href={`mailto:${e}`} className="btn btn-outline" dir="ltr">{e}</a>)}
         </div>
       </div>
+      <IntlTrust lang={lang} />
     </section>
   );
 }

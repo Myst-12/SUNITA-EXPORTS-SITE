@@ -5,6 +5,7 @@ import { fitTitle } from '@/lib/seoTitle';
 import { langMarkets, langProducts } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import ProductCards from '../../ProductCards';
+import IntlTrust from '../../IntlTrust';
 import s from '../../intl.module.css';
 
 // Only languages with market text (Arabic, for the Gulf and Egypt) have these pages. Every language gets the
@@ -44,6 +45,7 @@ export default async function LangMarket({ params }) {
         </div>
         <p style={{ marginTop: 28 }}><Link href={`/${lang}/contact/`} className="btn btn-primary btn-lg">{ui.quote}</Link></p>
       </div>
+      <IntlTrust lang={lang} markets={false} />
     </section>
   );
 }
