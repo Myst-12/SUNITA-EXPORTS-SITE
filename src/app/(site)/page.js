@@ -59,7 +59,8 @@ export default function HomePage() {
           <p className={styles.heroLead}><span className={styles.wide}>{hero.lead}</span><span className={styles.narrow}>{hero.leadShort}</span></p>
           <p className={styles.heroTrust}>{hero.trust}<span className={styles.wide}> · {hero.certs}</span></p>
           <div className={styles.heroActions}>
-            <Link href="/products/" className="btn btn-light btn-lg">{hero.cta} <Icon name="arrow-right" /></Link>
+            <Link href="/contact/" className="btn btn-light btn-lg">{hero.ctaQuote} <Icon name="arrow-right" /></Link>
+            <Link href="/products/" className="btn btn-ghost-light btn-lg">{hero.cta} <Icon name="arrow-right" /></Link>
             <Link href="/fmcg/#order" className="btn btn-ghost-light btn-lg">{hero.ctaFmcg} <Icon name="arrow-right" /></Link>
           </div>
         </div>
@@ -153,7 +154,7 @@ export default function HomePage() {
         <ul className={styles.certStrip}>
           {certificates.map((c) => (
             <li key={c.key}>
-              <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={styles.certItem} aria-label={`${c.name} certificate (PDF)`}>
+              <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={styles.certItem} aria-label={`${c.short} — ${c.name} certificate (PDF)`}>
                 <span className={styles.certThumb}><Image src={c.image} alt={`${c.name} certificate of Sunita Agri Exports`} fill sizes="96px" /></span>
                 <span className={styles.certName}>{c.short}</span>
               </a>
