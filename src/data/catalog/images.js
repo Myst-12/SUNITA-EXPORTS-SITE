@@ -516,4 +516,9 @@ export const productImages = {
   'assam-ctc-tea': '/images/catalog/assam-ctc-tea.webp', // generated
   'black-pepper-extract': '/images/catalog/black-pepper-extract.webp', // generated
   'indigo-leaves': '/images/catalog/indigo-leaves.webp', // generated
+  'assam-orthodox-tea': '/images/catalog/assam-orthodox-tea.webp', // generated
+  'darjeeling-tea': '/images/catalog/darjeeling-tea.webp', // generated
+  'instant-coffee': '/images/catalog/instant-coffee.webp', // generated
+  'monsooned-malabar-coffee': '/images/catalog/monsooned-malabar-coffee.webp', // generated
+  'nilgiri-tea': '/images/catalog/nilgiri-tea.webp', // generated
 };
