@@ -66,10 +66,6 @@ export default function ConnectPage() {
             <dd><EmailLinks sep={<br />} /></dd>
           </div>
           <div>
-            <dt><Icon name="phone" size={18} /> Office</dt>
-            <dd><a href={`tel:${CONTACT.landline.tel}`}>{CONTACT.landline.display}</a></dd>
-          </div>
-          <div>
             <dt><Icon name="globe" size={18} /> Website</dt>
             <dd><Link href="/">{site}</Link></dd>
           </div>
