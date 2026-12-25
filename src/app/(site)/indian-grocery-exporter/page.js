@@ -5,7 +5,7 @@ import { COMPANY } from '@/config/site';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Indian Grocery Exporter, Mumbai',
+  title: 'Indian Grocery Exporter: Mixed Containers from Mumbai',
   description: `Indian grocery exporter since ${COMPANY.foundingYear}: rice, atta, dals, spices, snacks, sweets, tea and branded FMCG in mixed containers from Mumbai to 40+ countries.`,
   keywords: ['Indian grocery exporter', 'Indian grocery exporters in India', 'Indian grocery supplier', 'Indian FMCG exporter', 'Indian grocery wholesale export', 'mixed container Indian groceries'],
   alternates: { canonical: '/indian-grocery-exporter/' },
@@ -50,7 +50,7 @@ export default function Page() {
     <SeoLanding
       crumb="Indian Grocery Exporter" href="/indian-grocery-exporter/"
       eyebrow="Indian grocery export · Mumbai"
-      title="Indian grocery exporter for importers and supermarkets"
+      title="Indian grocery exporter — mixed containers for importers and supermarkets"
       lead="Rice, dals, spices, flours and branded Indian FMCG — consolidated in one container from Mumbai to the Gulf and 40+ countries."
       image="/images/scenes/grocery-store.webp" imageAlt="Indian grocery store shelves"
       quote="Indian grocery mixed container"

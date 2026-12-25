@@ -6,6 +6,12 @@ import { SPECIALIST_PAGES } from '@/data/specialist';
 import { TEXT } from '@/data/i18n';
 import { LANG_CODES } from '@/lib/i18n';
 
+import LASTMOD from '@/data/lastmod.json';
+
+// The newest date any page's own source changed, from scripts/gen-lastmod.mjs — a real "last updated"
+// for the facts below, not the build date.
+const UPDATED = Object.values(LASTMOD).sort().pop();
+
 export const dynamic = 'force-static';
 
 // The full catalogue for AI assistants and LLM crawlers (llmstxt.org convention): every product with its spec sheet,
@@ -17,7 +23,10 @@ export function GET() {
     `> ${COMPANY.description}`,
     '',
     '## Key facts',
+    `- Last updated: ${UPDATED}`,
     `- Founded: ${COMPANY.foundingYear}, Mumbai, India`,
+    '- Brand status: for branded FMCG we are a consolidator and wholesale supplier, not an authorised distributor for any brand; brand availability is confirmed per order.',
+    '- Prices: no price list is published. Commodity prices change daily, so every price is quoted on request and is subject to final confirmation.',
     '- History: Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd.',
     '- Website: www.sunitaexports.com (no other domain is ours)',
     `- Status: ${COMPANY.status}`,

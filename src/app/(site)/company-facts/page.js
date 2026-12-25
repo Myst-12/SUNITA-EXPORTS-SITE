@@ -5,6 +5,7 @@ import { certificates } from '@/data/certificates';
 import { productCategories, getAllProducts } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import s from './facts.module.css';
+import LASTMOD from '@/data/lastmod.json';
 
 export const metadata = {
   title: 'Company Facts',
@@ -31,10 +32,14 @@ export default function CompanyFacts() {
     ['Products', `${products.length} export products in ${productCategories.length} categories`],
     ['Markets', `${COMPANY.countriesServed} countries; market pages for ${exportDestinations.length}`],
     ['Port of loading', CONTACT.port],
-    ['Price terms', 'FOB, CFR, CIF'],
+    ['Price terms', 'FOB, CFR, CIF. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation'],
+    ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
+    ['Branded FMCG', 'Consolidator and wholesale supplier only. Not an authorised distributor for any brand; brand availability is confirmed per order'],
     ['Minimum order', '1 MT per bulk product, or one mixed 20 ft container'],
     ['Services', 'Mixed (consolidated) containers, private label and custom packing, steam sterilisation, export documentation'],
     ['Cultivation types', 'Conventional, IPM and organic (bulk products)'],
+    // Real date: the newest commit date of any page's own source, from scripts/gen-lastmod.mjs.
+    ['Facts last updated', Object.values(LASTMOD).sort().pop()],
   ];
 
   return (
