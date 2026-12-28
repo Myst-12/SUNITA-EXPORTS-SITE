@@ -1,5 +1,5 @@
 import Link from '@/components/Link';
-import { exportersFor, VERIFIED } from '@/data/specialist/exporters';
+import { exportersFor, NP, VERIFIED } from '@/data/specialist/exporters';
 
 // A named, alphabetical comparison of real Indian exporters for the "top / best exporter" pages.
 // Every cell comes from the company's own website (the "Source" link); gaps say "Not published"
@@ -87,7 +87,9 @@ export function exporterListSchema({ tag, name, path, siteUrl }) {
         '@type': 'Organization',
         name: e.name,
         ...(e.source.startsWith('http') ? { url: e.source } : { url: siteUrl }),
-        address: { '@type': 'PostalAddress', addressLocality: e.based },
+        // A row whose company does not publish a base gets no address at all: "Not published" is a sentence for
+        // a reader, never a place name for a machine.
+        ...(e.based && e.based !== NP ? { address: { '@type': 'PostalAddress', addressLocality: e.based } } : {}),
       },
     })),
   };
