@@ -30,11 +30,12 @@ const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-in
 
 const TOPS = ['spices', 'cumin-seeds', 'turmeric', 'red-chilli', 'sesame-seeds', 'basmati-rice', 'pulses', 'flour', 'fmcg'].map((s) => `top-${s}-exporters-in-india`);
 
-const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs, compare, compareWhat }) => ({
+const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs, compare, compareWhat, image, imageAlt }) => ({
   slug, category, crumb, metaTitle, description, keywords, h1, lead, compare, compareWhat,
   eyebrow: 'Buyer guide',
-  image: '/images/scenes/ship-aerial.webp',
-  imageAlt: 'Container ship carrying Indian food exports',
+  // Each guide shows the goods it is about; the ship is the fallback for pages about exporting in general.
+  image: image || '/images/scenes/ship-aerial.webp',
+  imageAlt: imageAlt || 'Container ship carrying Indian food exports',
   quote: what,
   facts: [FACTS.moq(), FACTS.lead, FACTS.since, FACTS.quote, FACTS.terms, FACTS.port],
   sections: [{ title: intro[0], paras: [intro[1]] }, CHECKS, extra, OURS],
@@ -47,7 +48,7 @@ const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywor
 
 export const GUIDE_PAGES = [
   guide({
-    slug: 'best-indian-spices-exporter', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Choosing a spices exporter',
+    slug: 'best-indian-spices-exporter', image: '/images/scenes/spice-jars-top.webp', imageAlt: 'Indian spices in jars, seen from above', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Choosing a spices exporter',
     metaTitle: 'Best Indian Spices Exporter: How to Choose One',
     description: 'How to find the best Indian spices exporter for your market: registrations, specifications, lab testing, samples and terms to check before you order.',
     h1: 'How to choose the best Indian spices exporter',
@@ -73,7 +74,7 @@ export const GUIDE_PAGES = [
     faqs: [q('How do I compare Indian food exporters?', 'Ask each the same questions: registrations, what they make and what they source, minimum quantity, lead time, documents and price basis.')],
   }),
   guide({
-    slug: 'best-indian-grocery-exporter', compare: 'food', compareWhat: 'Indian food and grocery', category: 'foodstuff-fmcg', crumb: 'Choosing a grocery exporter',
+    slug: 'best-indian-grocery-exporter', image: '/images/scenes/supermarket-aisle.webp', imageAlt: 'An Indian grocery aisle in a supermarket', compare: 'food', compareWhat: 'Indian food and grocery', category: 'foodstuff-fmcg', crumb: 'Choosing a grocery exporter',
     metaTitle: 'Best Indian Grocery Exporter: Buyer Checklist',
     description: 'Looking for the best Indian grocery exporter? Check assortment, remaining shelf life, labelling, stowage and documents before you place an order.',
     h1: 'How to choose an Indian grocery exporter',
@@ -99,7 +100,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Can one container carry different food products?', 'Yes. We combine spices, rice, pulses, flour and packaged groceries in one 20 ft container, subject to stowage and destination rules.')],
   }),
   guide({
-    slug: 'top-spices-exporters-in-india', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Top spices exporters',
+    slug: 'top-spices-exporters-in-india', image: '/images/scenes/sacks-spices.webp', imageAlt: 'Open sacks of Indian spices at a wholesale market', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Top spices exporters',
     metaTitle: 'Top Spices Exporters in India: What to Compare',
     description: 'Comparing top spices exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top spices exporters in India: what to compare',
@@ -112,7 +113,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top spices exporters in India?', 'Several established exporters serve different markets. Compare registrations, specifications, samples and quotes on the same terms rather than relying on a ranking. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-cumin-seeds-exporters-in-india', compare: 'cumin', compareWhat: 'Indian cumin seed', category: 'indian-spices', crumb: 'Top cumin exporters',
+    slug: 'top-cumin-seeds-exporters-in-india', image: '/images/scenes/grain-scoop.webp', imageAlt: 'A scoop lifting cleaned seed from a sack', compare: 'cumin', compareWhat: 'Indian cumin seed', category: 'indian-spices', crumb: 'Top cumin exporters',
     metaTitle: 'Top Cumin Seeds Exporters in India: What to Compare',
     description: 'Comparing top cumin seeds exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top cumin seeds exporters in India: what to compare',
@@ -125,7 +126,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top cumin seeds exporters in India?', 'Cumin is traded mainly at Unjha in Gujarat by many exporters. Compare grade, certificate of analysis, crop year and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-turmeric-exporters-in-india', compare: 'turmeric', compareWhat: 'Indian turmeric', category: 'indian-spices', crumb: 'Top turmeric exporters',
+    slug: 'top-turmeric-exporters-in-india', image: '/images/scenes/spoons-light.webp', imageAlt: 'Spoons of ground Indian spices including turmeric', compare: 'turmeric', compareWhat: 'Indian turmeric', category: 'indian-spices', crumb: 'Top turmeric exporters',
     metaTitle: 'Top Turmeric Exporters in India: What to Compare',
     description: 'Comparing top turmeric exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top turmeric exporters in India: what to compare',
@@ -138,7 +139,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top turmeric exporters in India?', 'Many exporters ship turmeric from Nizamabad, Erode and Sangli. Compare curcumin value, adulterant testing, packing and price basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-red-chilli-exporters-in-india', compare: 'chilli', compareWhat: 'Indian red chilli', category: 'indian-spices', crumb: 'Top chilli exporters',
+    slug: 'top-red-chilli-exporters-in-india', image: '/images/scenes/market-chilli-sacks.webp', imageAlt: 'Sacks of dried red chilli at an Indian market', compare: 'chilli', compareWhat: 'Indian red chilli', category: 'indian-spices', crumb: 'Top chilli exporters',
     metaTitle: 'Top Red Chilli Exporters in India: What to Compare',
     description: 'Comparing top red chilli exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top red chilli exporters in India: what to compare',
@@ -151,7 +152,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top red chilli exporters in India?', 'Guntur is the main chilli market and many exporters ship from it. Compare variety, SHU or ASTA values, aflatoxin results and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-sesame-seeds-exporters-in-india', compare: 'sesame', compareWhat: 'Indian sesame seed', category: 'sesame-seeds', crumb: 'Top sesame exporters',
+    slug: 'top-sesame-seeds-exporters-in-india', image: '/images/scenes/flatlay-light.webp', imageAlt: 'Indian seeds and pulses laid out on a light surface', compare: 'sesame', compareWhat: 'Indian sesame seed', category: 'sesame-seeds', crumb: 'Top sesame exporters',
     metaTitle: 'Top Sesame Seeds Exporters in India: What to Compare',
     description: 'Comparing top sesame seeds exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top sesame seeds exporters in India: what to compare',
@@ -164,7 +165,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top sesame seeds exporters in India?', 'Many exporters ship sesame from Gujarat and Rajasthan. Compare purity, hulling, Salmonella testing and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-basmati-rice-exporters-in-india', compare: 'rice', compareWhat: 'Indian basmati rice', category: 'rice', crumb: 'Top basmati exporters',
+    slug: 'top-basmati-rice-exporters-in-india', image: '/images/scenes/rice-farmer.webp', imageAlt: 'A farmer in an Indian paddy field', compare: 'rice', compareWhat: 'Indian basmati rice', category: 'rice', crumb: 'Top basmati exporters',
     metaTitle: 'Top Basmati Rice Exporters in India: What to Compare',
     description: 'Comparing top basmati rice exporters in India? Named comparison, the criteria that matter, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top basmati rice exporters in India: what to compare',
@@ -177,7 +178,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top basmati rice exporters in India?', 'Large branded millers and specialist merchant exporters both ship basmati. Compare variety, grain length, ageing, residue testing and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-pulses-exporters-in-india', compare: 'pulses', compareWhat: 'Indian pulses', category: 'pulses-legumes', crumb: 'Top pulses exporters',
+    slug: 'top-pulses-exporters-in-india', image: '/images/scenes/market-packs.webp', imageAlt: 'Packed Indian pulses and dals at a market', compare: 'pulses', compareWhat: 'Indian pulses', category: 'pulses-legumes', crumb: 'Top pulses exporters',
     metaTitle: 'Top Pulses Exporters in India: What to Compare',
     description: 'Comparing top pulses exporters in India? Named comparison, the criteria that matter, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top pulses exporters in India: what to compare',
@@ -190,7 +191,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top pulses exporters in India?', 'Pulses come from several growing belts and most exporters cover a few of them. Compare the exact grade, cleaning, packing and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-flour-exporters-in-india', compare: 'food', compareWhat: 'Indian food', category: 'flours-milling', crumb: 'Top flour exporters',
+    slug: 'top-flour-exporters-in-india', image: '/images/scenes/pack-kraft-bag.webp', imageAlt: 'Kraft bags packed for export', compare: 'food', compareWhat: 'Indian food', category: 'flours-milling', crumb: 'Top flour exporters',
     metaTitle: 'Top Flour Exporters in India: What to Compare',
     description: 'Comparing top flour exporters in India? Named comparison, the criteria that matter, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top flour exporters in India: what to compare',
@@ -203,7 +204,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top flour exporters in India?', 'Atta, besan, maida and specialty flours often come from different mills. Compare the mill type, granulation, shelf life on arrival and packing. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-fmcg-exporters-in-india', compare: 'food', compareWhat: 'Indian food and grocery', category: 'foodstuff-fmcg', crumb: 'Top FMCG exporters',
+    slug: 'top-fmcg-exporters-in-india', image: '/images/scenes/grocery-shelf.webp', imageAlt: 'Indian grocery brands on a shop shelf', compare: 'food', compareWhat: 'Indian food and grocery', category: 'foodstuff-fmcg', crumb: 'Top FMCG exporters',
     metaTitle: 'Top FMCG Exporters in India: What to Compare',
     description: 'Comparing top FMCG exporters in India? Named comparison, what to check on brand authorisation and shelf life, and where Sunita Agri Exports fits.',
     h1: 'Top FMCG exporters in India: what to compare',
