@@ -1,6 +1,7 @@
 // FAQs shown on individual pages, keyed by page path. Kept here (not in the page files) so the site's
 // help search can answer from them too.
 import { COMPANY, CONTACT, fullAddress } from '@/config/site';
+import { CATEGORY_COUNTS } from '@/data/products';
 
 export const PAGE_FAQS = {
   'for-importers': [
@@ -37,7 +38,7 @@ export const PAGE_FAQS = {
   'contact': [
     { question: 'How quickly will I get a quote?', answer: 'Usually within 24 hours on working days (Mon–Sat, IST). Complex mixed-container lists may take a little longer while we confirm availability.' },
     { question: 'Can I get samples before ordering?', answer: 'Yes. We send samples of spices, rice and pulses for quality approval. Courier charges are usually paid by the buyer and adjusted against the first order.' },
-    { question: 'What payment terms do you accept?', answer: 'Typically T/T with an advance and the balance against shipping documents, or an irrevocable L/C at sight. Terms for repeat buyers are discussed case by case.' },
+    { question: 'What payment terms do you accept?', answer: '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank. These are the terms for every buyer; we do not work on open account, DA or credit.' },
     { question: 'Can I visit your office in Mumbai?', answer: `Yes — our office is at ${fullAddress()}. Please message us first so the right person is available.` },
   ],
   'fmcg': [
@@ -62,7 +63,7 @@ export const PAGE_FAQS = {
     { question: 'Can private label products be mixed with other items in one container?', answer: 'Absolutely. Private label packs can be combined with bulk spices, rice, pulses and other groceries in the same mixed container.' },
   ],
   'indian-spices-exporter': [
-    { question: 'Which Indian spices do you export?', answer: 'Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, ajwain, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among 90+ spice products. Each one has its own page with origin, grades and a specification sheet.' },
+    { question: 'Which Indian spices do you export?', answer: `Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, ajwain, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among ${CATEGORY_COUNTS['indian-spices']} spice products. Each one has its own page with origin, grades and a specification sheet.` },
     { question: 'What is your minimum order for spices?', answer: '1 MT per bulk spice, or one 20 ft mixed container if you want several spices, rice, pulses or groceries in smaller quantities. Within a mixed container, packaged lines start from a few dozen cartons per SKU, depending on the product.' },
     { question: 'Which price terms do you quote for spices?', answer: 'FOB Nhava Sheva (Mumbai), CFR or CIF to your port. Quotes are in US dollars and are sent in writing within 24 hours of a complete enquiry.' },
     { question: 'Can you supply spices under my brand?', answer: 'Yes. We pack spices in retail pouches, jars and bulk bags under your private label, with your design and your country’s labelling rules. Pouches run from 50 g to 5 kg.' },

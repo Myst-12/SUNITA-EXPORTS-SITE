@@ -196,3 +196,11 @@ export function getAllProducts() {
 export function getRelatedProducts(productSlugs) {
   return productSlugs.map((s) => bySlug[s]).filter(Boolean);
 }
+
+// Live counts, for copy that states how much we sell. Always interpolate these instead of typing a number into
+// the text: a hand-written "90+" went on contradicting the catalogue's real 98 for as long as it sat there.
+// RANGE is the one phrase the whole site uses for its range, so every page says the same thing.
+export const CATEGORY_COUNTS = Object.fromEntries(productCategories.map((c) => [c.slug, c.productCount]));
+export const TOTAL_PRODUCTS = all.length;
+export const TOTAL_CATEGORIES = productCategories.length;
+export const RANGE = `${TOTAL_PRODUCTS} export products across ${TOTAL_CATEGORIES} categories`;

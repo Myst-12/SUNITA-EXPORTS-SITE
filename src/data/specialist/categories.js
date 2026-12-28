@@ -1,6 +1,7 @@
 // "Exporter in India" pages for the other product categories (spices and rice have their own files).
 // Specifications are typical trade values, confirmed per contract and lot (see each product page's sheet).
 import { FACTS, q, commonFaqs, whyUs } from './common.js';
+import { CATEGORY_COUNTS } from '@/data/products';
 
 const CORE = ['indian-spices-exporter', 'indian-rice-exporter'];
 
@@ -354,7 +355,7 @@ export const CATEGORY_PAGES = [
     image: '/images/catalog/kabuli-chickpeas.webp',
     imageAlt: 'Indian kabuli chickpeas',
     quote: 'Indian pulses',
-    facts: [{ label: 'Range', value: '30+ pulses and dals' }, { label: 'Forms', value: 'Whole, split, polished, unpolished' }, { label: 'HS code', value: '0713' }, { label: 'Container', value: 'About 24–26 MT per load' }, FACTS.moq(), FACTS.terms],
+    facts: [{ label: 'Range', value: `${CATEGORY_COUNTS['pulses-legumes']} pulses and dals` }, { label: 'Forms', value: 'Whole, split, polished, unpolished' }, { label: 'HS code', value: '0713' }, { label: 'Container', value: 'About 24–26 MT per load' }, FACTS.moq(), FACTS.terms],
     sections: [
       {
         title: 'Every dal on an Indian shelf',

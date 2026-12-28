@@ -6,7 +6,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import EnquirySection from '@/components/EnquirySection';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
-import { FMCG_BRANDS, FMCG_CATEGORIES } from '@/lib/shop/fmcg';
+import { FMCG_BRANDS, FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
 import { COMPANY, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
@@ -88,7 +88,7 @@ export default function FmcgPage() {
             <div>
               <span className="eyebrow">The range</span>
               <h2>Everything an Indian grocery shelf needs</h2>
-              <p className="lead">Hundreds of SKUs across ten categories — choose ready brands available for export, or your own label.</p>
+              <p className="lead">{FMCG_TOTAL.toLocaleString('en-IN')} branded grocery products across {FMCG_CATEGORIES.length} categories. We consolidate these brands for export — we are not an authorised distributor for any of them — so take ready brands where the brand owner allows export, or your own label.</p>
             </div>
           </div>
           <div className={s.features}>
