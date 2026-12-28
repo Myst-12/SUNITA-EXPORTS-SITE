@@ -116,6 +116,18 @@ export const EXPORTERS = [
     source: '/company-facts/',
   },
   {
+    name: 'Shyam Industries',
+    tags: ['sesame', 'spices', 'food'],
+    based: NP,
+    range: 'Conventional and organic certified oilseeds, grains and spices; names hulled, natural and black sesame seeds',
+    credentials: 'States it is a Government of India recognised Star Export House, and BRC Food, Organic (NOP and NPOP), Kosher and Halal certified; states it was established in 1992',
+    markets: 'States customers in Australia, the USA, Canada, the UK, Europe, South America and Asia Pacific',
+    mixed: NP,
+    moq: NP,
+    read: '28 December 2026',
+    source: 'https://www.shyamind.com/about-us',
+  },
+  {
     name: 'Swani Spice Mills Pvt. Ltd.',
     tags: ['spices', 'masala', 'food'],
     based: 'Mumbai, Maharashtra',
