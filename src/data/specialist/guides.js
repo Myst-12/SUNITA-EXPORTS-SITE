@@ -112,7 +112,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top spices exporters in India?', 'Several established exporters serve different markets. Compare registrations, specifications, samples and quotes on the same terms rather than relying on a ranking. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-cumin-seeds-exporters-in-india', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Top cumin exporters',
+    slug: 'top-cumin-seeds-exporters-in-india', compare: 'cumin', compareWhat: 'Indian cumin seed', category: 'indian-spices', crumb: 'Top cumin exporters',
     metaTitle: 'Top Cumin Seeds Exporters in India: What to Compare',
     description: 'Comparing top cumin seeds exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top cumin seeds exporters in India: what to compare',
@@ -125,7 +125,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top cumin seeds exporters in India?', 'Cumin is traded mainly at Unjha in Gujarat by many exporters. Compare grade, certificate of analysis, crop year and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-turmeric-exporters-in-india', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Top turmeric exporters',
+    slug: 'top-turmeric-exporters-in-india', compare: 'turmeric', compareWhat: 'Indian turmeric', category: 'indian-spices', crumb: 'Top turmeric exporters',
     metaTitle: 'Top Turmeric Exporters in India: What to Compare',
     description: 'Comparing top turmeric exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top turmeric exporters in India: what to compare',
@@ -138,7 +138,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top turmeric exporters in India?', 'Many exporters ship turmeric from Nizamabad, Erode and Sangli. Compare curcumin value, adulterant testing, packing and price basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-red-chilli-exporters-in-india', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Top chilli exporters',
+    slug: 'top-red-chilli-exporters-in-india', compare: 'chilli', compareWhat: 'Indian red chilli', category: 'indian-spices', crumb: 'Top chilli exporters',
     metaTitle: 'Top Red Chilli Exporters in India: What to Compare',
     description: 'Comparing top red chilli exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top red chilli exporters in India: what to compare',
@@ -151,7 +151,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top red chilli exporters in India?', 'Guntur is the main chilli market and many exporters ship from it. Compare variety, SHU or ASTA values, aflatoxin results and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-sesame-seeds-exporters-in-india', compare: 'food', compareWhat: 'Indian food', category: 'sesame-seeds', crumb: 'Top sesame exporters',
+    slug: 'top-sesame-seeds-exporters-in-india', compare: 'sesame', compareWhat: 'Indian sesame seed', category: 'sesame-seeds', crumb: 'Top sesame exporters',
     metaTitle: 'Top Sesame Seeds Exporters in India: What to Compare',
     description: 'Comparing top sesame seeds exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top sesame seeds exporters in India: what to compare',
@@ -164,7 +164,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top sesame seeds exporters in India?', 'Many exporters ship sesame from Gujarat and Rajasthan. Compare purity, hulling, Salmonella testing and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-basmati-rice-exporters-in-india', compare: 'food', compareWhat: 'Indian food', category: 'rice', crumb: 'Top basmati exporters',
+    slug: 'top-basmati-rice-exporters-in-india', compare: 'rice', compareWhat: 'Indian basmati rice', category: 'rice', crumb: 'Top basmati exporters',
     metaTitle: 'Top Basmati Rice Exporters in India: What to Compare',
     description: 'Comparing top basmati rice exporters in India? Named comparison, the criteria that matter, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top basmati rice exporters in India: what to compare',
@@ -177,7 +177,7 @@ export const GUIDE_PAGES = [
     faqs: [q('Who are the top basmati rice exporters in India?', 'Large branded millers and specialist merchant exporters both ship basmati. Compare variety, grain length, ageing, residue testing and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-pulses-exporters-in-india', compare: 'food', compareWhat: 'Indian food', category: 'pulses-legumes', crumb: 'Top pulses exporters',
+    slug: 'top-pulses-exporters-in-india', compare: 'pulses', compareWhat: 'Indian pulses', category: 'pulses-legumes', crumb: 'Top pulses exporters',
     metaTitle: 'Top Pulses Exporters in India: What to Compare',
     description: 'Comparing top pulses exporters in India? Named comparison, the criteria that matter, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top pulses exporters in India: what to compare',

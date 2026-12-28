@@ -6,6 +6,8 @@
 //    Where a company does not publish something, the cell says so; it never guesses or fills a gap
 //    from a directory, a rumour or a competitor's page.
 //  - `source` is the page the facts were read from, linked from the table so a buyer can check them.
+//  - `read` is only for a row read on a different day from VERIFIED; the table shows that row's own date,
+//    so no row is ever presented as checked earlier or later than it actually was.
 // To refresh: re-read each `source`, update the cells that changed, and move VERIFIED on.
 
 export const VERIFIED = '25 December 2026';
@@ -13,8 +15,20 @@ const NP = 'Not published';
 
 export const EXPORTERS = [
   {
+    name: 'Amira',
+    tags: ['rice', 'food'],
+    based: NP,
+    range: 'Premium and value basmati, other specialty rice, snacks, oils, dairy and organic lines; states over 200 food products',
+    credentials: 'States FIEO and APEDA export awards, and shows BRC and FDA marks; states it was founded in 1915',
+    markets: 'States sales across five continents',
+    mixed: NP,
+    moq: NP,
+    read: '28 December 2026',
+    source: 'https://www.amira.net/about/',
+  },
+  {
     name: 'Dhaval Agri Exports Ltd',
-    tags: ['spices', 'sesame', 'cumin', 'food'],
+    tags: ['spices', 'sesame', 'cumin', 'chilli', 'food'],
     based: 'Rajkot, Gujarat',
     range: 'Sesame seeds, cumin, coriander, red chilli, tahini, quinoa',
     credentials: 'Government Recognized Trading House; BRCGS Grade A',
@@ -36,7 +50,7 @@ export const EXPORTERS = [
   },
   {
     name: 'Kore International Pvt. Ltd.',
-    tags: ['spices', 'herbs', 'pulses', 'food'],
+    tags: ['spices', 'herbs', 'pulses', 'cumin', 'turmeric', 'chilli', 'food'],
     based: 'Ahmedabad, Gujarat, with an office in Dubai',
     range: 'Spices, herbs and leaves, seeds, millets and grains, dried fruit and nuts, dehydrated products, coconut, coffee, pulses',
     credentials: 'Publishes a certificates page',
@@ -69,7 +83,7 @@ export const EXPORTERS = [
   },
   {
     name: 'Nedspice',
-    tags: ['spices', 'herbs', 'cumin', 'food'],
+    tags: ['spices', 'herbs', 'cumin', 'turmeric', 'food'],
     based: 'Netherlands group, sourcing and processing in India',
     range: 'Spices, herbs and dehydrated vegetables; lists pepper, cumin, turmeric, nutmeg, cassia and onion',
     credentials: 'Publishes a sustainable sourcing programme',
