@@ -8,8 +8,11 @@ import ProductCards from '../../ProductCards';
 import IntlTrust from '../../IntlTrust';
 import s from '../../intl.module.css';
 
-// Only languages with market text (Arabic, for the Gulf and Egypt) have these pages. Every language gets the
-// same list here (Next builds nothing when one language returns an empty list); the others render a 404.
+// Only languages with market text (Arabic, for the Gulf and Egypt) have these pages. Every language is given the
+// SAME list on purpose, and it must stay that way: asking each language for its own markets returns an empty array
+// for the four without any, and under Cache Components one empty array stops Next prerendering the whole route, so
+// even Arabic's pages disappear (tried on 28 December 2026; see node_modules/next/dist/docs/messages/
+// empty-generate-static-params.md). The languages with no market text render a 404, which is what we want.
 export const dynamicParams = false;
 export const generateStaticParams = () => Object.keys(TEXT.ar.markets).map((country) => ({ country }));
 
