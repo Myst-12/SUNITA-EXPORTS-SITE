@@ -7,6 +7,8 @@ import { exportersFor, VERIFIED } from '@/data/specialist/exporters';
 export default function ExporterComparison({ tag = 'spices', what = 'Indian food', id = 'compare' }) {
   const rows = exportersFor(tag);
   if (rows.length < 2) return null;
+  // `what` usually already begins with "Indian", so strip it where the sentence supplies its own.
+  const bare = what.replace(/^Indian\s+/i, '');
   const COLS = [
     ['range', 'What they list'],
     ['based', 'Based in'],
@@ -51,6 +53,7 @@ export default function ExporterComparison({ tag = 'spices', what = 'Indian food
                     {e.source.startsWith('/')
                       ? <Link href={e.source}>Company facts</Link>
                       : <a href={e.source} rel="nofollow noopener" target="_blank">Their site</a>}
+                    {e.read && <><br /><small className="text-muted">read {e.read}</small></>}
                   </td>
                 </tr>
               ))}
@@ -58,7 +61,7 @@ export default function ExporterComparison({ tag = 'spices', what = 'Indian food
           </table>
         </div>
         <p className="text-muted" style={{ marginTop: '0.9rem', maxWidth: '72ch' }}>
-          This is not a complete list of Indian {what.toLowerCase()} exporters, and nothing here says one is
+          This is not a complete list of Indian {bare.toLowerCase()} exporters, and nothing here says one is
           better than another: the companies serve different buyers, sizes and markets. A blank in a column
           means the company does not state it publicly, not that it cannot do it — ask them.
         </p>
