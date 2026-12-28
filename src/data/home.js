@@ -6,7 +6,7 @@ export const HOME = {
     // Phones show the short lead and only the first part of the trust line, so the first screen isn't crowded.
     leadShort: 'Spices, rice, pulses and Indian groceries, packed in bulk, under your own label or in one mixed container.',
     // The Star Export House status leads the trust line (it also sits under the name in the header).
-    trust: 'Govt. recognised Star Export House · Since 2010 · 40+ countries',
+    trust: 'Govt. recognised Star Export House · Since 2010 · 40+ countries · MOQ 1 MT, or one mixed container',
     certs: 'ISO 22000 · ISO 9001 · Kosher · FSSAI · APEDA · Spices Board',
     ctaQuote: 'Get a quote',
     cta: 'Explore our products',
@@ -29,7 +29,7 @@ export const HOME = {
   categories: {
     title: 'What we export',
     // Counts come from the catalogue, so they stay right as products are added or removed.
-    text: (cats, items) => `${cats} categories and ${items} products, each with its own specification sheet. Bulk, retail packs or private label.`,
+    text: (cats, items) => `${cats} categories and ${items} export products, each with its own specification sheet. Bulk, retail packs or private label, from 1 MT or one mixed container. Indian FMCG brands we consolidate for export are listed separately; we are not an authorised distributor for any brand.`,
     link: 'View all products',
   },
   directors: {

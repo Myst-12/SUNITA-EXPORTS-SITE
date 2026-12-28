@@ -137,6 +137,16 @@ export function sitemapXml(entries) {
 
 export function sitemapIndexXml() {
   const NL = '\n';
-  const items = ['pages', 'products', 'markets', 'blog'].map((n) => `  <sitemap><loc>${SITE_URL}/sitemap-${n}.xml</loc></sitemap>`);
+  const groups = sitemapGroups();
+  // Each child sitemap is as fresh as its newest page, so crawlers can skip the groups that have not moved.
+  const newest = (entries) => (entries || [])
+    .map((e) => e.lastModified).filter(Boolean)
+    .map((d) => (d instanceof Date ? d : new Date(d)))
+    .filter((d) => !Number.isNaN(d.valueOf()))
+    .sort((a, b) => b - a)[0];
+  const items = ['pages', 'products', 'markets', 'blog'].map((n) => {
+    const d = newest(groups[n]);
+    return `  <sitemap><loc>${SITE_URL}/sitemap-${n}.xml</loc>${d ? `<lastmod>${d.toISOString().slice(0, 10)}</lastmod>` : ''}</sitemap>`;
+  });
   return ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...items, '</sitemapindex>', ''].join(NL);
 }

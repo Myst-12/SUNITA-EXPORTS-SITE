@@ -2,6 +2,7 @@
 // Specifications are typical trade values, confirmed per contract and lot (see the product pages for each sheet).
 import { COMPANY } from '@/config/site';
 import { FACTS, q, commonFaqs, whyUs } from './common.js';
+import { CATEGORY_COUNTS } from '@/data/products';
 
 const SPICE_RELATED = ['indian-spices-exporter', 'cumin-seeds-exporter-in-india', 'turmeric-exporter-in-india', 'red-chilli-exporter-in-india', 'coriander-seeds-exporter-in-india', 'cardamom-exporter-in-india', 'black-pepper-exporter-in-india', 'fennel-seeds-exporter-in-india', 'indian-masala-exporter', 'nutmeg-exporter-in-india', 'tamarind-exporter-in-india', 'dry-ginger-exporter-in-india'];
 const others = (slug) => SPICE_RELATED.filter((s) => s !== slug);
@@ -22,7 +23,7 @@ export const SPICE_PAGES = [
     image: '/images/scenes/sacks-spices.webp',
     imageAlt: 'Sacks of Indian spices',
     quote: 'Indian spices',
-    facts: [{ label: 'Range', value: '90+ spice products' }, FACTS.moq(), FACTS.terms, FACTS.port, FACTS.lead, FACTS.since],
+    facts: [{ label: 'Range', value: `${CATEGORY_COUNTS['indian-spices']} spice products` }, FACTS.moq(), FACTS.terms, FACTS.port, FACTS.lead, FACTS.since],
     sections: [
       {
         title: 'Spices exporter in India, sourcing from the growing belts',
@@ -75,7 +76,7 @@ export const SPICE_PAGES = [
       q('Who do you supply spices to?', 'Importers and distributors, supermarkets and retailers, food manufacturers, and repackers and private label brands. Bulk goes in 25 or 50 kg bags; retail goes in pouches or jars.'),
       q('What checks can a spice order include?', 'Machine and Sortex cleaning for whole seeds, steam sterilisation on request, and a third-party lab report for the lot. Organic lots are sourced from a certified supplier.'),
       q('Are you a spices exporter in Mumbai?', 'Yes. Sunita Agri Exports is a Mumbai-based spices exporter and manufacturer. We ship from Nhava Sheva (JNPT) to importers and distributors, including in the UAE, UK and USA.'),
-      q('Which Indian spices do you export?', 'Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, ajwain, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, nutmeg, star anise, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among 90+ spice products. Each has its own page with grades and a specification sheet.'),
+      q('Which Indian spices do you export?', `Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, ajwain, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, nutmeg, star anise, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among ${CATEGORY_COUNTS['indian-spices']} spice products. Each has its own page with grades and a specification sheet.`),
       q('Can you supply spices under my brand?', 'Yes. We pack spices in retail pouches, jars and bulk bags under your private label, with your design and your country’s labelling rules. Pouches run from 50 g to 5 kg.'),
       q('Are you registered with the Spices Board of India?', 'Yes. We are a Spices Board registered exporter and also hold FSSAI, APEDA, ISO 22000, ISO 9001 and Kosher certificates and One Star Export House status. The certificates can be downloaded on our certifications page.'),
       q('Do you share lab reports?', 'Yes. A certificate of analysis comes with every lot, and third-party reports for moisture, colour, curcumin or volatile oil, pesticide residues, aflatoxin, heavy metals and microbiology are arranged when your market asks for them.'),

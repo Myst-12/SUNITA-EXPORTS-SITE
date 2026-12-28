@@ -7,6 +7,25 @@ import styles from './ProductTable.module.css';
 // Each group picks products by `slugs` (in that order) or by `category` / `subcategory` / `match`.
 const list = (a, n) => (a && a.length ? a.slice(0, n).join(', ') : '');
 
+// What a buyer actually grades these goods by, most telling first. A product with no explicit `grades` list still has
+// real values in the catalogue's typical specifications, so show those rather than a placeholder that tells nobody
+// anything. Values are typical and confirmed per contract and lot, which the note under the table already says.
+const GRADE_KEYS = ['Colour (ASTA)', 'Pungency (SHU)', 'Curcumin', 'Purity', 'Grain length', 'Average grain length',
+  'Grain type', 'Protein', 'Piperine Content', 'Piperine', 'Marker', 'Oil content', 'Volatile Oil', 'Volatile oil',
+  'Screen size', 'Particle size', 'Mesh', 'Count', 'Size', 'Whiteness (Kett)', 'Free Fatty Acid'];
+
+// Microbiology and boilerplate are true but say nothing about grade, so they never fill this column.
+const NOT_A_GRADE = new Set(['Total Plate Count', 'E. coli', 'Salmonella', 'Yeast & Mould', 'Reference standard',
+  'Heavy metals', 'Identity', 'Plant part', 'Botanical source', 'Extraction solvent', 'Added colour', 'Extraneous dyes']);
+
+function gradeFromSpecs(p, n = 2) {
+  const specs = p.specifications || {};
+  const usable = (k) => typeof specs[k] === 'string' && specs[k].trim() && !NOT_A_GRADE.has(k);
+  // The grade-defining parameters first; after those, any other real value beats a placeholder that says nothing.
+  const keys = [...GRADE_KEYS.filter(usable), ...Object.keys(specs).filter((k) => usable(k) && !GRADE_KEYS.includes(k))];
+  return keys.slice(0, n).map((k) => `${k} ${specs[k]}`).join(' · ');
+}
+
 function pick(all, g) {
   if (g.slugs) return g.slugs.map((s) => all.find((p) => p.slug === s)).filter(Boolean);
   return all.filter((p) => (!g.category || p.category === g.category || (p.also || []).some((a) => a.category === g.category))
@@ -49,7 +68,7 @@ export default function ProductTable({ id = 'specifications', eyebrow = 'Specifi
                       <tr key={p.slug}>
                         <th scope="row"><Link href={productUrl(p)}>{shortName(p.name)}</Link>{p.hsCode && <small>HS {p.hsCode}</small>}</th>
                         <td>{list(p.forms, 3) || 'On request'}</td>
-                        <td>{list(p.grades, 4) || 'To your specification'}</td>
+                        <td>{list(p.grades, 4) || gradeFromSpecs(p) || 'Confirmed at quotation'}</td>
                         <td>{list(p.packaging, 2) || 'On request'}</td>
                         <td>{p.shelfLife || 'On request'}</td>
                       </tr>
