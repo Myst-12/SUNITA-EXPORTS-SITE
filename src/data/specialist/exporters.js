@@ -11,7 +11,7 @@
 // To refresh: re-read each `source`, update the cells that changed, and move VERIFIED on.
 
 export const VERIFIED = '25 December 2026';
-const NP = 'Not published';
+export const NP = 'Not published';
 
 export const EXPORTERS = [
   {
@@ -104,18 +104,6 @@ export const EXPORTERS = [
     source: 'https://nrgfoods.in/',
   },
   {
-    name: 'Sunita Agri Exports Pvt. Ltd.',
-    us: true,
-    tags: ['spices', 'herbs', 'cumin', 'turmeric', 'chilli', 'sesame', 'rice', 'pulses', 'masala', 'grocery', 'fmcg', 'food'],
-    based: 'Mumbai, Maharashtra; units at Unjha, Guntur and Nizamabad',
-    range: '517 export products: spices, herbs and botanicals, rice, pulses, flours, oilseeds, dehydrated vegetables and jaggery, plus branded FMCG groceries as a consolidator, not an authorised distributor',
-    credentials: 'Govt. recognised Star Export House; Spices Board, APEDA and FSSAI registered; ISO 22000, ISO 9001; Kosher',
-    markets: '40+ countries',
-    mixed: 'Yes — one mixed 20 ft container',
-    moq: '1 MT per product',
-    source: '/company-facts/',
-  },
-  {
     name: 'Shyam Industries',
     tags: ['sesame', 'spices', 'food'],
     based: NP,
@@ -126,6 +114,18 @@ export const EXPORTERS = [
     moq: NP,
     read: '28 December 2026',
     source: 'https://www.shyamind.com/about-us',
+  },
+  {
+    name: 'Sunita Agri Exports Pvt. Ltd.',
+    us: true,
+    tags: ['spices', 'herbs', 'cumin', 'turmeric', 'chilli', 'sesame', 'rice', 'pulses', 'masala', 'grocery', 'fmcg', 'food'],
+    based: 'Mumbai, Maharashtra; units at Unjha, Guntur and Nizamabad',
+    range: '517 export products: spices, herbs and botanicals, rice, pulses, flours, oilseeds, dehydrated vegetables and jaggery, plus branded FMCG groceries as a consolidator, not an authorised distributor',
+    credentials: 'Govt. recognised Star Export House; Spices Board, APEDA and FSSAI registered; ISO 22000, ISO 9001; Kosher',
+    markets: '40+ countries',
+    mixed: 'Yes — one mixed 20 ft container',
+    moq: '1 MT per product',
+    source: '/company-facts/',
   },
   {
     name: 'Swani Spice Mills Pvt. Ltd.',
