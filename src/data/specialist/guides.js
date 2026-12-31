@@ -1,7 +1,7 @@
 // Buyer checklists for the "best / top exporter" searches. They explain how to judge a supplier and state our own
 // facts; they do not rank us or anyone else.
 import { COMPANY } from '@/config/site';
-import { RANGE } from '@/data/products';
+import { RANGE, FMCG_SCOPE } from '@/data/products';
 import { q, FACTS, commonFaqs } from './common.js';
 import { exportersFor } from './exporters.js';
 import { SPICE_RELATED } from './spices.js';
@@ -94,7 +94,7 @@ export const GUIDE_PAGES = [
     lead: 'A grocery order has hundreds of lines. What matters is the right assortment, enough shelf life on arrival and paperwork that clears customs.',
     keywords: ['best Indian grocery exporter', 'Indian grocery supplier checklist', 'Indian FMCG exporter for distributors'],
     what: 'Indian groceries',
-    intro: ['What to settle before the first order', 'Send your list with pack sizes and quantities. Ask what is available, the case configuration of each line and the manufacturing dates the goods will carry.'],
+    intro: ['What to settle before the first order', 'Send your list with pack sizes and quantities. Ask what is available, the case configuration of each line and the manufacturing dates the goods will carry.', `Our own packaged range is ${FMCG_SCOPE}.`],
     extra: { title: 'Grocery-specific points', list: ['Agree the minimum remaining shelf life at loading for each category.', 'Confirm ingredient and nutrition labelling for your country, and who applies stickers.', 'Ask for a carton-wise packing list and a loading plan for mixed containers.'] },
     own: ['/indian-grocery-exporter/', 'Our Indian grocery export page: range, loads and documents'],
     slugs: ['1121-basmati-rice', 'turmeric-powder', 'garam-masala', 'chana-dal', 'jaggery-powder', 'wheat-flour'],
@@ -236,7 +236,7 @@ export const GUIDE_PAGES = [
     lead: 'We do not rank exporters. This page names real suppliers, lists what each publishes, and sets out what to check before you buy branded Indian FMCG.',
     keywords: ['top FMCG exporters in India', 'Indian FMCG exporter list', 'branded Indian grocery exporters'],
     what: 'Indian FMCG',
-    intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
+    intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.', `Our own packaged range is ${FMCG_SCOPE}.`],
     extra: { title: 'Points specific to branded FMCG', list: ['Ask plainly whether the exporter is an authorised distributor for each brand, or buys it through the Indian trade. Both are normal; the answer should be in writing. We are a consolidator, not an authorised distributor for any brand.', 'Agree the minimum remaining shelf life on arrival, per product, before you order.', 'Check which brands can legally be shipped to your market, and who supplies the artwork and labels.'] },
     own: ['/fmcg/', 'Our Indian FMCG page: families, brands and the order list'],
     slugs: ['packaged-spices-masalas', 'snacks-namkeen', 'biscuits-bakery', 'ready-to-eat-instant-food'],
