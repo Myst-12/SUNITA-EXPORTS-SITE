@@ -51,12 +51,10 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    // No url here. It is inherited by every page that sets no openGraph of its own, so pinning it to
-    // SITE_URL told scrapers that /about/, /contact/ and 600 others were the homepage. metadataBase
-    // above lets Next fill in each page's real URL instead.
+    // './' resolves to the address of the page being rendered. No title or description here or under twitter:
+    // Next fills both from the page's own, where a fixed one would be inherited by every page.
+    url: './',
     siteName: 'Sunita Agri Exports',
-    title: 'Indian Spices Exporter & Indian FMCG Supplier | Sunita Agri Exports',
-    description: 'Indian spices, rice, pulses and FMCG groceries exported from Mumbai since 2010 to 40+ countries.',
     images: [
       {
         url: '/images/og-image.jpg',
@@ -68,9 +66,6 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Indian Spices Exporter & Indian FMCG Supplier | Sunita Agri Exports',
-    description: 'Indian spices, rice, pulses and FMCG groceries exported from Mumbai since 2010 to 40+ countries.',
-    images: ['/images/og-image.jpg'],
   },
   robots: {
     index: true,

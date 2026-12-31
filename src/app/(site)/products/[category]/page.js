@@ -6,10 +6,10 @@ import { productCategories, getCategoryBySlug } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
 import { FMCG_FAMILY_LINKS } from '@/data/fmcg/familyLinks';
-import { FMCG_TOTAL } from '@/lib/shop/fmcg';
 import Breadcrumb from '@/components/Breadcrumb';
 import Icon from '@/components/Icon';
 import KeyFacts from '@/components/KeyFacts';
+import EnquirySection from '@/components/EnquirySection';
 import { COMPANY, SITE_URL, whatsappLink } from '@/config/site';
 import { faqSchema } from '@/lib/schemas';
 import { categorySummaries } from '@/data/catalog/categorySummaries';
@@ -53,7 +53,7 @@ export default async function CategoryPage({ params }) {
     {
       question: `Which ${lower} do you export?`,
       answer: isFmcg
-        ? `${cat.listedCount} product categories — ${cat.products.map((pr) => pr.name).join(', ')}. Each one opens our FMCG product list of ${FMCG_TOTAL.toLocaleString('en-IN')} products, where you can see every pack and order online.`
+        ? `${cat.listedCount} product categories — ${cat.products.map((pr) => pr.name).join(', ')}. Each one opens our FMCG product list, where you can see every pack and order online.`
         : `${cat.listedCount} products${grouped ? ` across ${cat.subcategories.length} groups — ${cat.subcategories.map((s) => s.name).join('; ')}` : ''}. Each product page has a downloadable specification sheet and a quote button.`,
     },
     {
@@ -87,7 +87,7 @@ export default async function CategoryPage({ params }) {
               <h1>{name}: full range and specifications</h1>
               <p className="lead">{cat.description}</p>
               <p className={styles.catCount}>{isFmcg
-                ? <>{cat.productCount} product categories{cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} listed from other ranges` : ''} · <Link href="/fmcg/catalogue/">{FMCG_TOTAL.toLocaleString('en-IN')} products to order online</Link></>
+                ? <>{cat.productCount} product categories{cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} listed from other ranges` : ''} · <Link href="/fmcg/catalogue/">order online from the FMCG product list</Link></>
                 : `${cat.productCount} products${cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} also listed in other ranges` : ''} · specification sheet and quote on every product`}</p>
               {specialist && (
                 <p className={styles.catCount}>Buying in bulk or under your own brand? See our <Link href={specialist.href}>{labelInSentence(specialist.label)} page</Link>: grades, packing, certificates and terms.{cat.slug === 'herbs-botanicals' && <> For guar gum powder and splits, see our <Link href="/guar-gum-exporter-in-india/">guar gum exporter page</Link>.</>}{cat.slug === 'oilseeds' && <> For Java, Bold, blanched and roasted peanuts, see our <Link href="/groundnut-exporter-in-india/">groundnut exporter page</Link>.</>}{cat.slug === 'dehydrated-onion-garlic' && <> For tomato, beetroot, carrot, potato and other dried vegetables, see our <Link href="/dehydrated-vegetables-exporter-in-india/">dehydrated vegetables exporter page</Link>.</>}{cat.slug === 'flours-milling' && <> For ragi, jowar, bajra and the small millets, see our <Link href="/millets-exporter-in-india/">millets exporter page</Link>.</>}</p>
@@ -163,6 +163,8 @@ export default async function CategoryPage({ params }) {
           </div>
         </div>
       </section>
+
+      <EnquirySection product={name} title={`Get a quote for ${lower}`} />
 
       <section className="section-sm">
         <div className="container">

@@ -3,7 +3,7 @@ import Link from '@/components/Link';
 import Breadcrumb from '@/components/Breadcrumb';
 import Icon from '@/components/Icon';
 import OrderBar from '@/components/OrderBar';
-import { FMCG_CATEGORIES, FMCG_TOTAL, findFmcgItems } from '@/lib/shop/fmcg';
+import { FMCG_CATEGORIES, findFmcgItems } from '@/lib/shop/fmcg';
 import { whatsappLink } from '@/config/site';
 import CatalogueSearch from './CatalogueSearch';
 import AddItem from './AddItem';
@@ -39,7 +39,7 @@ export default async function FmcgCatalogue({ searchParams }) {
         <div className={s.head}>
           <div>
             <h1>FMCG product list</h1>
-            <p className={s.sub}>{fmt(FMCG_TOTAL)} Indian groceries, snacks, spices, personal care, pooja and household products, packed by the carton. Add the cartons you need and send the order; our team confirms prices, availability and shipping dates.</p>
+            <p className={s.sub}>Indian groceries, snacks, spices, personal care, pooja and household products, packed by the carton. Add the cartons you need and send the order; our team confirms prices, availability and shipping dates.</p>
           </div>
           <Link href="/account/" className="link-arrow">Your orders <Icon name="arrow-right" /></Link>
         </div>
@@ -47,19 +47,20 @@ export default async function FmcgCatalogue({ searchParams }) {
         <CatalogueSearch q={q} cat={cat?.slug || ''} />
 
         <nav className={s.chips} aria-label="Categories">
-          <Link href={href({ c: '' })} className={s.chip} aria-current={!cat ? 'true' : undefined}>All <span>{fmt(q ? res.all : FMCG_TOTAL)}</span></Link>
+          <Link href={href({ c: '' })} className={s.chip} aria-current={!cat ? 'true' : undefined}>All{q && <> <span>{fmt(res.all)}</span></>}</Link>
           {chips.map((c) => (
-            <Link key={c.slug} href={href({ c: c.slug })} className={s.chip} aria-current={c.slug === cat?.slug ? 'true' : undefined}>{c.name} <span>{fmt(c.n)}</span></Link>
+            <Link key={c.slug} href={href({ c: c.slug })} className={s.chip} aria-current={c.slug === cat?.slug ? 'true' : undefined}>{c.name}{q && <> <span>{fmt(c.n)}</span></>}</Link>
           ))}
         </nav>
 
         <div className={s.countRow}>
           <p className={s.count} aria-live="polite">
-            {res.total ? <>{res.pages > 1 ? `${fmt(from)}–${fmt(from + res.items.length - 1)} of ` : ''}<b>{fmt(res.total)}</b> product{res.total === 1 ? '' : 's'}</> : 'No products'}
-            {cat && <> in <b>{cat.name}</b></>}{q && <> for “{q}”</>}
+            {/* Counts are for search results only: the site states one product total, the 517 export products. */}
+            {!q ? cat && <b>{cat.name}</b> : <>{res.total ? <>{res.pages > 1 ? `${fmt(from)}–${fmt(from + res.items.length - 1)} of ` : ''}<b>{fmt(res.total)}</b> product{res.total === 1 ? '' : 's'}</> : 'No products'}
+            {cat && <> in <b>{cat.name}</b></>} for “{q}”</>}
           </p>
           <a href={`/fmcg/catalogue/excel/${cat?.slug || 'all'}/`} className={s.excel} download>
-            <Icon name="download" size={18} /> Excel: {cat ? cat.name : 'all products'} ({fmt(cat ? cat.count : FMCG_TOTAL)})
+            <Icon name="download" size={18} /> Excel: {cat ? cat.name : 'all products'}
           </a>
         </div>
 
@@ -101,7 +102,7 @@ export default async function FmcgCatalogue({ searchParams }) {
           </nav>
         )}
 
-        <p className={s.note}>Packing, shelf life and weights are from our supplier list and may change; your proforma invoice confirms them. Brand names belong to their owners.</p>
+        <p className={s.note}>Packing, shelf life and weights are from our supplier list and may change; your proforma invoice confirms them. Brand names belong to their owners; we consolidate their goods for export and are not an authorised distributor for any brand.</p>
       </div>
       <OrderBar />
     </section>

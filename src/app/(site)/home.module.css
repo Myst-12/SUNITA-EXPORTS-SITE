@@ -28,11 +28,9 @@
 .heroActions { display: flex; flex-wrap: wrap; gap: 12px; }
 @media (max-width: 520px) { .heroActions :global(.btn) { flex: 1 1 100%; justify-content: center; } }
 .heroTrust { color: rgba(255, 255, 255, 0.7); font-size: 0.85rem; letter-spacing: 0.01em; max-width: 52ch; margin-bottom: 2rem; }
-/* Phones get a shorter lead and trust line (set in src/data/home.js) and a darker scrim behind the text. */
-.narrow { display: none; }
+/* Phones get a shorter trust line (set in src/data/home.js) and a darker scrim behind the text. */
 @media (max-width: 640px) {
   .wide { display: none; }
-  .narrow { display: inline; }
   .heroInner { padding-bottom: 150px; } /* clear of the floating help and WhatsApp buttons */
   .heroTitle { margin-bottom: 0.9rem; }
   .heroLead { font-size: 1.02rem; margin-bottom: 0.75rem; }

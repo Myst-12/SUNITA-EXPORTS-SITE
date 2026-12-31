@@ -292,9 +292,9 @@ export function detailRows(p) {
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || (p.type === 'fmcg' ? 'As printed on each pack by its maker' : ON_REQUEST)],
-    ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
+    ['Minimum order (MOQ)', p.type === 'fmcg' ? 'One mixed 20 ft container; cartons per product on request' : '1 MT, or part of a mixed container'],
     bulk && ['Delivery time', p.regulated ? 'After the source and export permits are confirmed; dates come with your quote' : 'Ready stock 7–10 working days; private label 2–4 weeks'],
-    bulk && ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
+    ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
     ['Port & terms', `FOB ${CONTACT.port}; CFR or CIF on request`],
     // A row with no figure behind it is left out; the page says how to ask for it instead.
   ].filter((row) => row && row[1] && row[1] !== ON_REQUEST);

@@ -6,9 +6,10 @@ import Globe from '@/components/Globe';
 import SocialLinks from '@/components/SocialLinks';
 import ScrollStrip from '@/components/ScrollStrip';
 import BuyerReviews from '@/components/BuyerReviews';
+import EmailLinks from '@/components/EmailLinks';
 import TopCommodities from '@/components/TopCommodities';
 import ReviewsSchema from '@/components/ReviewsSchema';
-import { categories, productCategories, getAllProducts } from '@/data/products';
+import { categories, productCategories, getAllProducts, RANGE } from '@/data/products';
 import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { certificates } from '@/data/certificates';
@@ -56,7 +57,7 @@ export default function HomePage() {
         <span className={styles.heroScrim} aria-hidden="true" />
         <div className={`container ${styles.heroInner}`}>
           <h1 className={styles.heroTitle}>{hero.title}</h1>
-          <p className={styles.heroLead}><span className={styles.wide}>{hero.lead}</span><span className={styles.narrow}>{hero.leadShort}</span></p>
+          <p className={styles.heroLead}>{hero.lead(RANGE)}</p>
           <p className={styles.heroTrust}>{hero.trust}<span className={styles.wide}> · {hero.certs}</span></p>
           <div className={styles.heroActions}>
             <Link href="/contact/" className="btn btn-light btn-lg">{hero.ctaQuote} <Icon name="arrow-right" /></Link>
@@ -72,7 +73,7 @@ export default function HomePage() {
           <ScrollReveal className={styles.catHead}>
             <h2 className={styles.title}>{cat.title}</h2>
             <p className={styles.text}>{cat.text(productCategories.length, getAllProducts().length)}</p>
-            <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>.</p>
+            <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>. Still comparing suppliers? Read how to choose the <Link href="/best-indian-spices-exporter/">best Indian spices exporter</Link> for your market.</p>
             <Link href="/products/" className="link-arrow">{cat.link} <Icon name="arrow-right" /></Link>
           </ScrollReveal>
           {categories.map((c, i) => c.service ? (
@@ -225,6 +226,7 @@ export default function HomePage() {
               <Link href="/contact/?type=sample" className="btn btn-outline btn-lg">{quote.sample}</Link>
               <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className={styles.quoteLink}>{quote.whatsapp}</a>
             </div>
+            <p className={styles.text}>Email <EmailLinks sep=" or " />, or <a href="/downloads/sunita-agri-exports-catalogue.pdf" download>download the catalogue (PDF)</a>.</p>
           </ScrollReveal>
         </div>
       </section>

@@ -19,6 +19,7 @@ import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
 import { landingProductSchema, speakableSchema, itemListSchema } from '@/lib/schemas';
 import ExporterComparison, { exporterListSchema } from '@/components/ExporterComparison';
+import SupplierCheck from '@/components/SupplierCheck';
 import { SITE_URL } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 import x from './SpecialistLanding.module.css';
@@ -100,6 +101,8 @@ export default function SpecialistLanding({ slug }) {
       </section>
 
       {p.compare && <ExporterComparison tag={p.compare} what={p.compareWhat || p.quote} />}
+
+      <SupplierCheck what={labelInSentence(p.quote)} product={featured[0]} />
 
       {p.units && <FactoryProof units={p.units} what={p.quote} />}
 
