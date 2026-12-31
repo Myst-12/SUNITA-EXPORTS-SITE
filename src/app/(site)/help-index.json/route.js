@@ -5,7 +5,6 @@ import { getLocalNames } from '@/data/catalog/localNames';
 import { faqs } from '@/data/faq';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 import { exportDestinations } from '@/data/countries';
-import { FMCG_TOTAL } from '@/lib/shop/fmcg';
 
 export const dynamic = 'force-static';
 
@@ -42,7 +41,7 @@ export function GET() {
     },
     {
       type: 'answer', title: 'Order FMCG products online', url: '/fmcg/catalogue/',
-      text: `Search our FMCG product list of ${FMCG_TOTAL.toLocaleString('en-IN')} products by brand or product, enter the cartons you need and add them to your order. Log in or create an account once to send it; our team then confirms prices, availability and shipping dates by email or WhatsApp.`,
+      text: `Search our FMCG product list by brand or product, enter the cartons you need and add them to your order. Log in or create an account once to send it; our team then confirms prices, availability and shipping dates by email or WhatsApp.`,
       keywords: 'order online buy purchase shop cart basket checkout place order how to order website carton cartons fmcg grocery brands haldiram',
     },
     {

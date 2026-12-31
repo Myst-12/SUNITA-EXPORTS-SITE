@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
       ? `${p.t.description}${ui.meta.productDescLong}`
       : `${p.t.description.slice(0, 120)}${ui.meta.productDescEnd}`,
     alternates: langAlternates(lang, `/products/${p.category}/${p.slug}/`),
-    openGraph: { type: 'website', title: `${p.t.name} | ${ui.company}`, images: p.image ? [p.image] : undefined },
+    openGraph: { type: 'website', url: './', title: `${p.t.name} | ${ui.company}`, images: p.image ? [p.image] : undefined },
   };
 }
 

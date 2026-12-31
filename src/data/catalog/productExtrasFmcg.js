@@ -47,7 +47,7 @@ export const FMCG_EXTRAS = {
       'Blends are where brands matter most, because a recipe is a brand\u2019s own. We supply the Indian brands your market asks for and we also blend and pack to your recipe under your label, from the same bulk spices we export.',
     ],
     faqs: [
-      q('Are you an authorised distributor of the spice brands you list?', 'No, unless a brand has appointed us in writing, and we tell you plainly which ones have. Otherwise we buy branded goods through the Indian trade and ship them to you as a wholesale supplier.'),
+      q('Are you an authorised distributor of the spice brands you list?', 'No, not for any brand. We are a consolidator: we buy branded goods through the Indian trade and ship them to you as a wholesale supplier.'),
       q('Can you make a masala to my own recipe?', 'Yes. Give the recipe or a sample and we blend, grind and pack it under your brand, with the ingredient and allergen declarations your market needs.'),
       q('What is the shelf life of a packed masala?', 'Usually 12 to 18 months in a sealed laminate pack. Ground spice loses aroma before it becomes unsafe, so the sooner it ships after grinding the better it tastes on arrival.'),
       q('Do you also supply the whole spices behind these blends?', 'Yes. Whole and ground spices are our main export line and ship in the same container as the retail packs.'),
@@ -61,7 +61,7 @@ export const FMCG_EXTRAS = {
     faqs: [
       q('How are biscuits packed for export?', 'In the maker\u2019s shipper cartons, stacked to a height that protects the lower layers, and palletised where the destination warehouse needs it.'),
       q('What shelf life do biscuits carry?', 'Usually 6 to 9 months from packing. Buyers commonly ask for at least 75% of that remaining when the container lands.'),
-      q('Are you an authorised distributor for these brands?', 'Only where a brand has appointed us in writing. Otherwise we supply branded biscuits as a wholesale buyer through the Indian trade, and we say so before you order.'),
+      q('Are you an authorised distributor for these brands?', 'No, not for any brand. We are a consolidator: we buy branded biscuits through the Indian trade and ship them to you as a wholesale supplier.'),
       q('Can biscuits go in a mixed grocery container?', 'Yes, usually loaded last and high, so heavier bags do not crush the cartons.'),
     ],
   },
@@ -217,7 +217,7 @@ export const FMCG_EXTRAS = {
     faqs: [
       q('Which customs code does personal care ship under?', 'By item: soap 3401, hair oil 3305, toothpaste 3306, creams and lotions 3304. They are cosmetics, not food, and are invoiced line by line.'),
       q('Are personal-care goods regulated differently from food?', 'Yes. Most markets register cosmetics separately, with their own ingredient rules and labelling, and some require a responsible person in the country of sale. Tell us the destination before the order.'),
-      q('Are you an authorised distributor for these brands?', 'Only where a brand has appointed us in writing. Otherwise we buy through the Indian trade and supply as a wholesaler, and we say so plainly.'),
+      q('Are you an authorised distributor for these brands?', 'No, not for any brand. We are a consolidator: we buy through the Indian trade and supply you as a wholesaler.'),
       q('Which Indian personal-care lines travel best?', 'Coconut and amla hair oils, neem and sandalwood soaps, herbal toothpaste and tooth powder, henna, and ayurvedic balms.'),
       q('Can personal care ship with food in one container?', 'Yes, if it is packed and stowed apart from food, which is how we load it. Strongly scented goods are kept away from tea, coffee and spices.'),
     ],

@@ -34,6 +34,8 @@ export const PAGE_FAQS = {
     { question: 'Do you export Indian grocery brands?', answer: 'Yes, we source genuine branded products from established Indian manufacturers, including Haldiram and Dabur, subject to brand and export availability. We can also pack staples under your own label.' },
     { question: 'Which countries do you supply?', answer: `${COMPANY.countriesServed} countries, mainly the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain, plus the USA, UK, Canada, Australia, Europe and Asia.` },
     { question: 'How do I get a price?', answer: 'Send your product list, quantities and destination port through the quote form or WhatsApp. We reply with FOB prices within 24 hours, and with CFR or CIF on request.' },
+    { question: 'What are the payment terms and lead time for a grocery container?', answer: 'Payment is 50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank. Ready stock ships in 7–10 working days and private label packing takes 2–4 weeks.' },
+    { question: 'How long is the shelf life of Indian groceries on arrival?', answer: 'It depends on the product, so your quote lists it line by line. We check manufacturing dates before the container is packed, so goods leave with as much of their shelf life left as possible.' },
   ],
   'contact': [
     { question: 'How quickly will I get a quote?', answer: 'Usually within 24 hours on working days (Mon–Sat, IST). Complex mixed-container lists may take a little longer while we confirm availability.' },

@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
+import ContactBar from '@/components/ContactBar';
 import ProductCard from '@/components/ProductCard';
 import ProductTable from '@/components/ProductTable';
 import FactoryProof from '@/components/FactoryProof';
@@ -19,6 +20,7 @@ import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
 import { landingProductSchema, speakableSchema, itemListSchema } from '@/lib/schemas';
 import ExporterComparison, { exporterListSchema } from '@/components/ExporterComparison';
+import SupplierCheck from '@/components/SupplierCheck';
 import { SITE_URL } from '@/config/site';
 import s from '@/app/(site)/pages.module.css';
 import x from './SpecialistLanding.module.css';
@@ -72,13 +74,16 @@ export default function SpecialistLanding({ slug }) {
     name: p.quote, description: p.description, image: p.image, path: href, category: cat?.name, facts: p.facts,
   });
 
+  // The guides show a general scene, not the product, so their alt text stays a plain description.
+  const heroAlt = p.compare || !/exporter$/.test(p.crumb) ? p.imageAlt : `${p.imageAlt} - ${p.crumb}${/^indian/i.test(p.crumb) ? '' : ' in India'}, Sunita Agri Exports`;
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: href, name: p.metaTitle || p.h1 })) }} />
       {BROAD_HUBS.includes(slug) && featured.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema({ name: p.featuredTitle || p.h1, path: href, items: featured.map((q) => ({ name: q.name, path: productUrl(q) })) })) }} />}
       {productSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />}
       {p.compare && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(exporterListSchema({ tag: p.compare, name: p.h1, path: href, siteUrl: SITE_URL })) }} />}
-      <PageHero crumbs={[{ label: p.crumb, href }]} eyebrow={p.eyebrow} title={p.h1} lead={p.lead} image={p.image} imageAlt={p.imageAlt}>
+      <PageHero crumbs={[{ label: p.crumb, href }]} eyebrow={p.eyebrow} title={p.h1} lead={p.lead} image={p.image} imageAlt={heroAlt}>
         <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(p.quote)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>
         <a href={whatsappLink(`Hello, I am interested in: ${p.quote}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg"><Icon name="whatsapp" /> WhatsApp</a>
       </PageHero>
@@ -100,6 +105,8 @@ export default function SpecialistLanding({ slug }) {
       </section>
 
       {p.compare && <ExporterComparison tag={p.compare} what={p.compareWhat || p.quote} />}
+
+      <SupplierCheck what={labelInSentence(p.quote)} product={featured[0]} />
 
       {p.units && <FactoryProof units={p.units} what={p.quote} />}
 
@@ -217,6 +224,8 @@ export default function SpecialistLanding({ slug }) {
       <ReviewsSchema />
 
       <FaqSection faqs={p.faqs} eyebrow="Buyer FAQ" title={p.faqTitle || `${p.crumb}: questions buyers ask`} />
+
+      <ContactBar product={p.quote} />
     </>
   );
 }

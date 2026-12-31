@@ -4,6 +4,7 @@ import { COMPANY, CONTACT, fullAddress, mapsLink, ukAddress, ukMapsLink, WHATSAP
 import SocialLinks from './SocialLinks';
 import styles from './Footer.module.css';
 import EmailLinks from './EmailLinks';
+import { RANGE } from '@/data/products';
 
 const COMPANY_LINKS = [
   { label: 'About us', href: '/about/' },
@@ -39,7 +40,7 @@ export default function Footer({ categories = [] }) {
             </span>
           </HomeLink>
           <p className={styles.about}>
-            Indian spices, rice, pulses and groceries, exported from Mumbai since {COMPANY.foundingYear}.
+            Indian spices, rice, pulses and groceries, exported from Mumbai since {COMPANY.foundingYear}: {RANGE}.
           </p>
           <SocialLinks tone="mist" />
         </div>

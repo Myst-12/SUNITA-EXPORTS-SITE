@@ -2,9 +2,8 @@
 export const HOME = {
   hero: {
     title: 'Indian spices exporter & supplier, shipping worldwide',
-    lead: 'Indian spices, rice, pulses and grocery exporter, supplier and manufacturer. We source from India’s growing belts, process at our own units, and pack in bulk, under your own label or in one mixed container.',
-    // Phones show the short lead and only the first part of the trust line, so the first screen isn't crowded.
-    leadShort: 'Spices, rice, pulses and Indian groceries, packed in bulk, under your own label or in one mixed container.',
+    lead: (range) => `Spices, rice, pulses and grocery exporter, supplier and manufacturer in Mumbai. ${range}, packed in bulk, under your own label or in one mixed container.`,
+    // Phones show only the first part of the trust line, so the first screen isn't crowded.
     // The Star Export House status leads the trust line (it also sits under the name in the header).
     trust: 'Govt. recognised Star Export House · Since 2010 · 40+ countries · MOQ 1 MT, or one mixed container',
     certs: 'ISO 22000 · ISO 9001 · Kosher · FSSAI · APEDA · Spices Board',

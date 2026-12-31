@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: t.ui.meta.homeTitle, template: `%s | ${t.ui.company}` },
-    openGraph: { type: 'website', locale: LOCALES[lang].ogLocale, siteName: t.ui.company, images: ['/images/og-image.jpg'] },
+    openGraph: { type: 'website', url: './', locale: LOCALES[lang].ogLocale, siteName: t.ui.company, images: ['/images/og-image.jpg'] },
   };
 }
 

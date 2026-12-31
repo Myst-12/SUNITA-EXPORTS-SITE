@@ -19,8 +19,6 @@ const OURS = {
   list: [
     `Exporting from Mumbai since ${COMPANY.foundingYear}, as a Govt. recognised Star Export House registered with the Spices Board, APEDA and FSSAI.`,
     'Specification sheet for each catalogue product, and a sample before you confirm.',
-    'FOB quote in writing within 24 hours of a complete enquiry; CFR or CIF on request.',
-    'Minimum 1 MT per product, or one mixed 20 ft container.',
     'Ready stock ships in 7 to 10 working days; private label takes 2 to 4 weeks.',
   ],
 };
@@ -30,8 +28,8 @@ const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-in
 
 const TOPS = ['spices', 'cumin-seeds', 'turmeric', 'red-chilli', 'sesame-seeds', 'basmati-rice', 'pulses', 'flour', 'fmcg'].map((s) => `top-${s}-exporters-in-india`);
 
-const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs, compare, compareWhat, image, imageAlt }) => ({
-  slug, category, crumb, metaTitle, description, keywords, h1, lead, compare, compareWhat,
+const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs, compare, compareWhat, image, imageAlt, units }) => ({
+  slug, units, category, crumb, metaTitle, description, keywords, h1, lead, compare, compareWhat,
   eyebrow: 'Buyer guide',
   // Each guide shows the goods it is about; the ship is the fallback for pages about exporting in general.
   image: image || '/images/scenes/ship-aerial.webp',
@@ -48,7 +46,7 @@ const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywor
 
 export const GUIDE_PAGES = [
   guide({
-    slug: 'best-indian-spices-exporter', image: '/images/scenes/spice-jars-top.webp', imageAlt: 'Indian spices in jars, seen from above', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Choosing a spices exporter',
+    slug: 'best-indian-spices-exporter', image: '/images/scenes/spice-jars-top.webp', imageAlt: 'Indian spices in jars, seen from above', compare: 'spices', compareWhat: 'Indian spices', category: 'indian-spices', crumb: 'Choosing a spices exporter', units: ['unjha', 'guntur', 'nizamabad'],
     metaTitle: 'Best Indian Spices Exporter: How to Choose One',
     description: 'How to find the best Indian spices exporter for your market: registrations, specifications, lab testing, samples and terms to check before you order.',
     h1: 'How to choose the best Indian spices exporter',
@@ -58,7 +56,10 @@ export const GUIDE_PAGES = [
     intro: ['What "best" means for a spice buyer', 'A retailer in the EU needs residue and microbial control. A wholesaler in the Gulf may care most about colour, cleanliness and a mixed load. Start from your own specification and market rules, then judge exporters against them.'],
     extra: { title: 'Spice-specific points', list: ['Ask which residue limits the testing covers and whether your market limits are included.', 'For chilli and turmeric, ask for colour or pungency values and curcumin content.', 'Ask whether steam sterilisation is available if your market expects low microbial counts.'] },
     slugs: ['cumin-seeds', 'turmeric-powder', 'black-pepper', 'coriander-seeds', 'green-cardamom', 'teja-chilli'],
-    faqs: [q('Who is the best spices exporter in India?', 'It depends on your product, market and quantity. Compare verified registrations, written specifications, samples, lab reports and quotes on the same terms.')],
+    faqs: [q('Who is the best spices exporter in India?', 'It depends on your product, market and quantity. Compare verified registrations, written specifications, samples, lab reports and quotes on the same terms.'),
+      q('When is Sunita Agri Exports a good fit for a spice buyer?', 'When you want 1 MT or more of a spice, or several products in one mixed 20 ft container, with a sample and a written specification first and one set of export documents from Mumbai. We are not the right supplier for orders below 1 MT outside a mixed container, or for open-account credit.'),
+      q('Which certificates should an Indian spices exporter hold?', 'Registration with the Spices Board as an exporter of spices and an FSSAI food licence are the starting point. ISO 22000, Kosher, Halal or organic certificates matter when your market or customer asks for them. We hold Spices Board, APEDA and FSSAI registrations, ISO 22000, ISO 9001 and Kosher, and each certificate can be downloaded from our certifications page.'),
+      q('How do I verify a spices exporter in India?', 'Ask for the Importer Exporter Code and the Spices Board registration number and check both with the issuing body. Then ask for a sample from the grade you will be shipped, a certificate of analysis for a recent lot and a written quote with a validity date.')],
   }),
   guide({
     slug: 'top-indian-food-exporters', compare: 'food', compareWhat: 'Indian food', category: 'indian-spices', crumb: 'Choosing a food exporter',

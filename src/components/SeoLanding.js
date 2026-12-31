@@ -1,5 +1,6 @@
 import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
+import ContactBar from '@/components/ContactBar';
 import ProductCard from '@/components/ProductCard';
 import FaqSection from '@/components/FaqSection';
 import Icon from '@/components/Icon';
@@ -76,7 +77,7 @@ export default function SeoLanding({ crumb, href, eyebrow, title, lead, image, i
         </div>
       </section>
 
-      {enquiry && <EnquirySection product={quote} />}
+      {enquiry ? <EnquirySection product={quote} /> : <ContactBar product={quote} />}
 
       <FaqSection faqs={faqs} eyebrow="Buyer FAQ" title={faqTitle} />
     </>

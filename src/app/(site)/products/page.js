@@ -6,6 +6,7 @@ import { productIndex, PREVIEW } from '@/lib/productIndex';
 import Breadcrumb from '@/components/Breadcrumb';
 import Icon from '@/components/Icon';
 import KeyFacts from '@/components/KeyFacts';
+import EnquirySection from '@/components/EnquirySection';
 import styles from './products.module.css';
 import { enAlternates } from '@/lib/i18n';
 
@@ -52,6 +53,7 @@ export default function ProductsPage() {
       <section className="section-sm section-soft">
         <div className="container">
           <h2 className={styles.otherTitle}>Product categories</h2>
+          <p>New to buying from India? See what to check before you choose the <Link href="/best-indian-spices-exporter/">best Indian spices exporter</Link> for your market.</p>
           <div className="grid-categories">
             {productCategories.map((c) => (
               <Link key={c.slug} href={`/products/${c.slug}/`} className={`card ${styles.catCard}`}>
@@ -68,6 +70,8 @@ export default function ProductsPage() {
           </div>
         </div>
       </section>
+
+      <EnquirySection title="Get a quote for your product list" />
     </>
   );
 }

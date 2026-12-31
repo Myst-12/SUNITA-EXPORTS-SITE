@@ -20,7 +20,7 @@ export default function PageHero({ crumbs = [], eyebrow, title, lead, image, ima
           </div>
           {image && (
             <div className={styles.media}>
-              <Image src={image} alt={imageAlt} fill priority sizes="(max-width: 900px) 100vw, 45vw" />
+              <Image src={image} alt={imageAlt} fill priority fetchPriority="high" sizes="(max-width: 900px) 100vw, 45vw" />
             </div>
           )}
         </div>

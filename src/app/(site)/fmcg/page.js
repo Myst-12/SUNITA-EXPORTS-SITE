@@ -7,7 +7,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 import Icon from '@/components/Icon';
 import EnquirySection from '@/components/EnquirySection';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
-import { FMCG_BRANDS, FMCG_CATEGORIES, FMCG_TOTAL } from '@/lib/shop/fmcg';
+import { FMCG_BRANDS, FMCG_CATEGORIES } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
 import { COMPANY, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
@@ -50,7 +50,7 @@ export default function FmcgPage() {
         crumbs={[{ label: 'Indian FMCG', href: '/fmcg/' }]}
         eyebrow="Indian FMCG & grocery export"
         title="Branded Indian FMCG, consolidated by one Mumbai exporter"
-        lead={`Packaged foods, beverages, staples and household essentials — consolidated with spices, rice and pulses into one container. Trusted by grocery importers since ${COMPANY.foundingYear}.`}
+        lead={`Packaged foods, beverages, staples and household essentials — consolidated with spices, rice and pulses into one container since ${COMPANY.foundingYear}. We are a consolidator only, not an authorised distributor for any brand.`}
         image="/images/scenes/grocery-shelf.webp"
         imageAlt="Indian snacks and grocery products on store shelves"
       >
@@ -76,7 +76,7 @@ export default function FmcgPage() {
           </form>
           <div className={c.catGrid}>
             {FMCG_CATEGORIES.map((cat) => (
-              <Link key={cat.slug} href={`/fmcg/catalogue/?c=${cat.slug}`} className={c.catTile}><b>{cat.name}</b><span>{cat.count.toLocaleString('en-IN')} products</span></Link>
+              <Link key={cat.slug} href={`/fmcg/catalogue/?c=${cat.slug}`} className={c.catTile}><b>{cat.name}</b></Link>
             ))}
             <Link href="/fmcg/catalogue/" className={`${c.catTile} ${c.catAll}`}><b>See the full list</b><span>All categories</span></Link>
           </div>
@@ -89,7 +89,7 @@ export default function FmcgPage() {
             <div>
               <span className="eyebrow">The range</span>
               <h2>Everything an Indian grocery shelf needs</h2>
-              <p className="lead">{FMCG_TOTAL.toLocaleString('en-IN')} branded grocery products across {FMCG_CATEGORIES.length} categories. We consolidate these brands for export — we are not an authorised distributor for any of them — so take ready brands where the brand owner allows export, or your own label.</p>
+              <p className="lead">Snacks, sweets, staples, drinks, household and personal care from Indian brands, by the carton. We consolidate them for export, so take ready brands where the brand owner allows export, or your own label.</p>
             </div>
           </div>
           <div className={s.features}>
@@ -137,7 +137,7 @@ export default function FmcgPage() {
           </div>
           <div className={c.catGrid}>
             {FMCG_BRANDS.map((b) => (
-              <Link key={b.name} rel="nofollow" href={`/fmcg/catalogue/?q=${encodeURIComponent(b.name)}`} className={c.catTile}><b>{b.name}</b><span>{b.count.toLocaleString('en-IN')} products</span></Link>
+              <Link key={b.name} rel="nofollow" href={`/fmcg/catalogue/?q=${encodeURIComponent(b.name)}`} className={c.catTile}><b>{b.name}</b></Link>
             ))}
           </div>
           <p>Brand names and trademarks belong to their owners. We are an exporter sourcing these goods and do not claim to be an authorised distributor.</p>

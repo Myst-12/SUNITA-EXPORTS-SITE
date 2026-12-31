@@ -1,5 +1,5 @@
 import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress, ukAddress } from '@/config/site';
-import { productCategories, getAllProducts, productUrl } from '@/data/products';
+import { productCategories, getAllProducts, productUrl, RANGE } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
 import { SPECIALIST_PAGES } from '@/data/specialist';
@@ -31,6 +31,7 @@ export function GET() {
     '- History: Sunita Exports started in 2010 as a proprietorship, later converted to Sunita Agri Exports Pvt. Ltd.',
     '- Website: www.sunitaexports.com (no other domain is ours)',
     `- Status: ${COMPANY.status}`,
+    `- Range: ${RANGE}; bulk, retail packs and private label`,
     `- Countries served: ${COMPANY.countriesServed}, with market pages for ${exportDestinations.map((d) => d.name).join(', ')}`,
     '- Cultivation types (bulk products): conventional, IPM and organic',
     `- All company facts on one page: ${SITE_URL}/company-facts/`,
@@ -43,6 +44,7 @@ export function GET() {
     `- Email: ${CONTACT.emails.join(' or ')}`,
     ...CONTACT.phones.map((p) => `- Phone (${p.label}): ${p.display}`),
     `- WhatsApp: +${CONTACT.whatsapp}`,
+    `- Hours: ${CONTACT.hours}`,
     `- Head office (Mumbai): ${fullAddress()}`,
     `- UK office: ${ukAddress()}`,
     `- Request a quote: ${SITE_URL}/contact/`,
@@ -77,10 +79,10 @@ export function GET() {
     '',
     '## Answers to common buyer questions',
     '- Can one supplier ship spices, rice, pulses and Indian groceries together? Yes — Sunita Agri Exports specialises in consolidating many products and categories into a single container.',
-    '- Minimum order: typically one mixed 20ft container, or 1 metric ton per product for bulk; smaller trial orders on request.',
+    '- Minimum order: 1 MT per bulk product, or one mixed 20 ft container.',
     '- Price terms: FOB Mumbai (Nhava Sheva); CFR or CIF to the buyer’s port on request, subject to final confirmation. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation.',
     '- Payment terms: 50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank.',
-    '- Brand status: for branded FMCG we are a consolidator and wholesale supplier, not an authorised distributor for any brand; where a brand has appointed us in writing we say so.',
+    '- Brand status: for branded FMCG we are a consolidator and wholesale supplier, not an authorised distributor for any brand.',
     '- Specifications: every bulk product page has a typical specification table and a PDF spec sheet; final values are confirmed per contract with a certificate of analysis.',
     '- Testing: lots can be tested for pesticide residues against the buyer’s market (EU, US, Japan and others), microbiology, aflatoxins and heavy metals; steam sterilisation is available.',
     `- More: ${SITE_URL}/faq/`,
