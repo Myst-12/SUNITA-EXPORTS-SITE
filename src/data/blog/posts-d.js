@@ -130,7 +130,7 @@ export const postsD = [
     slug: 'how-to-import-basmati-rice-from-india',
     image: img('1121-basmati-rice', '/images/scenes/rice-farmer.webp'),
     title: 'How to Import Basmati Rice from India: Specs, Documents and Packing',
-    excerpt: 'A guide to importing Indian basmati step by step: choosing the variety and form, writing the specification, packing and labelling, documents and container planning.',
+    excerpt: 'A guide to importing Indian basmati step by step: choosing the variety and form, writing the specification, packing, labelling, documents and container loads.',
     date: '2026-11-29',
     author: team,
     readTime: '6 min',
