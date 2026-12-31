@@ -24,7 +24,7 @@ export const PRODUCT_CONTENT = {
   'coriander-seeds': {
     overview: [
       'Indian coriander seed comes mainly from Rajasthan, Madhya Pradesh and Gujarat and is graded by colour and cleaning: Eagle (greenest), Scooter, single and double Parrot, and Badami for grinding. We supply whole seed and splits (dal) for grinders, blenders, pickle makers and mukhwas producers.',
-      'The new crop arrives in March and April. Each lot is checked for moisture, purity, split percentage and volatile oil, and tested for pesticide residues against your market. Coriander powder is also available in mesh sizes to your specification.',
+      'The new crop arrives in March and April. Each lot is checked for moisture, purity, split percentage and volatile oil, and tested for pesticide residues against your market. Coriander powder is ground to 40–80 mesh, with other sizes on request.',
     ],
     faqs: [
       q('What is the difference between Eagle and Scooter coriander?', 'Eagle is the greenest, brightest seed, preferred for whole-seed retail. Scooter is slightly less green and widely used by grinders. Both are machine-cleaned.'),
@@ -52,7 +52,7 @@ export const PRODUCT_CONTENT = {
     faqs: [
       q('What curcumin level is available?', 'Standard powder has at least 3% curcumin, and premium grades reach about 5.5%. India’s food standard (FSSAI) asks for at least 2%. Tell us your target and test method (spectrophotometric or HPLC).'),
       q('Is your turmeric powder free of added colour?', 'Yes. It is pure ground turmeric, and lots can be tested for lead chromate and other adulterants.'),
-      q('What mesh sizes do you grind?', 'Commonly 60 to 80 mesh; finer or coarser to your specification.'),
+      q('What mesh sizes do you grind?', 'Commonly 60 to 80 mesh; finer or coarser on request.'),
     ],
   },
   'red-chilli-powder': {

@@ -663,7 +663,7 @@ export const STAPLE_GUIDES = {
     [
       ['Chakki atta (this page)', 'Stone-ground whole wheat with bran; wet gluten at least 25%.', 'Soft rotis and chapatis.'],
       ['Maida', 'Bran removed.', 'Naan and bakery.', 'maida'],
-      ['Wheat flour', 'Milled to your specification.', 'Bread and factories.', 'wheat-flour'],
+      ['Wheat flour', 'Milled for bread and rotis.', 'Bread and factories.', 'wheat-flour'],
       ['Besan', 'Gram flour, not wheat.', 'Missi roti and snacks.', 'besan'],
     ],
     WHEAT,

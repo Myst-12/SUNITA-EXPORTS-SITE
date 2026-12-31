@@ -77,13 +77,13 @@ export default async function BlogPostPage({ params }) {
                   </table>
                 </div>
               ))}
-              <p>Values are typical. A certificate of analysis goes with each shipment, and we can supply to your specification.</p>
+              <p>Values are typical. A certificate of analysis goes with each shipment. Need a tighter limit? Send it with your enquiry and we quote against it.</p>
             </section>
           )}
           <aside className={styles.cta}>
             <div>
               <strong>Planning your next shipment from India?</strong>
-              <p>Send your product list — we reply with FOB / CIF prices within 24 hours.{supplier.length > 0 && <> See our {supplier.map((sp, i) => <span key={sp.href}>{i > 0 && ' and '}<Link href={sp.href}>{labelInSentence(sp.label)}</Link></span>)} page{supplier.length > 1 ? 's' : ''}.</>}</p>
+              <p>Send your product list — we reply with FOB prices within 24 hours.{supplier.length > 0 && <> See our {supplier.map((sp, i) => <span key={sp.href}>{i > 0 && ' and '}<Link href={sp.href}>{labelInSentence(sp.label)}</Link></span>)} page{supplier.length > 1 ? 's' : ''}.</>}</p>
             </div>
             <div className="btn-row">
               <Link href="/contact/" className="btn btn-primary">Get a quote <Icon name="arrow-right" /></Link>

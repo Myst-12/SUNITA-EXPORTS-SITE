@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -13,7 +14,7 @@ import { organizationSchema } from '@/lib/schemas';
 import s from '../pages.module.css';
 
 export const metadata = {
-  title: 'About Us: Food Exporter Since 2010',
+  title: brandTitle('About Us: Food Exporter Since 2010'),
   description:
     'Sunita Agri Exports, a Govt. recognised Star Export House in Mumbai, has exported Indian spices, rice, pulses and FMCG since 2010. Our story and trade fairs.',
   alternates: { canonical: '/about/' },
@@ -55,7 +56,7 @@ const QC = [
 const WHY = [
   { title: 'One-stop sourcing', text: 'Spices, rice, pulses, oilseeds, herbs, dehydrated products and FMCG from one exporter.' },
   { title: 'Consolidation experts', text: 'Years of planning mixed containers for importers who need range, not just volume.' },
-  { title: 'Processing support', text: 'Cleaning, grading, Sortex and grinding to buyer specification.' },
+  { title: 'Processing support', text: 'Cleaning, grading, Sortex sorting and grinding to the purity and mesh you buy.' },
   { title: 'Export compliance', text: 'Certifications, lab reports and complete paperwork for every destination.' },
   { title: 'Private label', text: 'Products in your brand with customised consumer packaging.' },
   { title: 'Mumbai port advantage', text: `Close to ${CONTACT.port} for frequent sailings worldwide.` },

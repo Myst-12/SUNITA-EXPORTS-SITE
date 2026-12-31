@@ -55,7 +55,7 @@ function clauseThatFits(sentence, room) {
  */
 export function productDescription(p, n = 158) {
   const fmcg = p.type === 'fmcg';
-  const cta = fmcg ? 'Mixed containers, quote in 24 h.' : 'Samples, FOB/CIF quote in 24 h.';
+  const cta = fmcg ? 'Mixed containers, quote in 24 h.' : 'Samples, FOB quote in 24 h.';
   const budget = n - cta.length - 1;
   const grades = (p.grades || []).map(shortGrade).filter(Boolean).slice(0, 3);
   const forms = (p.forms || []).map((f) => f.replace(/\s*\([^)]*\)/g, '').trim().toLowerCase()).filter(Boolean).slice(0, 3);

@@ -2,8 +2,9 @@ import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { TEXT } from '@/data/i18n';
 import { fitTitle } from '@/lib/seoTitle';
-import { langMarkets, langProducts } from '@/lib/intlData';
+import { langMarkets, langProducts, rangeLine } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
+import Crumbs from '../../Crumbs';
 import ProductCards from '../../ProductCards';
 import IntlTrust from '../../IntlTrust';
 import s from '../../intl.module.css';
@@ -34,9 +35,10 @@ export default async function LangMarket({ params }) {
   return (
     <section className={s.page}>
       <div className="container" style={{ maxWidth: 960 }}>
-        <nav className={s.crumbs}><Link href={`/${lang}/`}>{ui.nav[0][1]}</Link> / <Link href={`/${lang}/exports/`}>{ui.nav[2][1]}</Link> / <span>{m.t.name}</span></nav>
+        <Crumbs lang={lang} items={[[ui.nav[2][1], '/exports/'], [m.t.name, `/exports/${m.slug}/`]]} />
         <h1 className={s.h2}>{m.t.title}</h1>
         <p className={s.text}>{m.t.lead}</p>
+        <p className={s.text}>{rangeLine(lang)}</p>
         <ul className={s.list}>{m.t.points.map((t) => <li key={t}>{t}</li>)}</ul>
         <h2 className={s.h2} style={{ marginTop: 32 }}>{ui.portsTitle}</h2>
         <p className={s.text} lang="en" dir="ltr">{m.shippingPorts.join(' · ')}</p>

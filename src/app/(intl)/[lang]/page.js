@@ -2,9 +2,10 @@ import Link from '@/components/Link';
 import { TEXT } from '@/data/i18n';
 import { certificates } from '@/data/certificates';
 import { exportDestinations } from '@/data/countries';
-import { langProducts, langMarkets } from '@/lib/intlData';
+import { langProducts, langMarkets, rangeLine } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
 import { whatsappLink } from '@/config/site';
+import { Terms } from './IntlTrust';
 import ProductCards from './ProductCards';
 import s from './intl.module.css';
 
@@ -25,6 +26,7 @@ export default async function LangHome({ params }) {
         <div className="container">
           <h1>{home.title}</h1>
           <p>{home.lead}</p>
+          <p>{rangeLine(lang)}</p>
           <div className={s.actions}>
             <Link href={`/${lang}/contact/`} className="btn btn-light btn-lg">{ui.quote}</Link>
             <a href={whatsappLink(ui.hello)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg">{ui.whatsapp}</a>
@@ -55,6 +57,7 @@ export default async function LangHome({ params }) {
         <div className="container">
           <h2 className={s.h2}>{home.stepsTitle}</h2>
           <ol className={s.steps}>{home.steps.map((t) => <li key={t}>{t}</li>)}</ol>
+          <Terms lang={lang} />
         </div>
       </section>
 

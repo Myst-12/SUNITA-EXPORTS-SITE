@@ -16,7 +16,7 @@ export const MARKET_CONTENT_WORLD = {
         'Retail packs need US-style labels: product name, net quantity in both US and metric units, ingredients, a Nutrition Facts panel, allergen statements (including sesame) and the name of the importer or distributor. We can print compliant labels or apply stickers before shipping.',
       ] },
       { title: 'Documents and ports', paras: [
-        'We send the commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate where required, and lab reports, and provide the details your broker needs for Prior Notice. We quote CFR / CIF to New York / New Jersey, Savannah, Houston, Los Angeles / Long Beach and inland points such as Chicago.',
+        'We send the commercial invoice, packing list, bill of lading, certificate of origin, phytosanitary certificate where required, and lab reports, and provide the details your broker needs for Prior Notice. We quote FOB Nhava Sheva, with CFR or CIF on request to New York / New Jersey, Savannah, Houston, Los Angeles / Long Beach and inland points such as Chicago.',
       ] },
     ],
     faqs: [

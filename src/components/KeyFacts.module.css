@@ -1,0 +1,2 @@
+.facts { max-width: 68ch; margin: 1.1rem 0 0; font-size: 0.88rem; line-height: 1.6; color: var(--ink-2); }
+.facts a { color: var(--green-700); text-decoration: underline; text-underline-offset: 2px; }

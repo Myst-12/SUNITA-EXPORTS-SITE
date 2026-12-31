@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import PageHero from '@/components/PageHero';
 import InquiryForm from '@/components/InquiryForm';
 import FaqSection from '@/components/FaqSection';
@@ -10,9 +11,9 @@ import EmailLinks from '@/components/EmailLinks';
 import { enAlternates } from '@/lib/i18n';
 
 export const metadata = {
-  title: 'Get an Export Quote for Indian Food',
+  title: brandTitle('Get an Export Quote for Indian Food'),
   description:
-    'Request an export price for Indian spices, rice, pulses or a mixed FMCG container. FOB, CFR or CIF quotes within 24 hours. WhatsApp +91 81692 82942.',
+    'Request an export price for Indian spices, rice, pulses or a mixed FMCG container. FOB quotes within 24 hours. WhatsApp +91 81692 82942.',
   alternates: enAlternates('/contact/'),
 };
 
@@ -61,7 +62,7 @@ export default function ContactPage() {
               <p className={styles.promiseTitle}>What happens next</p>
               <ol>
                 <li>We confirm grades, packing &amp; availability</li>
-                <li>Written FOB / CFR / CIF offer within 24 hours</li>
+                <li>Written FOB offer within 24 hours; CFR or CIF on request</li>
                 <li>Samples by courier, if you want to check first</li>
                 <li>Proforma invoice, advance &amp; production</li>
                 <li>Loading, shipping &amp; full export documents</li>

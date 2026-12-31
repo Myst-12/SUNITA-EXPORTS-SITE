@@ -53,9 +53,9 @@ export default async function CountryPage({ params }) {
   const name = c.name;
   const faqs = [
     { question: `Do you export Indian spices and groceries to ${name}?`, answer: `Yes. Sunita Agri Exports ships Indian spices, rice, pulses and FMCG groceries to importers, distributors and supermarkets in ${name}, as full or mixed containers from Mumbai.` },
-    { question: `Which ports in ${name} do you ship to?`, answer: `We regularly quote CFR / CIF to ${c.shippingPorts.join(', ')}. Other ports can be quoted on request.` },
+    { question: `Which ports in ${name} do you ship to?`, answer: `${c.shippingPorts.join(', ')}. We quote FOB Nhava Sheva (Mumbai); CFR or CIF to these and other ports is available on request, subject to final confirmation.` },
     { question: `What documents are needed to import into ${name}?`, answer: `Typically: ${c.certificationsRequired.join(', ')}, plus the commercial invoice, packing list and bill of lading. We prepare the export side and coordinate with your clearing agent.` },
-    { question: `How do I get a price delivered to ${name}?`, answer: `Send your product list, quantities and destination port through the quote form or WhatsApp ${CONTACT.whatsappDisplay}. We reply with FOB and CFR / CIF prices within 24 hours.` },
+    { question: `How do I get a price delivered to ${name}?`, answer: `Send your product list, quantities and destination port through the quote form or WhatsApp ${CONTACT.whatsappDisplay}. We reply with FOB prices within 24 hours, and add CFR or CIF to your port on request.` },
     ...(['uae', 'uk', 'usa'].includes(c.slug) ? [{ question: `Can you supply Haldiram and Dabur products to ${name}?`, answer: `Yes. We source Haldiram and Dabur products along with spices, rice and pulses, and load them in one mixed container to ${name}, subject to brand availability and ${name} import rules.` }] : []),
     ...(extra.faqs || []),
   ];
@@ -71,7 +71,7 @@ export default async function CountryPage({ params }) {
         image={HERO_IMG[c.region] || '/images/scenes/port-day.webp'}
         imageAlt={`Shipping to ${name}`}
       >
-        <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(`Shipment to ${name}`)}`} className="btn btn-primary btn-lg">Get a CIF quote <Icon name="arrow-right" /></Link>
+        <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(`Shipment to ${name}`)}`} className="btn btn-primary btn-lg">Get a quote <Icon name="arrow-right" /></Link>
         <a href={whatsappLink(`Hello, I am an importer in ${name}. Please share your price list.`)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg"><Icon name="whatsapp" /> WhatsApp</a>
       </PageHero>
 

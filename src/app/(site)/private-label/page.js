@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -11,7 +12,7 @@ import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Private Label Spices & Food Packing',
+  title: brandTitle('Private Label Spices & Food Packing'),
   description:
     'Spices, masalas, rice and pulses packed in India under your brand: pouches from 50 g to 5 kg, jars, cartons and 25–50 kg bags with your artwork.',
   keywords: ['private label spices India', 'private label food packing India', 'spices under your own brand', 'private label rice and pulses', 'contract packing spices India'],

@@ -2,8 +2,9 @@ import Link from '@/components/Link';
 import { TEXT } from '@/data/i18n';
 import { fitTitle } from '@/lib/seoTitle';
 import { exportDestinations } from '@/data/countries';
-import { langMarkets } from '@/lib/intlData';
+import { langMarkets, rangeLine } from '@/lib/intlData';
 import { langAlternates } from '@/lib/i18n';
+import Crumbs from '../Crumbs';
 import IntlTrust from '../IntlTrust';
 import s from '../intl.module.css';
 
@@ -21,9 +22,10 @@ export default async function LangMarkets({ params }) {
   return (
     <section className={s.page}>
       <div className="container">
-        <nav className={s.crumbs}><Link href={`/${lang}/`}>{ui.nav[0][1]}</Link> / <span>{ui.nav[2][1]}</span></nav>
+        <Crumbs lang={lang} items={[[ui.nav[2][1], '/exports/']]} />
         <h1 className={s.h2}>{home.marketsTitle}</h1>
         <p className={s.text}>{ui.exportsLead}</p>
+        <p className={s.text}>{rangeLine(lang)}</p>
         <h2 className={s.h2}>{ui.nav[2][1]}</h2>
         <div className={s.cards}>
           {markets.length

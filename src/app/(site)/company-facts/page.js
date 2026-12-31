@@ -2,7 +2,7 @@ import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
 import { COMPANY, CONTACT, DIRECTORS, EXHIBITIONS, SITE_URL, fullAddress, ukAddress } from '@/config/site';
 import { certificates } from '@/data/certificates';
-import { productCategories, getAllProducts } from '@/data/products';
+import { productCategories, getAllProducts, RANGE } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import s from './facts.module.css';
 import LASTMOD from '@/data/lastmod.json';
@@ -32,7 +32,7 @@ export default function CompanyFacts() {
     ['Products', `${products.length} export products in ${productCategories.length} categories`],
     ['Markets', `${COMPANY.countriesServed} countries; market pages for ${exportDestinations.length}`],
     ['Port of loading', CONTACT.port],
-    ['Price terms', 'FOB, CFR, CIF. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation'],
+    ['Price terms', 'FOB Mumbai (Nhava Sheva); CFR or CIF on request, subject to final confirmation. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation'],
     ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
     ['Branded FMCG', 'Consolidator and wholesale supplier only. Not an authorised distributor for any brand; brand availability is confirmed per order'],
     ['Minimum order', '1 MT per bulk product, or one mixed 20 ft container'],
@@ -44,7 +44,7 @@ export default function CompanyFacts() {
 
   return (
     <>
-      <PageHero compact crumbs={[{ label: 'Company facts', href: '/company-facts/' }]} eyebrow="At a glance" title="Company facts" lead={`The key facts about ${COMPANY.legalName} in one place.`} />
+      <PageHero compact crumbs={[{ label: 'Company facts', href: '/company-facts/' }]} eyebrow="At a glance" title="Company facts" lead={`The key facts about ${COMPANY.legalName} in one place: ${RANGE}, minimum order 1 MT per bulk product or one mixed 20 ft container, exported to ${COMPANY.countriesServed} countries.`} />
 
       <section className="section-sm">
         <div className={`container ${s.wrap}`}>

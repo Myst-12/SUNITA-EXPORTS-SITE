@@ -20,7 +20,7 @@ const KITCHEN_HERB = (clause, moisture, foreign, extraneous, ash, acid, oil) => 
 });
 const PULSE = { Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Damaged / discoloured': 'Max 2.0%', 'Weevilled grains': 'Max 1.0%', 'Other edible grains': 'Max 1.0%', Cleaning: 'Machine-cleaned / Sortex' };
 const SEEDSPICE = { Purity: '99% / 99.5% (Sortex on request)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 9.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Foreign Matter': 'Max 1.0%' };
-const POWDER = { Mesh: '40 – 80 mesh (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
+const POWDER = { Mesh: '40 – 80 mesh', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', ...MICRO };
 const CHILLI = { Purity: null, Moisture: 'Max 11.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Broken pods': 'Max 5%', 'Loose seeds': 'Max 2%', Aflatoxin: 'Within market limits; tested per lot', 'Foreign Matter': 'Max 1.0%' };
 // Ground chilli: FSSAI 2.9.3 limits; colour and heat are quoted for the whole pods, because the powder also depends on seed content.
 const CHILLI_POWDER = (asta, shu) => ({ 'Colour (ASTA)': `Set per order; whole pods ${asta}`, 'Pungency (SHU)': `Set per order; whole pods ${shu}`, 'Acid Insoluble Ash': 'Max 1.3%', 'Non-volatile ether extract': 'Min 12.0%', 'Crude fibre': 'Max 30.0%', 'Aflatoxin / Ochratoxin': 'Within market limits; tested per lot', 'Sudan Dye (1,2,3,4)': 'Strictly Negative' });
@@ -38,14 +38,14 @@ const VEGETABLE = { Moisture: 'Max 8.0%', 'Stalks, peel and scorched pieces': 'F
 const RICE = { Moisture: 'Max 14.0%', Broken: 'Max 5% (other grades on request)', Purity: 'Min 95%', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0%', Cleaning: 'Sortex cleaned' };
 // Basmati shape, elongation, amylose, foreign matter: India's basmati export rules (S.O. 67(E) 2016, APEDA eligibility sheet).
 const BASMATI = { 'Average grain length': 'Min 7.0 mm', 'Length-to-breadth ratio': 'Min 3.5', 'Elongation on cooking': 'Min 1.7 times (raw), 1.5 times (sella)', Amylose: '20% – 25%', Moisture: 'Max 13.0%', Broken: 'Max 1% / 2%', Purity: 'Min 95% basmati', 'Damaged / discoloured': 'Max 1.0%', 'Chalky grains': 'Max 3.0% (raw)', 'Foreign Matter': 'Max 0.1%', Ageing: '6 – 12 months on request' };
-const FLOUR = { Moisture: 'Max 13.0%', 'Total Ash': 'Max 1.5%', 'Acid Insoluble Ash': 'Max 0.1%', Mesh: 'To specification', ...MICRO };
+const FLOUR = { Moisture: 'Max 13.0%', 'Total Ash': 'Max 1.5%', 'Acid Insoluble Ash': 'Max 0.1%', ...MICRO };
 // Whole food millets: inside the FSSAI limits (moisture 13%, extraneous 1%, other grains 2%), at the tighter values sellers publish.
 const MILLET = { Purity: '99% (99.5% Sortex on request)', Moisture: 'Max 12.0%', 'Foreign Matter': 'Max 0.5%', 'Other edible grains': 'Max 1.0%', 'Weevilled grains': 'Max 1.0%', Cleaning: 'Machine-cleaned, destoned / Sortex' };
 const HULLED = { Form: 'Hulled, ready to cook, or in the husk' };
 const STAPLE = { Moisture: 'Max 13.0%', 'Foreign Matter': 'Max 0.5%', ...MICRO };
-const OILSEED = { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Oil content': 'To specification', 'Foreign Matter': 'Max 1.0%', 'Damaged seeds': 'Max 2.0%' };
+const OILSEED = { Purity: 'Min 99%', Moisture: 'Max 8.0%', 'Foreign Matter': 'Max 1.0%', 'Damaged seeds': 'Max 2.0%' };
 const PEANUT = { Moisture: 'Max 7.0%', 'Oil content': '44% – 48%', Aflatoxin: 'Max 4 ppb (EU) / 20 ppb' };
-const MEAL = { Protein: 'To specification', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 12.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', Aflatoxin: 'Max 50 ppb' };
+const MEAL = { 'Fat / oil': 'Max 2.0%', Fibre: 'Max 12.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 2.5%', Aflatoxin: 'Max 50 ppb' };
 const FEEDGRAIN = { Moisture: 'Max 14.0%', 'Foreign Matter': 'Max 2.0%', 'Damaged grains': 'Max 3.0%', 'Broken grains': 'Max 3.0%', Aflatoxin: 'Max 20 ppb' };
 const BIRD = { Purity: 'Min 99%', Moisture: 'Max 12.0%', Dust: 'Max 0.5%', 'Foreign Matter': 'Max 1.0%', Germination: 'Treated / non-germinating on request' };
 const GUM = { Moisture: 'Max 14.0%', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Matter': 'Max 1.0%', 'Foreign Matter': 'Max 1.0%', Grade: 'Food / industrial / pharmaceutical' };
@@ -137,7 +137,7 @@ export const PRODUCT_SPECS = {
   'kashmiri-chilli': { ...CHILLI, 'Colour (ASTA)': '120 – 180', 'Pungency (SHU)': '1,000 – 2,000' },
   'wrinkled-273-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 120', 'Pungency (SHU)': '15,000 – 25,000' },
   'endo-5-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': '30,000 – 50,000' },
-  'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm (to specification)', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Seed content': 'With or without seeds', ...MICRO },
+  'red-chilli-flakes': { Purity: null, 'Particle size': '1 – 5 mm', Moisture: 'Max 10.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.3%', 'Seed content': 'With or without seeds', ...MICRO },
   's10-chilli': { ...CHILLI, 'Colour (ASTA)': '40 – 80', 'Pungency (SHU)': '18,000 – 40,000' },
   '334-chilli': { ...CHILLI, 'Colour (ASTA)': '40 – 80', 'Pungency (SHU)': '18,000 – 40,000' },
   'wonder-hot-chilli': { ...CHILLI, 'Colour (ASTA)': '80 – 110', 'Pungency (SHU)': 'Tested per lot' },
@@ -169,10 +169,10 @@ export const PRODUCT_SPECS = {
   // Added 23 Dec 2026: FSSAI 2.9 limits where a standard exists (tighter trade values kept); otherwise the group's usual values.
   'white-pepper': { Purity: null, 'Berry size': 'Min 1.8 mm', 'Bulk density': 'Min 550 g/l (600 g/l on request)', Moisture: 'Max 12.0%', 'Piperine Content': 'Min 3.0%', 'Volatile Oil': 'Min 1.0% v/w', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.3%', 'Black berries': 'Max 10% (tighter on request)', 'Broken berries': 'Max 3.0%', 'Light berries': 'Max 2.0%' },
   'long-pepper': { Purity: null, 'Foreign Matter': 'Max 2.0%', 'Spike size': 'As per approved sample' },
-  asafoetida: { Purity: null, Moisture: null, 'Foreign Matter': null, 'Alcoholic extract': 'Min 5.0% (strength set per order)', 'Total Ash': 'Max 10.0%', 'Acid Insoluble Ash': 'Max 1.5%', Base: 'Wheat flour or rice flour, with gum arabic', 'Other resins / coal-tar dyes': 'Not used' },
+  asafoetida: { Purity: null, Moisture: null, 'Foreign Matter': null, 'Alcoholic extract': 'Min 5.0% (stronger grades on request)', 'Total Ash': 'Max 10.0%', 'Acid Insoluble Ash': 'Max 1.5%', Base: 'Wheat flour or rice flour, with gum arabic', 'Other resins / coal-tar dyes': 'Not used' },
   'kasuri-methi': { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, Moisture: 'Max 12.0%', Colour: 'Green', Stalk: 'As per approved sample' },
   'dried-raw-mango-slices': { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, 'Foreign Matter': 'Max 1.0%', Moisture: 'Max 12.0%', 'Damaged / discoloured': 'Max 5.0%', 'Seed coat': 'Max 6.0%', Salt: 'Max 5.0%; unsalted on request' },
-  anardana: { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, Moisture: 'Agreed per lot', Acidity: 'Tested per lot (published range 7.8% – 15.4%)', Colour: 'Dark red to brown' },
+  anardana: { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, Moisture: 'Tested per lot', Acidity: 'Tested per lot (published range 7.8% – 15.4%)', Colour: 'Dark red to brown' },
   'stone-flower': { Purity: null, 'Total Ash': null, 'Acid Insoluble Ash': null, Moisture: 'Max 10.0%', 'Bark, moss and grit': 'Max 2.0%', 'Foreign Matter': null },
   'panch-phoron': { Purity: 'Min 99%, each seed machine-cleaned', Recipe: 'Equal parts or buyer ratio' },
   'white-pepper-powder': { 'Piperine Content': 'Min 3.0%', 'Volatile Oil': 'Min 0.7% v/w', 'Total Ash': 'Max 3.5%', 'Acid Insoluble Ash': 'Max 0.3%', 'Crude fibre': 'Max 6.5%' },
@@ -181,10 +181,10 @@ export const PRODUCT_SPECS = {
   'cassia-powder': { Moisture: 'Max 12.0%', 'Volatile Oil': 'Min 1.5% v/w', Coumarin: 'Tested per lot', 'Total Ash': 'Max 5.0%', 'Acid Insoluble Ash': 'Max 1.0%' },
   'bay-leaf-powder': { 'Volatile Oil': 'Tested per lot', Colour: 'Green to olive green' },
   'amchur-powder': { Moisture: 'Max 12.0%', Acidity: '12% – 26% by grade (as tartaric acid)', 'Total Ash': 'Max 6.0% (salt-free basis)', 'Crude fibre': 'Max 6.0%', Salt: 'Max 5.0%; unsalted on request' },
-  'anardana-powder': { Moisture: 'Agreed per lot', Mesh: 'Coarse, 20 – 40 mesh (finer on request)', Acidity: 'Tested per lot' },
-  'asafoetida-powder': { Moisture: null, 'Alcoholic extract': 'Min 5.0% (strength set per order)', 'Total Ash': 'Max 10.0%', Base: 'Wheat flour or rice flour, with gum arabic', 'Other resins / coal-tar dyes': 'Not used' },
+  'anardana-powder': { Moisture: 'Tested per lot', Mesh: 'Coarse, 20 – 40 mesh (finer on request)', Acidity: 'Tested per lot' },
+  'asafoetida-powder': { Moisture: null, 'Alcoholic extract': 'Min 5.0% (stronger grades on request)', 'Total Ash': 'Max 10.0%', Base: 'Wheat flour or rice flour, with gum arabic', 'Other resins / coal-tar dyes': 'Not used' },
   'sambar-masala': { ...POWDER, Recipe: 'Standard or buyer formula' },
-  'rasam-powder': { ...POWDER, Mesh: 'Coarse or fine, to specification', Recipe: 'Standard or buyer formula' },
+  'rasam-powder': { ...POWDER, Mesh: 'Coarse or fine', Recipe: 'Standard or buyer formula' },
   'tandoori-masala': { ...POWDER, Recipe: 'Standard or buyer formula', Colour: 'From red chilli; no added colour on request' },
   'chicken-masala': { ...POWDER, Recipe: 'Standard or buyer formula' },
   'meat-masala': { ...POWDER, Recipe: 'Standard or buyer formula' },
@@ -229,7 +229,7 @@ export const PRODUCT_SPECS = {
   'gambhari-bark': PHARMA('1.0', '11.0', '0.3', '8.0', '23.0'),
   'neem-bark': PHARMA('2.0', '7.0', '1.5', '6.0', '5.0'),
   devdaru: PHARMA('1.0', '2.0', '1.0', '7.0', '1.5'),
-  'acacia-catechu': { Catechin: 'To specification', Moisture: 'Max 12.0%' },
+  'acacia-catechu': { Moisture: 'Max 12.0%' },
   'tulsi-leaves': { ...PHARMA('2.0', '19.0', '3.0', '6.0', '13.0'), 'Essential oil': 'Min 0.5% v/w', Cut: 'Whole, TBC or powder' },
   // Leaf and fruit powders, shikakai (batch 7)
   'tulsi-powder': { ...PHARMA('2.0', '19.0', '3.0', '6.0', '13.0'), Mesh: '60 – 100', Colour: 'Green to olive green', 'Essential oil': 'Tested on request', Stems: null, ...MICRO },
@@ -288,10 +288,10 @@ export const PRODUCT_SPECS = {
   'juniper-berry': PHARMA('1.0', '5.0', '0.5', '12.0', '9.0'),
   'jamun-seed': PHARMA('1.0', '5.0', '1.0', '6.0', '15.0'),
   haritaki: { ...PHARMA('1.0', '5.0', '5.0', '40.0', '60.0'), Tannins: 'Min 20% (tested on request)' },
-  'garcinia-cambogia': { Moisture: 'By grade (smoked or dry); agreed per order', HCA: '10% – 16% in rind (tested on request)' },
+  'garcinia-cambogia': { Moisture: 'By grade (smoked or dry); tested per lot', HCA: '10% – 16% in rind (tested on request)' },
   'reetha-soapnut': { Saponins: 'Min 10% in shells', 'Shell share': 'Deseeded on request' },
-  kokum: { Moisture: 'By grade (soft or dry); agreed per order', Colour: 'Dark purple', Acidity: 'Characteristic' },
-  'tamarind-kernel-powder': { Viscosity: 'To specification; state concentration, temperature and spindle', Mesh: '100, 200 or 300', Fat: 'Max 6% (natural), max 1.5% (de-oiled)', Protein: 'Min 15%', Moisture: 'Max 8.0%' },
+  kokum: { Moisture: 'By grade (soft or dry); tested per lot', Colour: 'Dark purple', Acidity: 'Characteristic' },
+  'tamarind-kernel-powder': { Viscosity: '1,000 – 3,000 cps by grade (3% solution, Brookfield)', Mesh: '100, 200 or 300', Fat: 'Max 6% (natural), max 1.5% (de-oiled)', Protein: 'Min 15%', Moisture: 'Max 8.0%' },
   'tamarind-pulp-powder': { Acidity: 'Min 10% (as tartaric acid)', Moisture: 'Max 5.0%' },
   // Seeds and kernels (batch 8): limits from The Ayurvedic Pharmacopoeia of India, Part I, where the plant has a monograph.
   // Oil contents are the ranges Indian oil millers and seed exporters publish; they are typical, not guaranteed.
@@ -319,15 +319,15 @@ export const PRODUCT_SPECS = {
   saffron: { Grade: 'ISO 3632 categories, extra class to category IV', 'Colouring strength (crocin, 440 nm)': 'Min 80 in the Indian standard; we supply min 190, which is category I', 'Picrocrocin (257 nm)': 'Min 30', 'Safranal (330 nm)': '20 – 50', Moisture: 'Max 12.0%', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.5%', 'Extraneous matter': 'Max 1.0%', 'Floral waste': 'Max 10.0% in the Indian standard; we supply max 0.5%', 'Cold water solubility': 'Max 65.0%', 'Crude fibre': 'Max 6.0%', 'Added colour': 'None', 'Reference standard': 'FSSAI 2.9.17 (India) and ISO 3632' },
   'shilajit-resin': { 'Fulvic acid': 'Min 20% (tested on request)', 'Heavy metals': 'Within market limits; lead, arsenic, cadmium and mercury tested per lot', Form: 'Purified resin or spray-dried powder', Identity: 'Source and purification method written on the certificate' },
   triphala: { Blend: '1 : 1 : 1 amla, haritaki, bibhitaki', Tannins: 'Min 15% (tested on request)', Mesh: '80 – 100', 'Plant part': 'Fruit rind only, stones removed', 'Total Ash': 'Max 7.0%', 'Acid Insoluble Ash': 'Max 3.0%', ...MICRO },
-  'botanical-extracts': { Marker: 'Herb-specific, to specification' },
+  'botanical-extracts': { Marker: 'Named for each herb on the certificate' },
   // Gums and resins (batch 8). Food-additive gums follow the JECFA monographs in the Combined Compendium of Food Additive
   // Specifications; the oleo-gum-resins follow The Ayurvedic Pharmacopoeia of India, Part I; lac follows the Indian standards
   // IS 15 and IS 16 (Part 2). All read in December 2026.
-  'gum-arabic': { 'Botanical source': 'Senegalia (Acacia) senegal or Vachellia (Acacia) seyal', 'Loss on drying': 'Max 15% granular, max 10% spray-dried', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Acid Insoluble Matter': 'Max 1.0%', Lead: 'Max 2 mg/kg', Solubility: 'Fully water soluble', Viscosity: 'To specification; state concentration, temperature and spindle', Salmonella: 'Negative in 25 g', 'E. coli': 'Negative in 1 g', 'Reference standard': 'JECFA monograph, INS 414' },
+  'gum-arabic': { 'Botanical source': 'Senegalia (Acacia) senegal or Vachellia (Acacia) seyal', 'Loss on drying': 'Max 15% granular, max 10% spray-dried', 'Total Ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Acid Insoluble Matter': 'Max 1.0%', Lead: 'Max 2 mg/kg', Solubility: 'Fully water soluble', Viscosity: 'Min 60 cps (25% solution, 20 °C, Brookfield)', Salmonella: 'Negative in 25 g', 'E. coli': 'Negative in 1 g', 'Reference standard': 'JECFA monograph, INS 414' },
   'guar-gum': { 'Loss on drying': 'Max 15.0%', 'Total Ash': 'Max 1.5%', 'Acid Insoluble Matter': 'Max 7.0%', Protein: 'Max 10.0% in the JECFA monograph; we supply max 5%', Viscosity: '3,500 – 5,500 cps (1%, 24 h)', Mesh: '200 mesh', 'Ethanol and isopropanol': 'Max 1.0%', Borate: 'Not detectable', 'Total Plate Count': 'Max 5,000 cfu/g', 'Yeast & Mould': 'Max 500 cfu/g', 'Reference standard': 'JECFA monograph, INS 412', Documentation: 'Lots for food or feed use in the EU need a SHEFEXIL health certificate and an original pentachlorophenol report, max 0.01 mg/kg, from an approved Indian laboratory' },
-  'karaya-gum': { 'Botanical source': 'Sterculia urens', 'Loss on drying': 'Max 20% (105 °C, 5 h)', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.0%', 'Acid Insoluble Matter': 'Max 3.0%', 'Volatile acid': 'Min 14% as acetic acid', Viscosity: 'To specification', 'Reference standard': 'JECFA monograph, INS 416', Documentation: 'Registration with SHEFEXIL or TRIFED before export (Indian export policy, ITC-HS 1301 90 16)' },
+  'karaya-gum': { 'Botanical source': 'Sterculia urens', 'Loss on drying': 'Max 20% (105 °C, 5 h)', 'Total Ash': 'Max 8.0%', 'Acid Insoluble Ash': 'Max 1.0%', 'Acid Insoluble Matter': 'Max 3.0%', 'Volatile acid': 'Min 14% as acetic acid', Viscosity: 'Min 300 to min 1,000 cps by grade (1% solution)', 'Reference standard': 'JECFA monograph, INS 416', Documentation: 'Registration with SHEFEXIL or TRIFED before export (Indian export policy, ITC-HS 1301 90 16)' },
   'tragacanth-gum': { 'Botanical source': 'Astragalus species', 'Loss on drying': 'Max 16.0%', 'Sulphated ash': 'Max 4.0%', 'Acid Insoluble Ash': 'Max 0.5%', 'Acid Insoluble Matter': 'Max 2.0%', Form: 'Ribbons, flakes or powder', 'Reference standard': 'JECFA monograph, INS 413' },
-  'gum-ghatti': { 'Botanical source': 'Anogeissus latifolia', 'Loss on drying': 'Max 14.0%', 'Total Ash': 'Max 6.0%', 'Acid Insoluble Ash': 'Max 1.75%', Form: 'Tears or powder', Viscosity: 'To specification', 'Reference standard': 'JECFA monograph, INS 220' },
+  'gum-ghatti': { 'Botanical source': 'Anogeissus latifolia', 'Loss on drying': 'Max 14.0%', 'Total Ash': 'Max 6.0%', 'Acid Insoluble Ash': 'Max 1.75%', Form: 'Tears or powder', 'Reference standard': 'JECFA monograph, INS 220' },
   'guggul-resin': { ...PHARMA('4.0', '5.0', '1.0', '27.0', '53.0'), 'Volatile oil': 'Min 1.0% v/w', Form: 'Nodules or powder', Documentation: 'Commiphora wightii has been in CITES Appendix II since 5 March 2026. The resin, its extracts and the powder need a CITES export permit and proof of a legal source; finished retail products are outside the listing' },
   'boswellia-resin': { ...PHARMA('5.0', '10.0', '8.0', '45.0', '28.0'), 'Boswellic acids': 'Tested on request', Form: 'Tears graded by size and colour, or powder' },
   'myrrh-resin': { 'Botanical source': 'Commiphora myrrha', 'Foreign Matter': 'Max 2.0%', 'Total Ash': 'Max 10.0%', 'Volatile oil': 'Min 2.0% v/w (tested on request)', Form: 'Tears or powder' },
@@ -339,19 +339,19 @@ export const PRODUCT_SPECS = {
   'mucuna-extract': { ...EXTRACT, 'L-DOPA': '15%, 20% or 98%; method named on the specification', 'Plant part': 'Seed', 'Market rule': 'Malaysia told makers to remove Mucuna pruriens from natural products and health supplements by 30 June 2026; check your own market' },
   'tribulus-extract': { ...EXTRACT, Saponins: 'Min 40%, 60% or 90% (gravimetric)', Protodioscin: '20% – 40% grades, by HPLC, quoted separately', 'Plant part': 'Fruit, or whole plant when ordered; stated on the certificate' },
   'amla-extract': { ...EXTRACT, Tannins: 'Min 30%, 40% or 60%', 'Vitamin C': 'Tested as found; any added ascorbic acid is declared', 'Plant part': 'Seedless fruit', Ratio: '4 : 1 and 10 : 1 ratio extracts on request' },
-  'black-pepper-extract': { ...EXTRACT, Piperine: 'Min 95% (HPLC)', 'Plant part': 'Dried berry', Oleoresin: 'Volatile oil and piperine to specification, quoted separately' },
+  'black-pepper-extract': { ...EXTRACT, Piperine: 'Min 95% (HPLC)', 'Plant part': 'Dried berry', Oleoresin: 'Quoted separately, by volatile oil and piperine content' },
   'curcumin-extract': { Curcuminoids: 'Min 95% (HPLC)', 'Plant part': 'Rhizome', Colour: 'Orange-yellow', Use: 'Supplements and food colour; curcumin is additive E 100 in the EU' },
   'ashwagandha-extract': { Withanolides: '1.5% / 2.5% / 5% (HPLC)', 'Plant part': 'Root only. India allows only root and root extract in health supplements and nutraceuticals (FSSAI advisory, 16 April 2026), and Denmark does not allow ashwagandha in food supplements', 'Extraction solvent': 'Water or a water and ethanol mixture' },
   'gymnema-extract': { 'Gymnemic acids': '25% / 75% (gravimetric)', 'Plant part': 'Leaf', Identity: 'Gymnema sylvestre, named on the certificate' },
   'bacopa-extract': { Bacosides: '20% / 50% (HPLC)', 'Plant part': 'Whole herb', Identity: 'Bacopa monnieri, named on the certificate; it is not the same plant as gotu kola' },
   'andrographis-extract': { Andrographolides: '10% / 30% (HPLC)', 'Plant part': 'Aerial parts', 'Extraction solvent': 'Ethanol' },
-  'ginger-extract': { Gingerols: '5% (powder) / oleoresin to specification', 'Plant part': 'Rhizome', Form: 'Powder on a carrier, or oleoresin', Pungency: 'Stated per grade' },
-  'fenugreek-extract': { Saponins: '50% (to specification)', 'Plant part': 'Seed', '4-hydroxyisoleucine': 'Tested on request' },
+  'ginger-extract': { Gingerols: '5% (powder); oleoresin graded by pungency', 'Plant part': 'Rhizome', Form: 'Powder on a carrier, or oleoresin', Pungency: 'Stated per grade' },
+  'fenugreek-extract': { Saponins: '50%', 'Plant part': 'Seed', '4-hydroxyisoleucine': 'Tested on request' },
   'garcinia-extract': { HCA: '50% – 60%', 'Plant part': 'Fruit rind', Salt: 'Potassium or calcium salt, named on the certificate', Use: 'France does not allow Garcinia cambogia in food supplements until 18 April 2027, and the EU is reviewing it' },
   'forskolin-extract': { Forskolin: '10% / 20% (HPLC)', 'Plant part': 'Root', Identity: 'Coleus forskohlii (Plectranthus barbatus), named on the certificate' },
   'senna-extract': { Sennosides: '20% (HPLC)', 'Plant part': 'Leaf or pod', Use: 'From 6 January 2027 the EU does not allow senna preparations with hydroxyanthracene derivatives in food or food supplements (Regulation (EU) 2026/2761); lots lawfully on sale before then may be sold until 3 January 2028. Medicines follow their own law' },
-  'moringa-extract': { Ratio: '10 : 1 (to specification)', 'Plant part': 'Leaf', 'Extraction solvent': 'Water' },
-  'green-tea-extract': { Polyphenols: '50% – 98%', EGCG: 'To specification', 'Plant part': 'Leaf', Use: 'EU food supplements that give 800 mg or more EGCG a day must carry a warning and are not for pregnant or breastfeeding women or under-18s (Regulation (EU) 2022/2340)' },
+  'moringa-extract': { Ratio: '10 : 1', 'Plant part': 'Leaf', 'Extraction solvent': 'Water' },
+  'green-tea-extract': { Polyphenols: '50% – 98%', 'Plant part': 'Leaf', Use: 'EU food supplements that give 800 mg or more EGCG a day must carry a warning and are not for pregnant or breastfeeding women or under-18s (Regulation (EU) 2022/2340)' },
   'aloe-vera-extract': { Ratio: '200 : 1', Aloin: 'Max 0.1 ppm (decolourised)', 'Plant part': 'Leaf, inner gel', Use: 'The EU does not allow aloe leaf preparations with hydroxyanthracene derivatives in food; decolourised inner-gel extract is a different product' },
   papain: { 'Enzyme activity': '100 – 1,200 TU/mg (by grade)', Source: 'Dried latex of Carica papaya', Form: 'Crude dried latex, or spray-dried powder on a carrier', 'Reference standard': 'Food Chemicals Codex, papain', Use: 'Meat tenderising, brewing, leather and pharmaceuticals' },
   // Henna and natural dyes (batch 8): Indian standard IS 11142 for henna powder, the US colour-additive rule 21 CFR 73.2190,
@@ -362,7 +362,7 @@ export const PRODUCT_SPECS = {
   'neutral-henna': { 'Botanical source': 'Senna italica (Cassia obovata)', Lawsone: 'None; it does not change hair colour', Mesh: '150 – 200 mesh', Moisture: 'Max 8.0%', 'Extraneous dyes': 'None added' },
   'indigo-powder': { ...PHARMA('2.0', '10.0', '2.0', '7.5', '25.0'), 'Botanical source': 'Indigofera tinctoria leaf', Mesh: '150 – 200 mesh', Indigotin: 'Tested on request', 'Extraneous dyes': 'None added; no PPD', Use: 'Hair colour used after henna, and textile dyeing' },
   'herbal-henna-hair-colour': { Shades: 'Black, brown, burgundy, natural', Ingredients: 'To formula; every plant named on the label', 'PPD (p-phenylenediamine)': 'Not added; declared nil', 'Heavy metals': 'Within the cosmetic limits of your market', Mesh: '150 – 200 mesh', Use: 'Hair only. The EU and the USA do not allow PPD in products put on the skin' },
-  'henna-cones': { Paste: 'Natural or instant', 'Cone size': 'To specification', 'PPD (p-phenylenediamine)': 'Not added; declared nil. Black henna with PPD is not supplied', Storage: 'Natural cones are kept frozen; instant cones are shelf stable' },
+  'henna-cones': { Paste: 'Natural or instant', 'Cone size': '25 – 35 g per cone', 'PPD (p-phenylenediamine)': 'Not added; declared nil. Black henna with PPD is not supplied', Storage: 'Natural cones are kept frozen; instant cones are shelf stable' },
   'hair-care-herb-powders': { Mesh: '80 – 150 mesh', Moisture: 'Max 10.0%', Blend: 'Single herbs, or blended to your ratio', 'Sand and silica': 'Max 1.0%', ...MICRO, Use: 'External use only' },
   // Superfoods
   'psyllium-husk-powder': { Mesh: '40 / 60 / 100 mesh', 'Swell volume': 'Min 40 ml/g' },
@@ -386,15 +386,15 @@ export const PRODUCT_SPECS = {
   'dehydrated-pink-onion-flakes': { Colour: 'Pink', 'Particle size': 'Flakes 8 – 20 mm; other cuts on request' },
   'red-onion-powder': { Mesh: '80 – 100 mesh', Moisture: 'Max 5.0%', Colour: 'Pink-brown' },
   'pink-onion-powder': { Mesh: '80 – 100 mesh', Moisture: 'Max 5.0%', Colour: 'Light pink' },
-  'spray-dried-onion-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin (to specification)' },
+  'spray-dried-onion-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin' },
   'dehydrated-garlic-minced': { 'Particle size': '1 – 3 mm' },
   'dehydrated-onion-chopped': { 'Particle size': '3 – 5 mm (5 – 8 mm large)' },
-  'fried-onion': { Moisture: 'Max 5.0%', Colour: 'Golden brown', 'Dark specks / skins': null, 'Burnt pieces': 'Max 2%', 'Total Ash': null, 'Extraneous matter': null, 'Acid Insoluble Ash': null, Peroxidase: null, 'Oil content': 'Per order; low-oil on request', 'Peroxide value': 'Max 5 meq/kg', 'Total Plate Count': 'Max 10,000 cfu/g' },
+  'fried-onion': { Moisture: 'Max 5.0%', Colour: 'Golden brown', 'Dark specks / skins': null, 'Burnt pieces': 'Max 2%', 'Total Ash': null, 'Extraneous matter': null, 'Acid Insoluble Ash': null, Peroxidase: null, 'Oil content': '18% – 32% by grade; low-oil on request', 'Peroxide value': 'Max 5 meq/kg', 'Total Plate Count': 'Max 10,000 cfu/g' },
   // Dehydrated vegetables: values exporters publish, inside the food-law limits above
   'tomato-powder': { ...DRIED_POWDER, Mesh: '80 – 100 mesh', Colour: 'Orange-red to red', pH: '4.0 – 4.6', Carrier: 'None in milled powder; stated for spray-dried' },
   'beetroot-powder': { ...DRIED_POWDER, Mesh: '80 – 100 mesh', Colour: 'Deep red to purple-red' },
   'spinach-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Green' },
-  'dehydrated-carrot': { Moisture: 'Max 7.0%', 'Particle size': 'Flakes and cubes 3 – 10 mm (to specification)', Colour: 'Orange to orange-red' },
+  'dehydrated-carrot': { Moisture: 'Max 7.0%', 'Particle size': 'Flakes and cubes 3 – 10 mm', Colour: 'Orange to orange-red' },
   'carrot-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Orange' },
   'dehydrated-cabbage': { Moisture: 'Max 6.0%', 'Particle size': '5 × 5 mm or 10 × 10 mm', Colour: 'Pale green to cream' },
   'potato-flakes': { Moisture: 'Max 7.0%', 'Particle size': '0.5 – 4 mm', Colour: 'Creamy white to pale yellow', 'Reducing sugars': 'Max 3.0%', 'Total Ash': 'Max 3.0%' },
@@ -405,7 +405,7 @@ export const PRODUCT_SPECS = {
   'dehydrated-okra': { 'Particle size': 'Rings 7 – 10 mm', Colour: 'Green to olive green' },
   'bitter-gourd-powder': { ...DRIED_POWDER, Mesh: '60 – 100 mesh', Colour: 'Greenish brown', Taste: 'Strongly bitter' },
   'dehydrated-garlic-granules': { 'Particle size': '0.5 – 1 mm (40 – 60 mesh on request)' },
-  'spray-dried-garlic-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin (to specification)' },
+  'spray-dried-garlic-powder': { Mesh: '100 mesh', Moisture: 'Max 5.0%', Carrier: 'Maltodextrin' },
   // Coconut
   'desiccated-coconut': { Colour: 'White to light creamy white', Moisture: 'Max 3.0%', 'Oil content': 'Min 60.0%', 'Acidity of oil (as lauric acid)': 'Max 0.3%', 'Total Ash': 'Max 2.5%', 'Extraneous vegetable matter': 'Max 15 fragments/100 g', 'Foreign matter': 'Absent', 'Free Fatty Acid': null, Grade: 'Fine / medium / coarse / chips / shreds' },
   'dry-copra': { Grade: 'Ball, cup (edible) or milling, IS 6220', Moisture: 'Max 6.0%', 'Oil content': 'Min 65%', 'Free Fatty Acid': 'Max 0.3%', 'Mouldy or black kernels': 'Max 2%', Aflatoxin: 'Tested to your market limit' },
@@ -458,16 +458,18 @@ export const PRODUCT_SPECS = {
   // Flours: FSSAI chapter 2.4 (May 2025) where a standard exists; tighter trade values kept
   maida: { 'Total Ash': 'Max 0.6%', Protein: '9% – 11%', 'Gluten (dry)': 'Min 7.5%', Mesh: '98% through 212 micron' },
   'chakki-atta': { 'Total Ash': 'Max 2.0%', 'Acid Insoluble Ash': 'Max 0.15%', 'Gluten (wet)': 'Min 25%', Mesh: '98% through 500 micron' },
-  'sooji-rava': { 'Total Ash': 'Max 1.0%', 'Gluten (dry)': 'Min 6.0%', Granulation: 'Fine / medium / coarse' },
+  'sooji-rava': { Mesh: 'Fine, medium or coarse cut', 'Total Ash': 'Max 1.0%', 'Gluten (dry)': 'Min 6.0%', Granulation: 'Fine / medium / coarse' },
   besan: { Moisture: 'Max 12.0%', 'Total Ash': 'Max 5.0%', 'Acid Insoluble Ash': 'Max 0.3%', Mesh: '60 – 80 mesh', Protein: 'Min 20%' },
   'rice-flour': { Mesh: 'Min 90% through 60 mesh; finer on request' },
-  'bajra-flour': { 'Total Ash': null },
+  'wheat-flour': { Mesh: 'Min 98% through 212 micron' },
+  'jowar-flour': { Mesh: '100% through 1 mm (fine grade 0.5 mm)' },
+  'bajra-flour': { Mesh: '100% through 1 mm (fine grade 0.5 mm)', 'Total Ash': null },
   'ragi-flour': { Moisture: 'Max 10.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Max 0.15%', Protein: 'Min 7.0%', 'Crude fibre': 'Max 4.5%' },
   'corn-flour': { 'Total Ash': 'Max 3.0%', Protein: 'Min 8.0%', Aflatoxin: 'Within market limits; tested per lot' },
-  'corn-starch': { Starch: 'Min 98% (dry basis)', Moisture: 'Max 12.0%', pH: '4.5 – 7.0', Whiteness: 'Min 90%', 'Total Ash': 'Max 0.15%', 'Sulphur dioxide': 'Max 70 ppm' },
+  'corn-starch': { Mesh: 'Min 99% through 100 mesh', Starch: 'Min 98% (dry basis)', Moisture: 'Max 12.0%', pH: '4.5 – 7.0', Whiteness: 'Min 90%', 'Total Ash': 'Max 0.15%', 'Sulphur dioxide': 'Max 70 ppm' },
   sattu: { Moisture: 'Max 8.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Max 0.5%', Protein: 'Min 20%', 'Crude fibre': 'Max 3.0%', Mesh: '100% through 35 mesh' },
-  'moong-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
-  'urad-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
+  'moong-flour': { Mesh: '95% through 60 – 80 mesh', Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
+  'urad-flour': { Mesh: '95% through 60 – 80 mesh', Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot', Protein: 'Min 20%' },
   'rajgira-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
   'singhara-flour': { Moisture: 'Max 12.0%', 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
   'kuttu-flour': { 'Total Ash': null, 'Acid Insoluble Ash': 'Tested per lot' },
@@ -479,8 +481,8 @@ export const PRODUCT_SPECS = {
   'kodo-millet': HULLED,
   'barnyard-millet': HULLED,
   'proso-millet': HULLED,
-  'poha-flattened-rice': { Moisture: 'Max 12.0%', Thickness: 'Nylon / thin / medium / thick', 'Broken flakes': 'Max 3% (agreed per order)' },
-  'puffed-rice-murmura': { Moisture: 'Max 12.0% (lower limit for crispness agreed per order)', Grain: 'Round, or long and thin' },
+  'poha-flattened-rice': { Moisture: 'Max 12.0%', Thickness: 'Nylon / thin / medium / thick', 'Broken flakes': 'Max 3%' },
+  'puffed-rice-murmura': { Moisture: 'Max 12.0% (lower for crispness on request)', Grain: 'Round, or long and thin' },
   'sabudana-tapioca-pearls': { Starch: 'Min 96.0% (dry basis)', Moisture: 'Max 12.0%', 'Total Ash': 'Max 0.40%', 'Sulphur dioxide': 'Max 100 ppm', 'Pearl size': 'To your sample' },
   'broken-wheat-dalia': { Granulation: 'Fine / medium / coarse' },
   'idli-rava': { Granulation: 'Even, to your sample' },
@@ -511,7 +513,7 @@ export const PRODUCT_SPECS = {
   'de-oiled-rice-bran': { Protein: 'Min 14%', 'Fat / oil': 'Max 2.0%', Fibre: 'Max 14.0%', Moisture: 'Max 12.0%', 'Sand / silica': 'Max 3.0%', 'Total Ash': 'Max 14.0%', Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
   'groundnut-cake': { Grade: 'Expeller cake (6% \u2013 8% oil) or solvent-extracted meal (max 2% oil)', Protein: 'Min 40% (cake) / Min 45% (meal)', Fibre: 'Max 10.0%', Moisture: 'Max 10.0%', 'Sand / silica': 'Max 2.5%', 'Fat / oil': null, Aflatoxin: 'Max 20 ppb (the EU feed-material limit), 5 ppb for dairy feed; tested every lot' },
   'corn-gluten-meal': { Protein: 'Min 60%', 'Fat / oil': 'Max 3.0%', Fibre: 'Max 3.0%', Moisture: 'Max 12.0%', Xanthophyll: 'On request', 'Sand / silica': null, Aflatoxin: 'Max 20 ppb (the EU feed-material limit); to your market\u2019s figure' },
-  'microfine-guar-meal': { Protein: 'Min 50%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Mesh: '95% through 60 mesh, or to your specification', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
+  'microfine-guar-meal': { Protein: 'Min 50%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Mesh: '95% through 60 mesh; other sizes on request', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
   'roasted-guar-korma-meal': { Protein: 'Min 55%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Colour: 'Dark brown (roasted)', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
   'toasted-guar-korma-meal': { Protein: 'Min 50%', Fibre: 'Max 8.0%', Moisture: 'Max 12.0%', Colour: 'Light brown (toasted)', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
   'guar-churi-meal': { Protein: 'Min 35%', Fibre: '13% \u2013 16%', Moisture: 'Max 12.0%', 'Fat / oil': 'Max 6.0%', 'Sand / silica': 'Max 2.5%' },
@@ -536,7 +538,7 @@ export const PRODUCT_SPECS = {
   'indian-arabica-coffee': { ...COFFEE, Grades: 'Plantation (washed) AA/A/B/C/PB; Cherry (natural) AB/PB/C/BBB', 'Screen size': 'AA retained on 7.10 mm (screen 18), about 90%' },
   'indian-robusta-coffee': { ...COFFEE, Grades: 'Parchment and Cherry AAA/AA/AB/PB/C/BBB; Kaapi Royale', 'Screen size': 'AA retained on 7.10 mm (screen 18), about 90%' },
   'monsooned-malabar-coffee': { ...COFFEE, Moisture: 'Higher than unmonsooned coffee; levelled off before shipment', Grades: 'Malabar AAA 7.50 mm, AA 7.10 mm, A 6.70 mm; Robusta AA 7.10 mm', 'Screen size': '90% retained on the screen of the grade' },
-  'instant-coffee': { ...INSTANT, 'Bulk density': 'To your specification', Form: 'Spray-dried, agglomerated or freeze-dried' },
+  'instant-coffee': { ...INSTANT, 'Bulk density': '200 – 260 g/l', Form: 'Spray-dried, agglomerated or freeze-dried' },
   'jaggery-powder': { Moisture: 'Max 3.0%', Mesh: 'Granules or fine powder' },
   'jaggery-cubes': { 'Piece weight': '5 – 20 g, to your tolerance' },
   'palm-jaggery': { ...PALMJAG, Forms: 'Blocks, balls or powder' },

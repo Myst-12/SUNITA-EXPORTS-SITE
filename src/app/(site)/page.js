@@ -19,9 +19,9 @@ import { enAlternates } from '@/lib/i18n';
 
 // One title and description for the tab, the search result and the social cards, so they always agree.
 // (Next.js replaces, not merges, openGraph and twitter set here, so the image is repeated.)
-const HOME_TITLE = 'Indian Spices, Rice & Grocery Exporter, Mumbai | Sunita Agri Exports';
+const HOME_TITLE = 'Indian Spices, Rice & Grocery Exporter | Sunita Agri Exports';
 const HOME_DESCRIPTION =
-  'Indian spices exporter since 2010: spices, rice, pulses and FMCG groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB/CIF quotes in 24 hours.';
+  'Indian spices exporter since 2010: spices, rice, pulses and groceries from Mumbai to 40+ countries. Mixed containers, private label, FOB quotes in 24 hours.';
 const HOME_IMAGE = { url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Sunita Agri Exports — Premium Indian Spices & Agri Commodities' };
 
 export const metadata = {
@@ -135,10 +135,12 @@ export default function HomePage() {
         </div>
         <ScrollStrip className={styles.expoStrip} label={exhibitions.title}>
           {exhibitions.photos.map((p) => (
-            <figure key={p.src} className={styles.expoItem} role="listitem">
-              <div className={styles.expoImg}><Image src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 70vw, 280px" /></div>
-              <figcaption>{p.caption}</figcaption>
-            </figure>
+            <div key={p.src} className={styles.expoItem} role="listitem">
+              <figure>
+                <div className={styles.expoImg}><Image src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 70vw, 280px" /></div>
+                <figcaption>{p.caption}</figcaption>
+              </figure>
+            </div>
           ))}
         </ScrollStrip>
       </section>

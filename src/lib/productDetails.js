@@ -268,7 +268,6 @@ export function containerLoadText(p) {
   return { twenty: c.twenty || ON_REQUEST, forty: c.forty || ON_REQUEST };
 }
 
-const PER_CONTRACT = 'Per agreed specification';
 // First typical-spec value whose label matches (e.g. Moisture, Mesh), so the details table never invents a number.
 const specValue = (p, re) => Object.entries(p.specifications || {}).find(([k, v]) => re.test(k) && v)?.[1];
 
@@ -286,16 +285,17 @@ export function detailRows(p) {
     ['Origin', p.origin ? (/^india|blended|roasted/i.test(p.origin) ? p.origin : `India — ${p.origin}`) : 'Confirmed per lot'],
     p.hsCode && ['HS code (indicative)', p.hsCode],
     indianCode(p) && ['Indian ITC-HS code (8-digit)', indianCode(p)],
-    bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : PER_CONTRACT)],
-    bulk && ['Moisture', specValue(p, /moisture|loss on drying/i) || PER_CONTRACT],
-    bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^grain type|^count/i) || PER_CONTRACT],
+    bulk && ['Purity / grade', specValue(p, /^purity$|^grade|^quality|^cleanliness|^recipe/i) || (p.grades.length ? p.grades.slice(0, 3).join('; ') : null)],
+    bulk && ['Moisture', specValue(p, /moisture|loss on drying/i)],
+    bulk && ['Mesh / size', specValue(p, /mesh|\bsize\b|grain length|^grain type|^count/i)],
     ['Packing', `${p.packaging.join('; ')}${bulk && !/private.label/i.test(p.packaging.join()) ? '; retail packs and private label on request' : ''}`],
     p.type !== 'fmcg' && ['Container load, 20 ft', load.twenty],
     p.type !== 'fmcg' && ['Container load, 40 ft', load.forty],
     ['Shelf life', p.shelfLife || (p.type === 'fmcg' ? 'As printed on each pack by its maker' : ON_REQUEST)],
     ['Minimum order (MOQ)', p.type === 'fmcg' ? 'Mixed container; cartons per SKU on request' : '1 MT, or part of a mixed container'],
     bulk && ['Delivery time', p.regulated ? 'After the source and export permits are confirmed; dates come with your quote' : 'Ready stock 7–10 working days; private label 2–4 weeks'],
-    bulk && ['Payment terms', 'T/T with an advance and the balance against documents, or irrevocable L/C at sight'],
-    ['Port & terms', `${CONTACT.port} · FOB, CFR, CIF`],
-  ].filter(Boolean);
+    bulk && ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
+    ['Port & terms', `FOB ${CONTACT.port}; CFR or CIF on request`],
+    // A row with no figure behind it is left out; the page says how to ask for it instead.
+  ].filter((row) => row && row[1] && row[1] !== ON_REQUEST);
 }

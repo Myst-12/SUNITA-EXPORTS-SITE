@@ -2,7 +2,7 @@
 export const HOME = {
   hero: {
     title: 'Indian spices exporter & supplier, shipping worldwide',
-    lead: 'Indian spices, rice, pulses and grocery exporter, supplier and manufacturer. We source from India’s growing belts, process at our own units, grade to your specification, and pack in bulk, under your own label or in one mixed container.',
+    lead: 'Indian spices, rice, pulses and grocery exporter, supplier and manufacturer. We source from India’s growing belts, process at our own units, and pack in bulk, under your own label or in one mixed container.',
     // Phones show the short lead and only the first part of the trust line, so the first screen isn't crowded.
     leadShort: 'Spices, rice, pulses and Indian groceries, packed in bulk, under your own label or in one mixed container.',
     // The Star Export House status leads the trust line (it also sits under the name in the header).
@@ -21,7 +21,7 @@ export const HOME = {
     imageAlt: 'Optical colour sorter in our processing unit',
     steps: [
       { title: 'Source', text: 'Direct from growing belts such as Unjha, Guntur, Kerala and Punjab.' },
-      { title: 'Clean & grade', text: 'Destoner, gravity separator, Sortex and pulveriser lines, to your specification.' },
+      { title: 'Clean & grade', text: 'Destoner, gravity separator, Sortex and pulveriser lines.' },
       { title: 'Pack', text: 'Bulk bags, retail packs or your own label, from 50 g to 50 kg.' },
       { title: 'Ship', text: 'Sealed and documented at Nhava Sheva, alone or in one mixed container.' },
     ],
@@ -79,7 +79,7 @@ export const HOME = {
   },
   quote: {
     title: 'Tell us what you need',
-    text: 'Send your product list and we will reply with FOB or CIF prices within 24 hours.',
+    text: 'Send your product list and we will reply with FOB prices within 24 hours.',
     cta: 'Get a quote',
     sample: 'Request a sample',
     whatsapp: 'or message us on WhatsApp',

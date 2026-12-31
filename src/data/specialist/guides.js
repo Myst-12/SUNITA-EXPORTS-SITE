@@ -19,7 +19,7 @@ const OURS = {
   list: [
     `Exporting from Mumbai since ${COMPANY.foundingYear}, as a Govt. recognised Star Export House registered with the Spices Board, APEDA and FSSAI.`,
     'Specification sheet for each catalogue product, and a sample before you confirm.',
-    'FOB, CFR or CIF quote in writing within 24 hours of a complete enquiry.',
+    'FOB quote in writing within 24 hours of a complete enquiry; CFR or CIF on request.',
     'Minimum 1 MT per product, or one mixed 20 ft container.',
     'Ready stock ships in 7 to 10 working days; private label takes 2 to 4 weeks.',
   ],
