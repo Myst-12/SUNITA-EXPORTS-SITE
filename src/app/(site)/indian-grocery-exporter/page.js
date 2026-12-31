@@ -3,6 +3,7 @@ import ContainerPlanner from '@/components/ContainerPlanner';
 import ContainerLoadTable from '@/components/ContainerLoadTable';
 import SupplierCheck from '@/components/SupplierCheck';
 import { COMPANY } from '@/config/site';
+import { FMCG_SCOPE } from '@/data/products';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
@@ -18,6 +19,7 @@ const SECTIONS = [
     paras: [
       `Sunita Agri Exports is a Mumbai-based Indian grocery exporter and Govt. recognised Star Export House, supplying importers, wholesalers, supermarkets and restaurant suppliers since ${COMPANY.foundingYear}. Instead of buying rice from one supplier, spices from another and packaged foods from a third, our buyers send one list and receive one container.`,
       'The range covers everything on an Indian grocery shelf: basmati and regional rice, atta and flours, every everyday dal, whole and ground spices, ready masalas, snacks and namkeen, biscuits, sweets, tea and coffee, pickles, papad, ghee, plus personal and home care. Products are sourced from established Indian manufacturers — branded where export availability allows, or packed under your own label.',
+      `Snacks, biscuits, sweets, instant food and household goods are ${FMCG_SCOPE}.`,
     ],
   },
   {

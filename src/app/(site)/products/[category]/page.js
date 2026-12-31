@@ -1,8 +1,8 @@
 import Link from '@/components/Link';
-import { specialistForCategory, labelInSentence } from '@/data/specialist';
+import { SPECIALIST_PAGES, specialistForCategory, specialistHref, labelInSentence } from '@/data/specialist';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { productCategories, getCategoryBySlug } from '@/data/products';
+import { productCategories, getCategoryBySlug, FMCG_SCOPE } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
 import { FMCG_FAMILY_LINKS } from '@/data/fmcg/familyLinks';
@@ -27,12 +27,13 @@ export async function generateMetadata({ params }) {
   const cat = getCategoryBySlug(category);
   if (!cat || cat.service) return { title: 'Category not found' };
   const url = `/products/${cat.slug}/`;
+  const description = cat.slug === 'foodstuff-fmcg' ? `Packaged atta, masalas, snacks, sweets and tea: ${FMCG_SCOPE}.` : cat.metaDescription;
   return {
     title: seoTitle(cat.metaTitle),
-    description: cat.metaDescription,
+    description,
     keywords: [`${cat.name} list`, `${cat.name} varieties`, `${cat.name} specifications`, `${cat.name} supplier in India`, `bulk ${cat.name}`],
     alternates: { canonical: url },
-    openGraph: { type: 'website', title: cat.metaTitle, description: cat.metaDescription, url, images: [{ url: cat.image }] },
+    openGraph: { type: 'website', title: cat.metaTitle, description, url, images: [{ url: cat.image }] },
   };
 }
 
@@ -53,7 +54,7 @@ export default async function CategoryPage({ params }) {
     {
       question: `Which ${lower} do you export?`,
       answer: isFmcg
-        ? `${cat.listedCount} product categories — ${cat.products.map((pr) => pr.name).join(', ')}. Each one opens our FMCG product list, where you can see every pack and order online.`
+        ? `${cat.products.map((pr) => pr.name).join(', ')}. These are ${FMCG_SCOPE}. Each one opens our FMCG product list, where you can see every pack and order online.`
         : `${cat.listedCount} products${grouped ? ` across ${cat.subcategories.length} groups — ${cat.subcategories.map((s) => s.name).join('; ')}` : ''}. Each product page has a downloadable specification sheet and a quote button.`,
     },
     {
@@ -66,10 +67,12 @@ export default async function CategoryPage({ params }) {
     },
   ];
   const others = productCategories.filter((c) => c.slug !== cat.slug);
+  const exporterPages = SPECIALIST_PAGES.filter((p) => p.category === cat.slug);
   const itemListLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: `${name} exported by ${COMPANY.name}`,
+    ...(isFmcg ? { description: FMCG_SCOPE } : {}),
     numberOfItems: cat.listedCount,
     itemListElement: cat.products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${SITE_URL}/products/${p.category}/${p.slug}/` })),
   };
@@ -87,7 +90,7 @@ export default async function CategoryPage({ params }) {
               <h1>{name}: full range and specifications</h1>
               <p className="lead">{cat.description}</p>
               <p className={styles.catCount}>{isFmcg
-                ? <>{cat.productCount} product categories{cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} listed from other ranges` : ''} · <Link href="/fmcg/catalogue/">order online from the FMCG product list</Link></>
+                ? <>{FMCG_SCOPE.charAt(0).toUpperCase() + FMCG_SCOPE.slice(1)} · <Link href="/fmcg/catalogue/">order online from the FMCG product list</Link></>
                 : `${cat.productCount} products${cat.listedCount > cat.productCount ? `, plus ${cat.listedCount - cat.productCount} also listed in other ranges` : ''} · specification sheet and quote on every product`}</p>
               {specialist && (
                 <p className={styles.catCount}>Buying in bulk or under your own brand? See our <Link href={specialist.href}>{labelInSentence(specialist.label)} page</Link>: grades, packing, certificates and terms.{cat.slug === 'herbs-botanicals' && <> For guar gum powder and splits, see our <Link href="/guar-gum-exporter-in-india/">guar gum exporter page</Link>.</>}{cat.slug === 'oilseeds' && <> For Java, Bold, blanched and roasted peanuts, see our <Link href="/groundnut-exporter-in-india/">groundnut exporter page</Link>.</>}{cat.slug === 'dehydrated-onion-garlic' && <> For tomato, beetroot, carrot, potato and other dried vegetables, see our <Link href="/dehydrated-vegetables-exporter-in-india/">dehydrated vegetables exporter page</Link>.</>}{cat.slug === 'flours-milling' && <> For ragi, jowar, bajra and the small millets, see our <Link href="/millets-exporter-in-india/">millets exporter page</Link>.</>}</p>
@@ -163,6 +166,17 @@ export default async function CategoryPage({ params }) {
           </div>
         </div>
       </section>
+
+      {exporterPages.length > 0 && (
+        <section className="section-sm">
+          <div className="container">
+            <h2 className={styles.otherTitle}>Export pages: grades, specifications and container loads</h2>
+            <div className="chip-row">
+              {exporterPages.map((p) => <Link key={p.slug} href={specialistHref(p.slug)} className="chip">{/^(?!indian ).* exporter$/i.test(p.crumb) ? `${p.crumb} in India` : p.crumb}</Link>)}
+            </div>
+          </div>
+        </section>
+      )}
 
       <EnquirySection product={name} title={`Get a quote for ${lower}`} />
 

@@ -9,6 +9,8 @@ import EnquirySection from '@/components/EnquirySection';
 import FmcgFamilyLinks from '@/components/FmcgFamilyLinks';
 import { FMCG_BRANDS, FMCG_CATEGORIES } from '@/lib/shop/fmcg';
 import c from './catalogue/catalogue.module.css';
+import { FMCG_SCOPE } from '@/data/products';
+import { speakableSchema } from '@/lib/schemas';
 import { COMPANY, whatsappLink } from '@/config/site';
 import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
@@ -16,7 +18,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 export const metadata = {
   title: brandTitle('Indian FMCG Exporter & Consolidator'),
   description:
-    'Indian FMCG and grocery export: snacks, biscuits, instant food, sweets, tea, pickles, ghee and personal care, shipped with spices and rice in mixed containers.',
+    `Indian snacks, biscuits, sweets and personal care: ${FMCG_SCOPE}.`,
   keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
   alternates: { canonical: '/fmcg/' },
 };
@@ -46,6 +48,7 @@ const FAQS = PAGE_FAQS['fmcg'];
 export default function FmcgPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/fmcg/', name: 'Indian FMCG exporter and consolidator', description: metadata.description })) }} />
       <PageHero
         crumbs={[{ label: 'Indian FMCG', href: '/fmcg/' }]}
         eyebrow="Indian FMCG & grocery export"
@@ -89,7 +92,7 @@ export default function FmcgPage() {
             <div>
               <span className="eyebrow">The range</span>
               <h2>Everything an Indian grocery shelf needs</h2>
-              <p className="lead">Snacks, sweets, staples, drinks, household and personal care from Indian brands, by the carton. We consolidate them for export, so take ready brands where the brand owner allows export, or your own label.</p>
+              <p className="lead">Snacks, sweets, staples, drinks, household and personal care from Indian brands, by the carton: {FMCG_SCOPE}. We consolidate them for export, so take ready brands where the brand owner allows export, or your own label.</p>
             </div>
           </div>
           <div className={s.features}>
