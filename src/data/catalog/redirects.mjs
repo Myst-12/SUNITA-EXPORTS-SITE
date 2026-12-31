@@ -20,6 +20,17 @@ export const catalogueRedirects = [
   ['/spec-sheets/sandalwood.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/sal-butter.pdf', '/products/herbs-botanicals/'],
   ['/spec-sheets/coconut-flakes.pdf', '/products/coconut-products/'],
+  ['/spec-sheets/coconut-chips.pdf', '/products/coconut-products/'],
+  ['/spec-sheets/coconut-powder.pdf', '/products/coconut-products/'],
+  ['/spec-sheets/copra-cake.pdf', '/products/coconut-products/'],
+  ['/spec-sheets/copra.pdf', '/spec-sheets/dry-copra.pdf'],
+  ['/spec-sheets/menthol-crystals.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/kokum-butter.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/rose-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/dhataki-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/marigold-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/lavender-flowers.pdf', '/products/herbs-botanicals/'],
+  ['/spec-sheets/safflower-petals.pdf', '/products/herbs-botanicals/'],
   ['/Shipments.php', '/certifications/#logistics'], // old site page; /shipments already goes here
   ['/products/coconut-products/coconut-chips', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
   ['/products/coconut-products/coconut-flakes', '/products/coconut-products/'], // removed (owner, 31 Oct 2026)
