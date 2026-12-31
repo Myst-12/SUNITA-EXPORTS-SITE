@@ -1,5 +1,5 @@
 import { SITE_URL, COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, fullAddress, ukAddress } from '@/config/site';
-import { productCategories, getAllProducts, productUrl, RANGE } from '@/data/products';
+import { productCategories, getAllProducts, productUrl, RANGE, FMCG_SCOPE } from '@/data/products';
 import { exportDestinations } from '@/data/countries';
 import { blogPosts } from '@/data/blog';
 import { SPECIALIST_PAGES } from '@/data/specialist';
@@ -82,6 +82,7 @@ export function GET() {
     '- Minimum order: 1 MT per bulk product, or one mixed 20 ft container.',
     '- Price terms: FOB Mumbai (Nhava Sheva); CFR or CIF to the buyer’s port on request, subject to final confirmation. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation.',
     '- Payment terms: 50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank.',
+    `- Branded FMCG: ${FMCG_SCOPE}.`,
     '- Brand status: for branded FMCG we are a consolidator and wholesale supplier, not an authorised distributor for any brand.',
     '- Specifications: every bulk product page has a typical specification table and a PDF spec sheet; final values are confirmed per contract with a certificate of analysis.',
     '- Testing: lots can be tested for pesticide residues against the buyer’s market (EU, US, Japan and others), microbiology, aflatoxins and heavy metals; steam sterilisation is available.',

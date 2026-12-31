@@ -5,6 +5,10 @@ import { RICE_PAGES } from './rice.js';
 import { CATEGORY_PAGES } from './categories.js';
 import { GUIDE_PAGES } from './guides.js';
 
+/* OWNER DATA NEEDED: dated indicative prices. The website and catalogue hold no prices, so none is shown and none may be made up.
+   For each page send: grade, packing, lowest and highest FOB Nhava Sheva price (US$ per MT) and the date.
+   Pages: cumin seeds, turmeric, red chilli, sesame seeds, coriander seeds, fennel seeds, cardamom, black pepper, basmati rice,
+   pulses, psyllium husk, /indian-grocery-exporter/ and /fmcg/. */
 export const SPECIALIST_PAGES = [...SPICE_PAGES, ...RICE_PAGES, ...CATEGORY_PAGES, ...GUIDE_PAGES];
 
 const bySlug = Object.fromEntries(SPECIALIST_PAGES.map((p) => [p.slug, p]));

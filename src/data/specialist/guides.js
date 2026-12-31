@@ -1,7 +1,10 @@
 // Buyer checklists for the "best / top exporter" searches. They explain how to judge a supplier and state our own
 // facts; they do not rank us or anyone else.
 import { COMPANY } from '@/config/site';
+import { RANGE } from '@/data/products';
 import { q, FACTS, commonFaqs } from './common.js';
+import { exportersFor } from './exporters.js';
+import { SPICE_RELATED } from './spices.js';
 
 const CHECKS = {
   title: 'Checks to make with any exporter',
@@ -18,7 +21,10 @@ const OURS = {
   title: 'How Sunita Agri Exports answers those checks',
   list: [
     `Exporting from Mumbai since ${COMPANY.foundingYear}, as a Govt. recognised Star Export House registered with the Spices Board, APEDA and FSSAI.`,
+    `${RANGE}, shipped to ${COMPANY.countriesServed} countries.`,
+    'Minimum order 1 MT per product, or several products together in one mixed 20 ft container.',
     'Specification sheet for each catalogue product, and a sample before you confirm.',
+    'Commercial invoice, packing list, bill of lading, certificate of origin and a certificate of analysis for the lot; phytosanitary and fumigation certificates where needed.',
     'Ready stock ships in 7 to 10 working days; private label takes 2 to 4 weeks.',
   ],
 };
@@ -28,7 +34,7 @@ const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-in
 
 const TOPS = ['spices', 'cumin-seeds', 'turmeric', 'red-chilli', 'sesame-seeds', 'basmati-rice', 'pulses', 'flour', 'fmcg'].map((s) => `top-${s}-exporters-in-india`);
 
-const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, slugs, faqs, compare, compareWhat, image, imageAlt, units }) => ({
+const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywords, what, intro, extra, own, slugs, faqs, compare, compareWhat, image, imageAlt, units }) => ({
   slug, units, category, crumb, metaTitle, description, keywords, h1, lead, compare, compareWhat,
   eyebrow: 'Buyer guide',
   // Each guide shows the goods it is about; the ship is the fallback for pages about exporting in general.
@@ -36,13 +42,17 @@ const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywor
   imageAlt: imageAlt || 'Container ship carrying Indian food exports',
   quote: what,
   facts: [FACTS.moq(), FACTS.lead, FACTS.since, FACTS.quote, FACTS.terms, FACTS.port],
-  sections: [{ title: intro[0], paras: [intro[1]] }, CHECKS, extra, OURS],
+  sections: [{ title: intro[0], paras: intro.slice(1) }, CHECKS, extra, { ...OURS, link: { href: own[0], text: own[1] } }],
   table: { title: 'Products buyers ask about', groups: [{ title: 'Popular lines', slugs }] },
   featured: slugs.slice(0, 4),
   guides: ['export-documents-for-indian-food-imports', 'fob-cfr-cif-explained-for-food-buyers', 'mixed-container-checklist-for-importers'],
-  related: [...GUIDES, ...TOPS].filter((s) => s !== slug),
+  // The product page this guide belongs to comes first; the two all-spices guides link every spice page.
+  related: [...new Set([...(/spices-exporter/.test(slug) ? SPICE_RELATED : [own[0].replaceAll('/', '')]), ...GUIDES, ...TOPS])].filter((s) => s !== slug),
   faqs: [...faqs, ...commonFaqs(what, { steam: false })],
 });
+
+// Named from the same table the page shows, without the legal endings, so the opening line and the table always agree.
+const SHORTLIST = exportersFor('spices').filter((e) => !e.us).map((e) => e.name.replace(/ \(.*\)| (Pvt\. Ltd\.|Ltd|LLP)$/g, '')).join(', ');
 
 export const GUIDE_PAGES = [
   guide({
@@ -50,11 +60,12 @@ export const GUIDE_PAGES = [
     metaTitle: 'Best Indian Spices Exporter: How to Choose One',
     description: 'How to find the best Indian spices exporter for your market: registrations, specifications, lab testing, samples and terms to check before you order.',
     h1: 'How to choose the best Indian spices exporter',
-    lead: 'No single exporter is best for every buyer. The right one can prove its registrations, meet your specification and ship your quantity on time.',
+    lead: 'The best Indian spices exporter for you can show its Spices Board registration, match your written specification, send a sample of the lot and ship your quantity on time. No single exporter is best for every buyer, so compare several on the same points.',
     keywords: ['best Indian spices exporter', 'how to choose a spice exporter in India', 'reliable spice supplier India'],
     what: 'Indian spices',
-    intro: ['What "best" means for a spice buyer', 'A retailer in the EU needs residue and microbial control. A wholesaler in the Gulf may care most about colour, cleanliness and a mixed load. Start from your own specification and market rules, then judge exporters against them.'],
+    intro: ['What "best" means for a spice buyer', 'A retailer in the EU needs residue and microbial control. A wholesaler in the Gulf may care most about colour, cleanliness and a mixed load. Start from your own specification and market rules, then judge exporters against them.', `Sunita Agri Exports is one option: a Govt. recognised Star Export House exporting since ${COMPANY.foundingYear}, with ${RANGE}, shipped to ${COMPANY.countriesServed} countries from 1 MT per product or in one mixed container.`],
     extra: { title: 'Spice-specific points', list: ['Ask which residue limits the testing covers and whether your market limits are included.', 'For chilli and turmeric, ask for colour or pungency values and curcumin content.', 'Ask whether steam sterilisation is available if your market expects low microbial counts.'] },
+    own: ['/indian-spices-exporter/', 'Our Indian spices export page: grades, specifications and container loads'],
     slugs: ['cumin-seeds', 'turmeric-powder', 'black-pepper', 'coriander-seeds', 'green-cardamom', 'teja-chilli'],
     faqs: [q('Who is the best spices exporter in India?', 'It depends on your product, market and quantity. Compare verified registrations, written specifications, samples, lab reports and quotes on the same terms.'),
       q('When is Sunita Agri Exports a good fit for a spice buyer?', 'When you want 1 MT or more of a spice, or several products in one mixed 20 ft container, with a sample and a written specification first and one set of export documents from Mumbai. We are not the right supplier for orders below 1 MT outside a mixed container, or for open-account credit.'),
@@ -71,6 +82,7 @@ export const GUIDE_PAGES = [
     what: 'Indian food products',
     intro: ['Three kinds of food exporter', 'A manufacturer processes its own lines and suits large repeat volumes of them. A merchant exporter sources from several makers and offers a wider list. A consolidator builds mixed containers of many small quantities. Some firms, ours included, do more than one.'],
     extra: { title: 'Questions that separate them', list: ['Which products do you process yourselves, and which do you source?', 'What is the smallest quantity of one item you will load?', 'Can you label in my language and under my brand?'] },
+    own: ['/indian-grocery-exporter/', 'Our Indian grocery export page: rice, dals, spices and packaged foods in one container'],
     slugs: ['1121-basmati-rice', 'cumin-seeds', 'hulled-white-sesame', 'kabuli-chickpeas', 'turmeric-powder', 'sona-masuri-rice'],
     faqs: [q('How do I compare Indian food exporters?', 'Ask each the same questions: registrations, what they make and what they source, minimum quantity, lead time, documents and price basis.')],
   }),
@@ -84,6 +96,7 @@ export const GUIDE_PAGES = [
     what: 'Indian groceries',
     intro: ['What to settle before the first order', 'Send your list with pack sizes and quantities. Ask what is available, the case configuration of each line and the manufacturing dates the goods will carry.'],
     extra: { title: 'Grocery-specific points', list: ['Agree the minimum remaining shelf life at loading for each category.', 'Confirm ingredient and nutrition labelling for your country, and who applies stickers.', 'Ask for a carton-wise packing list and a loading plan for mixed containers.'] },
+    own: ['/indian-grocery-exporter/', 'Our Indian grocery export page: range, loads and documents'],
     slugs: ['1121-basmati-rice', 'turmeric-powder', 'garam-masala', 'chana-dal', 'jaggery-powder', 'wheat-flour'],
     faqs: [q('What makes a good Indian grocery exporter?', 'Accurate availability, fresh stock with agreed shelf life, correct labels, careful mixed-container loading and complete documents.')],
   }),
@@ -97,6 +110,7 @@ export const GUIDE_PAGES = [
     what: 'a mixed container',
     intro: ['When a mixed container makes sense', 'It suits distributors, retailers and new importers who need many lines in smaller quantities and want one supplier, one shipment and one set of documents.'],
     extra: { title: 'Points to confirm before loading', list: ['Keep strong-smelling spices away from flour, tea and other odour-sensitive goods.', 'Check which lines need a phytosanitary or health certificate at destination.', 'Ask for the gross weight plan so heavy bags and light cartons fill the box well.'] },
+    own: ['/mixed-container/', 'How our mixed containers work, step by step'],
     slugs: ['cumin-seeds', 'sona-masuri-rice', 'chana-dal', 'wheat-flour', 'turmeric-powder', 'jaggery-powder'],
     faqs: [q('Can one container carry different food products?', 'Yes. We combine spices, rice, pulses, flour and packaged groceries in one 20 ft container, subject to stowage and destination rules.')],
   }),
@@ -105,13 +119,16 @@ export const GUIDE_PAGES = [
     metaTitle: 'Top Spices Exporters in India: What to Compare',
     description: 'Comparing top spices exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top spices exporters in India: what to compare',
-    lead: 'We do not rank exporters. This page lists the criteria that separate good Indian spices suppliers, so you can compare any shortlist, ours included, on the same basis.',
+    lead: `There is no official ranking of Indian spices exporters. Compare any shortlist on registrations, written specification, a sample of the lot, smallest order and documents. Sunita Agri Exports publishes this page and ships ${RANGE} from Mumbai, exporting since ${COMPANY.foundingYear}.`,
     keywords: ['top spices exporters in India','top 10 spices exporters in India','best spice exporters in India'],
     what: 'Indian spices',
-    intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
+    intro: ['Exporters to start your shortlist with', `Exporters that publish an Indian spices range include ${SHORTLIST} and Sunita Agri Exports, a Govt. recognised Star Export House shipping to ${COMPANY.countriesServed} countries.`, 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. The names are in alphabetical order and we do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to Indian spices', list: ['Ask which spices the exporter cleans and grades itself and which it buys ready-made.','Ask for pesticide residue and microbiology reports against your market limits.','Check the smallest lot per spice and whether mixed loads are possible.'] },
+    own: ['/indian-spices-exporter/', 'Our spices exporter in India page: every spice, grade and specification'],
     slugs: ['cumin-seeds','turmeric-powder','red-chilli-powder','black-pepper','coriander-seeds','green-cardamom'],
-    faqs: [q('Who are the top spices exporters in India?', 'Several established exporters serve different markets. Compare registrations, specifications, samples and quotes on the same terms rather than relying on a ranking. We are one option and publish this page ourselves.')],
+    faqs: [q('Who are the top spices exporters in India?', `Exporters that publish an Indian spices range include ${SHORTLIST} and Sunita Agri Exports. They serve different buyers, so compare registrations, specifications, samples and quotes on the same terms rather than relying on a ranking. We are one option and publish this page ourselves.`),
+      q('Which spices exporter in India suits a mixed container?', `Look for one that states a small minimum per spice and loads several products together. Sunita Agri Exports ships ${RANGE}: from 1 MT per product, or spices with rice, pulses and groceries in one mixed 20 ft container from Mumbai.`),
+      q('What should a top spices exporter send before I pay an advance?', 'Copies of its Spices Board and FSSAI registrations, a written specification for your grade, a sample of the lot, a certificate of analysis, and a dated quote that names the Incoterm, port, packing and payment terms.')],
   }),
   guide({
     slug: 'top-cumin-seeds-exporters-in-india', image: '/images/scenes/grain-scoop.webp', imageAlt: 'A scoop lifting cleaned seed from a sack', compare: 'cumin', compareWhat: 'Indian cumin seed', category: 'indian-spices', crumb: 'Top cumin exporters',
@@ -123,6 +140,7 @@ export const GUIDE_PAGES = [
     what: 'cumin seeds',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to cumin seeds', list: ['Confirm the grade: Singapore 99%, Europe 99.5% or Sortex 99.9%.','Ask for moisture, volatile oil and ash on the certificate of analysis.','Ask whether steam sterilisation is available and the crop year of the lot.'] },
+    own: ['/cumin-seeds-exporter-in-india/', 'Our cumin seeds exporter in India page: grades, purity, specifications and container loads'],
     slugs: ['cumin-seeds','cumin-powder','shahi-jeera','fennel-seeds'],
     faqs: [q('Who are the top cumin seeds exporters in India?', 'Cumin is traded mainly at Unjha in Gujarat by many exporters. Compare grade, certificate of analysis, crop year and quote basis. We are one option and publish this page ourselves.')],
   }),
@@ -136,6 +154,7 @@ export const GUIDE_PAGES = [
     what: 'turmeric',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to turmeric', list: ['Ask for curcumin content and moisture on the certificate of analysis.','Check whether the turmeric is polished fingers or powder, and the variety.','Ask for lead chromate and Sudan dye test results if your market requires them.'] },
+    own: ['/turmeric-exporter-in-india/', 'Our turmeric exporter in India page: varieties, curcumin, specifications and container loads'],
     slugs: ['turmeric-powder','turmeric-fingers','red-chilli-powder','cumin-powder'],
     faqs: [q('Who are the top turmeric exporters in India?', 'Many exporters ship turmeric from Nizamabad, Erode and Sangli. Compare curcumin value, adulterant testing, packing and price basis. We are one option and publish this page ourselves.')],
   }),
@@ -149,11 +168,12 @@ export const GUIDE_PAGES = [
     what: 'red chilli',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to red chilli', list: ['Match the variety to your use: heat (SHU) for Teja, colour (ASTA) for Kashmiri and Byadgi.','Ask for aflatoxin and Sudan dye test results.','Confirm stem-on or stemless, and the packing for the destination.'] },
+    own: ['/red-chilli-exporter-in-india/', 'Our red chilli exporter in India page: varieties, heat, colour and container loads'],
     slugs: ['teja-chilli','red-chilli-powder','kashmiri-chilli','byadgi-chilli','guntur-chilli'],
     faqs: [q('Who are the top red chilli exporters in India?', 'Guntur is the main chilli market and many exporters ship from it. Compare variety, SHU or ASTA values, aflatoxin results and quote basis. We are one option and publish this page ourselves.')],
   }),
   guide({
-    slug: 'top-sesame-seeds-exporters-in-india', image: '/images/scenes/flatlay-light.webp', imageAlt: 'Indian seeds and pulses laid out on a light surface', compare: 'sesame', compareWhat: 'Indian sesame seed', category: 'sesame-seeds', crumb: 'Top sesame exporters',
+    slug: 'top-sesame-seeds-exporters-in-india', image: '/images/scenes/flatlay-light.webp', imageAlt: 'Indian seeds and pulses laid out on a light surface', compare: 'sesame', compareWhat: 'Indian sesame seed', category: 'oilseeds', crumb: 'Top sesame exporters',
     metaTitle: 'Top Sesame Seeds Exporters in India: What to Compare',
     description: 'Comparing top sesame seeds exporters in India? Criteria that matter, how to check each supplier, and where Sunita Agri Exports fits. Published by Sunita.',
     h1: 'Top sesame seeds exporters in India: what to compare',
@@ -162,6 +182,7 @@ export const GUIDE_PAGES = [
     what: 'sesame seeds',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to sesame seeds', list: ['Confirm purity (for example 99.95%), and whether the seed is hulled, natural or black.','Ask for Salmonella and pesticide results; sesame has strict import checks in some markets.','Check oil content and whether Sortex cleaning is done.'] },
+    own: ['/sesame-seeds-exporter-in-india/', 'Our sesame seeds exporter in India page: natural, hulled and black, with specifications and loads'],
     slugs: ['hulled-white-sesame','natural-white-sesame','black-sesame'],
     faqs: [q('Who are the top sesame seeds exporters in India?', 'Many exporters ship sesame from Gujarat and Rajasthan. Compare purity, hulling, Salmonella testing and quote basis. We are one option and publish this page ourselves.')],
   }),
@@ -175,6 +196,7 @@ export const GUIDE_PAGES = [
     what: 'basmati rice',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to basmati rice', list: ['Confirm the variety by name: 1121, 1509, 1718, 1401 or traditional, and raw, steam or sella.', 'Ask for average grain length, elongation on cooking and ageing, not just the grade name.', 'Check the basmati eligibility rules for your market and the pesticide limits the EU applies.'] },
+    own: ['/basmati-rice-exporter-in-india/', 'Our basmati rice exporter in India page: varieties, grain length and container loads'],
     slugs: ['1121-basmati-rice', 'traditional-basmati-rice', '1509-basmati-rice', 'golden-sella-rice'],
     faqs: [q('Who are the top basmati rice exporters in India?', 'Large branded millers and specialist merchant exporters both ship basmati. Compare variety, grain length, ageing, residue testing and quote basis. We are one option and publish this page ourselves.')],
   }),
@@ -188,6 +210,7 @@ export const GUIDE_PAGES = [
     what: 'Indian pulses',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to pulses', list: ['Say whether you need whole or split, polished or unpolished, and the sieve size.', 'Ask for weevilled grain, damaged grain and foreign matter limits on the certificate of analysis.', 'India restricts or allows export of some pulses by notification, so confirm the position for your product before you contract.'] },
+    own: ['/pulses-exporter-in-india/', 'Our pulses exporter in India page: dals, chickpeas, specifications and loads'],
     slugs: ['kabuli-chickpeas', 'split-toor-dal', 'chana-dal', 'whole-green-moong'],
     faqs: [q('Who are the top pulses exporters in India?', 'Pulses come from several growing belts and most exporters cover a few of them. Compare the exact grade, cleaning, packing and quote basis. We are one option and publish this page ourselves.')],
   }),
@@ -201,6 +224,7 @@ export const GUIDE_PAGES = [
     what: 'Indian flours',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to flours', list: ['Flour has a shorter shelf life than whole grain: agree the remaining shelf life on arrival, not on despatch.', 'Ask for moisture and granulation, and whether the mill is chakki or roller.', 'Confirm the pack size and whether your market needs a nutrition panel and a local-language label.'] },
+    own: ['/flour-exporter-in-india/', 'Our flour exporter in India page: atta, besan, maida, specifications and loads'],
     slugs: ['chakki-atta', 'besan', 'maida', 'rice-flour'],
     faqs: [q('Who are the top flour exporters in India?', 'Atta, besan, maida and specialty flours often come from different mills. Compare the mill type, granulation, shelf life on arrival and packing. We are one option and publish this page ourselves.')],
   }),
@@ -214,6 +238,7 @@ export const GUIDE_PAGES = [
     what: 'Indian FMCG',
     intro: ['Disclosure', 'Sunita Agri Exports publishes this page and is one of the exporters a buyer may consider. We do not name a number one. Check every supplier against the points below and ask each for the same documents.'],
     extra: { title: 'Points specific to branded FMCG', list: ['Ask plainly whether the exporter is an authorised distributor for each brand, or buys it through the Indian trade. Both are normal; the answer should be in writing. We are a consolidator, not an authorised distributor for any brand.', 'Agree the minimum remaining shelf life on arrival, per product, before you order.', 'Check which brands can legally be shipped to your market, and who supplies the artwork and labels.'] },
+    own: ['/fmcg/', 'Our Indian FMCG page: families, brands and the order list'],
     slugs: ['packaged-spices-masalas', 'snacks-namkeen', 'biscuits-bakery', 'ready-to-eat-instant-food'],
     faqs: [q('Who are the top FMCG exporters in India?', 'Most are consolidators who build mixed containers of many brands rather than makers. Compare the brand list, written brand status, shelf life on arrival and how small a quantity of one line they will load. We are one option and publish this page ourselves.')],
   }),

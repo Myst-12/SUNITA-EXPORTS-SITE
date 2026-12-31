@@ -381,7 +381,7 @@ export const CATEGORY_PAGES = [
     table: { title: 'Pulses and specifications', groups: [{ title: 'Pulses', category: 'pulses-legumes' }] },
     featured: ['kabuli-chickpeas', 'split-toor-dal', 'chana-dal', 'yellow-moong-dal', 'dhuli-urad-dal', 'red-lentils', 'red-kidney-beans', 'desi-chickpeas'],
     guides: ['indian-pulses-guide-for-importers', 'kabuli-chickpea-sizes-explained', 'toor-chana-moong-dal-specs-for-importers'],
-    related: [...CORE, 'flour-exporter-in-india', 'millets-exporter-in-india'],
+    related: [...CORE, 'flour-exporter-in-india', 'millets-exporter-in-india', 'top-pulses-exporters-in-india'],
     faqs: [
       q('How many tonnes of pulses can you supply in a month?', '200 to 1,000 metric tons a month across chickpeas, toor and chana dal, moong, urad, masoor, rajma and other pulses, depending on the pulse and the season.'),
       q('Which packing can you supply for pulses?', '25 or 50 kg bags, 500 g to 5 kg retail pouches, 1 MT jumbo bags, and private label packs with your brand.'),
@@ -435,7 +435,7 @@ export const CATEGORY_PAGES = [
     table: { title: 'Flours and specifications', groups: [{ title: 'Wheat and wheat flours', category: 'flours-milling', subcategory: 'wheat-flour' }, { title: 'Pulse, rice, millet and fasting flours', category: 'flours-milling', subcategory: 'pulse-rice-millet-flours' }, { title: 'Poha, sabudana, dalia and starches', category: 'flours-milling', subcategory: 'flakes-grits-starches' }, { title: 'Bran', category: 'flours-milling', subcategory: 'milling-by-products' }] },
     featured: ['chakki-atta', 'besan', 'sooji-rava', 'maida'],
     guides: ['chakki-atta-explained-for-importers', 'besan-gram-flour-export-guide', 'mixed-container-checklist-for-importers'],
-    related: [...CORE, 'pulses-exporter-in-india', 'millets-exporter-in-india'],
+    related: [...CORE, 'pulses-exporter-in-india', 'millets-exporter-in-india', 'top-flour-exporters-in-india'],
     faqs: [
       q('How much flour can you supply in a month?', '200 to 1,000 metric tons a month across chakki atta, maida, sooji, besan, rice flour and millet flours, depending on the flour and the season.'),
       q('Can you export wheat atta, maida and sooji from India now?', 'Yes. India made exports of atta, maida, semolina and wholemeal atta free again on 24 August 2026 (DGFT notification 34/2026-27), after stopping them in 2022. Rules can change with the harvest, so we confirm the position when we quote.'),

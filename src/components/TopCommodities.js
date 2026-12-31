@@ -1,6 +1,6 @@
 import Link from '@/components/Link';
 import Icon from '@/components/Icon';
-import { getSpecialist, specialistHref } from '@/data/specialist';
+import { SPECIALIST_PAGES, getSpecialist, specialistHref } from '@/data/specialist';
 import s from './TopCommodities.module.css';
 
 // Homepage section: our main export commodities, each linking straight to its "exporter in India" page, so the
@@ -14,6 +14,7 @@ const TOP = [
 ];
 
 export default function TopCommodities() {
+  const more = SPECIALIST_PAGES.filter((p) => !TOP.includes(p.slug) && p.eyebrow !== 'Buyer guide');
   const items = TOP.map((slug) => ({ slug, ...getSpecialist(slug) })).filter((p) => p.crumb);
   return (
     <section className="section" aria-labelledby="top-commodities">
@@ -39,6 +40,9 @@ export default function TopCommodities() {
             </li>
           ))}
         </ul>
+        <div className="chip-row mt-3" aria-label="More export pages">
+          {more.map((p) => <Link key={p.slug} href={specialistHref(p.slug)} className="chip">{p.crumb}</Link>)}
+        </div>
       </div>
     </section>
   );

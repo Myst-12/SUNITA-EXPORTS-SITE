@@ -1,8 +1,10 @@
 import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
-import { COMPANY, CONTACT, DIRECTORS, EXHIBITIONS, SITE_URL, fullAddress, ukAddress } from '@/config/site';
+import { COMPANY, CONTACT, DIRECTORS, EXHIBITIONS, SITE_URL, SOCIAL, fullAddress, ukAddress } from '@/config/site';
 import { certificates } from '@/data/certificates';
-import { productCategories, getAllProducts, RANGE } from '@/data/products';
+import { productCategories, getAllProducts, RANGE, FMCG_SCOPE } from '@/data/products';
+import { COMPANY_PROFILES } from '@/data/companyProfiles';
+import { organizationSchema } from '@/lib/schemas';
 import { exportDestinations } from '@/data/countries';
 import s from './facts.module.css';
 import LASTMOD from '@/data/lastmod.json';
@@ -28,13 +30,17 @@ export default function CompanyFacts() {
     ['UK office', ukAddress()],
     ['Email', CONTACT.emails.join(', ')],
     ['Phone / WhatsApp', CONTACT.phones.map((p) => p.display).join(', ')],
+    ['Office hours', CONTACT.hours],
     ['Website', SITE_URL.replace('https://', '')],
+    ['Profiles', SOCIAL.filter((p) => p.url).map((p, i) => <span key={p.name}>{i > 0 && ', '}<a href={p.url} target="_blank" rel="noopener noreferrer">{p.name}</a></span>)],
+    ['Logo', <a key="logo" href={COMPANY.logo}>{SITE_URL.replace('https://', '')}{COMPANY.logo}</a>],
+    ['Catalogue', <a key="cat" href="/downloads/sunita-agri-exports-catalogue.pdf">Product catalogue (PDF)</a>],
     ['Products', `${products.length} export products in ${productCategories.length} categories`],
     ['Markets', `${COMPANY.countriesServed} countries; market pages for ${exportDestinations.length}`],
     ['Port of loading', CONTACT.port],
     ['Price terms', 'FOB Mumbai (Nhava Sheva); CFR or CIF on request, subject to final confirmation. No price list is published: commodity prices change daily, so every price is quoted on request and is subject to final confirmation'],
     ['Payment terms', '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank'],
-    ['Branded FMCG', 'Consolidator and wholesale supplier only. Not an authorised distributor for any brand; brand availability is confirmed per order'],
+    ['Branded FMCG', `${FMCG_SCOPE.charAt(0).toUpperCase() + FMCG_SCOPE.slice(1)}. Consolidator and wholesale supplier only. Not an authorised distributor for any brand; brand availability is confirmed per order`],
     ['Minimum order', '1 MT per bulk product, or one mixed 20 ft container'],
     ['Services', 'Mixed (consolidated) containers, private label and custom packing, steam sterilisation, export documentation'],
     ['Cultivation types', 'Conventional, IPM and organic (bulk products)'],
@@ -44,6 +50,7 @@ export default function CompanyFacts() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
       <PageHero compact crumbs={[{ label: 'Company facts', href: '/company-facts/' }]} eyebrow="At a glance" title="Company facts" lead={`The key facts about ${COMPANY.legalName} in one place: ${RANGE}, minimum order 1 MT per bulk product or one mixed 20 ft container, exported to ${COMPANY.countriesServed} countries.`} />
 
       <section className="section-sm">
@@ -69,6 +76,15 @@ export default function CompanyFacts() {
           <ul className={s.list}>
             {productCategories.map((c) => <li key={c.slug}><Link href={`/products/${c.slug}/`}>{c.name}</Link> · {c.productCount} products</li>)}
           </ul>
+
+          <h2 className={s.h2} id="profile">Company profile to copy</h2>
+          <p>For trade directories, marketplaces and press. Please use the text unchanged, so that our details stay the same everywhere.</p>
+          {COMPANY_PROFILES.map((p) => (
+            <div key={p.words} className={s.profile}>
+              <h3>{p.words} words</h3>
+              {p.text.map((t) => <p key={t.slice(0, 40)}>{t}</p>)}
+            </div>
+          ))}
 
           <h2 className={s.h2}>Export markets with their own page</h2>
           <ul className={s.list}>

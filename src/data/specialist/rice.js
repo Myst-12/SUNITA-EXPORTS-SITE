@@ -162,7 +162,7 @@ export const RICE_PAGES = [
     table: { title: 'Basmati rice varieties', groups: [{ title: 'Basmati', category: 'rice', subcategory: 'basmati-rice' }, { title: 'Sella and steam', slugs: ['golden-sella-rice', 'cream-sella-rice', 'white-sella-rice', 'steam-rice'] }] },
     featured: ['1121-basmati-rice', '1509-basmati-rice', '1718-basmati-rice', 'traditional-basmati-rice', 'golden-sella-rice', 'cream-sella-rice', 'tibar-basmati', 'dubar-basmati'],
     guides: ['how-to-import-basmati-rice-from-india', 'basmati-rice-quality-specs-length-broken-moisture', '1121-vs-1509-vs-1718-basmati-rice', 'parboiled-sella-raw-rice-difference'],
-    related: others('basmati-rice-exporter-in-india'),
+    related: [...others('basmati-rice-exporter-in-india'), 'top-basmati-rice-exporters-in-india'],
     faqs: [
       q('Which basmati is best for the Gulf?', '1121 golden sella is the most popular choice in Saudi Arabia, the UAE and the rest of the Gulf, because its long grains stay separate in biryani and kabsa.'),
       q('How long is basmati aged?', 'Usually 6 to 12 months or more after harvest. Aged rice cooks fluffier and elongates more; we state the ageing in the contract.'),
@@ -213,7 +213,7 @@ export const RICE_PAGES = [
     table: { title: '1121 and related basmati', groups: [{ title: '1121 and long-grain basmati', slugs: ['1121-basmati-rice', '1718-basmati-rice', '1509-basmati-rice', 'golden-sella-rice', 'cream-sella-rice', 'white-sella-rice', 'steam-rice'] }] },
     featured: ['1121-basmati-rice', 'golden-sella-rice', 'cream-sella-rice', '1718-basmati-rice'],
     guides: ['1121-vs-1509-vs-1718-basmati-rice', 'basmati-rice-quality-specs-length-broken-moisture', 'how-to-import-basmati-rice-from-india'],
-    related: others('1121-basmati-rice-exporter'),
+    related: [...others('1121-basmati-rice-exporter'), 'top-basmati-rice-exporters-in-india'],
     faqs: [
       q('What is the grain length of 1121 basmati?', 'About 8.35–8.40 mm on average before cooking, and roughly double after cooking.'),
       q('What is the difference between 1121 golden sella and creamy sella?', 'Both are parboiled. Golden sella is steamed longer and has a golden tint and very separate grains; creamy sella is whiter.'),

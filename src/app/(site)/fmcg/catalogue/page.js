@@ -5,13 +5,15 @@ import Icon from '@/components/Icon';
 import OrderBar from '@/components/OrderBar';
 import { FMCG_CATEGORIES, findFmcgItems } from '@/lib/shop/fmcg';
 import { whatsappLink } from '@/config/site';
+import { FMCG_SCOPE } from '@/data/products';
+import { speakableSchema } from '@/lib/schemas';
 import CatalogueSearch from './CatalogueSearch';
 import AddItem from './AddItem';
 import s from './catalogue.module.css';
 
 export const metadata = {
   title: brandTitle('Indian FMCG Product List by Carton'),
-  description: `Indian grocery, snack, spice, personal care, pooja and household products with carton packing and shelf life. Search by brand and order by the carton.`,
+  description: `Search by brand, order by the carton: ${FMCG_SCOPE}.`,
   alternates: { canonical: '/fmcg/catalogue/' },
 };
 
@@ -34,12 +36,13 @@ export default async function FmcgCatalogue({ searchParams }) {
 
   return (
     <section className={s.page}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/fmcg/catalogue/', name: 'FMCG product list', description: metadata.description, selectors: ['h1'] })) }} />
       <div className="container">
         <Breadcrumb inline items={[{ label: 'FMCG', href: '/fmcg/' }, { label: 'Product list', href: '/fmcg/catalogue/' }]} />
         <div className={s.head}>
           <div>
             <h1>FMCG product list</h1>
-            <p className={s.sub}>Indian groceries, snacks, spices, personal care, pooja and household products, packed by the carton. Add the cartons you need and send the order; our team confirms prices, availability and shipping dates.</p>
+            <p className={s.sub}>Indian groceries, snacks, spices, personal care, pooja and household products, packed by the carton: {FMCG_SCOPE}. Add the cartons you need and send the order; our team confirms prices, availability and shipping dates.</p>
           </div>
           <Link href="/account/" className="link-arrow">Your orders <Icon name="arrow-right" /></Link>
         </div>

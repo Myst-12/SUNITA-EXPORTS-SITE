@@ -204,3 +204,6 @@ export const CATEGORY_COUNTS = Object.fromEntries(productCategories.map((c) => [
 export const TOTAL_PRODUCTS = all.length;
 export const TOTAL_CATEGORIES = productCategories.length;
 export const RANGE = `${TOTAL_PRODUCTS} export products across ${TOTAL_CATEGORIES} categories`;
+// How branded FMCG fits into that range. The order list has its own line count, but a third of its lines carry no brand
+// name, so no page calls that number "branded SKUs" or shows it beside the company total.
+export const FMCG_SCOPE = `branded FMCG lines available for consolidation, within the FMCG category of our ${TOTAL_PRODUCTS}-product export range`;

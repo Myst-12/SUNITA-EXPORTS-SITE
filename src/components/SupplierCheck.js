@@ -13,7 +13,7 @@ export default function SupplierCheck({ what, product }) {
     load.twenty && load.twenty !== ON_REQUEST && ['Container load', 'How much of this product fits in a container?', `${product.shortName}: ${load.twenty} in 20 ft${load.forty !== ON_REQUEST ? `, ${load.forty} in 40 ft` : ''}`],
     ['Quality check', 'Who tests the lot, and will I see the report?', 'Certificate of analysis with every lot; third-party lab reports arranged for your market’s limits'],
     ['Documents', 'Which papers come with the shipment?', 'Commercial invoice, packing list, bill of lading and certificate of origin; phytosanitary and fumigation certificates where needed'],
-    ['Response time', 'How soon will I have a written quote?', 'Within 24 hours of a complete enquiry, FOB Mumbai; CFR or CIF on request'],
+    ['Price and quote', 'What is the price based on, and how soon will I have it in writing?', 'A dated FOB Nhava Sheva (Mumbai) quote for your grade, packing and quantity within 24 hours, subject to final confirmation; CFR or CIF on request'],
   ].filter(Boolean);
   return (
     <section className="section-sm" aria-labelledby="supplier-check-title">
