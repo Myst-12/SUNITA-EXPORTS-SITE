@@ -33,6 +33,15 @@ export const SPICE_PAGES = [
         ],
       },
       {
+        title: 'Spices manufacturer, supplier and wholesale exporter in Mumbai',
+        paras: [
+          'Our office is in Kandivali West, Mumbai, Maharashtra, and shipments leave from Nhava Sheva port. We process seed spices at our own factories in Unjha, dried red chillies at Guntur and turmeric at Nizamabad, and buy the other spices from their growing belts.',
+          'Whole spices are machine or Sortex cleaned and sold by grade. Ground spices are milled to the mesh you ask for. Blended masalas follow a standard recipe or your own formula. Organic spices come from a certified supplier, so ask for the organic certificate with your quote.',
+          'Wholesale buyers can order 1 MT of one spice, or load spices and herbs together in one mixed 20 ft container.',
+        ],
+        link: { href: '/herbs-exporter-in-india/', text: 'Herbs and botanicals we export with spices' },
+      },
+      {
         title: 'How buying works: grades, packing, minimums and terms',
         paras: [
           'Importers, wholesalers and food manufacturers who buy spices from India in bulk usually ask three things first: which grade, how it is packed and what the minimum is. Here is how wholesale spice orders work with us.',
@@ -75,7 +84,8 @@ export const SPICE_PAGES = [
       q('How many tonnes of spices can you supply in a month?', 'Over 200 metric tons a month across our spice range, including red chilli, turmeric, coriander, cumin, fennel, fenugreek, black cumin, nutmeg, green and black cardamom, dry ginger and tamarind. Availability of a single spice depends on the season.'),
       q('Who do you supply spices to?', 'Importers and distributors, supermarkets and retailers, food manufacturers, and repackers and private label brands. Bulk goes in 25 or 50 kg bags; retail goes in pouches or jars.'),
       q('What checks can a spice order include?', 'Machine and Sortex cleaning for whole seeds, steam sterilisation on request, and a third-party lab report for the lot. Organic lots are sourced from a certified supplier.'),
-      q('Are you a spices exporter in Mumbai?', 'Yes. Sunita Agri Exports is a Mumbai-based spices exporter and manufacturer. We ship from Nhava Sheva (JNPT) to importers and distributors, including in the UAE, UK and USA.'),
+      q('Are you a spices exporter in Mumbai?', 'Yes. Sunita Agri Exports is a spices exporter and manufacturer in Kandivali West, Mumbai, Maharashtra. We ship from Nhava Sheva (JNPT) to importers and distributors, including in the UAE, UK and USA.'),
+      q('Do you supply organic spices from India?', 'Yes, from a certified supplier, where certified lots of the spice are available. Tell us the spice, the quantity and the organic standard your market needs, and we send the certificate with the quote.'),
       q('Which Indian spices do you export?', `Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, ajwain, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, nutmeg, star anise, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among ${CATEGORY_COUNTS['indian-spices']} spice products. Each has its own page with grades and a specification sheet.`),
       q('Can you supply spices under my brand?', 'Yes. We pack spices in retail pouches, jars and bulk bags under your private label, with your design and your country’s labelling rules. Pouches run from 50 g to 5 kg.'),
       q('Are you registered with the Spices Board of India?', 'Yes. We are a Spices Board registered exporter and also hold FSSAI, APEDA, ISO 22000, ISO 9001 and Kosher certificates and One Star Export House status. The certificates can be downloaded on our certifications page.'),

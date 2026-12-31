@@ -52,7 +52,9 @@ const guide = ({ slug, category, crumb, metaTitle, description, h1, lead, keywor
 });
 
 // Named from the same table the page shows, without the legal endings, so the opening line and the table always agree.
-const SHORTLIST = exportersFor('spices').filter((e) => !e.us).map((e) => e.name.replace(/ \(.*\)| (Pvt\. Ltd\.|Ltd|LLP)$/g, '')).join(', ');
+const OTHERS = exportersFor('spices').filter((e) => !e.us).map((e) => ({ ...e, name: e.name.replace(/ \(.*\)| (Pvt\. Ltd\.|Ltd|LLP)$/g, '') }));
+const SHORTLIST = OTHERS.map((e) => e.name).join(', ');
+const IN_MUMBAI = OTHERS.filter((e) => e.based.startsWith('Mumbai')).map((e) => e.name).join(', ');
 
 export const GUIDE_PAGES = [
   guide({
@@ -68,6 +70,7 @@ export const GUIDE_PAGES = [
     own: ['/indian-spices-exporter/', 'Our Indian spices export page: grades, specifications and container loads'],
     slugs: ['cumin-seeds', 'turmeric-powder', 'black-pepper', 'coriander-seeds', 'green-cardamom', 'teja-chilli'],
     faqs: [q('Who is the best spices exporter in India?', 'It depends on your product, market and quantity. Compare verified registrations, written specifications, samples, lab reports and quotes on the same terms.'),
+      q('Which spice exporters are based in Mumbai, Maharashtra?', `In the comparison table on this page: ${IN_MUMBAI} and Sunita Agri Exports, whose office is in Kandivali West. There are others, and we do not rank them. Ask each one for its Spices Board registration, a written specification and a sample.`),
       q('When is Sunita Agri Exports a good fit for a spice buyer?', 'When you want 1 MT or more of a spice, or several products in one mixed 20 ft container, with a sample and a written specification first and one set of export documents from Mumbai. We are not the right supplier for orders below 1 MT outside a mixed container, or for open-account credit.'),
       q('Which certificates should an Indian spices exporter hold?', 'Registration with the Spices Board as an exporter of spices and an FSSAI food licence are the starting point. ISO 22000, Kosher, Halal or organic certificates matter when your market or customer asks for them. We hold Spices Board, APEDA and FSSAI registrations, ISO 22000, ISO 9001 and Kosher, and each certificate can be downloaded from our certifications page.'),
       q('How do I verify a spices exporter in India?', 'Ask for the Importer Exporter Code and the Spices Board registration number and check both with the issuing body. Then ask for a sample from the grade you will be shipped, a certificate of analysis for a recent lot and a written quote with a validity date.')],

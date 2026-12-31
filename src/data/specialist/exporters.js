@@ -10,7 +10,7 @@
 //    so no row is ever presented as checked earlier or later than it actually was.
 // To refresh: re-read each `source`, update the cells that changed, and move VERIFIED on.
 
-import { TOTAL_PRODUCTS } from '@/data/products';
+import { RANGE } from '@/data/products';
 
 export const VERIFIED = '25 December 2026';
 export const NP = 'Not published';
@@ -254,10 +254,10 @@ export const EXPORTERS = [
     us: true,
     tags: ['spices', 'herbs', 'cumin', 'turmeric', 'chilli', 'sesame', 'rice', 'pulses', 'masala', 'grocery', 'fmcg', 'food'],
     based: 'Mumbai, Maharashtra; units at Unjha, Guntur and Nizamabad',
-    range: `${TOTAL_PRODUCTS} export products: spices, herbs and botanicals, rice, pulses, flours, oilseeds, dehydrated vegetables and jaggery, plus branded FMCG groceries as a consolidator, not an authorised distributor`,
-    credentials: 'Govt. recognised Star Export House; Spices Board, APEDA and FSSAI registered; ISO 22000, ISO 9001; Kosher',
+    range: `${RANGE}: spices, herbs and botanicals, rice, pulses, flours, oilseeds, dehydrated vegetables and jaggery, plus branded FMCG groceries as a consolidator, not an authorised distributor`,
+    credentials: 'Govt. recognised Star Export House; Spices Board, APEDA and FSSAI registered; ISO 22000, ISO 9001; Kosher; exporting since 2010',
     markets: '40+ countries',
-    mixed: 'Yes — one mixed 20 ft container',
+    mixed: 'Yes — one mixed 20 ft or 40 ft container, with one invoice, one packing list and one bill of lading',
     moq: '1 MT per product',
     source: '/company-facts/',
   },
