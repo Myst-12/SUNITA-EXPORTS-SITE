@@ -1,5 +1,6 @@
 import Icon from '@/components/Icon';
 import InquiryForm from '@/components/InquiryForm';
+import ContactBar from './ContactBar';
 import x from './EnquirySection.module.css';
 
 // Server-rendered quote form for the commercial pages that are not built on SpecialistLanding
@@ -22,6 +23,7 @@ export default function EnquirySection({ product, title }) {
           <InquiryForm product={product} />
         </div>
       </div>
+      <ContactBar product={product} />
     </section>
   );
 }

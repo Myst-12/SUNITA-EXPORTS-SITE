@@ -1,0 +1,12 @@
+.bar { display: none; }
+@media (max-width: 640px) {
+  .bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+    display: grid; grid-template-columns: 1fr 50px 1fr; gap: 8px;
+    padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--line);
+    backdrop-filter: blur(10px);
+  }
+  .bar > a { padding-inline: 6px; }
+}
+@media print { .bar { display: none; } }

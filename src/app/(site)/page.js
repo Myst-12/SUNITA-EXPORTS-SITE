@@ -73,7 +73,7 @@ export default function HomePage() {
           <ScrollReveal className={styles.catHead}>
             <h2 className={styles.title}>{cat.title}</h2>
             <p className={styles.text}>{cat.text(productCategories.length, getAllProducts().length)}</p>
-            <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>. Still comparing suppliers? Read how to choose the <Link href="/best-indian-spices-exporter/">best Indian spices exporter</Link> for your market.</p>
+            <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>. Still comparing suppliers? Read how to choose the <Link href="/best-indian-spices-exporter/">best Indian spices exporter</Link> for your market, or compare the <Link href="/top-spices-exporters-in-india/">top spices exporters in India</Link>.</p>
             <Link href="/products/" className="link-arrow">{cat.link} <Icon name="arrow-right" /></Link>
           </ScrollReveal>
           {categories.map((c, i) => c.service ? (

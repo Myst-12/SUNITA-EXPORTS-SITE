@@ -1,6 +1,7 @@
 import SeoLanding from '@/components/SeoLanding';
 import ContainerPlanner from '@/components/ContainerPlanner';
 import ContainerLoadTable from '@/components/ContainerLoadTable';
+import SupplierCheck from '@/components/SupplierCheck';
 import { COMPANY } from '@/config/site';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
@@ -70,6 +71,7 @@ export default function Page() {
         </div>
       </section>
       <ContainerLoadTable />
+      <SupplierCheck what="Indian groceries" />
     </SeoLanding>
   );
 }

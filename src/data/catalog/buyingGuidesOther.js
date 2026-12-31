@@ -472,7 +472,7 @@ export const OTHER_GUIDES = {
       ['Dry copra', 'Whole dried kernel; at least 65% oil.', 'Oil mills and home cooking.', 'dry-copra'],
       ['Coconut jaggery', 'Sweetener from the flower sap.', 'Natural sweetener ranges.', 'coconut-jaggery'],
     ],
-    null,
+    [['Harvest', 'All year, so supply is steady in every month.']],
     ['High fat or low fat.', 'Fine or medium cut.', 'Whiteness and free fatty acid.', 'Salmonella and other microbiology tests.'],
   ),
   'dry-copra': g(
@@ -481,7 +481,7 @@ export const OTHER_GUIDES = {
       ['Desiccated coconut', 'Shredded and ready to use.', 'Bakeries.', 'desiccated-coconut'],
       ['Black sesame', 'Another oil-rich sweet ingredient.', 'Chikki and laddoo.', 'black-sesame'],
     ],
-    null,
+    [['Harvest', 'All year, so supply is steady in every month.']],
     ['Edible or milling grade.', 'Moisture: wet copra turns mouldy.', 'Colour and oil content.'],
   ),
   cocopeat: g(
@@ -531,7 +531,7 @@ export const OTHER_GUIDES = {
       ['Indian Robusta', 'Body and crema.', 'Espresso blends.', 'indian-robusta-coffee'],
       ['Monsooned Malabar', 'Monsooned on the coast; mellow and heavy-bodied.', 'Espresso blends and speciality.', 'monsooned-malabar-coffee'],
     ],
-    null,
+    [['Harvest', 'November–March.']],
     ['The world coffee price on the day.', 'Arabica or Robusta, washed or natural.', 'Screen size and defects.', 'Cup score of the sample.'],
   ),
   'indian-arabica-coffee': g(
@@ -540,7 +540,7 @@ export const OTHER_GUIDES = {
       ['Indian Robusta', 'Heavier body.', 'Espresso crema.', 'indian-robusta-coffee'],
       ['Green coffee, all types', 'Both species and all grades.', 'Buyers comparing lots.', 'green-coffee-beans'],
     ],
-    null,
+    [['Harvest', 'November–March.']],
     ['Plantation, Cherry or Monsooned.', 'Grade: AA, A, AB or PB.', 'Cup result and defects.'],
   ),
   'indian-robusta-coffee': g(
@@ -549,7 +549,7 @@ export const OTHER_GUIDES = {
       ['Indian Arabica', 'Milder and brighter.', 'Filter coffee.', 'indian-arabica-coffee'],
       ['Ground coffee', 'Roasted and ground.', 'Retail packs.', 'ground-coffee'],
     ],
-    null,
+    [['Harvest', 'November–March.']],
     ['Washed Parchment or natural Cherry.', 'Screen size.', 'Defects and moisture.'],
   ),
   'roasted-coffee-beans': g(
@@ -616,7 +616,7 @@ export const OTHER_GUIDES = {
       ['Jaggery powder', 'Free-flowing.', 'Baking and factories.', 'jaggery-powder'],
       ['Jaggery cubes', '5–20 g pieces.', 'Tea and retail.', 'jaggery-cubes'],
     ],
-    null,
+    [['Crushing season', 'November–March; lots made in these months travel best.']],
     ['Colour, from golden to dark.', 'Moisture: soft blocks sweat in transit.', 'Chemical-free process.', 'Block size and wrapping.'],
   ),
   'jaggery-powder': g(
@@ -626,7 +626,7 @@ export const OTHER_GUIDES = {
       ['Coconut jaggery', 'From coconut flower sap.', 'Coconut sugar ranges.', 'coconut-jaggery'],
       ['Organic jaggery', 'Certified cane and unit.', 'Organic labels.', 'organic-jaggery'],
     ],
-    null,
+    [['Crushing season', 'November–March; lots made in these months travel best.']],
     ['Moisture and flow: damp powder cakes.', 'Colour.', 'Granule size.', 'Lined or barrier bags.'],
   ),
   'jaggery-cubes': g(
@@ -635,7 +635,7 @@ export const OTHER_GUIDES = {
       ['Flavoured jaggery', 'With ginger, cardamom or tulsi.', 'Tea shops.', 'flavoured-jaggery'],
       ['Jaggery powder', 'Spoons easily.', 'Baking.', 'jaggery-powder'],
     ],
-    null,
+    [['Crushing season', 'November–March; lots made in these months travel best.']],
     ['Piece weight.', 'Loose or individually wrapped.', 'Retail box printing.'],
   ),
   'liquid-jaggery': g(
@@ -644,7 +644,7 @@ export const OTHER_GUIDES = {
       ['Jaggery blocks', 'Solid form.', 'Longer storage.', 'jaggery-blocks'],
       ['Date palm jaggery', 'Also sold liquid.', 'Bengali sweets.', 'date-palm-jaggery'],
     ],
-    null,
+    [['Crushing season', 'November–March; lots made in these months travel best.']],
     ['Brix (thickness).', 'Food-grade drum, can or bottle.', 'Leak-proof loading.'],
   ),
   'organic-jaggery': g(
@@ -653,7 +653,7 @@ export const OTHER_GUIDES = {
       ['Jaggery powder', 'Conventional, same forms.', 'Lower-cost ranges.', 'jaggery-powder'],
       ['Coconut jaggery', 'From coconut sap.', 'Natural sweetener ranges.', 'coconut-jaggery'],
     ],
-    null,
+    [['Crushing season', 'November–March; lots made in these months travel best.']],
     ['The organic certificate your country accepts.', 'Block, cube or powder.', 'Residue test.'],
   ),
   'palm-jaggery': g(

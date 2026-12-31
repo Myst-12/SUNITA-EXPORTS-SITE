@@ -18,6 +18,9 @@ export default function ProductExplorer({ preview, total, categories }) {
   };
   const active = cat !== 'all' || query.trim() !== '';
   useEffect(() => { if (active) load(); }, [active]);
+  // /products/?q=cumin opens the search with that word (the address the WebSite search markup gives out).
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only value, read once after mount
+  useEffect(() => { const q = new URLSearchParams(window.location.search).get('q'); if (q) setQuery(q); }, []);
   const products = full || preview;
 
   const filtered = useMemo(() => {

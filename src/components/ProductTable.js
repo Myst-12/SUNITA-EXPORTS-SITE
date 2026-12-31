@@ -1,5 +1,7 @@
 import Link from '@/components/Link';
 import { getAllProducts, productUrl, shortName } from '@/data/products';
+import { guideFor } from '@/data/catalog/buyingGuides';
+import { containerLoadText, ON_REQUEST } from '@/lib/productDetails';
 import styles from './ProductTable.module.css';
 
 // A buyer's reference table on the "exporter in India" pages. Every value comes from the product catalogue, so it
@@ -24,6 +26,17 @@ function gradeFromSpecs(p, n = 2) {
   // The grade-defining parameters first; after those, any other real value beats a placeholder that says nothing.
   const keys = [...GRADE_KEYS.filter(usable), ...Object.keys(specs).filter((k) => usable(k) && !GRADE_KEYS.includes(k))];
   return keys.slice(0, n).map((k) => `${k} ${specs[k]}`).join(' · ');
+}
+
+// When the crop comes in, from the product's own buying guide (sourced there). A row counts only when it names a
+// month or season and is about harvest, not sowing; a product without one shows its origin alone.
+const HARVEST = /harvest|arrivals|crop$|^season$|tapping|crushing season|collection|pod season/i;
+const MONTH = /January|February|March|April|May\b|June|July|August|September|October|November|December|all year|winter|autumn|spring/i;
+function harvest(p) {
+  const row = (guideFor(p.slug)?.season || [])
+    .map(([label, text]) => [label, text.split(/[.;](?:\s|$)/)[0]])
+    .find(([label, text]) => HARVEST.test(label) && MONTH.test(text) && !(/^sown/i.test(text) && !/harvest|ready/i.test(text)));
+  return row && `${/^harvest( and arrivals)?$/i.test(row[0]) ? 'Harvest' : row[0]}: ${row[1]}`;
 }
 
 function pick(all, g) {
@@ -59,20 +72,28 @@ export default function ProductTable({ id = 'specifications', eyebrow = 'Specifi
                       <th scope="col">Product</th>
                       <th scope="col">Forms</th>
                       <th scope="col">Grades</th>
+                      <th scope="col">Origin and harvest</th>
                       <th scope="col">Packing</th>
+                      <th scope="col">Container load</th>
                       <th scope="col">Shelf life</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {rows.map((p) => (
+                    {rows.map((p) => {
+                      const load = containerLoadText(p);
+                      const crop = harvest(p);
+                      return (
                       <tr key={p.slug}>
                         <th scope="row"><Link href={productUrl(p)}>{shortName(p.name)}</Link>{p.hsCode && <small>HS {p.hsCode}</small>}</th>
                         <td>{list(p.forms, 3) || 'On request'}</td>
                         <td>{list(p.grades, 4) || gradeFromSpecs(p) || 'Confirmed at quotation'}</td>
+                        <td>{p.origin || 'Confirmed per lot'}{crop && <small>{crop}</small>}</td>
                         <td>{list(p.packaging, 2) || 'On request'}</td>
+                        <td>{load.twenty === ON_REQUEST ? 'On request' : <>20 ft: {load.twenty}{load.forty !== ON_REQUEST && <small>40 ft: {load.forty}</small>}</>}</td>
                         <td>{p.shelfLife || 'On request'}</td>
                       </tr>
-                    ))}
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
