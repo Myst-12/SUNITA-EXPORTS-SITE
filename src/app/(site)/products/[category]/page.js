@@ -9,6 +9,7 @@ import { FMCG_FAMILY_LINKS } from '@/data/fmcg/familyLinks';
 import { FMCG_TOTAL } from '@/lib/shop/fmcg';
 import Breadcrumb from '@/components/Breadcrumb';
 import Icon from '@/components/Icon';
+import KeyFacts from '@/components/KeyFacts';
 import { COMPANY, SITE_URL, whatsappLink } from '@/config/site';
 import { faqSchema } from '@/lib/schemas';
 import { categorySummaries } from '@/data/catalog/categorySummaries';
@@ -57,7 +58,7 @@ export default async function CategoryPage({ params }) {
     },
     {
       question: `How can I get a price list for ${lower}?`,
-      answer: 'Prices change with crop and market conditions, so we quote fresh for every enquiry. Send your product list, grades, quantities and destination port and we reply with FOB / CFR / CIF prices within 24 hours.',
+      answer: 'Prices change with crop and market conditions, so we quote fresh for every enquiry. Send your product list, grades, quantities and destination port and we reply with FOB prices within 24 hours, and CFR or CIF on request.',
     },
     {
       question: `Can I combine ${lower} with other products in one container?`,
@@ -100,6 +101,7 @@ export default async function CategoryPage({ params }) {
                 <Link rel="nofollow" href={`/contact/?product=${encodeURIComponent(name)}`} className="btn btn-primary">Request a quote <Icon name="arrow-right" /></Link>
                 <a href={whatsappLink(`Hello, please share your ${lower} price list.`)} target="_blank" rel="noopener noreferrer" className="btn btn-outline"><Icon name="whatsapp" /> WhatsApp</a>
               </div>
+              <KeyFacts path={`/products/${cat.slug}/`} />
             </div>
             <div className={styles.catHeroImg}>
               <Image src={cat.image} alt={`${name} exporter in India`} fill priority sizes="(max-width: 900px) 100vw, 45vw" />

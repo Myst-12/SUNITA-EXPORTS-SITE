@@ -6,7 +6,7 @@ import { CATEGORY_COUNTS } from '@/data/products';
 export const PAGE_FAQS = {
   'for-importers': [
     { question: 'What is your minimum order for importers?', answer: '1 MT per bulk product, or one 20 ft mixed container for packaged goods and smaller lines. Many first orders are a mixed container so you can test several products at once.' },
-    { question: 'Which price terms do you quote?', answer: 'FOB Nhava Sheva, CFR or CIF to your port. Quotes are in US dollars and are sent in writing within 24 hours of a complete enquiry.' },
+    { question: 'Which price terms do you quote?', answer: 'FOB Nhava Sheva (Mumbai), in US dollars, sent in writing within 24 hours of a complete enquiry. CFR or CIF to your port is available on request, subject to final confirmation.' },
     { question: 'Can I get samples before ordering?', answer: 'Yes. Use the sample request on any product page or the quote page. We courier samples of the grade you would receive, with the specification sheet.' },
     { question: 'Which documents come with the shipment?', answer: 'Commercial invoice, packing list, bill of lading, certificate of origin, and phytosanitary, fumigation and analysis certificates where the product or market needs them.' },
     { question: 'Do you work with distributors who supply supermarkets?', answer: 'Yes. Retail packs can carry your brand or ours, with labels in the languages your market requires, and can ship with bulk lines in the same container.' },
@@ -16,7 +16,7 @@ export const PAGE_FAQS = {
     { question: 'Do you offer steam-sterilised spices?', answer: 'Yes, for products and markets with strict microbiological limits. Ask for steam-sterilised material in your enquiry.' },
     { question: 'Which bulk packing do you use?', answer: 'Usually 25 kg or 50 kg PP or paper bags with food-grade liners, or jumbo bags for some products. Other sizes on request.' },
     { question: 'Can you share lab reports?', answer: 'Certificates of analysis are provided per lot, and third-party lab reports can be arranged before shipment.' },
-    { question: 'Do you offer annual or contract supply?', answer: 'Yes. For regular buyers we can plan shipments across the season. Prices depend on the crop, so contracts are discussed case by case.' },
+    { question: 'Do you offer annual or contract supply?', answer: 'Yes. For regular buyers we can plan shipments across the season. Prices follow the crop, so each shipment is priced in writing before you confirm it.' },
   ],
   'mixed-container': [
     { question: 'Can you export a mix container of assorted products?', answer: 'Yes. A mix container (also called an assorted or consolidated container) carries groceries, spices, rice, pulses, snacks, pickles, pooja items, personal care and household goods together, with one invoice, packing list and bill of lading.' },
@@ -33,7 +33,7 @@ export const PAGE_FAQS = {
     { question: 'Can I mix many products in one container?', answer: 'Yes. Mixed containers are our speciality — packaged FMCG cartons, bulk spices, rice and pulses all in one 20 ft or 40 ft load, with one invoice and one set of documents.' },
     { question: 'Do you export Indian grocery brands?', answer: 'Yes, we source genuine branded products from established Indian manufacturers, including Haldiram and Dabur, subject to brand and export availability. We can also pack staples under your own label.' },
     { question: 'Which countries do you supply?', answer: `${COMPANY.countriesServed} countries, mainly the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain, plus the USA, UK, Canada, Australia, Europe and Asia.` },
-    { question: 'How do I get a price?', answer: 'Send your product list, quantities and destination port through the quote form or WhatsApp. We reply with FOB and CFR / CIF prices within 24 hours.' },
+    { question: 'How do I get a price?', answer: 'Send your product list, quantities and destination port through the quote form or WhatsApp. We reply with FOB prices within 24 hours, and with CFR or CIF on request.' },
   ],
   'contact': [
     { question: 'How quickly will I get a quote?', answer: 'Usually within 24 hours on working days (Mon–Sat, IST). Complex mixed-container lists may take a little longer while we confirm availability.' },
@@ -65,7 +65,7 @@ export const PAGE_FAQS = {
   'indian-spices-exporter': [
     { question: 'Which Indian spices do you export?', answer: `Turmeric, red chilli, Kashmiri chilli, cumin, coriander, fennel, fenugreek, mustard, green and black cardamom, black pepper, cloves, cinnamon, bay leaf, ginger, ajwain, white pepper, asafoetida (hing), kasuri methi, amchur and blended masalas, among ${CATEGORY_COUNTS['indian-spices']} spice products. Each one has its own page with origin, grades and a specification sheet.` },
     { question: 'What is your minimum order for spices?', answer: '1 MT per bulk spice, or one 20 ft mixed container if you want several spices, rice, pulses or groceries in smaller quantities. Within a mixed container, packaged lines start from a few dozen cartons per SKU, depending on the product.' },
-    { question: 'Which price terms do you quote for spices?', answer: 'FOB Nhava Sheva (Mumbai), CFR or CIF to your port. Quotes are in US dollars and are sent in writing within 24 hours of a complete enquiry.' },
+    { question: 'Which price terms do you quote for spices?', answer: 'FOB Nhava Sheva (Mumbai), in US dollars, sent in writing within 24 hours of a complete enquiry. CFR or CIF to your port is available on request, subject to final confirmation.' },
     { question: 'Can you supply spices under my brand?', answer: 'Yes. We pack spices in retail pouches, jars and bulk bags under your private label, with your design and your country’s labelling rules. Pouches run from 50 g to 5 kg.' },
     { question: 'Do you offer steam-sterilised spices?', answer: 'Yes, on every spice. Steam sterilisation lowers microbial counts without chemicals and is usually requested for the USA, EU, UK, Australia and New Zealand, and for seasonings and ready-to-eat foods.' },
     { question: 'Do you share lab reports and certificates of analysis?', answer: 'Yes. A specification sheet is on every product page. Before shipment we share a certificate of analysis for the lot, and third-party reports for moisture, colour, curcumin or volatile oil, pesticide residues, aflatoxin, heavy metals and microbiology when your market asks for them.' },

@@ -2823,7 +2823,7 @@ export const products = [
     "forms": [
       "Stigmas (threads)"
     ],
-    "description": "Kashmir saffron threads graded by colour strength — supplied in small consumer packs or bulk to specification.",
+    "description": "Kashmir saffron threads graded by colour strength — supplied in small consumer packs or in bulk.",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -3167,7 +3167,7 @@ export const products = [
     "forms": [
       "Powder extracts"
     ],
-    "description": "Standardised and ratio extracts of Indian herbs, sourced to buyer specification with a certificate of analysis.",
+    "description": "Standardised and ratio extracts of Indian herbs, each with a certificate of analysis that names the marker.",
     "packaging": [
       "20–25 kg PP or jute bags",
       "Pressed bales (leaves and herbs)",
@@ -3819,7 +3819,7 @@ export const products = [
     "forms": [
       "Split, skinless"
     ],
-    "description": "Skinless urad mogar for batters, papad and food manufacturers, graded to buyer specification.",
+    "description": "Skinless urad mogar for batters, papad and food manufacturers, machine-cleaned and graded.",
     "packaging": [
       "25 kg / 50 kg PP bags",
       "Jute bags on request",
@@ -4303,7 +4303,7 @@ export const products = [
       "Steam",
       "Sella"
     ],
-    "description": "Other basmati varieties sourced to buyer specification — tell us the variety, grain length and processing you need.",
+    "description": "Other basmati varieties sourced on request — tell us the variety, grain length and processing you need.",
     "packaging": [
       "5 / 10 / 20 / 25 kg BOPP or non-woven bags",
       "50 kg PP bags",
@@ -5569,7 +5569,7 @@ export const products = [
       "Meal",
       "Cake"
     ],
-    "description": "Other oilseed meals and de-oiled cakes sourced to buyer specification for feed manufacturers — for animal feed use only.",
+    "description": "Other oilseed meals and de-oiled cakes for feed manufacturers — for animal feed use only.",
     "packaging": [
       "50 kg PP bags",
       "Loose bulk in container on request"
@@ -6477,7 +6477,7 @@ export const products = [
     "forms": [
       "Whole"
     ],
-    "description": "Other raisin types, sizes and grades sourced to buyer specification — share the colour, size and moisture you need.",
+    "description": "Other raisin types, sizes and grades sourced on request — share the colour, size and moisture you need.",
     "packaging": [
       "10 kg / 15 kg cartons with inner liner",
       "Retail and private-label packs 250 g – 1 kg"

@@ -136,7 +136,7 @@ export const FEED_EXTRAS = {
     ],
     faqs: [
       q('Do birds prefer red or white millet?', 'Most cage birds take white proso first, so red millet is usually a supporting part of a mix rather than its base. Wild-bird mixes use it more freely.'),
-      q('What purity and dust limits apply?', 'Purity 99% minimum, dust under 0.5%, tightened to your specification.'),
+      q('What purity and dust limits apply?', 'Purity 99% minimum, dust under 0.5%; tighter limits on request.'),
       q('Can it be shipped on the ear?', 'Spray or ear millet is a separate item sold by the bunch; this page is the loose, cleaned seed.'),
       q('What moisture do you ship at?', 'Not more than 12%.'),
     ],

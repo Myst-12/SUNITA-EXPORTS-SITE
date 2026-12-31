@@ -22,7 +22,7 @@ export function GET() {
     },
     {
       type: 'answer', title: 'Prices and quotes', url: '/contact/',
-      text: 'Prices depend on grade, quantity, packing and destination, so we quote each order. Send your product list, quantities and destination port through the quote form or WhatsApp, and we reply with FOB and CFR / CIF prices within 24 hours.',
+      text: 'Prices depend on grade, quantity, packing and destination, so we quote each order. Send your product list, quantities and destination port through the quote form or WhatsApp, and we reply with FOB prices within 24 hours, and CFR or CIF on request.',
       keywords: 'price prices cost rate rates quotation quote pricing how much cheap per kg per ton offer',
     },
     {

@@ -532,7 +532,7 @@ export const addedProducts = [
     'Gokhru fruit extract standardised to 40%, 60% or 90% saponins, with protodioscin grades tested by HPLC and quoted separately.', { hsCode: '1302.19', packaging: POWDER, metaTitle: 'Tribulus Extract Manufacturer & Exporter in India' }),
   herb('botanical-extracts', 'amla-extract', 'Amla Extract', 'Phyllanthus emblica', ['30% tannins', '40% tannins', '60% tannins', '10 : 1 ratio'],
     'Amla fruit extract standardised to 30–60% tannins, or as a 4 : 1 or 10 : 1 ratio extract, from seedless Indian gooseberry.', { hsCode: '1302.19', packaging: POWDER, metaTitle: 'Amla Extract Manufacturer & Exporter in India' }),
-  herb('botanical-extracts', 'black-pepper-extract', 'Black Pepper Extract (Piperine)', 'Piper nigrum', ['Piperine 95%', 'Oleoresin, to specification'],
+  herb('botanical-extracts', 'black-pepper-extract', 'Black Pepper Extract (Piperine)', 'Piper nigrum', ['Piperine 95%', 'Oleoresin'],
     'Black pepper extract standardised to 95% piperine by HPLC for supplement blends, with oleoresin grades quoted separately.', { hsCode: '1302.19', packaging: POWDER, metaTitle: 'Black Pepper Extract Manufacturer & Exporter in India' }),
   herb('henna-natural-dyes', 'indigo-leaves', 'Indigo Leaves (Whole)', 'Indigofera tinctoria', ['Whole dried leaf', 'Cut leaf', 'Compressed bales'],
     'Whole shade-dried indigo leaf from South India for millers, natural dyers and extract makers, which holds its strength far longer than powder.', { hsCode: '1404.90', metaTitle: 'Indigo Leaves Manufacturer & Exporter in India' }),

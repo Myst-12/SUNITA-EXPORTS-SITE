@@ -40,7 +40,7 @@
   .heroActions { gap: 10px; }
   .heroScrim { background: linear-gradient(180deg, rgba(4, 22, 13, 0.5) 0%, rgba(4, 22, 13, 0) 20%), linear-gradient(0deg, rgba(4, 22, 13, 0.9) 0%, rgba(4, 22, 13, 0.7) 50%, rgba(4, 22, 13, 0) 80%); }
 }
-@keyframes heroUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes heroUp { from { transform: translateY(18px); } to { transform: none; } }
 @keyframes heroSettle { from { transform: scale(1.06); } to { transform: none; } }
 
 /* How we operate */
@@ -129,6 +129,7 @@
 .expoItem { flex: none; width: min(70vw, 280px); margin: 0; scroll-snap-align: start; }
 .expoImg { position: relative; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: #e7ebe5; }
 .expoImg img { object-fit: cover; }
+.expoItem figure { margin: 0; }
 .expoItem figcaption { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
 
 /* Certificates proof strip (after the directors' message) */

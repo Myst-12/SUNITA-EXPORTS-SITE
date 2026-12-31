@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -14,16 +15,16 @@ import { speakableSchema, itemListSchema } from '@/lib/schemas';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Mixed Container Export from India',
+  title: brandTitle('Mixed Container Export from India'),
   description:
-    'Mix container export from India: assorted groceries, spices, rice and FMCG consolidated in one 20 ft or 40 ft load, shipped FOB or CIF from Mumbai.',
+    'Mix container export from India: assorted groceries, spices, rice and FMCG consolidated in one 20 ft or 40 ft load, shipped from Mumbai.',
   keywords: ['mixed container exports India', 'mixed container exporter India', 'consolidated container India', 'mix container export', 'assorted products export', 'grocery export from India', 'mixed container spices rice FMCG', 'LCL and FCL Indian groceries'],
   alternates: { canonical: '/mixed-container/' },
 };
 
 const STEPS = [
   { title: 'Send your list', text: 'Products, grades, pack sizes and approximate quantities — a spreadsheet, a photo or a WhatsApp message all work.' },
-  { title: 'Get a load plan & quote', text: 'We check availability, suggest a 20 ft or 40 ft plan by weight and volume, and send FOB / CFR / CIF prices.' },
+  { title: 'Get a load plan & quote', text: 'We check availability, suggest a 20 ft or 40 ft plan by weight and volume, and send FOB prices, with CFR or CIF on request.' },
   { title: 'We source & pack', text: 'Bulk items are cleaned and packed; branded goods are procured with dates checked; everything is labelled.' },
   { title: 'Stuffing & documents', text: 'Loaded and sealed at Mumbai with photos, packing list, invoice, certificate of origin and phytosanitary papers.' },
   { title: 'Ships to your port', text: 'Sailing from Nhava Sheva (JNPT) with tracking until arrival. One supplier, one bill of lading.' },

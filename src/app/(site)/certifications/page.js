@@ -121,7 +121,7 @@ export default function QualityPage() {
           <ScrollReveal delay={100}>
             <span className="eyebrow">Shipping &amp; logistics</span>
             <h2>Containers that clear customs smoothly</h2>
-            <p className="lead">Full container loads (FCL), mixed consolidated containers and selected LCL shipments, quoted FOB, CFR or CIF.</p>
+            <p className="lead">Full container loads (FCL), mixed consolidated containers and selected LCL shipments, quoted FOB Mumbai, with CFR or CIF on request.</p>
             <p className="small text-muted mt-2" style={{ fontWeight: 700 }}>Documents supplied with every shipment</p>
             <div className="chip-row mt-1">
               {DOCS.map((d) => <span key={d} className="chip"><Icon name="file" size={14} /> {d}</span>)}

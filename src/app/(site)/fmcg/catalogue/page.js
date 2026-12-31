@@ -1,4 +1,6 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
+import Breadcrumb from '@/components/Breadcrumb';
 import Icon from '@/components/Icon';
 import OrderBar from '@/components/OrderBar';
 import { FMCG_CATEGORIES, FMCG_TOTAL, findFmcgItems } from '@/lib/shop/fmcg';
@@ -8,7 +10,7 @@ import AddItem from './AddItem';
 import s from './catalogue.module.css';
 
 export const metadata = {
-  title: 'Indian FMCG Product List by Carton',
+  title: brandTitle('Indian FMCG Product List by Carton'),
   description: `Indian grocery, snack, spice, personal care, pooja and household products with carton packing and shelf life. Search by brand and order by the carton.`,
   alternates: { canonical: '/fmcg/catalogue/' },
 };
@@ -33,6 +35,7 @@ export default async function FmcgCatalogue({ searchParams }) {
   return (
     <section className={s.page}>
       <div className="container">
+        <Breadcrumb inline items={[{ label: 'FMCG', href: '/fmcg/' }, { label: 'Product list', href: '/fmcg/catalogue/' }]} />
         <div className={s.head}>
           <div>
             <h1>FMCG product list</h1>

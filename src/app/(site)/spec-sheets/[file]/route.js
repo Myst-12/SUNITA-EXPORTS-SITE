@@ -57,8 +57,8 @@ function keyFeatures(p) {
   }
   return [
     madeByUs(p)
-      ? 'Machine-cleaned and graded to buyer specification (destoner, gravity separator, Sortex).'
-      : 'Supplied from established Indian mills, gardens and plants; graded and packed to buyer specification.',
+      ? 'Machine-cleaned and graded (destoner, gravity separator, Sortex).'
+      : 'Supplied from established Indian mills, gardens and plants; graded and packed for export.',
     p.steamSterilized && 'Steam sterilisation available for the USA, EU, Australia and New Zealand.',
     'Certificate of analysis for every lot; third-party inspection on request.',
     'Bulk, retail or private-label packing; can ship alone or in a mixed container.',
@@ -179,7 +179,7 @@ async function buildPdf(p) {
     ['HS Code', p.hsCode || ON_REQUEST],
     ['Shelf Life', p.shelfLife || ON_REQUEST],
     ['Minimum Order', p.type === 'fmcg' ? 'Mixed container' : '1 MT or mixed load'],
-    ['Port & Terms', 'Nhava Sheva · FOB/CFR/CIF'],
+    ['Port & Terms', 'FOB Nhava Sheva'],
   ];
   const photoW = photo ? 108 : 0;
   const gridW = W - (photo ? photoW + 10 : 0);

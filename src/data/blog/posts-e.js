@@ -279,7 +279,7 @@ export const postsE = [
     slug: 'indian-groundnut-export-guide-counts-aflatoxin',
     image: img('raw-groundnuts'),
     title: 'Indian Groundnuts (Peanuts): Java vs Bold, Counts and Aflatoxin',
-    excerpt: 'How Indian peanuts are traded: Java and Bold types, counts per ounce, blanched and in-shell forms, and the aflatoxin testing that decides whether a lot is accepted.',
+    excerpt: 'How Indian peanuts are traded: Java and Bold types, counts per ounce, blanched and in-shell forms, and the aflatoxin tests that decide if a lot is accepted.',
     date: '2026-11-25',
     author: team,
     readTime: '5 min',

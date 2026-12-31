@@ -22,7 +22,7 @@ export const HERB_GUIDES = {
   ),
   'green-tea-extract': g(
     [
-      ['Green tea extract (this page)', 'Powder with 50–98% polyphenols; EGCG to specification.', 'Supplements and functional drinks.'],
+      ['Green tea extract (this page)', 'Powder with 50–98% polyphenols; EGCG stated on the certificate.', 'Supplements and functional drinks.'],
       ['Green tea leaves', 'Loose leaf or tea-bag cut.', 'Tea brands and extractors.', 'green-tea-leaves'],
       ['Moringa leaf extract', '10 : 1 ratio extract.', 'Supplements and drinks.', 'moringa-extract'],
       ['Other botanical extracts', 'Made to your marker and percentage.', 'Mixed extract orders.', 'botanical-extracts'],
@@ -1121,7 +1121,7 @@ export const HERB_GUIDES = {
     [
       ['Papain powder', 'Papaya enzyme; 100–1,200 TU/mg by grade, 80 mesh.', 'Meat tenderising, pharma and cosmetics.'],
       ['Papain liquid', 'The same enzyme in liquid form.', 'Brewing and other liquid processes.'],
-      ['Other botanical extracts', 'Made to specification.', 'Mixed orders.', 'botanical-extracts'],
+      ['Other botanical extracts', 'Named marker or plain ratio.', 'Mixed orders.', 'botanical-extracts'],
     ],
     null,
     ['Activity in TU/mg, and the unit your recipe uses.', 'Activity on arrival: agree it in the contract.', 'Food, pharma or cosmetic grade.', 'Allergen statement.'],

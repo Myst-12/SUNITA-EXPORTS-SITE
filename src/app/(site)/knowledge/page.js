@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -10,7 +11,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 import { speakableSchema } from '@/lib/schemas';
 
 export const metadata = {
-  title: 'Guides to Importing Food from India',
+  title: brandTitle('Guides to Importing Food from India'),
   description:
     'Practical guides for importers: how to import spices and groceries from India, export documents, FOB/CFR/CIF, packaging, container loading and payments.',
   alternates: { canonical: '/knowledge/' },
@@ -19,7 +20,7 @@ export const metadata = {
 const STEPS = [
   { title: 'Define your list', text: 'Products, grades, pack sizes, labelling and target price. Check your country’s import rules for food.' },
   { title: 'Request quotes & samples', text: 'Compare specifications, not just price. Approve samples and agree the specification sheet.' },
-  { title: 'Confirm order & payment', text: 'Proforma invoice, payment terms (T/T or L/C), Incoterm and shipment window.' },
+  { title: 'Confirm order & payment', text: 'Proforma invoice, payment terms (advance and balance, or LC at sight), Incoterm and shipment window.' },
   { title: 'Production & inspection', text: 'Cleaning, packing and lab tests. Optional third-party inspection before stuffing.' },
   { title: 'Shipping & documents', text: 'Container sails; you receive the bill of lading, invoice, packing list, certificates of origin and analysis.' },
   { title: 'Clearance & delivery', text: 'Your clearing agent clears customs using the documents; goods move to your warehouse.' },

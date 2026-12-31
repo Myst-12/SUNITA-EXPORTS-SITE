@@ -2,8 +2,10 @@ import { Suspense } from 'react';
 import { TEXT } from '@/data/i18n';
 import { fitTitle } from '@/lib/seoTitle';
 import { langAlternates } from '@/lib/i18n';
+import { rangeLine } from '@/lib/intlData';
 import { CONTACT, whatsappLink } from '@/config/site';
 import QuoteForm from './QuoteForm';
+import Crumbs from '../Crumbs';
 import IntlTrust from '../IntlTrust';
 import s from '../intl.module.css';
 
@@ -19,8 +21,10 @@ export default async function LangContact({ params }) {
   return (
     <section className={s.page}>
       <div className="container">
+        <Crumbs lang={lang} items={[[contact.title, '/contact/']]} />
         <h1 className={s.h2}>{contact.title}</h1>
         <p className={s.text} style={{ maxWidth: '60ch' }}>{contact.lead}</p>
+        <p className={s.text} style={{ maxWidth: '60ch' }}>{rangeLine(lang)}</p>
         <Suspense><QuoteForm lang={lang} text={contact} /></Suspense>
         <h2 className={s.h2} style={{ marginTop: 40, fontSize: '1.2rem' }}>{contact.direct}</h2>
         <div className={s.actions}>

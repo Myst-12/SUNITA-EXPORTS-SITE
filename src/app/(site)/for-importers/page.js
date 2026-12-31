@@ -1,10 +1,11 @@
+import { brandTitle } from '@/lib/seoTitle';
 import SeoLanding from '@/components/SeoLanding';
 import { COMPANY, CONTACT } from '@/config/site';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Indian Food Supplier for Importers',
-  description: `Supplier of Indian spices, rice, pulses and groceries for importers and distributors since ${COMPANY.foundingYear}. Mixed containers, private label, FOB/CIF quotes in 24 hours.`,
+  title: brandTitle('Indian Food Supplier for Importers'),
+  description: `Supplier of Indian spices, rice, pulses and groceries for importers and distributors since ${COMPANY.foundingYear}. Mixed containers, private label, FOB quotes in 24 hours.`,
   keywords: ['Indian food supplier for importers', 'Indian spices supplier importers', 'buy Indian spices wholesale', 'Indian grocery wholesale supplier', 'Indian food exporter FOB CIF'],
   alternates: { canonical: '/for-importers/' },
 };
@@ -20,7 +21,7 @@ const SECTIONS = [
   {
     title: 'How an order works',
     paras: [
-      'You send your product list, quantities and port. We reply within 24 hours with a written FOB, CFR or CIF offer and confirm grades and packing. Samples are sent by courier if you want to check them first.',
+      'You send your product list, quantities and port. We reply within 24 hours with a written FOB offer (CFR or CIF on request) and confirm grades and packing. Samples are sent by courier if you want to check them first.',
       `Once the contract and advance are agreed, we pack, load and ship from ${CONTACT.port.split(' (')[0]}, and send the full shipping documents for customs clearance at your end.`,
     ],
   },
@@ -47,7 +48,7 @@ export default function Page() {
       crumb="For importers" href="/for-importers/"
       eyebrow="For importers & distributors"
       title="Your Indian food range from one supplier"
-      lead="Spices, rice, pulses and groceries in full or mixed containers, with FOB, CFR or CIF quotes within 24 hours."
+      lead="Spices, rice, pulses and groceries in full or mixed containers, with written FOB quotes within 24 hours."
       image="/images/scenes/warehouse-pallets.webp" imageAlt="Pallets of packed goods in a warehouse"
       quote="Indian food range for import"
       sections={SECTIONS} range={RANGE} rangeTitle="What importers buy from us"

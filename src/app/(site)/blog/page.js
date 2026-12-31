@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -6,7 +7,7 @@ import { blogPosts } from '@/data/blog';
 import s from './blog.module.css';
 
 export const metadata = {
-  title: 'Blog: Spice & Food Export Guides',
+  title: brandTitle('Blog: Spice & Food Export Guides'),
   description: 'Guides and insights on importing Indian spices, rice and groceries: regulations, quality standards, sourcing calendars and compliance.',
   alternates: { canonical: '/blog/' },
 };

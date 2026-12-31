@@ -1,3 +1,4 @@
+import { brandTitle } from '@/lib/seoTitle';
 import Link from '@/components/Link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
@@ -13,7 +14,7 @@ import s from '../pages.module.css';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Branded Indian FMCG Exporter & Consolidator',
+  title: brandTitle('Indian FMCG Exporter & Consolidator'),
   description:
     'Indian FMCG and grocery export: snacks, biscuits, instant food, sweets, tea, pickles, ghee and personal care, shipped with spices and rice in mixed containers.',
   keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
@@ -118,7 +119,7 @@ export default function FmcgPage() {
               <li><Icon name="check-circle" size={18} /> Mix cartons of 50+ SKUs with bulk spices, rice &amp; dals</li>
               <li><Icon name="check-circle" size={18} /> Manufacturing dates checked before stuffing</li>
               <li><Icon name="check-circle" size={18} /> One packing list, one set of export documents</li>
-              <li><Icon name="check-circle" size={18} /> FOB Nhava Sheva, CFR or CIF to your port</li>
+              <li><Icon name="check-circle" size={18} /> FOB Nhava Sheva; CFR or CIF on request</li>
             </ul>
             <Link href="/mixed-container/" className="btn btn-outline mt-3">How mixed containers work <Icon name="arrow-right" /></Link>
           </ScrollReveal>

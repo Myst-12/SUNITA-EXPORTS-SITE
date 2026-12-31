@@ -394,7 +394,7 @@ function buildFaqs(p) {
     },
     {
       question: `How do I get the current export price for ${lower}?`,
-      answer: `Send your required grade, packing, quantity and destination port through the quote form or WhatsApp (${CONTACT.whatsappDisplay}). We quote FOB ${CONTACT.port.split(' (')[0]}, CFR or CIF, usually within 24 hours.`,
+      answer: `Send your required grade, packing, quantity and destination port through the quote form or WhatsApp (${CONTACT.whatsappDisplay}). We quote FOB ${CONTACT.port.split(' (')[0]}, usually within 24 hours; CFR or CIF to your port is available on request.`,
     },
   );
   // Product-specific questions from the write-up come first.
@@ -440,7 +440,7 @@ export default async function ProductDetailPage({ params }) {
   // One answer-first paragraph with the facts buyers and AI assistants ask for most.
   const lc = (list) => list.map((f) => f.charAt(0).toLowerCase() + f.slice(1));
   const quick = isBulkType(product)
-    ? `${product.latin && product.name.endsWith(')') ? `${product.name.slice(0, -1)}; ${product.latin})` : `${product.name}${product.latin ? ` (${product.latin})` : ''}`} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB, CFR or CIF from ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container${farmingFor(product).length ? ', and conventional, IPM and organic lots are available' : ''}.${product.regulated ? ' It is a regulated herb: we ship only with proof of a legal source and the required permits.' : ''}`
+    ? `${product.latin && product.name.endsWith(')') ? `${product.name.slice(0, -1)}; ${product.latin})` : `${product.name}${product.latin ? ` (${product.latin})` : ''}`} is exported from India by ${COMPANY.name}${product.forms.length ? ` as ${lc(product.forms).join(', ')}` : ''}${product.grades.length ? `, in ${product.grades.slice(0, 3).join(', ')}${product.grades.length > 3 ? ' and other' : ''} grades` : ''}. It is packed in ${lc(product.packaging).slice(0, 2).join(' or ')}${product.hsCode ? `, HS code ${product.hsCode}` : ''}, and shipped FOB ${CONTACT.port.split(' (')[0]}, Mumbai. Minimum order is 1 metric ton, or part of a mixed container${farmingFor(product).length ? ', and conventional, IPM and organic lots are available' : ''}.${product.regulated ? ' It is a regulated herb: we ship only with proof of a legal source and the required permits.' : ''}`
     : `${product.name} from Indian brands is supplied by ${COMPANY.name} by the carton, in mixed containers with other groceries, spices and rice, shipped from ${CONTACT.port.split(' (')[0]}, Mumbai.`;
   const farming = farmingFor(product);
   const isBulk = product.type !== 'fmcg';
@@ -673,7 +673,7 @@ export default async function ProductDetailPage({ params }) {
                     </ul>
                   </>
                 )}
-                <p className={styles.note}>Other grades and cleaning levels to your specification. Samples are sent before you confirm.</p>
+                <p className={styles.note}>Need another grade? Send the purity, mesh or size you buy now and we quote against it. Samples are sent before you confirm.</p>
               </div>
             )}
 

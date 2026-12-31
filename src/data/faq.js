@@ -3,7 +3,7 @@ export const faqs = [
     id: 1,
     category: 'ordering',
     question: 'What is your minimum order quantity (MOQ)?',
-    answer: 'Our standard Minimum Order Quantity is 1 Metric Ton (MT) per SKU. However, we specialize in Full Container Load (FCL) shipments (both 20ft and 40ft containers). For new buyers looking to establish a relationship, we can accommodate smaller trial orders or consolidated containers containing multiple products.'
+    answer: '1 metric ton (MT) per bulk product, or one mixed 20 ft container that combines several products, for packaged goods and smaller lines. Many first orders are a mixed container, so you can test several products at once.'
   },
   {
     id: 2,
@@ -21,19 +21,19 @@ export const faqs = [
     id: 4,
     category: 'ordering',
     question: 'Do you offer private label and custom packaging?',
-    answer: 'Yes, custom packaging, private labeling, and custom coding are core services we provide. We can package products in bulk sizes (25kg or 50kg PP, jute, or paper bags) as well as consumer-friendly packs (from 100g up to 5kg bags) matching your branding and design requirements.'
+    answer: 'Yes, custom packaging, private labeling, and custom coding are core services we provide. We can package products in bulk sizes (25kg or 50kg PP, jute, or paper bags) as well as consumer-friendly packs (from 50 g pouches up to 5 kg bags) matching your branding and design requirements.'
   },
   {
     id: 5,
     category: 'ordering',
     question: 'What are your payment terms?',
-    answer: 'We offer flexible payment options to facilitate international trade. Our standard terms are Telegraphic Transfer (T/T) with a percentage advance and the balance against shipping documents, irrevocable Letter of Credit (L/C) at sight, or Documents Against Payment (D/P) terms, depending on transaction history and credit approvals.'
+    answer: '50% advance and the balance against a scan copy of the Bill of Lading, or a 100% irrevocable LC at sight from a first-class bank. These are the terms for every buyer; we do not work on open account, DA or credit.'
   },
   {
     id: 6,
     category: 'shipping',
     question: 'What trade terms (Incoterms) do you support?',
-    answer: 'We offer standard trade terms including FOB (Free On Board) Mumbai (Nhava Sheva Port), CFR (Cost and Freight), and CIF (Cost, Insurance, and Freight) to your designated port of destination.'
+    answer: 'We quote FOB Nhava Sheva (Mumbai), in US dollars. CFR (cost and freight) or CIF (cost, insurance and freight) to your port is available on request, subject to final confirmation.'
   },
   {
     id: 7,
@@ -81,7 +81,7 @@ export const faqs = [
     id: 14,
     category: 'shipping',
     question: 'Do you handle Full Container Load (FCL) shipments?',
-    answer: 'Yes, FCL shipment is our specialization. We process and pack cargo for 20ft and 40ft dry containers. A 20ft container generally holds 15 to 20 Metric Tons depending on the bulk density of the commodity, while a 40ft container holds 25 to 28 Metric Tons.'
+    answer: 'Yes, full containers are most of our work, in 20 ft and 40 ft sizes. Dense goods such as rice load roughly 24–25 MT in a 20 ft container and about 26 MT in a 40 ft. Light goods load far less: whole dry chillies take at most 6 MT in a 20 ft and 13 MT in a 40 ft.'
   },
   {
     id: 15,

@@ -5,7 +5,7 @@ import { COMPANY } from '@/config/site';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export const metadata = {
-  title: 'Indian Grocery Exporter: Mixed Containers from Mumbai',
+  title: { absolute: 'Indian Grocery Exporter: Mixed Containers from Mumbai' },
   description: `Indian grocery exporter since ${COMPANY.foundingYear}: rice, atta, dals, spices, snacks, sweets, tea and branded FMCG in mixed containers from Mumbai to 40+ countries.`,
   keywords: ['Indian grocery exporter', 'Indian grocery exporters in India', 'Indian grocery supplier', 'Indian FMCG exporter', 'Indian grocery wholesale export', 'mixed container Indian groceries'],
   alternates: { canonical: '/indian-grocery-exporter/' },
@@ -23,7 +23,7 @@ const SECTIONS = [
     title: 'Mixed containers built around your shelf',
     paras: [
       'Most grocery importers buy from us as a mixed 20 ft or 40 ft container. We combine cartons of 50+ FMCG SKUs with bulk or retail packs of rice, pulses and spices, check manufacturing dates before stuffing so products arrive with the longest shelf life, and send one packing list and one set of export documents.',
-      'Prices are quoted FOB Nhava Sheva (Mumbai), or CFR / CIF to your port. Send your product list on the quote form or WhatsApp and we reply within 24 hours.',
+      'Prices are quoted FOB Nhava Sheva (Mumbai), with CFR or CIF to your port on request. Send your product list on the quote form or WhatsApp and we reply within 24 hours.',
     ],
   },
   {
