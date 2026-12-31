@@ -5,8 +5,8 @@
 A full rebuild of the website for **Sunita Agri Exports Pvt. Ltd.**, a Mumbai-based, Govt. Recognised Star Export House shipping Indian spices, rice, pulses, herbs, jaggery and Indian FMCG groceries to 40+ countries since 2010.
 
 It is more than a brochure site. It has:
-- a searchable B2B catalogue of 380 export products;
-- an online ordering shop for 10,000+ Indian FMCG products;
+- a searchable B2B catalogue of 517 export products in 14 categories;
+- online ordering for branded Indian FMCG lines, consolidated as part of the same range;
 - real translations in five languages;
 - buyer guides;
 - an admin hub the client runs from their phone: exhibition lead forms, orders, reviews, and a link into the company's export costing software.
@@ -18,8 +18,8 @@ It is more than a brochure site. It has:
 | | |
 |---|---|
 | **Pages** | 590+ pages, all statically generated and listed in the sitemap |
-| **Products** | 380 export products in 14 categories and 40+ subcategories, each with its own page |
-| **FMCG ordering** | 10,189 Indian FMCG products in 25 categories, with buyer accounts, carton ordering and an orders tool |
+| **Products** | 517 export products in 14 categories and 40+ subcategories, each with its own page |
+| **FMCG ordering** | Branded Indian FMCG lines by the carton, with buyer accounts and an orders tool. Consolidator and wholesale supplier only, not an authorised distributor for any brand |
 | **Content** | Buying guides on the 30 top products, typical specifications for 314 bulk products, 26 buyer-guide blog posts |
 | **Spec sheets** | A one-page PDF specification sheet generated for every product |
 | **Languages** | Arabic (home, 60 products, Gulf markets, quote form); French, Spanish, German and Russian (main pages and top 10 products); product names in 18 languages for local search |
@@ -33,7 +33,7 @@ It is more than a brochure site. It has:
 ## Features
 
 ### Product catalogue
-- **380 products** across spices, herbs & botanicals, dehydrated onion & garlic, coconut, pulses, rice, flours, oilseeds, coffee, superfoods, animal & bird feed, jaggery & natural sweeteners, raisins and Indian FMCG.
+- **517 products** across spices, herbs & botanicals, dehydrated onion & garlic, coconut, pulses, rice, flours, oilseeds, coffee, superfoods, animal & bird feed, jaggery & natural sweeteners, raisins and Indian FMCG.
 - **A detail page for every product:**
   - botanical name, HS code, forms, grades, packaging, shelf life and origin;
   - related products;
@@ -49,7 +49,7 @@ It is more than a brochure site. It has:
 - **Product photos:** the client's own photography, CC-licensed photos (credited on `/credits`), and AI-generated studio shots for products with no usable photo. Every image was reviewed by hand before use.
 
 ### FMCG online ordering (`/fmcg`)
-- **10,189 Indian FMCG products** from the client's distributor list, in 25 categories, with search and category filters.
+- **Branded Indian FMCG lines** from the client's supplier list, with search and category filters.
 - **Buyer accounts.** Passwords are hashed with scrypt, and the buyer stays logged in with a signed httpOnly cookie.
 - **Order cards** with quantity in cartons, pack size and brand, a container estimate, and an order review page before sending.
 - **Excel download** of each category, or of the whole list.
@@ -150,7 +150,7 @@ Built for trade fairs such as Gulfood. The client creates a form on their phone,
 src/
   app/
     (site)/                 English site (URLs have no prefix)
-      products/[category]/[product]/   380 product pages (static)
+      products/[category]/[product]/   517 product pages (static)
       spec-sheets/[file]/   PDF spec sheet generator (pdf-lib)
       exports/[country]/    21 market pages
       blog/                 Buyer guides
@@ -161,7 +161,7 @@ src/
     (intl)/[lang]/          Arabic, French, Spanish, German and Russian pages
   components/               Header, Footer, LanguageSwitcher, Globe, HelpSearch, Analytics …
   data/catalog/             Product data, categories, images, buying guides, names in 18 languages
-  data/fmcg/                The FMCG range (10,189 products)
+  data/fmcg/                The FMCG range
   lib/forms/                Storage (Supabase), admin auth, Excel (exceljs), email (Resend)
   lib/shop/                 Buyer accounts, orders and reviews
 ```

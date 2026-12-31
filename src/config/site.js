@@ -25,7 +25,8 @@ export const COMPANY = {
   logo: '/images/logo-mark.png',
 };
 
-export const yearsInBusiness = () => new Date().getFullYear() - COMPANY.foundingYear;
+// Completed years: only the founding year is on record, not the month, so the current year does not count yet.
+export const yearsInBusiness = () => new Date().getFullYear() - COMPANY.foundingYear - 1;
 
 export const CONTACT = {
   email: 'sunitaexportsindia@gmail.com', // main inbox: replies, form alerts
