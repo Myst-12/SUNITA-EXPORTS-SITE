@@ -4,6 +4,9 @@
 .search input { flex: 1; border: 0; outline: 0; background: transparent; font-size: 0.95rem; color: var(--ink); min-width: 0; }
 .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
 .chips::-webkit-scrollbar { display: none; }
+/* Wide screens show every category; narrower ones swipe, with a fade that says there is more. */
+@media (min-width: 861px) { .chips { flex-wrap: wrap; gap: 4px; } }
+@media (max-width: 860px) { .chips { padding-right: 32px; mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); } }
 .chips button { flex: none; padding: 0.45rem 0.85rem; border-radius: 999px; border: 1px solid transparent; background: var(--bg-soft); background: #fff; font-size: 0.84rem; font-weight: 650; color: var(--ink-2); transition: background 0.2s, color 0.2s; }
 @media (hover: hover) and (pointer: fine) { .chips button:hover { border-color: var(--green-200); color: var(--green-700); } }
 .chips .on { background: var(--green-700); border-color: var(--green-700); color: #fff; }

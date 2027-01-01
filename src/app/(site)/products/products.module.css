@@ -1,4 +1,7 @@
 .catHero { padding-block: 18px clamp(32px, 5vw, 56px); background: var(--green-50); }
+.allHero { padding-block: 18px clamp(24px, 3vw, 40px); }
+.allFacts { padding: clamp(18px, 2.4vw, 30px); border-radius: var(--radius-lg); background: var(--green-50); }
+.allFacts p { margin: 0; }
 .catHeroGrid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 4.5vw, 56px); align-items: center; }
 .catHeroGrid h1 { font-size: clamp(1.9rem, 4vw, 3rem); margin-bottom: 0.75rem; }
 .catHeroImg { position: relative; aspect-ratio: 16 / 11; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }

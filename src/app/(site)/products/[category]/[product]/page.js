@@ -837,7 +837,7 @@ export default async function ProductDetailPage({ params }) {
         </section>
       )}
 
-      <div className={styles.mobileBar} data-mobilebar>
+      <div className={styles.mobileBar} data-mobilebar="product">
         <Link rel="nofollow" href={quoteHref} className="btn btn-primary">Request quote</Link>
         <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp" aria-label="Chat on WhatsApp"><Icon name="whatsapp" /></a>
         <a href={pdfHref} download={pdfName} className="btn btn-outline"><Icon name="download" /> Spec sheet</a>
