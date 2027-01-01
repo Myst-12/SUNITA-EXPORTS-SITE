@@ -66,7 +66,7 @@ export default function MixedContainerPage() {
           </div>
           <div className={s.features}>
             {WHY.map((w, i) => (
-              <ScrollReveal key={w.title} delay={i * 70}>
+              <ScrollReveal key={w.title}>
                 <div className={s.feature}>
                   <span className={`icon-tile ${i % 2 ? 'turmeric' : 'lime'}`}><Icon name={w.icon} /></span>
                   <h3>{w.title}</h3>
@@ -126,7 +126,7 @@ export default function MixedContainerPage() {
               </tbody>
             </table>
           </ScrollReveal>
-          <ScrollReveal delay={100}>
+          <ScrollReveal>
             <div className={`${s.img} ${s.imgTall}`}><Image src="/images/scenes/warehouse-forklift.webp" alt="Warehouse with palletised goods ready for container stuffing" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           </ScrollReveal>
         </div>

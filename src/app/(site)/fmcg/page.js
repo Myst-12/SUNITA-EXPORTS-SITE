@@ -97,7 +97,7 @@ export default function FmcgPage() {
           </div>
           <div className={s.features}>
             {RANGE.map((r, i) => (
-              <ScrollReveal key={r.title} delay={(i % 4) * 60}>
+              <ScrollReveal key={r.title}>
                 <div className={s.feature}>
                   <span className={`icon-tile ${i % 3 === 1 ? 'lime' : i % 3 === 2 ? 'turmeric' : ''}`}><Icon name={r.icon} /></span>
                   <h3>{r.title}</h3>
@@ -114,7 +114,7 @@ export default function FmcgPage() {
           <ScrollReveal>
             <div className={s.img}><Image src="/images/scenes/supermarket-aisle.webp" alt="Supermarket aisle stocked with packaged food" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           </ScrollReveal>
-          <ScrollReveal delay={100}>
+          <ScrollReveal>
             <span className="eyebrow">How it works</span>
             <h2>One list. One container. One invoice.</h2>
             <p className="lead">Instead of chasing ten Indian suppliers, send us one list. We source, check dates, pack and consolidate everything for a single shipment.</p>
