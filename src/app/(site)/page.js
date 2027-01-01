@@ -76,7 +76,7 @@ export default function HomePage() {
             <p className={styles.text}>Buying in bulk? See us as an <Link href="/indian-spices-exporter/">Indian spices exporter</Link>, an <Link href="/indian-rice-exporter/">Indian rice exporter</Link> or an <Link href="/indian-grocery-exporter/">Indian grocery exporter</Link>. Still comparing suppliers? Read how to choose the <Link href="/best-indian-spices-exporter/">best Indian spices exporter</Link> for your market, or compare the <Link href="/top-spices-exporters-in-india/">top spices exporters in India</Link>.</p>
             <Link href="/products/" className="link-arrow">{cat.link} <Icon name="arrow-right" /></Link>
           </ScrollReveal>
-          {categories.map((c, i) => c.service ? (
+          {categories.map((c) => c.service ? (
             <ScrollReveal key={c.slug} className={styles.catWideWrap}>
               <Link href={c.href} className={styles.catWide}>
                 <span className={styles.catWideImg}><Image src={c.image} alt={`${c.name} exporter in India`} fill sizes="(max-width: 860px) 100vw, 40vw" /></span>
@@ -88,7 +88,7 @@ export default function HomePage() {
               </Link>
             </ScrollReveal>
           ) : (
-            <ScrollReveal key={c.slug} delay={(i % 4) * 60}>
+            <ScrollReveal key={c.slug}>
               <Link href={c.href} className={styles.cat}>
                 <span className={styles.catImg}>
                   <Image src={c.image} alt={`${c.name} exporter in India`} fill sizes="(max-width: 860px) 50vw, 25vw" />
@@ -112,7 +112,7 @@ export default function HomePage() {
             {directors.paras.map((p) => <p key={p.slice(0, 30)} className={styles.text}>{p}</p>)}
             <p className={styles.directorsSign}>— {directors.sign}</p>
           </ScrollReveal>
-          <ScrollReveal delay={120} className={styles.directorsPics}>
+          <ScrollReveal className={styles.directorsPics}>
             {directors.people.map((d, i) => (
               <figure key={d.image} className={styles.directorPic}>
                 <div className={styles.directorImg}><Image src={d.image} alt={`${d.name}, ${d.role}`} fill sizes="(max-width: 860px) 50vw, 28vw" /></div>
@@ -181,7 +181,7 @@ export default function HomePage() {
               ))}
             </ol>
           </ScrollReveal>
-          <ScrollReveal delay={120} className={styles.processImg}>
+          <ScrollReveal className={styles.processImg}>
             <Image src={process.image} alt={process.imageAlt} fill sizes="(max-width: 860px) 100vw, 45vw" />
           </ScrollReveal>
         </div>
@@ -205,7 +205,7 @@ export default function HomePage() {
             </dl>
             <Link href="/exports/" className="link-arrow">{reach.link} <Icon name="arrow-right" /></Link>
           </ScrollReveal>
-          <ScrollReveal delay={120} className={styles.reachGlobe}>
+          <ScrollReveal className={styles.reachGlobe}>
             <Globe origin={exportOrigin} destinations={destinations} fallback="/images/globe-static.webp" label={reach.globeLabel} />
           </ScrollReveal>
         </div>

@@ -55,7 +55,7 @@ export default function QualityPage() {
           </div>
           <div className={s.badges}>
             {CERTIFICATIONS.map((c, i) => (
-              <ScrollReveal key={c.key} delay={(i % 4) * 50}>
+              <ScrollReveal key={c.key}>
                 <div className={s.badge}>
                   <span className={`icon-tile ${i % 3 === 1 ? 'lime' : i % 3 === 2 ? 'turmeric' : ''}`}><Icon name={c.key === 'star' ? 'award' : 'shield'} /></span>
                   <div><strong>{c.name}</strong><small>{c.full}</small></div>
@@ -102,7 +102,7 @@ export default function QualityPage() {
           </div>
           <div className={s.cards}>
             {PROCESS.map((p, i) => (
-              <ScrollReveal key={p.title} delay={(i % 3) * 70}>
+              <ScrollReveal key={p.title}>
                 <div className={s.imgCard}>
                   <div className={s.cardImg}><Image src={p.img} alt={p.title} fill sizes="(max-width: 640px) 100vw, 33vw" /></div>
                   <div className={s.cardBody}><h3>{String(i + 1).padStart(2, '0')} · {p.title}</h3><p>{p.text}</p></div>
@@ -118,7 +118,7 @@ export default function QualityPage() {
           <ScrollReveal>
             <div className={s.img}><Image src="/images/scenes/warehouse-forklift.webp" alt="Warehouse with goods ready for container loading" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           </ScrollReveal>
-          <ScrollReveal delay={100}>
+          <ScrollReveal>
             <span className="eyebrow">Shipping &amp; logistics</span>
             <h2>Containers that clear customs smoothly</h2>
             <p className="lead">Full container loads (FCL), mixed consolidated containers and selected LCL shipments, quoted FOB Mumbai, with CFR or CIF on request.</p>

@@ -72,7 +72,7 @@ export default function KnowledgePage() {
           </div>
           <div className={s.features}>
             {GUIDES.map((g, i) => (
-              <ScrollReveal key={g.title} delay={i * 60}>
+              <ScrollReveal key={g.title}>
                 <div className={s.feature}>
                   <span className={`icon-tile ${i % 2 ? 'turmeric' : 'lime'}`}><Icon name={g.icon} /></span>
                   <h3>{g.title}</h3>

@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-// Fades content in on scroll. Content stays visible when JS is off (see .js rules in globals.css).
-export default function ScrollReveal({ children, className = '', delay = 0, as: Tag = 'div' }) {
+// Slides content into place on scroll; it is never hidden (see .js rules in globals.css).
+export default function ScrollReveal({ children, className = '', as: Tag = 'div' }) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
@@ -25,11 +25,7 @@ export default function ScrollReveal({ children, className = '', delay = 0, as: 
   }, []);
 
   return (
-    <Tag
-      ref={ref}
-      className={`scroll-reveal ${visible ? 'revealed' : ''} ${className}`}
-      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
-    >
+    <Tag ref={ref} className={`scroll-reveal ${visible ? 'revealed' : ''} ${className}`}>
       {children}
     </Tag>
   );

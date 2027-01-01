@@ -98,7 +98,7 @@ export default function AboutPage() {
               <p>Above all, we specialise in <strong>consolidated (miscellaneous) container stuffing</strong> to each customer’s needs — so every requirement from India can ship from under one roof.</p>
             </div>
           </ScrollReveal>
-          <ScrollReveal delay={100}>
+          <ScrollReveal>
             <div className={`${s.img} ${s.imgTall}`}><Image src="/images/scenes/whole-spices.webp" alt="Assorted whole Indian spices" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           </ScrollReveal>
         </div>
@@ -117,7 +117,7 @@ export default function AboutPage() {
           </div>
           <div className={s.features} style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))' }}>
             {VALUES.map((v, i) => (
-              <ScrollReveal key={v.title} delay={i * 60}>
+              <ScrollReveal key={v.title}>
                 <div className={s.feature}>
                   <span className={`icon-tile ${i % 2 ? 'turmeric' : 'lime'}`}><Icon name={v.icon} /></span>
                   <h3>{v.title}</h3>

@@ -84,8 +84,8 @@ export default function PrivateLabelPage() {
             </div>
           </div>
           <div className={s.cards}>
-            {PACKS.map((p, i) => (
-              <ScrollReveal key={p.title} delay={(i % 3) * 70}>
+            {PACKS.map((p) => (
+              <ScrollReveal key={p.title}>
                 <div className={s.imgCard}>
                   <div className={s.cardImg}><Image src={p.img} alt={p.title} fill sizes="(max-width: 640px) 100vw, 33vw" /></div>
                   <div className={s.cardBody}><h3>{p.title}</h3><p>{p.text}</p></div>
@@ -111,7 +111,7 @@ export default function PrivateLabelPage() {
               <li><Icon name="check-circle" size={18} /> Lab reports &amp; CoA with every batch</li>
             </ul>
           </ScrollReveal>
-          <ScrollReveal delay={100}>
+          <ScrollReveal>
             <div className={`${s.img} ${s.imgTall}`}><Image src="/images/scenes/spice-jars-top.webp" alt="Spices in jars viewed from above" fill sizes="(max-width: 900px) 100vw, 50vw" /></div>
           </ScrollReveal>
         </div>
