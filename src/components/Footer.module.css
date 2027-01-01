@@ -1,6 +1,6 @@
 .footer { background: var(--bg-mist); color: var(--muted); font-size: 0.92rem; border-top: 1px solid var(--line); }
 
-.main { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 2.5rem; padding-block: clamp(56px, 7vw, 88px) clamp(40px, 5vw, 56px); }
+.main { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1.3fr; gap: 2rem; padding-block: clamp(56px, 7vw, 88px) clamp(40px, 5vw, 56px); }
 .brand { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
 .brand img { width: 40px; height: 40px; object-fit: contain; }
 .brandText { display: flex; flex-direction: column; }
@@ -22,7 +22,7 @@
 .regs a { text-decoration: underline; text-underline-offset: 2px; }
 .bottomLinks a { transition: color 0.2s var(--ease); }
 
-@media (max-width: 960px) { .main { grid-template-columns: 1fr 1fr; } .brandCol { grid-column: 1 / -1; } }
+@media (max-width: 1100px) { .main { grid-template-columns: 1fr 1fr; } .brandCol { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .main { grid-template-columns: 1fr; gap: 2rem; } }
 
 /* Contact QR — kept large and on pure white so it scans reliably off a screen */

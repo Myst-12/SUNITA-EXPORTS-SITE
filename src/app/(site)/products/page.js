@@ -27,20 +27,24 @@ export default function ProductsPage() {
 
   return (
     <>
-      <section className="page-hero">
+      <section className={`page-hero ${styles.allHero}`}>
         <div className="container">
           <Breadcrumb inline items={[{ label: 'Products', href: '/products/' }]} />
-          <h1>Indian Agri Products Exporter</h1>
-          <p className="lead">
-            {RANGE}, exported from Mumbai since 2010: spices, herbs and botanicals, dehydrated onion and garlic, coconut, pulses, rice,
-            flours, oilseeds, coffee, superfoods, feeds, jaggery, raisins and Indian FMCG — every product with a specification
-            sheet and a quote button.
-          </p>
-          <div className="btn-row">
-            <Link href="/contact/" className="btn btn-primary">Send your product list <Icon name="arrow-right" /></Link>
-            <a href="/downloads/sunita-agri-exports-catalogue.pdf" className="btn btn-outline" download><Icon name="download" /> Catalogue PDF</a>
+          <div className={styles.catHeroGrid}>
+            <div>
+              <h1>Indian Agri Products Exporter</h1>
+              <p className="lead">
+                {RANGE}, exported from Mumbai since 2010: spices, herbs and botanicals, dehydrated onion and garlic, coconut, pulses, rice,
+                flours, oilseeds, coffee, superfoods, feeds, jaggery, raisins and Indian FMCG — every product with a specification
+                sheet and a quote button.
+              </p>
+              <div className="btn-row">
+                <Link href="/contact/" className="btn btn-primary">Send your product list <Icon name="arrow-right" /></Link>
+                <a href="/downloads/sunita-agri-exports-catalogue.pdf" className="btn btn-outline" download><Icon name="download" /> Catalogue PDF</a>
+              </div>
+            </div>
+            <div className={styles.allFacts}><KeyFacts path="/products/" catalogue={false} /></div>
           </div>
-          <KeyFacts path="/products/" catalogue={false} />
         </div>
       </section>
 

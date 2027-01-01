@@ -30,7 +30,7 @@ export const yearsInBusiness = () => new Date().getFullYear() - COMPANY.founding
 
 export const CONTACT = {
   email: 'sunitaexportsindia@gmail.com', // main inbox: replies, form alerts
-  emails: ['sunitaexportsindia@gmail.com', 'sales@sunitaexports.com'], // both shown wherever the site lists an email
+  emails: ['sales@sunitaexports.com', 'sunitaexportsindia@gmail.com'], // both shown wherever the site lists an email
   // Every number here is shown wherever the site lists its phones: the header, the footer, company
   // facts, the vCard, llms.txt and help-index. The FIRST entry is special and must stay 81692 82942:
   // it is the WhatsApp number, the schema phone, and the one on the quote, privacy and terms pages.

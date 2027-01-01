@@ -15,12 +15,14 @@
 @media (min-width: 861px) {
   .bar { left: auto; right: 96px; }
   /* Product pages have their buttons on the right, so there it sits on the left. */
-  body:has([data-mobilebar]) .bar { left: 16px; right: auto; }
+  body:has([data-mobilebar="product"]) .bar { left: 16px; right: auto; }
 }
 /* Phones: above the WhatsApp button and the product page's sticky bar, and as short as it can be. */
 @media (max-width: 520px) {
   .bar { bottom: calc(84px + env(safe-area-inset-bottom)); padding: 12px 14px; }
   .bar p { font-size: 0.82rem; margin-bottom: 8px; }
   .yes, .no { min-height: 40px; }
+  /* Pages with the two round buttons: beside them, covering neither. */
+  body:not(:has([data-mobilebar])) .bar { bottom: calc(16px + env(safe-area-inset-bottom)); width: calc(100vw - 96px); }
 }
 @media (prefers-reduced-motion: reduce) { .bar { transition: opacity 200ms; } }

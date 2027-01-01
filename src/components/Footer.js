@@ -8,22 +8,25 @@ import { RANGE } from '@/data/products';
 
 const COMPANY_LINKS = [
   { label: 'About us', href: '/about/' },
+  { label: 'Company facts', href: '/company-facts/' },
   { label: 'Quality & certifications', href: '/certifications/' },
   { label: 'Infrastructure', href: '/infrastructure/' },
+  { label: 'Mixed container', href: '/mixed-container/' },
+  { label: 'Private label', href: '/private-label/' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'FAQ', href: '/faq/' },
+];
+
+const GUIDE_LINKS = [
   { label: 'Export markets', href: '/exports/' },
   { label: 'Indian grocery exporter', href: '/indian-grocery-exporter/' },
   { label: 'Indian spices exporter', href: '/indian-spices-exporter/' },
   { label: 'Indian rice exporter', href: '/indian-rice-exporter/' },
   { label: 'Basmati rice exporter', href: '/basmati-rice-exporter-in-india/' },
   { label: 'Food exporters in Mumbai', href: '/food-exporters-in-mumbai/' },
-  { label: 'Mixed container', href: '/mixed-container/' },
-  { label: 'Private label', href: '/private-label/' },
   { label: 'For importers', href: '/for-importers/' },
   { label: 'For food manufacturers', href: '/for-food-manufacturers/' },
   { label: 'Buyer guides', href: '/knowledge/' },
-  { label: 'Blog', href: '/blog/' },
-  { label: 'FAQ', href: '/faq/' },
-  { label: 'Company facts', href: '/company-facts/' },
 ];
 
 export default function Footer({ categories = [] }) {
@@ -60,6 +63,15 @@ export default function Footer({ categories = [] }) {
           <p className={styles.heading}>Company</p>
           <ul className={styles.list}>
             {COMPANY_LINKS.map((l) => (
+              <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <p className={styles.heading}>Export guides</p>
+          <ul className={styles.list}>
+            {GUIDE_LINKS.map((l) => (
               <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
             ))}
           </ul>
