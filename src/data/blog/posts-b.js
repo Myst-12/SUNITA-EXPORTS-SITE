@@ -206,10 +206,21 @@ export const postsB = [
     tags: ['Black Pepper', 'Quality Grades'],
     content: `
       <p>Black pepper is the most traded spice in the world. Indian pepper, mostly from Kerala and Karnataka, is known for its strong aroma and pungency, and it is graded mainly by bulk density and cleaning.</p>
+      <h2>What does garbled pepper mean?</h2>
+      <p>Garbled pepper is black pepper that has been cleaned and sorted to take out stems, dust, pinheads and light berries. Ungarbled pepper has not had that cleaning, or only part of it. “To garble” is an old spice-trade word for sifting and has nothing to do with damage. Indian customs lists the two separately: HS 0904 11 30 for garbled and 0904 11 40 for ungarbled black pepper.</p>
+      <table class="spec-table">
+        <thead><tr><th scope="col">Limit</th><th scope="col">Malabar Garbled, grade 1 (MG1)</th><th scope="col">Malabar Ungarbled, grade 1 (MUG1)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Extraneous matter</th><td>0.5%</td><td>2%</td></tr>
+          <tr><th scope="row">Light berries</th><td>2%</td><td>7%</td></tr>
+          <tr><th scope="row">Moisture</th><td>11%</td><td>12%</td></tr>
+        </tbody>
+      </table>
+      <p>These are the maximums in the specification for Malabar pepper. Your contract can set tighter ones.</p>
       <h2>Bulk density</h2>
       <p>Bulk density is the weight of one litre of pepper, in grams. Common grades are 500, 550 and 570 g/l. Higher density means fuller, more mature berries with fewer light or hollow ones, and a higher price.</p>
-      <h2>Garbled and ungarbled</h2>
-      <p><strong>Ungarbled</strong> pepper is sold as it comes from the farm after basic cleaning. <strong>Garbled</strong> pepper has been cleaned further to remove stems, light berries and foreign matter. Buyers who pack for retail usually take garbled or machine-cleaned pepper, sometimes steam-sterilised.</p>
+      <h2>Should you buy garbled or ungarbled?</h2>
+      <p>Ungarbled pepper suits processors with their own cleaning line. Buyers who pack for retail usually take garbled or machine-cleaned pepper, sometimes steam-sterilised.</p>
       <h2>Size grades</h2>
       <p>Indian pepper is also sold in size grades such as TGEB (Tellicherry Garbled Extra Bold) for the largest berries. These attract a premium in specialty markets.</p>
       <h2>Tests to request</h2>

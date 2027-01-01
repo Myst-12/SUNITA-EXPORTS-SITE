@@ -96,7 +96,7 @@ export default async function BlogPostPage({ params }) {
       {products.length > 0 && (
         <section className="section-sm">
           <div className="container">
-            <h2 style={{ fontSize: '1.4rem', marginBottom: '1rem' }}>Products in this guide</h2>
+            <h2 style={{ fontSize: '1.4rem', marginBottom: '1rem' }}>Related products</h2>
             <div className="grid-4">{products.map((p) => <ProductCard key={p.slug} product={p} />)}</div>
           </div>
         </section>

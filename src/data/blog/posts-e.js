@@ -133,6 +133,18 @@ export const postsE = [
     tags: ['Coconut', 'Copra'],
     content: `
       <p>Copra is dried coconut kernel. India produces it in Kerala, Tamil Nadu and Karnataka, and buyers want it for one of two reasons: to press for coconut oil, or to eat.</p>
+      <h2>What is the difference between milling copra and ball copra?</h2>
+      <p>Milling copra is dried coconut kernel sold to oil mills and pressed for coconut oil. Ball copra is a whole kernel dried inside the unbroken nut until it comes loose as one ball, and it is eaten. Milling copra is bought on oil content and ball copra on size, colour and taste, so the two are graded and priced separately.</p>
+      <table class="spec-table">
+        <thead><tr><th scope="col">Point</th><th scope="col">Milling copra</th><th scope="col">Ball copra</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Used for</th><td>Pressing coconut oil; the cake left over goes to animal feed</td><td>Eating, Indian sweets, cooking and temple offerings</td></tr>
+          <tr><th scope="row">How it is made</th><td>Nuts are split and the kernel is dried in the sun or a drier</td><td>Whole mature nuts are stored for months until the kernel dries inside the shell</td></tr>
+          <tr><th scope="row">Shape</th><td>Cups and broken pieces</td><td>One whole round ball</td></tr>
+          <tr><th scope="row">Usual moisture limit</th><td>6%</td><td>7%</td></tr>
+          <tr><th scope="row">Bought on</th><td>Oil content, free fatty acid and moisture</td><td>Size, white colour, sweet taste and freedom from mould</td></tr>
+        </tbody>
+      </table>
       <h2>Milling copra</h2>
       <p>Bought by oil mills for its oil content. What matters is oil percentage, moisture (lower moisture means less mould and better oil) and free fatty acid. Appearance matters less.</p>
       <h2>Edible copra</h2>
@@ -235,7 +247,9 @@ export const postsE = [
     tags: ['Flours', 'Atta'],
     content: `
       <p>Chakki atta is the whole wheat flour used across India for rotis, chapatis and parathas. It is one of the first things Indian families look for in a grocery store abroad, and they notice quickly when it is not right.</p>
-      <h2>What “chakki” means</h2>
+      <h2>What does chakki atta mean in English?</h2>
+      <p>Chakki atta means stone-ground whole wheat flour. <strong>Chakki</strong> is the Hindi word for a flour mill, traditionally a pair of millstones, and <strong>atta</strong> is the flour used for rotis and chapatis. So yes, chakki atta is whole wheat flour: the bran, germ and starch of the grain are ground together. Some packs blend in refined flour (maida), so read the ingredient list if your customers want 100% whole wheat.</p>
+      <h2>How chakki milling changes the flour</h2>
       <p>A chakki is a stone mill. Grinding whole wheat between stones produces a fine flour that keeps the bran and germ and has a slightly higher level of damaged starch than roller-milled flour. That helps the dough absorb more water, which is what gives soft rotis that stay soft.</p>
       <h2>Specifications</h2>
       <ul>

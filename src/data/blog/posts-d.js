@@ -170,6 +170,12 @@ export const postsD = [
     tags: ['Rice', 'Parboiled'],
     content: `
       <p>The same paddy can become four very different rices depending on what happens before milling. The form you choose changes how the rice cooks, how many grains break, how long it keeps and who will buy it. Looking to buy? See our <a href="/parboiled-rice-exporter-in-india/">parboiled and sella rice exporter page</a>.</p>
+      <h2>What is sella rice?</h2>
+      <p>Sella rice is parboiled basmati: the paddy is soaked, steamed and dried before the husk comes off. So sella is always parboiled, but the word is used mainly for basmati.</p>
+      <h2>Are parboiled rice and steam rice the same?</h2>
+      <p>No. Parboiled rice is soaked first and then steamed, which hardens the grain and gives it a yellow tint. Steam rice is steamed without the long soak, so it stays whiter and cooks closer to raw rice.</p>
+      <h2>Is Sortex rice different from steam rice?</h2>
+      <p>They describe different things. Steam is how the paddy is treated before milling. Sortex is a cleaning step after milling, when an optical sorter removes discoloured grains. One lot can be both: “steam, Sortex cleaned”.</p>
       <h2>Raw (white) rice</h2>
       <p>Paddy is dried and milled straight away. Raw rice has the most aroma and the softest texture, which is why raw basmati and raw Sona Masoori are favourites for home cooking.</p>
       <h2>Steam rice</h2>

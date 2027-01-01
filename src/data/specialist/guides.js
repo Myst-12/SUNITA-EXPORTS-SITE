@@ -30,7 +30,7 @@ const OURS = {
 };
 
 // Slugs, not {href,label}: SpecialistLanding only shows related pages it can look up.
-const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-indian-food-exporters', 'best-indian-grocery-exporter', 'mixed-container-supplier-india'];
+const GUIDES = ['indian-spices-exporter', 'best-indian-spices-exporter', 'top-indian-food-exporters', 'best-indian-grocery-exporter', 'mixed-container-supplier-india', 'food-exporters-in-mumbai'];
 
 const TOPS = ['spices', 'cumin-seeds', 'turmeric', 'red-chilli', 'sesame-seeds', 'basmati-rice', 'pulses', 'flour', 'fmcg'].map((s) => `top-${s}-exporters-in-india`);
 
@@ -102,6 +102,23 @@ export const GUIDE_PAGES = [
     own: ['/indian-grocery-exporter/', 'Our Indian grocery export page: range, loads and documents'],
     slugs: ['1121-basmati-rice', 'turmeric-powder', 'garam-masala', 'chana-dal', 'jaggery-powder', 'wheat-flour'],
     faqs: [q('What makes a good Indian grocery exporter?', 'Accurate availability, fresh stock with agreed shelf life, correct labels, careful mixed-container loading and complete documents.')],
+  }),
+  guide({
+    slug: 'food-exporters-in-mumbai', image: '/images/scenes/mumbai-sealink.webp', imageAlt: 'Bandra-Worli Sea Link, Mumbai', category: 'indian-spices', crumb: 'Food exporters in Mumbai',
+    metaTitle: 'Food Exporters in Mumbai: Spices, Rice and Groceries',
+    description: 'Looking for food exporters in Mumbai? Who ships spices, rice, pulses and groceries, how to check an exporter for free, and the papers the USA asks for.',
+    h1: 'Food exporters in Mumbai: who they are and how to check them',
+    lead: `Sunita Agri Exports is a food exporter in Kandivali West, Mumbai, shipping ${RANGE} from Nhava Sheva port since ${COMPANY.foundingYear}. This page also names other Mumbai spice exporters and shows how to check any of us before you pay.`,
+    keywords: ['exporters in Mumbai', 'food exporters in Mumbai', 'spices exporters in Mumbai', 'export companies in Mumbai', 'Mumbai exporter list'],
+    what: 'Indian food products',
+    intro: ['Which food exporters are based in Mumbai?', `Exporters in Mumbai that publish an Indian spices range include ${IN_MUMBAI} and Sunita Agri Exports. There are many others, and we do not rank them. We publish this page and are one of the companies a buyer may consider.`, 'Mumbai suits food exports because Nhava Sheva (JNPT), one of India’s main container ports, is next to the city. Goods come in from the growing areas, are packed and inspected, and sail from there. Our spices are processed at our own units in Unjha (Gujarat), Guntur (Andhra Pradesh) and Nizamabad (Telangana).'],
+    extra: { title: 'How to check a Mumbai exporter for free', list: ['Importer Exporter Code (IEC): enter it with the company name on the “View Any IEC” page of the DGFT website. It shows whether the code is valid.', 'APEDA: its online directory lists registered exporters of farm and processed food.', 'Spices Board: ask for the certificate of registration as an exporter of spices, and check that the name and address match.', 'Office: ask for the full address and a video call, or visit. Ours is open Monday to Saturday, 10:00 to 19:00.'] },
+    own: ['/company-facts/', 'Company facts: registrations, certificates, address and terms in one place'],
+    slugs: ['cumin-seeds', 'turmeric-powder', '1121-basmati-rice', 'chana-dal', 'red-chilli-powder', 'jaggery-powder'],
+    faqs: [q('Where can I find a list of exporters in Mumbai?', 'There is no single official list by city. APEDA has an online directory of registered food exporters, and the DGFT website lets you check any Importer Exporter Code. Use them to confirm a company after you find it in a search, at a trade fair or through a referral.'),
+      q('Which exporter in Mumbai ships spices and grains to the USA with full documents?', 'Sunita Agri Exports does. We send the commercial invoice, packing list, bill of lading and certificate of origin, with phytosanitary and analysis certificates where needed, and the details your broker needs to file FDA Prior Notice. The US importer remains responsible for the Foreign Supplier Verification Program.'),
+      q('Are you a manufacturer or a trading company?', 'Both. We clean and process spices at our own units in Unjha, Guntur and Nizamabad, and we buy in other goods, such as branded groceries, and load them together in mixed containers.'),
+      q('Can I visit your office in Mumbai?', 'Yes. Please message us first so the right person is there. The office is at 1014 Ghanshyam Enclave, Laljipada, Link Road, Kandivali West, Mumbai 400067, open Monday to Saturday, 10:00 to 19:00 IST.')],
   }),
   guide({
     slug: 'mixed-container-supplier-india', category: 'indian-spices', crumb: 'Mixed container supplier',
