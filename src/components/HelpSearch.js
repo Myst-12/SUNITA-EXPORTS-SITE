@@ -157,6 +157,7 @@ export default function HelpSearch() {
         type="button"
         className={styles.fab}
         data-fab
+        aria-label="Ask a question"
         aria-expanded={open && !closing}
         aria-controls={panelId}
         onClick={toggle}
