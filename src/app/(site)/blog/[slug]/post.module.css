@@ -4,6 +4,8 @@
 .cover { position: relative; aspect-ratio: 16 / 8; border-radius: var(--radius-lg); overflow: hidden; margin-top: 8px; box-shadow: var(--shadow-md); }
 .cover img { object-fit: cover; }
 .body { padding-block: 32px; }
+/* Comparison tables (the ones with a header row) share the width between columns. */
+.body :global(.spec-table):has(thead) th { width: auto; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px; margin-bottom: 48px; border-radius: var(--radius-lg); background: var(--lime-100); border: 1px solid #e3edb3; }
 .cta strong { display: block; color: var(--green-900); font-size: 1.05rem; }
 .cta p { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--ink-2); }
