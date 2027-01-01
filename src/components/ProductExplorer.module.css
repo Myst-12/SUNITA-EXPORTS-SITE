@@ -21,3 +21,4 @@
 .group + .group { margin-top: 40px; }
 .groupTitle { margin-bottom: 16px; font-size: 1.35rem; }
 .more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 18px; }
+.more button { white-space: normal; } /* the longest category name is wider than a phone */
