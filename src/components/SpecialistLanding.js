@@ -18,6 +18,7 @@ import { blogPosts } from '@/data/blog';
 import { getSpecialist, specialistHref, labelInSentence } from '@/data/specialist';
 import { whatsappLink, flagCode } from '@/config/site';
 import { seoTitle } from '@/lib/seoTitle';
+import { OG_BASE, ogImage } from '@/lib/openGraph';
 import { landingProductSchema, speakableSchema, itemListSchema } from '@/lib/schemas';
 import ExporterComparison, { exporterListSchema } from '@/components/ExporterComparison';
 import SupplierCheck from '@/components/SupplierCheck';
@@ -28,15 +29,14 @@ import x from './SpecialistLanding.module.css';
 // One page per buyer search ("cumin seeds exporter in India", "basmati rice exporter in India"…). The words live in
 // src/data/specialist/; the product table, cards, certificates and markets come from the shared site data.
 
-export function specialistMetadata(slug) {
+export async function specialistMetadata(slug) {
   const p = getSpecialist(slug);
   const url = specialistHref(slug);
   return {
     title: seoTitle(p.metaTitle),
     description: p.description,
-    keywords: [...p.keywords, p.crumb.replace(/exporter$/i, 'manufacturer in India')],
     alternates: { canonical: url },
-    openGraph: { type: 'website', title: p.metaTitle, description: p.description, url, images: [{ url: p.image }] },
+    openGraph: { ...OG_BASE, title: p.metaTitle, description: p.description, url, images: [await ogImage(p.image, p.imageAlt)] },
   };
 }
 

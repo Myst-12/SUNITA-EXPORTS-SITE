@@ -19,7 +19,6 @@ export const metadata = {
   title: brandTitle('Indian FMCG Exporter & Consolidator'),
   description:
     `Indian snacks, biscuits, sweets and personal care: ${FMCG_SCOPE}.`,
-  keywords: ['Indian FMCG exporter', 'Indian grocery exporter', 'Indian snacks exporter', 'Indian biscuits exporter', 'Indian FMCG export supplier', 'Indian foodstuff exporter'],
   alternates: { canonical: '/fmcg/' },
 };
 

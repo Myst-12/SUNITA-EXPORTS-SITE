@@ -6,7 +6,6 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 export const metadata = {
   title: brandTitle('Indian Food Supplier for Importers'),
   description: `Supplier of Indian spices, rice, pulses and groceries for importers and distributors since ${COMPANY.foundingYear}. Mixed containers, private label, FOB quotes in 24 hours.`,
-  keywords: ['Indian food supplier for importers', 'Indian spices supplier importers', 'buy Indian spices wholesale', 'Indian grocery wholesale supplier', 'Indian food exporter FOB CIF'],
   alternates: { canonical: '/for-importers/' },
 };
 

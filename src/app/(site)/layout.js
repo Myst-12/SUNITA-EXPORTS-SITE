@@ -6,10 +6,11 @@ import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import HelpSearch from '@/components/HelpSearch';
 import Analytics from '@/components/Analytics';
-import { SITE_URL, GA_ID } from '@/config/site';
+import { SITE_URL, GA_ID, X_HANDLE } from '@/config/site';
 import { organizationSchema as buildOrganizationSchema } from '@/lib/schemas';
 import { categories } from '@/data/products';
 import { langPathIndex } from '@/lib/i18n';
+import { OG_BASE } from '@/lib/openGraph';
 
 const langPaths = langPathIndex(); // which pages have translations, for the language menu
 const navCategories = categories.map((c) => ({ slug: c.slug, name: c.name, image: c.image, count: c.productCount, href: c.href, service: !!c.service }));
@@ -49,12 +50,9 @@ export const metadata = {
     telephone: false,
   },
   openGraph: {
-    type: 'website',
-    locale: 'en_US',
-    // './' resolves to the address of the page being rendered. No title or description here or under twitter:
-    // Next fills both from the page's own, where a fixed one would be inherited by every page.
-    url: './',
-    siteName: 'Sunita Agri Exports',
+    // No title or description here or under twitter: Next fills both from the page's own, where a fixed one
+    // would be inherited by every page.
+    ...OG_BASE,
     images: [
       {
         url: '/images/og-image.jpg',
@@ -66,6 +64,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    site: X_HANDLE,
   },
   robots: {
     index: true,

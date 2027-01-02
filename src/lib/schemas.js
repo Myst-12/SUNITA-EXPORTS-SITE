@@ -55,11 +55,8 @@ export function websiteSchema() {
 /** Stable id: Product schema and other pages point at the Organization by this id instead of repeating it. */
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
-/**
- * The Organization. Default is the slim version sent on every page; `full: true` adds the long lists
- * (directors, product areas, countries, certificates) and is used only on the home, About and Certifications pages.
- */
-export function organizationSchema({ full = false } = {}) {
+/** The Organization, sent on every page by the layout. */
+export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -86,13 +83,24 @@ export function organizationSchema({ full = false } = {}) {
     sameAs: COMPANY.sameAs,
     // Credentials on every page (not only the long version) so AI assistants and Google see them early.
     hasCredential: certificates.map((c) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, credentialCategory: 'certification', recognizedBy: { '@type': 'Organization', name: c.body || c.issuer } })),
-    ...(full ? {
+  };
+}
+
+/**
+ * The long lists (directors, product areas, countries, certificates) for About, Certifications and Company facts.
+ * Same @id as the layout's Organization and no field repeated, so the two read as one company.
+ */
+export function organizationDetailsSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORGANIZATION_ID,
+    name: COMPANY.name,
     // Who runs it, what it knows and where it sells: the facts AI assistants use to describe a company.
     employee: DIRECTORS.map((d) => ({ '@type': 'Person', name: d.name, jobTitle: d.role })),
     knowsAbout: productCategories.map((c) => c.name),
     areaServed: exportDestinations.map((d) => ({ '@type': 'Place', name: d.name })),
     hasCertification: certificates.map((c) => ({ '@type': 'Certification', name: c.name, description: c.what, issuedBy: { '@type': 'Organization', name: c.body || c.issuer }, ...(c.regNo ? { identifier: c.regNo } : {}) })),
-    } : {}),
   };
 }
 

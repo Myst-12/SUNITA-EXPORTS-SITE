@@ -25,6 +25,7 @@ import { exportDestinations } from '@/data/countries';
 import styles from './product.module.css';
 import x from './extras.module.css';
 import { seoTitle } from '@/lib/seoTitle';
+import { OG_BASE, ogImage } from '@/lib/openGraph';
 import { enAlternates } from '@/lib/i18n';
 import { fmcgLine } from '@/lib/shop/fmcg';
 
@@ -333,9 +334,8 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(title),
     description,
-    keywords: [`${product.shortName} exporter in India`, `${product.shortName} supplier in India`, `${product.shortName} manufacturer in India`, `${product.shortName} exporters`, `${product.shortName} wholesale price`, `bulk ${product.shortName}`, `${product.shortName} specification`],
     alternates: enAlternates(url),
-    openGraph: { type: 'website', title, description, url, ...(product.image ? { images: [{ url: product.image }] } : {}) },
+    openGraph: { ...OG_BASE, title, description, url, ...(product.image ? { images: [await ogImage(product.image, product.name)] } : {}) },
   };
 }
 

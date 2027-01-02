@@ -131,6 +131,7 @@ export const SOCIAL = [
   { name: 'X', icon: 'x', url: 'https://x.com/SUNITAEXPORTS' },
   { name: 'WhatsApp Channel', icon: 'whatsapp', url: 'https://whatsapp.com/channel/0029VbCqFBmCBtxJQp1BVC2s' },
 ];
+export const X_HANDLE = '@SUNITAEXPORTS';
 
 // Other public profiles of the company (directories, trade fairs). Listed in the schema "sameAs" so search engines and
 // AI tools connect them to this site; not shown as icons.
