@@ -114,7 +114,7 @@ export const SPICE_PAGES = [
         title: 'Indian cumin, bought where it is traded',
         paras: [
           'India grows most of the world’s cumin, in north Gujarat and western Rajasthan, and the crop is traded at Unjha, the largest seed-spice market in the world. We buy there and from the growing districts around it, then clean and grade the seed to the purity your market needs.',
-          'Cumin (jeera, Cuminum cyminum) is sold whole to packers and seasoning makers, and as powder for grinders who prefer not to mill themselves. We supply both, along with shahi jeera (black cumin) on request.',
+          'Cumin (jeera or zeera, Cuminum cyminum) is sold whole to packers and seasoning makers, and as powder for grinders who prefer not to mill themselves. We supply both, along with shahi jeera (black cumin) on request.',
         ],
       },
       {
@@ -231,7 +231,7 @@ export const SPICE_PAGES = [
       {
         title: 'Indian dried chillies, by variety',
         paras: [
-          'India is the world’s largest producer and exporter of dried chilli, and Guntur in Andhra Pradesh is its biggest market. The variety you choose decides colour, heat and price, so we start every enquiry with how you use the chilli.',
+          'India is the world’s largest producer and exporter of dried red chilli (lal mirch), and Guntur in Andhra Pradesh is its biggest market. The variety you choose decides colour, heat and price, so we start every enquiry with how you use the chilli.',
         ],
         list: [
           'Guntur Sannam (S4): medium heat and good red colour, the most traded Indian chilli. S10 and 334 are close to it and sold as separate types.',
@@ -397,7 +397,7 @@ export const SPICE_PAGES = [
       {
         title: 'Malabar and Tellicherry pepper',
         paras: [
-          'India’s black pepper (Piper nigrum) grows on the Malabar coast of Kerala and in the hills of Karnataka. It is bought on bulk density (grams per litre), berry size and the share of light berries and pinheads.',
+          'India’s black pepper (kali mirch, Piper nigrum), traded as whole peppercorns, grows on the Malabar coast of Kerala and in the hills of Karnataka. It is bought on bulk density (grams per litre), berry size and the share of light berries and pinheads.',
         ],
         list: [
           'Malabar Garbled (MG1): cleaned, graded trade pepper.',
@@ -535,7 +535,7 @@ export const SPICE_PAGES = [
     quote: 'Nutmeg',
     facts: [{ label: 'Forms', value: 'Nutmeg shelled, in shell, powder; mace whole, powder' }, { label: 'HS code', value: '0908.11 / 0908.12 / 0908.21 / 0908.22' }, { label: 'Origin', value: 'Kerala' }, FACTS.moq(), FACTS.terms],
     sections: [
-      { title: 'Nutmeg, mace and powder', paras: ['Nutmeg is the seed of Myristica fragrans and mace is the red aril around it. Nutmeg is graded by count per pound.'], list: ['Shelled whole kernels for grinding and retail.', 'In-shell nutmeg.', 'Nutmeg powder milled from whole kernels.', 'Mace blades, whole or broken.', 'Mace powder for meat, bakery and masala makers.'] },
+      { title: 'Nutmeg, mace and powder', paras: ['Nutmeg (jaiphal) is the seed of Myristica fragrans, and mace (javitri) is the red aril around it. Nutmeg is graded by count per pound.'], list: ['Shelled whole kernels for grinding and retail.', 'In-shell nutmeg.', 'Nutmeg powder milled from whole kernels.', 'Mace blades, whole or broken.', 'Mace powder for meat, bakery and masala makers.'] },
       { title: 'Specification and testing', paras: ['Buyers usually specify count, moisture, volatile oil, mouldy kernels and aflatoxin. Importers in the EU pay close attention to aflatoxin, so state your limit with the enquiry.'] },
       whyUs('nutmeg'),
     ],

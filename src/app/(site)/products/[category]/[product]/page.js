@@ -12,6 +12,7 @@ import NameCard from '@/components/NameCard';
 import Icon from '@/components/Icon';
 import { SITE_URL, COMPANY, CONTACT, whatsappLink } from '@/config/site';
 import { getLocalNames } from '@/data/catalog/localNames';
+import { tradeNamesFor } from '@/data/catalog/tradeNames';
 import { detailRows, containerLoadText, SPEC_ON_REQUEST, SPEC_DISCLAIMER, FEED_NOTE, REGULATED_NOTE, FMCG_NOTE, ON_REQUEST, farmingFor, indianCode, RICE_EXPORT_RULES, WHEAT_EXPORT_RULES, WHEAT_GOODS, proteinAnswer } from '@/lib/productDetails';
 import Image from 'next/image';
 import InquiryForm from '@/components/InquiryForm';
@@ -399,6 +400,14 @@ function buildFaqs(p) {
   );
   // Product-specific questions from the write-up come first.
   const own = contentFor(p.slug)?.faqs || [];
+  // Herbal tea buyers order by cut size; answer only where the product already lists a cut form.
+  const cuts = p.category === 'herbs-botanicals' && p.slug !== 'indigo-leaves' ? p.forms.filter((f) => /\bcut\b|TBC/i.test(f)) : [];
+  if (cuts.length && !own.some((f) => /C&S|TBC|tea-bag/i.test(f.question))) {
+    faqs.unshift({
+      question: `Can I order ${lower} cut and sifted (C&S) or tea-bag cut (TBC)?`,
+      answer: `We list ${lower} as ${cuts.join(' and ').toLowerCase().replace('tbc', 'TBC')}. Cut and sifted (C&S) means cut to a size range with the dust sieved out. Tea-bag cut (TBC) is finer, so it runs through tea-bag machines. Send the size you need in mm or mesh, and we confirm the cut with a sample before you order.`,
+    });
+  }
   if (line) faqs.unshift({ question: `Which ${p.shortName.toLowerCase()} brands can you supply?`, answer: `Brands in our product list include ${line.brands.join(', ')}. We source them for export and do not claim to be their authorised distributor. Availability depends on the brand and destination.` });
   // The product's own HS code answer replaces the general one.
   const ownCode = own.some((f) => f.question.includes('HS code'));
@@ -426,6 +435,7 @@ export default async function ProductDetailPage({ params }) {
   const specs = Object.entries(product.specifications);
   const rows = detailRows(product);
   const localNames = getLocalNames(product.slug);
+  const tradeNames = tradeNamesFor(product.slug);
   const quoteHref = quoteUrl(product);
   const pdfHref = specSheetUrl(product);
   const pdfName = `${product.slug}-specification-sunita-agri-exports.pdf`;
@@ -464,7 +474,7 @@ export default async function ProductDetailPage({ params }) {
     '@type': 'Product',
     name: product.name,
     sku: product.slug, // our own product code; bulk goods have no barcode (GTIN)
-    ...(localNames.length ? { alternateName: localNames.map(([, , name]) => name) } : {}),
+    ...(localNames.length || tradeNames.length ? { alternateName: [...new Set([...tradeNames, ...localNames.map(([, , name]) => name)])] } : {}),
     description: product.description,
     url,
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
@@ -570,7 +580,7 @@ export default async function ProductDetailPage({ params }) {
       <section className="section-sm">
         <div className={`container ${styles.detailGrid}`}>
           <div className={styles.detailMain}>
-            <p className={x.quick}><b>In short:</b> {quick}</p>
+            <p className={x.quick}><b>In short:</b> {quick}{tradeNames.length > 0 && ` Also known as ${tradeNames.join(', ').replace(/, ([^,]*)$/, ' or $1')}.`}</p>
 
             {content && (
               <div className={x.anchor} id="overview">
