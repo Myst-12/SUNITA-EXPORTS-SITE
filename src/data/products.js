@@ -130,7 +130,8 @@ function metaTitleFor(p, n) {
   const pick = (list) => list.find((t) => t.length <= 60) || list[list.length - 1];
   if (p.type === 'fmcg') return pick([`${n} Exporter from India: Mixed Container`, `${n} Exporter from India`, `${n} Exporter in India`]);
   return madeByUs(p)
-    ? pick([`${n} Manufacturer & Exporter in India`, `${n} Exporter in India`])
+    // The full name carries the Indian or trade name buyers also search: "Nigella Seeds (Kalonji)".
+    ? pick([`${p.name} Manufacturer & Exporter in India`, `${n} Manufacturer & Exporter in India`, `${n} Exporter in India`])
     : pick([`${n} Exporter & Supplier in India`, `${n} Exporter in India`]);
 }
 

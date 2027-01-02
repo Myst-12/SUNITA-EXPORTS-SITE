@@ -119,7 +119,7 @@ export const CATEGORY_PAGES = [
       {
         title: 'Guar gum export from India',
         paras: [
-          'India grows about 80% of the world’s guar, and more than two-thirds of the Indian crop comes from Rajasthan, with most of the rest from Haryana, Gujarat and Punjab. Guar is a rain-fed crop, sown in July and August and harvested in October and November.',
+          'Guar gum, also called guaran, is milled from the seed of the guar or cluster bean plant. India grows about 80% of the world’s guar, and more than two-thirds of the Indian crop comes from Rajasthan, with most of the rest from Haryana, Gujarat and Punjab. Guar is a rain-fed crop, sown in July and August and harvested in October and November.',
           'India exported about 474,500 tonnes of guar gum in 2024–25, according to APEDA, the government’s farm export authority. The main destinations are Germany, the USA, Russia, Norway and China.',
         ],
       },
@@ -410,7 +410,7 @@ export const CATEGORY_PAGES = [
         list: [
           'Chakki atta and whole wheat flour.',
           'Maida (refined wheat flour) and sooji / rava (semolina).',
-          'Besan (gram flour) for pakoras, sweets and snacks.',
+          'Besan (gram flour or chickpea flour) for pakoras, sweets and snacks.',
           'Rice flour, corn flour and millet flours: bajra, jowar and ragi.',
           'Sattu, moong and urad flour, and fasting flours: rajgira, singhara and kuttu.',
           'Poha, murmura, sabudana, dalia, idli rava, pearl barley, corn starch and tapioca starch.',
@@ -510,7 +510,7 @@ export const CATEGORY_PAGES = [
       {
         title: 'Indian sesame, hulled and natural',
         paras: [
-          'India is one of the largest sesame exporters, with much of the crop grown and processed in Gujarat. Hulled sesame has its seed coat removed for bakery, tahini and confectionery; natural sesame keeps its coat for oil, snacks and sprinkling; black sesame goes to East Asian and health-food markets; roasted sesame is ready to use on buns, sushi and salads.',
+          'India is one of the largest exporters of sesame (til), with much of the crop grown and processed in Gujarat. Hulled sesame has its seed coat removed for bakery, tahini and confectionery; natural sesame keeps its coat for oil, snacks and sprinkling; black sesame goes to East Asian and health-food markets; roasted sesame is ready to use on buns, sushi and salads.',
           'There are two crops. The monsoon crop arrives from September to November and the summer crop from April to June, so the best months to book are October to December and May to July.',
         ],
       },
@@ -559,7 +559,7 @@ export const CATEGORY_PAGES = [
       {
         title: 'Which Indian peanut to buy',
         paras: [
-          'India is one of the largest peanut growers, and Gujarat is its largest growing state. Kernels are sold by type and count. The count is the number of kernels in one ounce (28.35 g), so a lower number means a larger nut.',
+          'India is one of the largest growers of peanuts (groundnuts, or moongphali in Hindi), and Gujarat is its largest growing state. Kernels are sold by type and count. The count is the number of kernels in one ounce (28.35 g), so a lower number means a larger nut.',
         ],
         list: [
           'Java: small, round, light-pink kernels, 50/60 to 80/90 count, for coated nuts, sweets and peanut butter.',
@@ -665,7 +665,7 @@ export const CATEGORY_PAGES = [
       {
         title: 'Psyllium from its home in India',
         paras: [
-          'India supplies most of the world’s psyllium (isabgol), grown in north Gujarat and Rajasthan and processed around Unjha. The husk is separated from the seed and graded by purity: 99% and 98% for pharmaceutical and supplement makers, 95% and 85% for food and feed.',
+          'India supplies most of the world’s psyllium (isabgol or ispaghula), grown in north Gujarat and Rajasthan and processed around Unjha. The husk is separated from the seed and graded by purity: 99% and 98% for pharmaceutical and supplement makers, 95% and 85% for food and feed.',
         ],
       },
       {
@@ -727,7 +727,7 @@ export const CATEGORY_PAGES = [
         ],
         list: [
           'Grains: feed maize, sorghum, barley, millets and maize grits.',
-          'Protein meals: soybean meal, groundnut cake, de-oiled rice bran, corn gluten meal and guar meal (korma and churi).',
+          'Protein meals: soybean meal (soya DOC), groundnut cake, de-oiled rice bran (DORB), corn gluten meal and guar meal (korma and churi).',
           'Bird seed: bajra, red, white and grey millet, canary seed, buckwheat and ready seed mixes.',
         ],
       },

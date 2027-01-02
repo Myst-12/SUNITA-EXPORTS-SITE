@@ -2,6 +2,7 @@ import { COMPANY, CONTACT, CERTIFICATIONS, EXHIBITIONS, SITE_URL, fullAddress } 
 import { productCategories, getAllProducts, productUrl } from '@/data/products';
 import { categorySummaries } from '@/data/catalog/categorySummaries';
 import { getLocalNames } from '@/data/catalog/localNames';
+import { tradeNamesFor } from '@/data/catalog/tradeNames';
 import { faqs } from '@/data/faq';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 import { exportDestinations } from '@/data/countries';
@@ -73,7 +74,7 @@ export function GET() {
     })),
     ...products.map((p) => ({
       type: 'product', title: p.name, url: productUrl(p), text: p.description, category: p.categoryName,
-      keywords: [p.subcategoryName, p.botanicalName, ...getLocalNames(p.slug).map(([, , name]) => name)].filter(Boolean).join(' '),
+      keywords: [p.subcategoryName, p.botanicalName, ...tradeNamesFor(p.slug), ...getLocalNames(p.slug).map(([, , name]) => name)].filter(Boolean).join(' '),
     })),
   ].map((d, id) => ({ id, ...d }));
 
