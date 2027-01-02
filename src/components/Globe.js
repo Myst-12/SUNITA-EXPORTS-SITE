@@ -13,7 +13,7 @@ const TILT = 0.32;
 const facing = (lng) => Math.PI - ((lng * Math.PI) / 180 - Math.PI / 2);
 
 /**
- * Light dotted 3D globe (cobe, loaded client-side only) with arcs from `origin` to each destination.
+ * Light dotted 3D globe (cobe, loaded in the browser just before it scrolls into view) with arcs from `origin` to each destination.
  * A static image sits underneath, so no-JS, no-WebGL and loading states still show a globe.
  * Sways slowly around Mumbai while on screen; holds still when the visitor prefers reduced motion.
  */
@@ -34,6 +34,7 @@ export default function Globe({ origin, destinations, fallback, label }) {
     let globe;
     let raf = 0;
     let visible = false;
+    let loading = false;
     let cancelled = false;
     const home = facing(origin.coords[1]) - 0.5;
     let phi = home;
@@ -53,16 +54,18 @@ export default function Globe({ origin, destinations, fallback, label }) {
     const start = () => { if (!raf && !still && globe) raf = requestAnimationFrame(frame); };
     const stop = () => { cancelAnimationFrame(raf); raf = 0; };
 
+    // Drawing the first globe blocks a mid-range phone for about 2 seconds, so visitors who never scroll to it never pay.
     const io = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
+      if (visible && !loading) load();
       if (visible) start(); else stop();
-    });
+    }, { rootMargin: '200px' });
     const ro = new ResizeObserver(() => {
       const size = wrap.offsetWidth;
       if (globe && size) globe.update({ width: size, height: size });
     });
 
-    import('cobe').then(({ default: createGlobe }) => {
+    const load = () => { loading = true; import('cobe').then(({ default: createGlobe }) => {
       if (cancelled) return;
       const size = wrap.offsetWidth;
       globe = createGlobe(canvas, {
@@ -87,9 +90,10 @@ export default function Globe({ origin, destinations, fallback, label }) {
         markerElevation: 0.01,
       });
       setReady(true);
-      io.observe(wrap);
+      if (visible) start();
       ro.observe(wrap);
-    });
+    }); };
+    io.observe(wrap);
 
     return () => {
       cancelled = true;

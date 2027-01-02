@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation';
 import { NextResponse } from 'next/server';
 import { isAdmin } from '@/lib/forms/auth';
 import { getShipment } from '@/lib/exportdocs/store';
@@ -8,7 +9,7 @@ import { normalizeShipment } from '@/lib/exportdocs/workflow';
 export const dynamic = 'force-dynamic';
 
 export async function GET(request, { params }) {
-  if (!(await isAdmin())) return NextResponse.redirect(new URL('/admin/', request.url));
+  if (!(await isAdmin())) redirect('/admin/'); // not built from request.url: behind Caddy that is localhost
   const { id, doc } = await params;
   const ship = await getShipment(id);
   if (!ship) return new NextResponse('Shipment not found', { status: 404 });

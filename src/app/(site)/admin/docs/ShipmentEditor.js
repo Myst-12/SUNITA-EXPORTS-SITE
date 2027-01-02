@@ -47,7 +47,8 @@ function Editor({ id, initial, savedAt, numbers }) {
   const [dirty, setDirty] = useState(false);
   const [status, setStatus] = useState(savedAt ? 'Saved' : '');
   const [pending, start] = useTransition();
-  const ref = useRef(ship); ref.current = ship;
+  const ref = useRef(ship);
+  useEffect(() => { ref.current = ship; }, [ship]);
   const lastMade = [...STEPS].reverse().find((x) => initial.docs[x.slug] && !x.extra)?.slug;
   const [active, setActive] = useState(lastMade || 'enquiry');
 
@@ -595,16 +596,16 @@ function ProductsPanel({ opts, s, up }) {
   const add = (p) => up((c) => ({ lines: [...(c.lines || []), newLine(p)] }));
 
   const [q, setQ] = useState('');
-  const [hits, setHits] = useState([]);
+  const [found, setFound] = useState({ q: '', items: [] }); // catalogue matches, and the search they belong to
+  const qq = q.trim().toLowerCase();
+  const local = qq.length < 2 ? [] : pm.filter((m) => m.desc?.toLowerCase().includes(qq)).slice(0, 8).map((m) => { const { id: _i, type: _t, ...rest } = m; return { ...rest, source: 'Saved' }; });
+  const hits = qq.length < 2 ? [] : [...local, ...(found.q === qq ? found.items : [])];
   useEffect(() => {
-    const qq = q.trim().toLowerCase();
-    if (qq.length < 2) { setHits([]); return; }
-    const local = pm.filter((m) => m.desc?.toLowerCase().includes(qq)).slice(0, 8).map((m) => { const { id: _i, type: _t, ...rest } = m; return { ...rest, source: 'Saved' }; });
-    setHits(local);
+    if (qq.length < 2) return;
     const ctl = new AbortController();
-    const tm = setTimeout(() => fetch(`/admin/docs/products/?q=${encodeURIComponent(q)}`, { signal: ctl.signal }).then((r) => r.json()).then((j) => setHits([...local, ...(j.items || [])])).catch(() => {}), 200);
+    const tm = setTimeout(() => fetch(`/admin/docs/products/?q=${encodeURIComponent(qq)}`, { signal: ctl.signal }).then((r) => r.json()).then((j) => setFound({ q: qq, items: j.items || [] })).catch(() => {}), 200);
     return () => { clearTimeout(tm); ctl.abort(); };
-  }, [q, pm]);
+  }, [qq]);
 
   const [paste, setPaste] = useState('');
   const importPaste = () => {

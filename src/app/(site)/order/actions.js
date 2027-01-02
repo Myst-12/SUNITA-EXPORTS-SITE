@@ -6,6 +6,7 @@ import { createOrder } from '@/lib/shop/store';
 import { orderableProducts, UNITS, INCOTERMS, CONTAINERS } from '@/lib/shop/catalog';
 import { getFmcgItem } from '@/lib/shop/fmcg';
 import { sendOrderAlert, sendOrderConfirmation } from '@/lib/shop/mail';
+import { tooMany } from '@/lib/rateLimit';
 
 const clip = (v, max) => String(v ?? '').trim().slice(0, max);
 
@@ -47,6 +48,8 @@ export async function placeOrderAction(_prev, fd) {
     notes: clip(fd.get('notes'), 1500),
   };
   if (!details.port) return { error: 'Please tell us the destination port or city.' };
+  // Every order sends two emails, one of them to an address we have not verified.
+  if (tooMany(`order:${customer.id}`, 10, 60 * 60e3)) return { error: 'You have sent several orders in the last hour. Please wait a little, or send this one on WhatsApp.' };
   let order;
   try {
     order = await createOrder({ customer, items, details });

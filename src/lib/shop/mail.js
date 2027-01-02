@@ -1,5 +1,5 @@
 import 'server-only';
-import { send, notifyList, esc } from '@/lib/forms/mail';
+import { send, notifyList, esc, noLinks } from '@/lib/forms/mail';
 import { CONTACT, COMPANY, SITE_URL } from '@/config/site';
 
 const line = (it) => `${it.qty} ${it.unit} · ${it.code ? `#${it.code} ` : ''}${it.name}${it.pack ? ` · ${it.pack}` : ''}${it.brand ? ` · ${it.brand}` : ''}`;
@@ -36,16 +36,18 @@ export function sendOrderAlert(order) {
 /** Confirmation to the buyer. */
 export function sendOrderConfirmation(order) {
   const c = order.customer;
-  const first = String(c.name || '').split(' ')[0] || 'there';
+  const first = noLinks(String(c.name || '').split(' ')[0]) || 'there';
+  // Lines with a code come from our own list; on the others the buyer typed the pack size and brand.
+  const items = order.items.map((it) => (it.code ? it : { ...it, pack: noLinks(it.pack), brand: noLinks(it.brand) }));
   return send({
     to: [c.email],
     reply_to: CONTACT.email,
     subject: `We have your order ${order.number} — ${COMPANY.name}`,
-    text: `Hello ${first},\n\nThank you for your order ${order.number}. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.\n\n${order.items.map(line).join('\n')}\n\nYour orders: ${SITE_URL}/account/\nWhatsApp: ${CONTACT.whatsappDisplay}\nEmail: ${CONTACT.email}\n\n${COMPANY.name}, Mumbai`,
+    text: `Hello ${first},\n\nThank you for your order ${order.number}. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.\n\n${items.map(line).join('\n')}\n\nYour orders: ${SITE_URL}/account/\nWhatsApp: ${CONTACT.whatsappDisplay}\nEmail: ${CONTACT.email}\n\n${COMPANY.name}, Mumbai`,
     html: `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#1b2a22;max-width:600px">
       <p>Hello ${esc(first)},</p>
       <p>Thank you for your order <b>${esc(order.number)}</b>. Our export team will check availability and send you prices, the proforma invoice and shipping dates shortly.</p>
-      ${itemsTable(order.items)}
+      ${itemsTable(items)}
       <p><a href="${SITE_URL}/account/" style="color:#086639;font-weight:bold">See your orders</a></p>
       <p style="color:#5b6660">WhatsApp ${esc(CONTACT.whatsappDisplay)} · ${esc(CONTACT.emails.join(' · '))}<br>${esc(COMPANY.name)}, Mumbai</p>
     </div>`,

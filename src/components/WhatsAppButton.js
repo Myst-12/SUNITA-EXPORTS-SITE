@@ -69,7 +69,7 @@ export default function WhatsAppButton() {
 
   // Every WhatsApp link on the site (header, contact page, product pages…) opens this form first.
   const showRef = useRef(show);
-  showRef.current = show;
+  useEffect(() => { showRef.current = show; });
   useEffect(() => {
     const onClick = (e) => {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

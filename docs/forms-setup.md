@@ -96,4 +96,4 @@ create index reviews_customer_id on reviews(customer_id);
 alter table reviews enable row level security;
 ```
 
-Buyer log-ins are signed with `CUSTOMER_SECRET` (any long random text). If it is not set, `ADMIN_PASSWORD` is used, so changing the admin password logs every buyer out. Each order emails the client (`FORMS_NOTIFY_EMAIL`) and the buyer through Resend.
+Buyer log-ins are signed with `CUSTOMER_SECRET` (any long random text). If it is not set, `ADMIN_SECRET` is used, and without that a key made from `ADMIN_PASSWORD`. Changing the one in use logs every buyer out. Each order emails the client (`FORMS_NOTIFY_EMAIL`) and the buyer through Resend.

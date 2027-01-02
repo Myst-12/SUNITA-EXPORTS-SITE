@@ -1,5 +1,5 @@
-// Pre-makes the image sizes the site shows, so Vercel never has to resize images
-// (the free plan allows only 5,000 resizes a month). Runs before every build.
+// Pre-makes the image sizes the site shows, so the server never resizes one while a buyer waits.
+// Runs before every build.
 //
 // public/images/catalog/cumin-seeds.webp → public/images/_sized/catalog/cumin-seeds-640.webp, -1200.webp …
 // The custom loader (src/lib/imageLoader.js) points each <Image> at the nearest size.

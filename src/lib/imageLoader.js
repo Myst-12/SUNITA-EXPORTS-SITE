@@ -1,5 +1,5 @@
 // Custom next/image loader: serves the pre-made size closest to (and not below) what the browser asks for,
-// so Vercel does no image resizing. The sizes are made by scripts/size-images.mjs before each build.
+// so the server never resizes a photo while a buyer waits. The sizes are made by scripts/size-images.mjs before each build.
 import { IMAGE_WIDTHS, SIZED_DIR } from './imageSizes.mjs';
 
 export default function imageLoader({ src, width }) {

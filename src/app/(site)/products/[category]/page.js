@@ -107,7 +107,7 @@ export default async function CategoryPage({ params }) {
               <KeyFacts path={`/products/${cat.slug}/`} />
             </div>
             <div className={styles.catHeroImg}>
-              <Image src={cat.image} alt={`${name} exporter in India`} fill priority sizes="(max-width: 900px) 100vw, 45vw" />
+              <Image src={cat.image} alt={`${name} exporter in India`} fill priority fetchPriority="high" sizes="(max-width: 900px) 100vw, 45vw" />
             </div>
           </div>
         </div>

@@ -26,7 +26,7 @@ It is more than a brochure site. It has:
 | **Markets** | 21 export-market pages (UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, USA, UK, EU and others) |
 | **Lead capture** | Multi-product quote form, WhatsApp everywhere, and an exhibition form builder with QR codes, live dashboard and Excel export |
 | **Admin hub** | Event forms, Orders, Reviews, and Costing (opens the company's costing software already signed in) |
-| **Stack** | Next.js 16 (App Router), React 19, CSS Modules, Supabase, Resend, Vercel |
+| **Stack** | Next.js 16 (App Router), React 19, CSS Modules, Supabase, Resend |
 
 ---
 
@@ -167,13 +167,13 @@ src/
 ```
 
 **Services:**
-- **Vercel:** hosting.
+- **Our own server (Node behind Caddy):** hosting. It publishes every change to `main` by itself.
 - **Supabase (Postgres):** form responses, buyer accounts, orders and reviews.
 - **Resend:** email, sending from a verified domain.
 - **Web3Forms:** quote form.
 - **Google Analytics 4** and **Search Console.**
 
-The code doesn't depend on Vercel-specific features. It runs on any Node host.
+It runs on any Node host.
 
 ## Running locally
 

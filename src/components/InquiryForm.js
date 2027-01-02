@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
+import Link from './Link';
 import { track } from '@/lib/track';
 import { sendToCrm } from '@/lib/sendToCrm';
 import { useBasket, clearBasket } from '@/lib/enquiryBasket';
@@ -266,7 +267,7 @@ export default function InquiryForm({ product = '' }) {
         <button type="submit" className="btn btn-primary btn-lg" disabled={status === 'sending'}>
           {status === 'sending' ? 'Sending…' : <>{sample ? 'Request samples' : 'Send enquiry'} <Icon name="arrow-right" /></>}
         </button>
-        <p className={styles.privacy}>We reply within 24 hours. Your details are used only to answer this enquiry. See our <a href="/privacy/" className="text-green">privacy policy</a>.</p>
+        <p className={styles.privacy}>We reply within 24 hours. Your details are used only to answer this enquiry. See our <Link href="/privacy/" className="text-green">privacy policy</Link>.</p>
       </div>
     </form>
   );

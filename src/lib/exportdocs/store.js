@@ -1,20 +1,17 @@
 import 'server-only';
-import { promises as fs } from 'fs';
-import path from 'path';
 import crypto from 'crypto';
+import { jsonFile } from '@/lib/jsonFile';
 import { sb, usingDatabase } from '@/lib/forms/store';
 
 // Export-document shipments and masters. Both live in the Supabase table `shipments` (docs/export-docs-setup.md):
 // masters are rows whose data has rec = 'master'. Without the database, a local JSON file (localhost only).
-const FILE = path.join(process.cwd(), '.data', 'shipments.json');
-const readFile = async () => { try { return JSON.parse(await fs.readFile(FILE, 'utf8')); } catch { return []; } };
-const writeFile = async (rows) => { await fs.mkdir(path.dirname(FILE), { recursive: true }); await fs.writeFile(FILE, JSON.stringify(rows)); };
+const file = jsonFile('shipments.json', () => []);
 
 const toShipment = (row) => ({ ...row.data, id: row.id, createdAt: row.created_at, updatedAt: row.updated_at });
 
 async function listRows(master) {
   if (usingDatabase) return sb(`shipments?select=id,data,created_at,updated_at&data->>rec=${master ? 'eq.master' : 'is.null'}&order=updated_at.desc`);
-  return (await readFile()).filter((r) => (r.data.rec === 'master') === master).sort((a, b) => b.updated_at.localeCompare(a.updated_at));
+  return (await file.read()).filter((r) => (r.data.rec === 'master') === master).sort((a, b) => b.updated_at.localeCompare(a.updated_at));
 }
 
 export async function listShipments() {
@@ -35,7 +32,7 @@ export async function getShipment(id) {
     const rows = await sb(`shipments?id=eq.${encodeURIComponent(id)}&select=id,data,created_at,updated_at`);
     return rows?.[0] ? toShipment(rows[0]) : null;
   }
-  const row = (await readFile()).find((r) => r.id === id);
+  const row = (await file.read()).find((r) => r.id === id);
   return row ? toShipment(row) : null;
 }
 
@@ -50,19 +47,20 @@ export async function saveShipment(id, data) {
     const rows = await sb('shipments', { method: 'POST', body: JSON.stringify({ data: clean }) });
     return rows[0].id;
   }
-  const rows = await readFile();
-  if (id) {
-    const r = rows.find((x) => x.id === id);
+  return file.update((rows) => {
+    const r = id && rows.find((x) => x.id === id);
     if (r) { r.data = clean; r.updated_at = now; }
-  } else {
-    id = crypto.randomUUID();
-    rows.push({ id, data: clean, created_at: now, updated_at: now });
-  }
-  await writeFile(rows);
-  return id;
+    if (id) return id;
+    const newId = crypto.randomUUID();
+    rows.push({ id: newId, data: clean, created_at: now, updated_at: now });
+    return newId;
+  });
 }
 
 export async function deleteShipment(id) {
   if (usingDatabase) return sb(`shipments?id=eq.${encodeURIComponent(id)}`, { method: 'DELETE', headers: { Prefer: 'return=minimal' } });
-  await writeFile((await readFile()).filter((r) => r.id !== id));
+  return file.update((rows) => {
+    const i = rows.findIndex((r) => r.id === id);
+    if (i >= 0) rows.splice(i, 1);
+  });
 }

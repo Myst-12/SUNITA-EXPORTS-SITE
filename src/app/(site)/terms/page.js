@@ -1,3 +1,4 @@
+import Link from '@/components/Link';
 import PageHero from '@/components/PageHero';
 import { COMPANY, CONTACT, fullAddress } from '@/config/site';
 import EmailLinks from '@/components/EmailLinks';
@@ -36,7 +37,7 @@ export default function TermsPage() {
           <h2>Images</h2>
           <p>
             Some photographs on this site are licensed stock images used for illustration and may not show our own
-            products or facilities. See <a href="/credits/">image credits</a>.
+            products or facilities. See <Link href="/credits/">image credits</Link>.
           </p>
 
           <h2>Brands and trademarks</h2>

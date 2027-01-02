@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import ProductCard from './ProductCard';
 import Icon from './Icon';
+import Link from './Link';
 import { labelInSentence } from '@/lib/sentenceCase';
 import styles from './ProductExplorer.module.css';
 
@@ -91,7 +92,7 @@ export default function ProductExplorer({ preview, total, categories }) {
       ) : (
         <div className={styles.empty}>
           <p><strong>No match in our online list.</strong> We source most Indian food products on request — send us your requirement.</p>
-          <a href="/contact/" className="btn btn-primary btn-sm">Request a product</a>
+          <Link href="/contact/" className="btn btn-primary btn-sm">Request a product</Link>
         </div>
       )}
     </div>
