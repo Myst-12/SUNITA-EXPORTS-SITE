@@ -25,7 +25,7 @@ export default async function LangProducts({ params }) {
         <p className={s.text}>{rangeLine(lang)}</p>
         <p className={s.text}>{ui.productsHubText}</p>
         <div className={s.actions} style={{ marginBottom: 28 }}>
-          <a href="/products/" hrefLang="en" className="btn btn-outline">{ui.fullCatalogue}</a>
+          <Link href="/products/" hrefLang="en" className="btn btn-outline">{ui.fullCatalogue}</Link>
           <Link href={`/${lang}/contact/`} className="btn btn-primary">{ui.sendList}</Link>
         </div>
         <ProductCards lang={lang} products={langProducts(lang)} />

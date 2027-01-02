@@ -9,6 +9,10 @@ const FROM = () => process.env.FORMS_FROM_EMAIL || 'Sunita Agri Exports <onboard
 export const notifyList = () => (process.env.FORMS_NOTIFY_EMAIL || CONTACT.email).split(',').map((s) => s.trim()).filter(Boolean);
 export const esc = (v) => String(v ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+/** What a visitor typed, without anything that looks like a web address: these emails go to an address nobody has
+ *  checked, and must not carry a stranger's link in our name. */
+export const noLinks = (v) => String(v ?? '').replace(/\S*(?::\/\/|www\.|\.\p{L}{2})\S*/giu, '').trim();
+
 /** Sends one email through Resend; never throws (a failed email must not break a form submission). */
 export async function send(payload) {
   const key = process.env.RESEND_API_KEY;
@@ -48,7 +52,7 @@ export function sendLeadAlert(form, fields, data) {
 /** Thank-you email to the visitor (only when they gave an email). */
 export function sendThankYou(form, data) {
   if (!data.email) return Promise.resolve({ sent: false, note: 'no visitor email' });
-  const first = String(data.name || '').split(' ')[0];
+  const first = noLinks(String(data.name || '').split(' ')[0]);
   return send({
     to: [data.email],
     reply_to: CONTACT.email,

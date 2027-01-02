@@ -18,7 +18,7 @@ export function tooMany(key, max, windowMs) {
   const now = Date.now();
   const hits = (buckets.get(key) || []).filter((t) => now - t < windowMs);
   hits.push(now);
-  buckets.set(key, hits);
+  buckets.set(key, hits.slice(-max - 1)); // enough to know the limit is passed; a flood must not grow the list
   if (buckets.size > 5000) for (const [k, v] of buckets) if (now - v[v.length - 1] > windowMs) buckets.delete(k);
   return hits.length > max;
 }

@@ -41,7 +41,7 @@ export default function BlogPage() {
         <div className="container">
           {first && (
             <Link href={`/blog/${first.slug}/`} className={s.feature}>
-              <div className={s.featureImg}><Image src={first.image} alt={first.title} fill priority sizes="(max-width: 860px) 100vw, 55vw" /></div>
+              <div className={s.featureImg}><Image src={first.image} alt={first.title} fill priority fetchPriority="high" sizes="(max-width: 860px) 100vw, 55vw" /></div>
               <div className={s.featureBody}>
                 <Meta p={first} />
                 <h2>{first.title}</h2>

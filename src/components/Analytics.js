@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import Link from './Link';
 import { track } from '@/lib/track';
 import styles from './Analytics.module.css';
 
@@ -60,7 +61,7 @@ export default function Analytics({ gaId }) {
   const answer = (v) => { save(v); setAsk(false); if (v === 'granted') loadGa(gaId); };
   return (
     <div className={`notranslate ${styles.bar}`} translate="no" role="dialog" aria-label="Cookies">
-      <p>We use analytics cookies to see which pages buyers find useful. No ads, no selling of data. <a href="/privacy/">Privacy</a></p>
+      <p>We use analytics cookies to see which pages buyers find useful. No ads, no selling of data. <Link href="/privacy/">Privacy</Link></p>
       <div className={styles.actions}>
         <button type="button" className={styles.yes} onClick={() => answer('granted')}>Accept</button>
         <button type="button" className={styles.no} onClick={() => answer('denied')}>Decline</button>

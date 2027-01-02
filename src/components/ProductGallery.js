@@ -19,6 +19,7 @@ export default function ProductGallery({ images = [], alt }) {
             alt={i === 0 ? alt : `${alt} — export packing & bulk view ${i}`}
             fill
             priority={i === 0}
+            fetchPriority={i === 0 ? 'high' : 'auto'}
             sizes="(max-width: 900px) 100vw, 50vw"
             className={i === active ? styles.visible : styles.hidden}
           />

@@ -125,7 +125,7 @@ export const catalogueRedirects = [
   ['/products/other-products/semolina-wheat-flour', '/products/flours-milling/sooji-rava/'],
   ['/products/other-products/sago-sabudana', '/products/flours-milling/sabudana-tapioca-pearls/'],
   ['/products/other-products/dried-coconut', '/products/coconut-products/desiccated-coconut/'],
-  ['/products/other-products/dried-rose-petals', '/products/herbs-botanicals/rose-flowers/'],
+  ['/products/other-products/dried-rose-petals', '/products/herbs-botanicals/'],
   ['/products/other-products/corn-flakes', '/products/foodstuff-fmcg/'],
   ['/products/raisins-dry-fruits/raisins-green', '/products/raisins/green-raisins/'],
   ['/products/fruits-vegetables/tamarind', '/products/'],

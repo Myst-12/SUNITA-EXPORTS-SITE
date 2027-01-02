@@ -84,6 +84,7 @@ textarea.input { min-height: 96px; resize: vertical; line-height: 1.5; }
   .wrap { padding-block: 48px 96px; }
   .head { grid-template-columns: 1fr auto; align-items: end; }
   .headActions > * { flex: none; }
+  .headActions :global(.btn) { width: auto; }
   .card { padding: 26px; }
   .detail { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; }
   .qrCard { grid-column: 2; grid-row: 1 / span 2; }

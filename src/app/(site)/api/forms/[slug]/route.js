@@ -2,6 +2,7 @@ import { after } from 'next/server';
 import { getForm, addResponse } from '@/lib/forms/store';
 import { sendLeadAlert, sendThankYou } from '@/lib/forms/mail';
 import { limited } from '@/lib/rateLimit';
+import { readJson } from '@/lib/readJson';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,12 +10,13 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(req, { params }) {
   const { slug } = await params;
-  if (await limited(`form:${slug}`, 10, 10 * 60e3)) return Response.json({ error: 'Too many submissions. Please try again in a few minutes.' }, { status: 429 });
+  // 40, not fewer: visitors at a trade fair share the hall's one internet address.
+  if (await limited(`form:${slug}`, 40, 10 * 60e3)) return Response.json({ error: 'Too many submissions. Please try again in a few minutes.' }, { status: 429 });
   const form = await getForm({ slug });
   if (!form) return Response.json({ error: 'Form not found.' }, { status: 404 });
   if (form.status !== 'open') return Response.json({ error: 'This form is closed.' }, { status: 410 });
 
-  const body = await req.json().catch(() => null);
+  const body = await readJson(req, 100000);
   if (!body || typeof body !== 'object') return Response.json({ error: 'Invalid submission.' }, { status: 400 });
   if (body._hp) return Response.json({ ok: true }); // honeypot
 

@@ -16,16 +16,20 @@ const SECURITY_HEADERS = [
   { key: 'X-Permitted-Cross-Domain-Policies', value: 'none' },
   { key: 'Content-Security-Policy', value: "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://api.web3forms.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com; font-src 'self' data:; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests" },
 ];
-// Our photographs load on our own pages, not on anyone else's: stops other sites hotlinking them.
-const OWN_IMAGES = [{ key: 'Cross-Origin-Resource-Policy', value: 'same-site' }];
+// Our photographs load on our own pages, not on anyone else's: stops other sites hotlinking them. Browsers keep them
+// for a day, then show the kept copy while checking for a new one (Next's default is to re-check on every view).
+const OWN_IMAGES = [
+  { key: 'Cross-Origin-Resource-Policy', value: 'same-site' },
+  { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=2592000' },
+];
 // Private areas: never indexed, even if someone links to them.
 const NOINDEX = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }];
 
 const nextConfig = {
   experimental: { globalNotFound: true }, // one 404 page for both the English and Arabic root layouts
-  // Server mode (not static export) so the inquiry API route and redirects work. Deploy target: Vercel (or any Node host).
+  // Server mode (not static export) so the inquiry API route and redirects work. Runs on our own server (Node behind Caddy), not on Vercel.
   // Images: sizes are made ahead of time by scripts/size-images.mjs and picked by a custom loader,
-  // so Vercel does no image resizing (its free plan stops at 5,000 a month).
+  // so the server never resizes a photo while a buyer waits.
   images: {
     loader: 'custom',
     loaderFile: './src/lib/imageLoader.js',
@@ -35,6 +39,7 @@ const nextConfig = {
     deviceSizes: [640, 828, 1200, 1920],
     imageSizes: [256, 384],
   },
+  serverExternalPackages: ['exceljs'], // loaded as it is: a package inside it names an optional Amazon add-on the bundler cannot find
   trailingSlash: true,
   poweredByHeader: false,
   async headers() {

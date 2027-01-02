@@ -1,6 +1,7 @@
 import Link from '@/components/Link';
 import { redirect } from 'next/navigation';
-import { currentCustomer, safeNext } from '@/lib/shop/auth';
+import { currentCustomer } from '@/lib/shop/auth';
+import { safeNext } from '@/lib/shop/safeNext';
 import { COUNTRIES } from '@/lib/forms/fields';
 import AuthForm from './AuthForm';
 import s from './account.module.css';

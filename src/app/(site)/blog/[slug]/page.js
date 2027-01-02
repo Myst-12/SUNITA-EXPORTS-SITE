@@ -62,7 +62,7 @@ export default async function BlogPostPage({ params }) {
           </div>
         </header>
         <div className="container container-narrow">
-          <div className={styles.cover}><Image src={post.image} alt={post.title} fill priority sizes="(max-width: 900px) 100vw, 860px" /></div>
+          <div className={styles.cover}><Image src={post.image} alt={post.title} fill priority fetchPriority="high" sizes="(max-width: 900px) 100vw, 860px" /></div>
           <div className={`prose ${styles.body}`} dangerouslySetInnerHTML={{ __html: post.content }} />
           {specs.length > 0 && (
             <section className={`prose ${styles.body}`}>

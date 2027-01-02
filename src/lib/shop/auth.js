@@ -5,11 +5,14 @@ import { cookies } from 'next/headers';
 import { getCustomer } from './store';
 
 // Buyer accounts: passwords hashed with scrypt, and a signed httpOnly cookie that holds the customer id.
-// The signing secret is CUSTOMER_SECRET, or the admin secret/password when that is not set.
+// The signing secret is CUSTOMER_SECRET, or the admin secret when that is not set. With neither, it is made from the
+// admin password by scrypt: every buyer holds a signature, and a plain one could be used to guess the password offline.
 const COOKIE = 'sx_customer';
 const DAYS = 60;
 const scrypt = promisify(crypto.scrypt);
-const secret = () => process.env.CUSTOMER_SECRET || process.env.ADMIN_SECRET || process.env.ADMIN_PASSWORD || '';
+let derived;
+const secret = () => process.env.CUSTOMER_SECRET || process.env.ADMIN_SECRET
+  || (process.env.ADMIN_PASSWORD ? (derived ||= crypto.scryptSync(process.env.ADMIN_PASSWORD, 'sx-customer-cookie', 32)) : '');
 const sign = (v) => crypto.createHmac('sha256', secret()).update(`customer:${v}`).digest('hex');
 
 export const accountsConfigured = () => Boolean(secret());
@@ -20,8 +23,11 @@ export async function hashPassword(password) {
   return `scrypt$${salt}$${hash}`;
 }
 
+// Checked when the email has no account, so the answer takes as long as for a wrong password and does not give it away.
+const NO_ACCOUNT = `scrypt$${'0'.repeat(32)}$${'0'.repeat(128)}`;
+
 export async function passwordOk(password, stored) {
-  const [kind, salt, hash] = String(stored || '').split('$');
+  const [kind, salt, hash] = String(stored || NO_ACCOUNT).split('$');
   if (kind !== 'scrypt' || !salt || !hash) return false;
   const got = await scrypt(String(password), salt, 64);
   const want = Buffer.from(hash, 'hex');
@@ -49,6 +55,3 @@ export async function currentCustomer() {
   const { password_hash: _, ...rest } = c;
   return rest;
 }
-
-/** Only same-site paths are allowed as the page to return to after logging in. */
-export const safeNext = (next) => (typeof next === 'string' && next.startsWith('/') && !next.startsWith('//') ? next : '/account/');

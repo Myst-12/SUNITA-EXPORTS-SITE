@@ -12,8 +12,11 @@ const MAP = {
   '/products/rice/': ['rice'],
 };
 
-export const legacyRedirects = Object.entries(MAP).flatMap(([destination, pages]) =>
-  pages.map((page) => ({ source: `/${page}.:ext(php|php7|html|htm|asp|aspx)`, destination, permanent: true })));
+export const legacyRedirects = [
+  { source: '/images/certificates/:scan(.+\\.pdf)', destination: '/certifications/', permanent: true },
+  ...Object.entries(MAP).flatMap(([destination, pages]) =>
+    pages.map((page) => ({ source: `/${page}.:ext(php|php7|html|htm|asp|aspx)`, destination, permanent: true }))),
+];
 
 export const goneRewrites = [
   { source: '/:path*/:file([^/]+\\.(?:php\\d?|PHP\\d?|asp|aspx))', destination: '/gone/' },

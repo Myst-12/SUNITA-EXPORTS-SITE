@@ -1,7 +1,8 @@
 'use server';
 
 import { redirect } from 'next/navigation';
-import { accountsConfigured, hashPassword, passwordOk, startCustomerSession, endCustomerSession, safeNext, currentCustomer } from '@/lib/shop/auth';
+import { accountsConfigured, hashPassword, passwordOk, startCustomerSession, endCustomerSession, currentCustomer } from '@/lib/shop/auth';
+import { safeNext } from '@/lib/shop/safeNext';
 import { getCustomerByEmail, createCustomer, listOrders, listReviews, createReview } from '@/lib/shop/store';
 import { sendReviewAlert } from '@/lib/shop/mail';
 import { COUNTRIES } from '@/lib/forms/fields';
@@ -22,6 +23,7 @@ export async function signupAction(_prev, fd) {
   if (!COUNTRIES.includes(values.country)) return fail('Please choose your country.');
   const password = String(fd.get('password') || '');
   if (password.length < 8) return fail('Your password needs at least 8 characters.');
+  if (password.length > 200) return fail('Your password can have at most 200 characters.');
   let customer;
   try {
     if (await getCustomerByEmail(values.email)) return fail('An account with this email already exists. Log in instead.');
@@ -46,7 +48,8 @@ export async function loginAction(_prev, fd) {
     console.error(e);
     return fail(DOWN);
   }
-  if (!customer || !(await passwordOk(String(fd.get('password') || ''), customer.password_hash))) return fail('Wrong email or password.');
+  const ok = await passwordOk(String(fd.get('password') || ''), customer?.password_hash);
+  if (!customer || !ok) return fail('Wrong email or password.');
   await startCustomerSession(customer.id);
   redirect(safeNext(String(fd.get('next') || '')));
 }

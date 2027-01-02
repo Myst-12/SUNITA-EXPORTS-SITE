@@ -22,10 +22,10 @@ export default async function DocsTool({ searchParams }) {
       <div className={s.head}>
         <div>
           <h1>Export documents</h1>
-          <p className={s.sub}>One shipment, one document at a time: enquiry, quotation, proforma, then the shipping and bank documents. Each new document copies the one before it. Buyers, products, ports and places are kept in <a href="/admin/docs/masters/">Masters</a>.</p>
+          <p className={s.sub}>One shipment, one document at a time: enquiry, quotation, proforma, then the shipping and bank documents. Each new document copies the one before it. Buyers, products, ports and places are kept in <Link href="/admin/docs/masters/">Masters</Link>.</p>
         </div>
         <form action={createShipmentAction} className={s.headActions}>
-          <a href="/admin/docs/masters/" className="btn btn-outline btn-lg">Masters</a>
+          <Link href="/admin/docs/masters/" className="btn btn-outline btn-lg">Masters</Link>
           <button className="btn btn-primary btn-lg" type="submit">New shipment</button>
         </form>
       </div>
