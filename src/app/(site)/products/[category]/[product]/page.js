@@ -474,7 +474,7 @@ export default async function ProductDetailPage({ params }) {
     '@type': 'Product',
     name: product.name,
     sku: product.slug, // our own product code; bulk goods have no barcode (GTIN)
-    ...(localNames.length || tradeNames.length ? { alternateName: [...tradeNames, ...localNames.map(([, , name]) => name)] } : {}),
+    ...(localNames.length || tradeNames.length ? { alternateName: [...new Set([...tradeNames, ...localNames.map(([, , name]) => name)])] } : {}),
     description: product.description,
     url,
     ...(product.image ? { image: product.gallery.map((g) => `${SITE_URL}${g}`) } : {}),
