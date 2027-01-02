@@ -18,7 +18,6 @@ export const metadata = {
   title: brandTitle('Mixed Container Export from India'),
   description:
     'Mix container export from India: assorted groceries, spices, rice and FMCG consolidated in one 20 ft or 40 ft load, shipped from Mumbai.',
-  keywords: ['mixed container exports India', 'mixed container exporter India', 'consolidated container India', 'mix container export', 'assorted products export', 'grocery export from India', 'mixed container spices rice FMCG', 'LCL and FCL Indian groceries'],
   alternates: { canonical: '/mixed-container/' },
 };
 

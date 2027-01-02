@@ -13,7 +13,9 @@ import { categories, productCategories, getAllProducts, RANGE } from '@/data/pro
 import { exportOrigin, exportDestinations } from '@/data/countries';
 import { HOME } from '@/data/home';
 import { certificates } from '@/data/certificates';
-import { whatsappLink } from '@/config/site';
+import { whatsappLink, X_HANDLE } from '@/config/site';
+import FaqSection from '@/components/FaqSection';
+import { faqs } from '@/data/faq';
 import { websiteSchema, localBusinessSchema, speakableSchema } from '@/lib/schemas';
 import styles from './home.module.css';
 import { enAlternates } from '@/lib/i18n';
@@ -28,11 +30,13 @@ const HOME_IMAGE = { url: '/images/og-image.jpg', width: 1200, height: 630, alt:
 export const metadata = {
   title: { absolute: HOME_TITLE },
   description: HOME_DESCRIPTION,
-  keywords: ['Indian spices exporter', 'Indian spice exporter', 'spices exporter in India', 'Indian grocery exporter', 'Indian FMCG exporter', 'mixed container exporter in India', 'private label spices', 'Star Export House Mumbai'],
   alternates: enAlternates('/'),
   openGraph: { type: 'website', locale: 'en_US', url: '/', siteName: 'Sunita Agri Exports', title: HOME_TITLE, description: HOME_DESCRIPTION, images: [HOME_IMAGE] },
-  twitter: { card: 'summary_large_image', title: HOME_TITLE, description: HOME_DESCRIPTION, images: [HOME_IMAGE.url] },
+  twitter: { card: 'summary_large_image', site: X_HANDLE, title: HOME_TITLE, description: HOME_DESCRIPTION, images: [HOME_IMAGE.url] },
 };
+
+// What a first-time buyer asks before writing to us: order size, price terms, payment, samples, certificates.
+const HOME_FAQS = [1, 6, 5, 8, 3].map((id) => faqs.find((f) => f.id === id));
 
 const destinations = exportDestinations.map(({ slug, coords }) => ({ slug, coords }));
 
@@ -50,7 +54,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/', name: 'Sunita Agri Exports', selectors: ['h1'] })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema({ path: '/', name: 'Sunita Agri Exports', selectors: ['h1', 'h1 + p', '.faq-item:first-child .faq-answer'] })) }} />
       {/* 1 — Hero */}
       <section className={styles.hero}>
         <Image src={hero.image} alt={hero.imageAlt} fill priority fetchPriority="high" quality={90} sizes="100vw" className={styles.heroImg} />
@@ -214,6 +218,13 @@ export default function HomePage() {
       {/* Buyer reviews, once any are published in admin */}
       <BuyerReviews />
       <ReviewsSchema />
+
+      {/* 6 — First questions */}
+      <FaqSection
+        faqs={HOME_FAQS}
+        title="Before your first order"
+        lead={<>More on lead times, documents and packing in the <Link href="/faq/" className="text-green">importer FAQ</Link>.</>}
+      />
 
       {/* 7 — Get a quote */}
       <section className={styles.quoteSection}>

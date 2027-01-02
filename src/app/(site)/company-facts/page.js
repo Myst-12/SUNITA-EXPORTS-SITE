@@ -4,7 +4,7 @@ import { COMPANY, CONTACT, DIRECTORS, EXHIBITIONS, SITE_URL, SOCIAL, fullAddress
 import { certificates } from '@/data/certificates';
 import { productCategories, getAllProducts, RANGE, FMCG_SCOPE } from '@/data/products';
 import { COMPANY_PROFILES } from '@/data/companyProfiles';
-import { organizationSchema } from '@/lib/schemas';
+import { organizationDetailsSchema } from '@/lib/schemas';
 import { exportDestinations } from '@/data/countries';
 import s from './facts.module.css';
 import LASTMOD from '@/data/lastmod.json';
@@ -50,7 +50,7 @@ export default function CompanyFacts() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema({ full: true })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationDetailsSchema()) }} />
       <PageHero compact crumbs={[{ label: 'Company facts', href: '/company-facts/' }]} eyebrow="At a glance" title="Company facts" lead={`The key facts about ${COMPANY.legalName} in one place: ${RANGE}, minimum order 1 MT per bulk product or one mixed 20 ft container, exported to ${COMPANY.countriesServed} countries.`} />
 
       <section className="section-sm">

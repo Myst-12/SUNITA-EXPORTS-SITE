@@ -2,7 +2,7 @@ import SpecialistLanding, { specialistMetadata } from '@/components/SpecialistLa
 
 // Words and products for this page: src/data/specialist/.
 const SLUG = '1121-basmati-rice-exporter';
-export const metadata = specialistMetadata(SLUG);
+export const metadata = await specialistMetadata(SLUG);
 
 export default function Page() {
   return <SpecialistLanding slug={SLUG} />;

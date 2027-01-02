@@ -4,7 +4,8 @@ import { TEXT } from '@/data/i18n';
 import { specValue } from '@/data/i18n/specValues';
 import { fitTitle } from '@/lib/seoTitle';
 import { langProducts } from '@/lib/intlData';
-import { langAlternates } from '@/lib/i18n';
+import { langAlternates, LOCALES } from '@/lib/i18n';
+import { ogImage } from '@/lib/openGraph';
 import { SITE_URL, whatsappLink } from '@/config/site';
 import IntlTrust from '../../../IntlTrust';
 import s from '../../../intl.module.css';
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }) {
       ? `${p.t.description}${ui.meta.productDescLong}`
       : `${p.t.description.slice(0, 120)}${ui.meta.productDescEnd}`,
     alternates: langAlternates(lang, `/products/${p.category}/${p.slug}/`),
-    openGraph: { type: 'website', url: './', title: `${p.t.name} | ${ui.company}`, images: p.image ? [p.image] : undefined },
+    openGraph: { type: 'website', url: './', locale: LOCALES[lang].ogLocale, siteName: ui.company, title: `${p.t.name} | ${ui.company}`, images: p.image ? [await ogImage(p.image, p.t.name)] : undefined },
   };
 }
 

@@ -11,6 +11,7 @@ import { articleSchema, speakableSchema } from '@/lib/schemas';
 import { CONTACT, whatsappLink } from '@/config/site';
 import styles from './post.module.css';
 import { seoTitle } from '@/lib/seoTitle';
+import { OG_BASE, ogImage } from '@/lib/openGraph';
 import { BLOG_SEO_TITLES } from '@/data/blog/seoTitles';
 import { specialistForProduct, labelInSentence } from '@/data/specialist';
 
@@ -27,9 +28,8 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(BLOG_SEO_TITLES[post.slug] || post.title),
     description: post.excerpt,
-    keywords: [...(post.tags || []), post.title.split(':')[0]],
     alternates: { canonical: `/blog/${post.slug}/` },
-    openGraph: { type: 'article', title: post.title, description: post.excerpt, images: [{ url: post.image }], publishedTime: post.date },
+    openGraph: { ...OG_BASE, type: 'article', title: post.title, description: post.excerpt, images: [await ogImage(post.image, post.title)], publishedTime: post.date },
   };
 }
 

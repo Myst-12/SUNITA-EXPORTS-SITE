@@ -14,7 +14,6 @@ export const metadata = {
   title: brandTitle('Product Catalogue: Spices & Rice'),
   description:
     `Browse ${getAllProducts().length} export products from India in ${productCategories.length} categories: spices, herbs, dehydrated onion, rice, pulses, flours, oilseeds, coffee, superfoods, FMCG and more.`,
-  keywords: ['Indian spices catalogue', 'Indian rice exporter', 'Indian pulses exporter', 'Indian spices exporter', 'Indian agri products exporter'],
   alternates: enAlternates('/products/'),
 };
 

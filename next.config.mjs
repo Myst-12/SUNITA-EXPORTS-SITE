@@ -56,6 +56,8 @@ const nextConfig = {
       { source: '/quality', destination: '/certifications/', permanent: true },
       { source: '/exhibitions', destination: '/about/#exhibitions', permanent: true },
       { source: '/packaging', destination: '/private-label/#packaging', permanent: true },
+      // Translated products have no category pages: a shortened address lands on that language's product list.
+      { source: '/:lang(ar|de|es|fr|ru)/products/:category', destination: '/:lang/products/', permanent: false },
       ...legacyRedirects, // old PHP/HTML site pages that have a new equivalent
       ...catalogueRedirects.map(([source, destination]) => ({ source, destination, statusCode: 301 })),
     ];

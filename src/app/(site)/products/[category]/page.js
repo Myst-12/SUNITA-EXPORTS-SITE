@@ -15,6 +15,7 @@ import { faqSchema } from '@/lib/schemas';
 import { categorySummaries } from '@/data/catalog/categorySummaries';
 import styles from '../products.module.css';
 import { seoTitle } from '@/lib/seoTitle';
+import { OG_BASE, ogImage } from '@/lib/openGraph';
 
 export const dynamicParams = false;
 
@@ -31,9 +32,8 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(cat.metaTitle),
     description,
-    keywords: [`${cat.name} list`, `${cat.name} varieties`, `${cat.name} specifications`, `${cat.name} supplier in India`, `bulk ${cat.name}`],
     alternates: { canonical: url },
-    openGraph: { type: 'website', title: cat.metaTitle, description, url, images: [{ url: cat.image }] },
+    openGraph: { ...OG_BASE, title: cat.metaTitle, description, url, images: [await ogImage(cat.image, cat.name)] },
   };
 }
 

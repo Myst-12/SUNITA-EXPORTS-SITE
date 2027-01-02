@@ -3,9 +3,10 @@ import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import '../../(site)/globals.css';
 import Analytics from '@/components/Analytics';
-import { SITE_URL, GA_ID, CONTACT, whatsappLink } from '@/config/site';
+import { SITE_URL, GA_ID, CONTACT, X_HANDLE, whatsappLink } from '@/config/site';
 import { TEXT } from '@/data/i18n';
 import { LOCALES, LANG_CODES } from '@/lib/i18n';
+import { ogImage } from '@/lib/openGraph';
 import { organizationSchema } from '@/lib/schemas';
 import EnglishLink from './EnglishLink';
 import s from './intl.module.css';
@@ -23,7 +24,8 @@ export async function generateMetadata({ params }) {
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: t.ui.meta.homeTitle, template: `%s | ${t.ui.company}` },
-    openGraph: { type: 'website', url: './', locale: LOCALES[lang].ogLocale, siteName: t.ui.company, images: ['/images/og-image.jpg'] },
+    openGraph: { type: 'website', url: './', locale: LOCALES[lang].ogLocale, siteName: t.ui.company, images: [await ogImage('/images/og-image.jpg', t.ui.company)] },
+    twitter: { card: 'summary_large_image', site: X_HANDLE },
   };
 }
 
